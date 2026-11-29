@@ -39,7 +39,7 @@
           <td>{dkk(o.price_dkk)}</td>
           <td>{o.valid_from ?? '—'} → {o.valid_until ?? '—'}</td>
           <td>{o.conditions ?? '—'}</td>
-          <td>{o.kind !== 'list' && o.valid_until && o.valid_until < today ? '⌛ Udløbet' : '✓ Gældende'}</td>
+          <td>{o.valid_until && o.valid_until < today ? (o.kind === 'list' ? '⌛ Prisliste udløbet – pris ikke bekræftet' : '⌛ Udløbet') : '✓ Gældende'}</td>
         </tr>
       {/each}
     </tbody>

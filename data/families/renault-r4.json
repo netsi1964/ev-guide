@@ -1,0 +1,591 @@
+{
+  "family": "renault-r4",
+  "variants": [
+    {
+      "variant_id": "renault-r4-evolution-40kwh-300km-lager",
+      "market": "DK",
+      "brand": "Renault",
+      "model": "4 E-Tech",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Evolution 40 kWh 120 hk",
+      "battery_key": "40kwh",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "renault-r4-evolution-40kwh-300km",
+      "market": "DK",
+      "brand": "Renault",
+      "model": "4 E-Tech",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Evolution 40 kWh 120 hk",
+      "battery_key": "40kwh",
+      "drivetrain": "unknown",
+      "order_status": "unknown",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "renault-r4-evolution-52kwh-400km-lager",
+      "market": "DK",
+      "brand": "Renault",
+      "model": "4 E-Tech",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Evolution 52 kWh 150 hk",
+      "battery_key": "52kwh",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "renault-r4-techno-52kwh-400km-lager",
+      "market": "DK",
+      "brand": "Renault",
+      "model": "4 E-Tech",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Techno 52 kWh 150 hk",
+      "battery_key": "52kwh",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "renault-r4-iconic-52kwh-400km-lager",
+      "market": "DK",
+      "brand": "Renault",
+      "model": "4 E-Tech",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Iconic 52 kWh 150 hk",
+      "battery_key": "52kwh",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "renault-r4-evolution-52kwh-400km",
+      "market": "DK",
+      "brand": "Renault",
+      "model": "4 E-Tech",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Evolution 52 kWh 150 hk",
+      "battery_key": "52kwh",
+      "drivetrain": "unknown",
+      "order_status": "unknown",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "renault-r4-techno-52kwh-400km",
+      "market": "DK",
+      "brand": "Renault",
+      "model": "4 E-Tech",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Techno 52 kWh 150 hk",
+      "battery_key": "52kwh",
+      "drivetrain": "unknown",
+      "order_status": "unknown",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "renault-r4-iconic-52kwh-400km",
+      "market": "DK",
+      "brand": "Renault",
+      "model": "4 E-Tech",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Iconic 52 kWh 150 hk",
+      "battery_key": "52kwh",
+      "drivetrain": "unknown",
+      "order_status": "unknown",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "renault-r4-evolution-40kwh-300km-lager-list",
+      "variant_id": "renault-r4-evolution-40kwh-300km-lager",
+      "kind": "list",
+      "price_dkk": 199990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris fra prisliste gældende 2026-08-28 til 2026-12-31; gælder lagerbil. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": "2026-08-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "renault-r4-evolution-40kwh-300km-list",
+      "variant_id": "renault-r4-evolution-40kwh-300km",
+      "kind": "list",
+      "price_dkk": 204990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris fra prisliste gældende 2026-08-28 til 2026-12-31. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": "2026-08-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "renault-r4-evolution-52kwh-400km-lager-list",
+      "variant_id": "renault-r4-evolution-52kwh-400km-lager",
+      "kind": "list",
+      "price_dkk": 214990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris fra prisliste gældende 2026-08-28 til 2026-12-31; gælder lagerbil. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": "2026-08-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "renault-r4-techno-52kwh-400km-lager-list",
+      "variant_id": "renault-r4-techno-52kwh-400km-lager",
+      "kind": "list",
+      "price_dkk": 234990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris fra prisliste gældende 2026-08-28 til 2026-12-31; gælder lagerbil. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": "2026-08-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "renault-r4-iconic-52kwh-400km-lager-list",
+      "variant_id": "renault-r4-iconic-52kwh-400km-lager",
+      "kind": "list",
+      "price_dkk": 244990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris fra prisliste gældende 2026-08-28 til 2026-12-31; gælder lagerbil. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": "2026-08-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "renault-r4-evolution-52kwh-400km-list",
+      "variant_id": "renault-r4-evolution-52kwh-400km",
+      "kind": "list",
+      "price_dkk": 219990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris fra prisliste gældende 2026-08-28 til 2026-12-31. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": "2026-08-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "renault-r4-techno-52kwh-400km-list",
+      "variant_id": "renault-r4-techno-52kwh-400km",
+      "kind": "list",
+      "price_dkk": 239990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris fra prisliste gældende 2026-08-28 til 2026-12-31. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": "2026-08-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "renault-r4-iconic-52kwh-400km-list",
+      "variant_id": "renault-r4-iconic-52kwh-400km",
+      "kind": "list",
+      "price_dkk": 249990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris fra prisliste gældende 2026-08-28 til 2026-12-31. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": "2026-08-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "renault-r4-evolution-40kwh-300km-lager",
+      "facet_id": "range_wltp_km",
+      "value": 300,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "range_note": "300-312 km; laveste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-40kwh-300km-lager",
+      "facet_id": "consumption_mixed",
+      "value": 14.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-40kwh-300km-lager",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-40kwh-300km",
+      "facet_id": "range_wltp_km",
+      "value": 300,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "range_note": "300-312 km; laveste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-40kwh-300km",
+      "facet_id": "consumption_mixed",
+      "value": 14.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-40kwh-300km",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-52kwh-400km-lager",
+      "facet_id": "range_wltp_km",
+      "value": 400,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "range_note": "400-407 km; laveste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-52kwh-400km-lager",
+      "facet_id": "consumption_mixed",
+      "value": 15.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik",
+        "range_note": "14,7-15,1 kWh/100 km; højeste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-52kwh-400km-lager",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-techno-52kwh-400km-lager",
+      "facet_id": "range_wltp_km",
+      "value": 400,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "range_note": "400-407 km; laveste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-techno-52kwh-400km-lager",
+      "facet_id": "consumption_mixed",
+      "value": 15.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik",
+        "range_note": "14,7-15,1 kWh/100 km; højeste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-techno-52kwh-400km-lager",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-iconic-52kwh-400km-lager",
+      "facet_id": "range_wltp_km",
+      "value": 400,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "range_note": "400-407 km; laveste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-iconic-52kwh-400km-lager",
+      "facet_id": "consumption_mixed",
+      "value": 15.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik",
+        "range_note": "14,7-15,1 kWh/100 km; højeste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-iconic-52kwh-400km-lager",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-52kwh-400km",
+      "facet_id": "range_wltp_km",
+      "value": 400,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "range_note": "400-407 km; laveste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-52kwh-400km",
+      "facet_id": "consumption_mixed",
+      "value": 15.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik",
+        "range_note": "14,7-15,1 kWh/100 km; højeste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-52kwh-400km",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-techno-52kwh-400km",
+      "facet_id": "range_wltp_km",
+      "value": 400,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "range_note": "400-407 km; laveste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-techno-52kwh-400km",
+      "facet_id": "consumption_mixed",
+      "value": 15.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik",
+        "range_note": "14,7-15,1 kWh/100 km; højeste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-techno-52kwh-400km",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-iconic-52kwh-400km",
+      "facet_id": "range_wltp_km",
+      "value": 400,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "range_note": "400-407 km; laveste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-iconic-52kwh-400km",
+      "facet_id": "consumption_mixed",
+      "value": 15.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik",
+        "range_note": "14,7-15,1 kWh/100 km; højeste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-iconic-52kwh-400km",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r4-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}

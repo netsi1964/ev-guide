@@ -203,10 +203,97 @@ function leapmotor() {
   }
 }
 
+// ---------- Renault (prisliste-PDF'er, positionsbaseret tabelparsing) ----------
+type W = { x: number; y: number; x2: number; t: string };
+const MONTHS: Record<string, string> = { januar: '01', februar: '02', marts: '03', april: '04', maj: '05', juni: '06', juli: '07', august: '08', september: '09', oktober: '10', november: '11', december: '12' };
+
+function pdfPages(file: string): W[][] {
+  const xml = execFileSync('pdftotext', ['-bbox', file, '-'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+  return xml.split('<page ').slice(1).map((p) =>
+    [...p.matchAll(/<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="[\d.]+">([^<]*)<\/word>/g)].map((m) => ({ x: +m[1], y: +m[2], x2: +m[3], t: decode(m[4]) }))
+  );
+}
+
+function renault() {
+  const base = 'https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments';
+  const models: { key: string; file: string; model: string; title: RegExp }[] = [
+    { key: 'r5', file: 'prisliste-renault-5-e-tech-electric.pdf', model: '5 E-Tech', title: /Renault 5/ },
+    { key: 'r4', file: 'prisliste-renault-4-e-tech-electric.pdf', model: '4 E-Tech', title: /Renault 4/ },
+    { key: 'megane', file: 'prisliste-megane-e-tech-electric.pdf', model: 'Megane E-Tech', title: /Megane/ },
+    { key: 'scenic', file: 'prisliste-scenic-e-tech-electric.pdf', model: 'Scenic E-Tech', title: /Scenic/ },
+    { key: 'twingo', file: 'prisliste-twingo-e-tech-electric.pdf', model: 'Twingo E-Tech', title: /Twingo/ },
+  ];
+  for (const m of models) {
+    const url = `${base}/${m.file}`;
+    const file = join(tmpdir(), `renault-${m.key}.pdf`);
+    execFileSync('curl', ['-sL', '-m', '60', '-A', UA, '-o', file, url]);
+    const sid = `src-renault-${m.key}-prisliste`;
+    const page = pdfPages(file).find((p) => {
+      const text = p.map((w) => w.t).join(' ');
+      return m.title.test(text) && /gældende fra/.test(text) && p.some((w) => w.t === 'kr.');
+    });
+    if (!page) throw new Error(`Renault ${m.model}: prisside ikke fundet`);
+    const text = page.map((w) => w.t).join(' ');
+    const d = [...text.matchAll(/gældende fra (\d+)\.\s*(\w+)(?: og)?(?: til| og til)\s*(\d+)\.\s*(\w+)\s*(\d{4})/gi)].pop(); // sidste = tabellens egen periode
+    if (!d) throw new Error(`Renault ${m.model}: gyldighedsperiode ikke fundet`);
+    const year = d[5];
+    const valid_from = `${year}-${MONTHS[d[2].toLowerCase()]}-${d[1].padStart(2, '0')}`;
+    const valid_until = `${year}-${MONTHS[d[4].toLowerCase()]}-${d[3].padStart(2, '0')}`;
+    // gruppér til linjer
+    const sorted = [...page].sort((a, b) => a.y - b.y || a.x - b.x);
+    const lines: W[][] = [];
+    for (const w of sorted) {
+      const l = lines.find((ln) => Math.abs(ln[0].y - w.y) < 2.5);
+      if (l) l.push(w);
+      else lines.push([w]);
+    }
+    lines.forEach((l) => l.sort((a, b) => a.x - b.x));
+    const specRows = lines.filter((l) => l[0].x < 45 && /^\d{2,3}(,\d)?$/.test(l[0].t) && /^\d{2,3}$/.test(l[1]?.t ?? '') && l[2]?.t === '0' && l.some((w) => w.t === 'km.'));
+    if (!specRows.length) throw new Error(`Renault ${m.model}: ingen specifikationsrækker`);
+    const firstY = specRows[0][0].y;
+    const headers = page
+      .filter((w) => w.y < firstY && w.y > firstY - 40 && /^(EVOLUTION|TECHNO|ICONIC|ROLAND|ESPRIT)$/.test(w.t))
+      .map((w) => ({ x: w.x, name: ({ EVOLUTION: 'Evolution', TECHNO: 'Techno', ICONIC: 'Iconic', ROLAND: 'Roland Garros', ESPRIT: 'Esprit Alpine' } as Record<string, string>)[w.t] }));
+    if (!headers.length) throw new Error(`Renault ${m.model}: udstyrsniveauer ikke fundet`);
+    const prices: { x: number; y: number; x2: number; v: number }[] = [];
+    page.forEach((w, i) => {
+      if (/^\d{2,3}\.\d{3}$/.test(w.t) && page[i + 1]?.t === 'kr.') prices.push({ x: w.x, y: w.y, x2: page[i + 1].x2, v: num(w.t) });
+    });
+    const stockMarks = page.filter((w) => /^\(?lagerbiler\)?$/i.test(w.t));
+    const rows = specRows.map((l) => {
+      const t = l.map((w) => w.t);
+      const kmIdx = t.indexOf('km.');
+      return { y: l[0].y, kwh: t[0].replace(',', '.'), hk: t[1], cons: t.find((x) => /^\d+[.,]\d+(-\d+[.,]\d+)?$/.test(x))!, range: t[kmIdx - 1], tax: Number(t[kmIdx + 1]) };
+    });
+    const { observations, add } = mk(sid);
+    const variants: any[] = [], offers: any[] = [];
+    for (const p of prices) {
+      const row = rows.reduce((b, r) => (Math.abs(r.y - p.y) < Math.abs(b.y - p.y) ? r : b));
+      if (Math.abs(row.y - p.y) > 12) continue;
+      const col = headers.reduce((b, h) => (Math.abs(h.x - p.x) < Math.abs(b.x - p.x) ? h : b));
+      const lo = (v: string) => Number(v.split('-')[0].replace(',', '.'));
+      const hi = (v: string) => Number(v.split('-').pop()!.replace(',', '.'));
+      const stock = stockMarks.some((s) => (Math.abs(s.y - p.y) < 3 ? s.x >= p.x2 - 2 && s.x - p.x2 < 40 : s.y > p.y && s.y - p.y < 14 && Math.abs(s.x - p.x) < 12));
+      const id = `renault-${m.key}-${slug(col.name)}-${slug(row.kwh)}kwh-${lo(row.range)}km${stock ? "-lager" : ""}`;
+      if (variants.some((v) => v.variant_id === id)) continue;
+      variants.push({ variant_id: id, market: 'DK', brand: 'Renault', model: m.model, generation: 'Nuværende', model_year: null, trim: `${col.name} ${row.kwh} kWh ${row.hk} hk`, battery_key: `${row.kwh}kwh`, drivetrain: 'unknown', order_status: stock ? 'orderable' : 'unknown', predecessor_id: null, status: 'active' });
+      offers.push({ offer_id: `${id}-list`, variant_id: id, kind: 'list', price_dkk: p.v, delivery_dkk: null, conditions: `Vejledende pris fra prisliste gældende ${valid_from} til ${valid_until}${stock ? '; gælder lagerbil' : ''}. Levering ikke specificeret.`, option_ids: [], valid_from, valid_until, source_id: sid, checked_at: now });
+      add(id, 'range_wltp_km', lo(row.range), { context: { method: 'WLTP', ...(row.range.includes('-') ? { range_note: `${row.range} km; laveste værdi vist` } : {}) } });
+      add(id, 'consumption_mixed', hi(row.cons), { context: { method: 'WLTP', note: 'Regnes som målt ved stik', ...(row.cons.includes('-') ? { range_note: `${row.cons} kWh/100 km; højeste værdi vist` } : {}) } });
+      add(id, 'tax_half_year_dkk', row.tax);
+    }
+    if (!variants.length) throw new Error(`Renault ${m.model}: ingen varianter parset`);
+    writeFamily(`renault-${m.key}.json`, { family: `renault-${m.key}`, variants, offers, observations });
+    renaultSources.push({ source_id: sid, url, publisher: 'Renault Danmark (RN Nordic)', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ${m.model}, gældende ${valid_from} til ${valid_until}: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau.` });
+  }
+}
+const renaultSources: any[] = [];
+
 const listDate = vw();
 toyota();
 xpeng();
 leapmotor();
+renault();
 
 // Kilder og dækning
 const srcPath = join(root, 'data/sources.json');
@@ -214,6 +301,7 @@ const sources = [
   { source_id: 'src-vw-id3-neo-prisliste', url: 'https://www.volkswagen.dk/app/da/prisliste/id3-neo/', publisher: 'Volkswagen Danmark (Skandinavisk Motor Co.)', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ID.3 Neo, udskrevet pr. ${listDate}: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift.` },
   { source_id: 'src-xpeng-g6-prisliste', url: 'https://s-cdn.xpeng.com/commoncms/prod/2025-12-05/4567c77317fb4f9bb6ded77c08ab7be2.pdf', publisher: 'Xpeng Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: 'Prisliste-PDF for G6 (publiceret 2025-12-05): frapriser, WLTP, ladeeffekt, trækvægt, forbrug, ejerafgift. Nyere prisliste kan findes.' },
   ...['b03x', 'b05', 'b10'].map((m) => ({ source_id: `src-leapmotor-${m}`, url: `https://leapmotor.dk/modeller/${m}/`, publisher: 'Leapmotor Danmark (Wismo Group)', kind: 'importer_spec', reuse_status: 'link_only', verified_on: today, scope: `Modelside ${m.toUpperCase()}: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau.` })),
+  ...renaultSources,
   { source_id: 'src-toyota-bz4x-priser', url: 'https://www.toyota.dk/nye-biler/bz4x/priser', publisher: 'Toyota Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: 'bZ4X priser og WLTP-data pr. udstyrsniveau og motor; trækkrog som tilvalg.' },
 ];
 const prev = existsSync(srcPath) ? JSON.parse(readFileSync(srcPath, 'utf8')) : [];

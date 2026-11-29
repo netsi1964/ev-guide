@@ -45,6 +45,51 @@
     "scope": "Modelside B10: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
   },
   {
+    "source_id": "src-renault-r5-prisliste",
+    "url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments/prisliste-renault-5-e-tech-electric.pdf",
+    "publisher": "Renault Danmark (RN Nordic)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste 5 E-Tech, gældende 2026-08-28 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
+  },
+  {
+    "source_id": "src-renault-r4-prisliste",
+    "url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments/prisliste-renault-4-e-tech-electric.pdf",
+    "publisher": "Renault Danmark (RN Nordic)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste 4 E-Tech, gældende 2026-08-28 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
+  },
+  {
+    "source_id": "src-renault-megane-prisliste",
+    "url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments/prisliste-megane-e-tech-electric.pdf",
+    "publisher": "Renault Danmark (RN Nordic)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste Megane E-Tech, gældende 2026-11-11 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
+  },
+  {
+    "source_id": "src-renault-scenic-prisliste",
+    "url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments/prisliste-scenic-e-tech-electric.pdf",
+    "publisher": "Renault Danmark (RN Nordic)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste Scenic E-Tech, gældende 2026-11-11 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
+  },
+  {
+    "source_id": "src-renault-twingo-prisliste",
+    "url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments/prisliste-twingo-e-tech-electric.pdf",
+    "publisher": "Renault Danmark (RN Nordic)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste Twingo E-Tech, gældende 2026-08-28 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
+  },
+  {
     "source_id": "src-toyota-bz4x-priser",
     "url": "https://www.toyota.dk/nye-biler/bz4x/priser",
     "publisher": "Toyota Danmark",

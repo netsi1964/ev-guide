@@ -15,7 +15,7 @@
   <p class="muted small" style="margin:0">{v.generation} · {v.model_year ?? 'årgang ukendt'} · {v.drivetrain.toUpperCase()}</p>
   <p style="margin:.4rem 0"><strong>{price ? dkk(price.price) : 'Pris ukendt'}</strong>
     {#if price && !price.delivery_known}<span class="muted small">(levering ukendt)</span>{/if}
-    {#if price?.offer.kind !== 'list' && price}<span class="badge">Kampagne til {price.offer.valid_until}</span>{/if}
+    {#if price?.offer.valid_until && price.offer.valid_until < today}<span class="badge demo">Prisliste udløbet</span>{:else if price?.offer.kind !== 'list' && price}<span class="badge">Kampagne til {price.offer.valid_until}</span>{/if}
   </p>
   <dl class="small" style="margin:0">
     {#each keys as k}
