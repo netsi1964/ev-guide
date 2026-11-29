@@ -1,0 +1,278 @@
+{
+  "family": "demo-mini",
+  "variants": [
+    {
+      "variant_id": "demo-mini-40",
+      "market": "DK",
+      "brand": "Demo",
+      "model": "Mini",
+      "generation": "1. gen",
+      "model_year": 2026,
+      "trim": "40",
+      "battery_key": "40kwh-lfp",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "demo-mini-40-list",
+      "variant_id": "demo-mini-40",
+      "kind": "list",
+      "price_dkk": 229000,
+      "delivery_dkk": 5995,
+      "conditions": null,
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "range_wltp_km",
+      "value": 330,
+      "unit": "km",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "range_winter_km",
+      "value": 240,
+      "unit": "km",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "consumption_mixed",
+      "value": 15.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "measured_at": "battery"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "consumption_highway",
+      "value": 19.0,
+      "unit": "kWh/100 km",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "measured_at": "battery"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "consumption_winter",
+      "value": 19.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "measured_at": "battery"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "usable_kwh",
+      "value": 40,
+      "unit": "kWh",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "dc_peak_kw",
+      "value": 80,
+      "unit": "kW",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "dc_10_80_min",
+      "value": 32,
+      "unit": "min",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "ac_kw",
+      "value": 7.4,
+      "unit": "kW",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "seats",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "rear_legroom_mm",
+      "value": 760,
+      "unit": "mm",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "trunk_l",
+      "value": 280,
+      "unit": "l",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "VDA"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "tow_hitch_available",
+      "value": false,
+      "unit": null,
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "width_mm",
+      "value": 1790,
+      "unit": "mm",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "length_mm",
+      "value": 3900,
+      "unit": "mm",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-mini-40",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}

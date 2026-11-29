@@ -1,0 +1,317 @@
+{
+  "family": "demo-kombi",
+  "variants": [
+    {
+      "variant_id": "demo-kombi-75",
+      "market": "DK",
+      "brand": "Demo",
+      "model": "Kombi",
+      "generation": "1. gen",
+      "model_year": 2026,
+      "trim": "75",
+      "battery_key": "75kwh-nmc",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "demo-kombi-75-list",
+      "variant_id": "demo-kombi-75",
+      "kind": "list",
+      "price_dkk": 419000,
+      "delivery_dkk": 5995,
+      "conditions": null,
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z"
+    },
+    {
+      "offer_id": "demo-kombi-75-camp-expired",
+      "variant_id": "demo-kombi-75",
+      "kind": "campaign",
+      "price_dkk": 389000,
+      "delivery_dkk": 5995,
+      "conditions": "Demo: tidsbegrænset kampagne",
+      "option_ids": [],
+      "valid_from": "2026-04-01",
+      "valid_until": "2026-06-30",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z"
+    },
+    {
+      "offer_id": "demo-kombi-75-camp-fin",
+      "variant_id": "demo-kombi-75",
+      "kind": "campaign_financing",
+      "price_dkk": 399000,
+      "delivery_dkk": 5995,
+      "conditions": "Demo: kræver finansiering",
+      "option_ids": [],
+      "valid_from": "2026-11-01",
+      "valid_until": "2027-01-31",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "range_wltp_km",
+      "value": 520,
+      "unit": "km",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "range_winter_km",
+      "value": 400,
+      "unit": "km",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "consumption_mixed",
+      "value": 15.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "measured_at": "battery"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "consumption_highway",
+      "value": 19.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "measured_at": "battery"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "consumption_winter",
+      "value": 20.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "measured_at": "battery"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "usable_kwh",
+      "value": 72,
+      "unit": "kWh",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "dc_10_80_min",
+      "value": 26,
+      "unit": "min",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "rear_legroom_mm",
+      "value": 920,
+      "unit": "mm",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "trunk_l",
+      "value": 600,
+      "unit": "l",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "VDA"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "width_mm",
+      "value": 1850,
+      "unit": "mm",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "length_mm",
+      "value": 4750,
+      "unit": "mm",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "demo-kombi-75",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "demo",
+      "source_id": "src-demo",
+      "checked_at": "2026-11-29T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "source_id": "src-demo",
+    "url": "https://example.org/demodata",
+    "publisher": "Eksempeldata (ikke verificeret)",
+    "kind": "demo",
+    "reuse_status": "demo",
+    "verified_on": "2026-11-29",
+    "scope": "Fiktive biler til prototypen. Må ikke erstatte dokumenterede kilder."
+  }
+]

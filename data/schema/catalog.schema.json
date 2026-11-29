@@ -1,0 +1,142 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Katalog (sammensat)",
+  "type": "object",
+  "required": ["variants", "offers", "facets", "observations", "sources", "images", "inspirations", "coverage"],
+  "additionalProperties": true,
+  "definitions": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "datetime": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(Z|[+-]\\d{2}:\\d{2})$" }
+  },
+  "properties": {
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["variant_id", "market", "brand", "model", "generation", "model_year", "trim", "battery_key", "drivetrain", "order_status", "predecessor_id", "status"],
+        "properties": {
+          "variant_id": { "$ref": "#/definitions/id" },
+          "market": { "const": "DK" },
+          "brand": { "type": "string", "minLength": 1 },
+          "model": { "type": "string", "minLength": 1 },
+          "generation": { "type": "string" },
+          "model_year": { "type": ["integer", "null"] },
+          "trim": { "type": "string" },
+          "battery_key": { "type": "string" },
+          "drivetrain": { "enum": ["fwd", "rwd", "awd"] },
+          "order_status": { "enum": ["orderable", "sold_out", "announced", "discontinued", "unknown"] },
+          "predecessor_id": { "type": ["string", "null"] },
+          "status": { "enum": ["active", "discontinued"] }
+        }
+      }
+    },
+    "offers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["offer_id", "variant_id", "kind", "price_dkk", "delivery_dkk", "conditions", "option_ids", "valid_from", "valid_until", "source_id", "checked_at"],
+        "properties": {
+          "offer_id": { "$ref": "#/definitions/id" },
+          "variant_id": { "$ref": "#/definitions/id" },
+          "kind": { "enum": ["list", "campaign", "campaign_financing"] },
+          "price_dkk": { "type": "integer", "minimum": 1 },
+          "delivery_dkk": { "type": ["integer", "null"], "minimum": 0 },
+          "conditions": { "type": ["string", "null"] },
+          "option_ids": { "type": "array", "items": { "type": "string" } },
+          "valid_from": { "oneOf": [{ "$ref": "#/definitions/date" }, { "type": "null" }] },
+          "valid_until": { "oneOf": [{ "$ref": "#/definitions/date" }, { "type": "null" }] },
+          "source_id": { "$ref": "#/definitions/id" },
+          "checked_at": { "$ref": "#/definitions/datetime" }
+        }
+      }
+    },
+    "facets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["facet_id", "type", "unit", "group", "label_da", "definition_da", "practical_da", "comparability_rules", "filterable"],
+        "properties": {
+          "facet_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "type": { "enum": ["number", "boolean", "enum", "string"] },
+          "unit": { "type": ["string", "null"] },
+          "group": { "type": "string" },
+          "label_da": { "type": "string", "minLength": 1 },
+          "definition_da": { "type": "string", "minLength": 1 },
+          "practical_da": { "type": "string", "minLength": 1 },
+          "comparability_rules": { "type": "string", "minLength": 1 },
+          "filterable": { "type": "boolean" },
+          "prominent": { "type": "boolean" },
+          "direction": { "enum": ["higher", "lower"] },
+          "thresholds": {
+            "type": "object",
+            "required": ["min", "best", "rationale"],
+            "additionalProperties": false,
+            "properties": { "min": { "type": "number" }, "best": { "type": "number" }, "rationale": { "type": "string", "minLength": 5 } }
+          }
+        }
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["variant_id", "facet_id", "value", "unit", "evidence_kind", "source_id", "checked_at", "tested_at", "context", "applicability", "missing_reason"],
+        "properties": {
+          "variant_id": { "$ref": "#/definitions/id" },
+          "facet_id": { "type": "string" },
+          "value": { "type": ["number", "string", "boolean", "null"] },
+          "unit": { "type": ["string", "null"] },
+          "evidence_kind": { "enum": ["factory", "independent", "estimate", "demo"] },
+          "source_id": { "$ref": "#/definitions/id" },
+          "checked_at": { "$ref": "#/definitions/datetime" },
+          "tested_at": { "oneOf": [{ "$ref": "#/definitions/date" }, { "type": "null" }] },
+          "context": { "type": "object" },
+          "applicability": { "enum": ["exact", "equivalent", "model_level", "unknown"] },
+          "missing_reason": { "enum": ["not_published", "not_tested", "not_applicable", "source_unavailable", null] }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source_id", "url", "publisher", "kind", "reuse_status", "verified_on", "scope"],
+        "properties": {
+          "source_id": { "$ref": "#/definitions/id" },
+          "url": { "type": "string", "pattern": "^https://" },
+          "publisher": { "type": "string", "minLength": 1 },
+          "kind": { "enum": ["importer_price_list", "importer_spec", "independent_test", "authority", "editorial", "demo"] },
+          "reuse_status": { "enum": ["link_only", "licensed", "own_measurement", "demo"] },
+          "verified_on": { "$ref": "#/definitions/date" },
+          "scope": { "type": "string" }
+        }
+      }
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["image_id", "asset_path", "view", "source_id", "rights", "attribution", "alt_da"],
+        "properties": {
+          "image_id": { "$ref": "#/definitions/id" },
+          "variant_id": { "type": "string" },
+          "model_key": { "type": "string" },
+          "asset_path": { "type": "string", "pattern": "^/images/" },
+          "view": { "enum": ["front", "cabin", "rear_seat", "trunk"] },
+          "source_id": { "$ref": "#/definitions/id" },
+          "rights": { "type": "string", "minLength": 1 },
+          "attribution": { "type": "string", "minLength": 1 },
+          "alt_da": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "inspirations": { "type": "array", "items": { "type": "object", "required": ["inspiration_id", "title_da", "rationale_da", "criteria"] } },
+    "coverage": { "type": "object", "required": ["brands_reviewed", "brands_missing_note", "source_date", "gaps"] }
+  }
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "inspiration_id": "uden-egen-lader",
+    "title_da": "Elbil uden egen lader",
+    "rationale_da": "Når du ikke kan lade hjemme, er hurtig offentlig opladning og god vinterrækkevidde vigtigst.",
+    "criteria": [
+      {
+        "facet_id": "dc_10_80_min",
+        "op": "lte",
+        "value": 30,
+        "label_da": "10–80 % på højst 30 min."
+      },
+      {
+        "facet_id": "range_winter_km",
+        "op": "gte",
+        "value": 300,
+        "label_da": "Vinterrækkevidde mindst 300 km"
+      }
+    ]
+  },
+  {
+    "inspiration_id": "familie-bagsaede",
+    "title_da": "Familiebiler med god bagsædeplads",
+    "rationale_da": "Plads til børnesæder og høje bagsædepassagerer kræver ISOFIX og rigelig benplads.",
+    "criteria": [
+      {
+        "facet_id": "seats",
+        "op": "gte",
+        "value": 5,
+        "label_da": "Mindst 5 sæder"
+      },
+      {
+        "facet_id": "isofix_count",
+        "op": "gte",
+        "value": 2,
+        "label_da": "Mindst 2 ISOFIX-pladser"
+      },
+      {
+        "facet_id": "rear_legroom_mm",
+        "op": "gte",
+        "value": 850,
+        "label_da": "Benplads bagi mindst 850 mm"
+      }
+    ]
+  },
+  {
+    "inspiration_id": "hundebur",
+    "title_da": "Plads til hundebur",
+    "rationale_da": "Et stort bagagerum er nødvendigt for et hundebur; tjek altid gulvmål og åbning.",
+    "criteria": [
+      {
+        "facet_id": "trunk_l",
+        "op": "gte",
+        "value": 500,
+        "label_da": "Bagagerum mindst 500 l"
+      }
+    ]
+  },
+  {
+    "inspiration_id": "langtur-campingvogn",
+    "title_da": "Langtur med campingvogn",
+    "rationale_da": "Kræver dokumenteret trækkrog og høj anhængervægt; rækkevidden falder med trailer.",
+    "criteria": [
+      {
+        "facet_id": "tow_hitch_available",
+        "op": "true",
+        "label_da": "Trækkrog kan bestilles"
+      },
+      {
+        "facet_id": "tow_braked_kg",
+        "op": "gte",
+        "value": 1500,
+        "label_da": "Anhængervægt mindst 1.500 kg"
+      }
+    ]
+  }
+]
