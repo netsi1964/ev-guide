@@ -4,6 +4,7 @@
 //   node scripts/fetch-local.mjs --only=ford,nissan     → kun udvalgte importører
 //   node scripts/fetch-local.mjs --no-snapshots         → spring browser-delen over
 //   node scripts/fetch-local.mjs --brand=kia,skoda      → begræns browser-delen til udvalgte mærker
+//   node scripts/fetch-local.mjs --headed               → vis browseren (ét vindue ad gangen); også --concurrency=, --max-pages=, --verbose
 // Standard: kører importørerne OG henter gengivne sider (browser) fra de JavaScript-tunge mærker og pakker dem i snapshots.tgz
 import { spawnSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
@@ -38,7 +39,10 @@ if (!args.includes('--no-snapshots')) {
   console.log('\n== Browser-snapshots (JavaScript-tunge sider) ==');
   const b = flag('brand');
   run('npx', ['playwright', 'install', 'chromium']);
-  if (run('node', ['scripts/snapshot-browser.mjs', ...(b ? [b] : [])]).status !== 0) console.warn('Browser-snapshots fejlede helt eller delvist (enkelte sider kan være blokeret).');
+  // videresend browser-flag: --headed, --concurrency=, --max-pages=, --chromium=, --verbose
+  const pass = args.filter((a) => /^--(headed|verbose|concurrency=|max-pages=|chromium=|out=)/.test(a));
+  if (args.includes('--headed') && !args.some((a) => a.startsWith('--concurrency='))) pass.push('--concurrency=1'); // ét synligt vindue ad gangen
+  if (run('node', ['scripts/snapshot-browser.mjs', ...(b ? [b] : []), ...pass]).status !== 0) console.warn('Browser-snapshots fejlede helt eller delvist (enkelte sider kan være blokeret).');
   const tar = run('tar', ['-czf', 'snapshots.tgz', 'snapshots']);
   console.log(tar.status === 0
     ? '\nSnapshots ligger i snapshots/ og er pakket i snapshots.tgz.\nSend snapshots.tgz (eller mappen) til Claude, eller commit den: git add -f snapshots && git commit -m "Tilføj snapshots" && git push'
