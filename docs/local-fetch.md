@@ -48,6 +48,7 @@ npm run fetch                     # importører + snapshots
 npm run extract                   # alle mærker i snapshots/ (kræver claude-kommandoen)
 npm run extract -- kia skoda      # udvalgte mærker
 npm run extract -- --list         # oversigt over snapshots (sider, tegn, prisangivelser)
-npm run extract -- --changes      # hvad er ændret i data/ siden sidste commit
+npm run extract -- --changes      # kør kun for mærker hvis snapshots er nye/ændret siden sidste udtræk
+npm run extract -- --diff         # hvad er ændret i data/ siden sidste commit
 ```
 Uden kommandoen: åbn Claude Code i repositoryet og skriv `Følg prompts/extract-snapshots.md for mærkerne: kia, skoda`. Gennemgå bagefter `git diff --stat data` og `npm run validate` før du committer.

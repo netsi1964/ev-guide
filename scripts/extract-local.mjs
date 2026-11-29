@@ -3,15 +3,18 @@
 //   npm run extract                 → alle mærker i snapshots/ med brugbart indhold
 //   npm run extract -- kia skoda    → udvalgte mærker (ét Claude-kald pr. mærke)
 //   npm run extract -- --list       → vis mærker og hvor meget indhold de har
-//   npm run extract -- --changes    → vis hvad der er ændret i data/ siden sidste commit (nye/ændrede/fjernede varianter)
+//   npm run extract -- --changes    → kør kun for mærker hvis snapshots er nye/ændret siden sidste udtræk
+//   npm run extract -- --diff       → vis hvad der er ændret i data/ siden sidste commit (nye/ændrede/fjernede varianter)
 // Viser løbende hvad Claude læser og skriver, så du kan se at den arbejder.
 import { spawn, spawnSync } from 'node:child_process';
 import { readdirSync, readFileSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { createHash } from 'node:crypto';
+import { writeFileSync } from 'node:fs';
 
 
-// ---- --changes: læsbar oversigt over hvad der er ændret i data/ siden sidste commit (kalder ikke Claude) ----
-if (process.argv.includes('--changes')) {
+// ---- --diff: læsbar oversigt over hvad der er ændret i data/ siden sidste commit (kalder ikke Claude) ----
+if (process.argv.includes('--diff')) {
   const git = (a) => spawnSync('git', a, { encoding: 'utf8', shell: process.platform === 'win32', maxBuffer: 64 * 1024 * 1024 });
   const tracked = git(['diff', '--name-only', 'HEAD', '--', 'data']).stdout.split('\n').filter(Boolean);
   const untracked = git(['ls-files', '--others', '--exclude-standard', '--', 'data']).stdout.split('\n').filter(Boolean);
@@ -76,12 +79,31 @@ const info = (b) => {
   return { brand: b, pages: txt.length, chars, prices };
 };
 const all = readdirSync('snapshots', { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => info(d.name));
+const STATE = join('snapshots', '.extracted.json');
+const state = existsSync(STATE) ? JSON.parse(readFileSync(STATE, 'utf8')) : {};
+// fingeraftryk af et mærkes indhold (.txt/.json/.pdf – ikke tidsstempler i .txt-hovedet)
+const fingerprint = (b) => {
+  const dir = join('snapshots', b);
+  const h = createHash('sha256');
+  for (const f of readdirSync(dir).filter((x) => /\.(txt|json|pdf)$/.test(x)).sort()) {
+    let c = readFileSync(join(dir, f));
+    if (f.endsWith('.txt')) c = Buffer.from(c.toString('utf8').replace(/^URL:.*\nDATO:.*\n/, ''));
+    h.update(f).update(c);
+  }
+  return h.digest('hex').slice(0, 16);
+};
 if (process.argv.includes('--list')) {
-  console.table(all);
+  console.table(all.map((i) => ({ ...i, status: !state[i.brand] ? 'aldrig udtrukket' : state[i.brand].hash === fingerprint(i.brand) ? 'uændret' : 'ÆNDRET' })));
   process.exit(0);
 }
+const onlyChanges = process.argv.includes('--changes');
 const args = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 let brands = args.length ? args : all.filter((i) => i.prices > 0 && i.chars > 3000).map((i) => i.brand);
+if (onlyChanges) {
+  const before = brands.length;
+  brands = brands.filter((b) => state[b]?.hash !== fingerprint(b));
+  console.log(brands.length ? `Ændrede/nye snapshots: ${brands.join(', ')} (${before - brands.length} uændrede springes over)` : 'Ingen mærker har ændrede snapshots siden sidste udtræk.');
+}
 if (!args.length) {
   const skipped = all.filter((i) => !brands.includes(i.brand)).map((i) => i.brand);
   if (skipped.length) console.log(`Springer over (ingen priser/for lidt indhold): ${skipped.join(', ')}  – se: npm run extract -- --list`);
@@ -117,7 +139,11 @@ const runOne = (b) => new Promise((resolve) => {
     }
   });
   child.on('error', (e) => { console.error(`✗ ${b}: ${e.message}`); failed++; resolve(); });
-  child.on('close', (code) => { if (code !== 0) { failed++; console.error(`✗ ${b} afsluttede med kode ${code}`); } resolve(); });
+  child.on('close', (code) => {
+    if (code !== 0) { failed++; console.error(`✗ ${b} afsluttede med kode ${code}`); }
+    else { state[b] = { hash: fingerprint(b), at: new Date().toISOString() }; writeFileSync(STATE, JSON.stringify(state, null, 1)); }
+    resolve();
+  });
 });
 
 for (const b of brands) {
