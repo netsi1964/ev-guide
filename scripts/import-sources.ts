@@ -4,6 +4,7 @@
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
+import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -13,7 +14,7 @@ const UA = 'Mozilla/5.0 (compatible; ev-guide-importer)';
 
 const curl = (url: string) => execFileSync('curl', ['-sL', '-m', '60', '-A', UA, url], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
 const decode = (s: string) => s.replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#39;|&apos;/g, "'").replace(/&nbsp;/g, ' ');
-const num = (s: string) => Number(s.replace(/\./g, '').replace(',', '.'));
+const num = (s: string) => Number((s.match(/[\d.,]+/)?.[0] ?? 'NaN').replace(/\./g, '').replace(',', '.'));
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 type Obs = Record<string, any>;
@@ -126,13 +127,93 @@ function toyota() {
   writeFamily('toyota-bz4x.json', { family: 'toyota-bz4x', variants, offers, observations });
 }
 
+
+// ---------- Xpeng G6 (prisliste-PDF) ----------
+function xpeng() {
+  const url = 'https://s-cdn.xpeng.com/commoncms/prod/2025-12-05/4567c77317fb4f9bb6ded77c08ab7be2.pdf';
+  const file = join(tmpdir(), 'xpeng-g6.pdf');
+  execFileSync('curl', ['-sL', '-m', '60', '-A', UA, '-o', file, url]);
+  const text = execFileSync('pdftotext', ['-layout', file, '-'], { encoding: 'utf8' });
+  const row = (label: string): string[] => {
+    const line = text.split('\n').find((l) => l.trim().startsWith(label));
+    if (!line) throw new Error(`Xpeng: række '${label}' ikke fundet`);
+    return line.trim().slice(label.length).trim().split(/\s{2,}/);
+  };
+  const names = row('Variant');
+  const price = row('Frapriser').map((x) => num(x.replace(/,-$/, '')));
+  const drive = row('Drivlinje').map((x) => (x.startsWith('AWD') ? 'awd' : 'rwd'));
+  const range = row('Rækkevidde (WLTP)').map((x) => num(x));
+  const chg = row('AC/DC ladeeffekt (kW)').map((x) => x.split('/').map((n) => num(n)));
+  const dcMin = row('Opladningstid på lynlader DC (10-80%)').map((x) => num(x));
+  const tow = row('Trækvægt (kg)').map((x) => num(x));
+  const batt = row('Batteristørrelse (Brutto kWh)').map((x) => x.replace('LFP', '').trim());
+  const cons = row('Energiforbrug (kWh/100 km)').map((x) => num(x));
+  const tax = Number(text.match(/Halvårlig grøn ejerafgift (\d+) kr/)?.[1]);
+  const chem = row('Batteritype')[0];
+  const len = row('Længde x bredde x højde (mm)').map((x) => Number(x.split('x')[0].trim()));
+  const { observations, add } = mk('src-xpeng-g6-prisliste');
+  const variants: any[] = [], offers: any[] = [];
+  names.forEach((n, i) => {
+    const id = `xpeng-g6-${slug(n)}`;
+    variants.push({ variant_id: id, market: 'DK', brand: 'Xpeng', model: 'G6', generation: 'Nuværende', model_year: null, trim: n, battery_key: `${batt[i].replace(',', '.')}kwh-brutto`, drivetrain: drive[i], order_status: 'unknown', predecessor_id: null, status: 'active' });
+    offers.push({ offer_id: `${id}-list`, variant_id: id, kind: 'list', price_dkk: price[i], delivery_dkk: null, conditions: 'Frapris fra prisliste-PDF publiceret 2025-12-05; aktualitet i dag er ikke bekræftet. Levering ikke specificeret.', option_ids: [], valid_from: '2025-12-05', valid_until: null, source_id: 'src-xpeng-g6-prisliste', checked_at: now });
+    add(id, 'range_wltp_km', range[i], { context: { method: 'WLTP' } });
+    add(id, 'consumption_mixed', cons[i], { context: { method: 'WLTP', note: 'Regnes som målt ved stik' } });
+    add(id, 'ac_kw', chg[i][0]);
+    add(id, 'dc_peak_kw', chg[i][1], { context: { note: 'Som oplyst i prislisten (AC/DC ladeeffekt); usædvanligt højt tal – kontrollér' } });
+    add(id, 'dc_10_80_min', dcMin[i], { context: { soc: '10-80%' } });
+    add(id, 'tow_braked_kg', tow[i], { context: { note: 'Oplyst som trækvægt' } });
+    add(id, 'battery_chemistry', chem);
+    add(id, 'length_mm', len[i]);
+    add(id, 'tax_half_year_dkk', tax);
+  });
+  if (variants.length < 2) throw new Error('Xpeng: for få varianter');
+  writeFamily('xpeng-g6.json', { family: 'xpeng-g6', variants, offers, observations });
+}
+
+// ---------- Leapmotor (modelsider) ----------
+function leapmotor() {
+  const models: [string, string, string | null][] = [
+    ['b03x', 'B03X', null],
+    ['b05', 'B05', 'rwd'],
+    ['b10', 'B10', null],
+  ];
+  const trunk: Record<string, number> = { b03x: 405, b10: 525 };
+  for (const [slugName, model, drive] of models) {
+    const url = `https://leapmotor.dk/modeller/${slugName}/`;
+    const html = curl(url);
+    const text = decode(html.replace(/<script[^>]*>[\s\S]*?<\/script>|<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
+    const sid = `src-leapmotor-${slugName}`;
+    const { observations, add } = mk(sid);
+    const variants: any[] = [], offers: any[] = [];
+    const re = /(Life|Design) (?:Rækkevidde: Op til \d+ km Maks\. ladeeffekt DC: (\d+) kW Batteristørrelse: ([\d,]+) kWh )?(?:Hurtig levering! )?Fra ([\d.]+) kr\..*?Forbrug: ([\d,]+) kWh\/100 km\. Rækkevidde: (\d+) km\. Halvårlig grøn ejerafgift (\d+) kr/g;
+    for (const m of text.matchAll(re)) {
+      const [, trim, dc, kwh, price, cons, range, tax] = m;
+      const id = `leapmotor-${slugName}-${slug(trim)}`;
+      variants.push({ variant_id: id, market: 'DK', brand: 'Leapmotor', model, generation: 'Nuværende', model_year: null, trim, battery_key: kwh ? `${kwh.replace(',', '.')}kwh` : 'ukendt', drivetrain: drive ?? 'unknown', order_status: 'orderable', predecessor_id: null, status: 'active' });
+      offers.push({ offer_id: `${id}-list`, variant_id: id, kind: 'list', price_dkk: num(price), delivery_dkk: null, conditions: 'Fra-pris på modelside inkl. Oplad 15 fra Norlys; gælder så længe lager haves. Levering ikke specificeret.', option_ids: [], valid_from: null, valid_until: null, source_id: sid, checked_at: now });
+      add(id, 'range_wltp_km', Number(range), { context: { method: 'WLTP' } });
+      add(id, 'consumption_mixed', num(cons), { context: { method: 'WLTP', note: 'Regnes som målt ved stik' } });
+      add(id, 'tax_half_year_dkk', Number(tax));
+      if (dc) add(id, 'dc_peak_kw', Number(dc), { context: { note: 'Feltet «Maks. ladeeffekt DC»; ladetekst på samme side nævner en anden effekt – variantmatch afklares redaktionelt' } });
+      if (trunk[slugName]) add(id, 'trunk_l', trunk[slugName], { context: { note: 'Fra markedsføringstekst; målemetode ikke angivet' } });
+    }
+    if (!variants.length) throw new Error(`Leapmotor ${model}: ingen varianter parset`);
+    writeFamily(`leapmotor-${slugName}.json`, { family: `leapmotor-${slugName}`, variants, offers, observations });
+  }
+}
+
 const listDate = vw();
 toyota();
+xpeng();
+leapmotor();
 
 // Kilder og dækning
 const srcPath = join(root, 'data/sources.json');
 const sources = [
   { source_id: 'src-vw-id3-neo-prisliste', url: 'https://www.volkswagen.dk/app/da/prisliste/id3-neo/', publisher: 'Volkswagen Danmark (Skandinavisk Motor Co.)', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ID.3 Neo, udskrevet pr. ${listDate}: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift.` },
+  { source_id: 'src-xpeng-g6-prisliste', url: 'https://s-cdn.xpeng.com/commoncms/prod/2025-12-05/4567c77317fb4f9bb6ded77c08ab7be2.pdf', publisher: 'Xpeng Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: 'Prisliste-PDF for G6 (publiceret 2025-12-05): frapriser, WLTP, ladeeffekt, trækvægt, forbrug, ejerafgift. Nyere prisliste kan findes.' },
+  ...['b03x', 'b05', 'b10'].map((m) => ({ source_id: `src-leapmotor-${m}`, url: `https://leapmotor.dk/modeller/${m}/`, publisher: 'Leapmotor Danmark (Wismo Group)', kind: 'importer_spec', reuse_status: 'link_only', verified_on: today, scope: `Modelside ${m.toUpperCase()}: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau.` })),
   { source_id: 'src-toyota-bz4x-priser', url: 'https://www.toyota.dk/nye-biler/bz4x/priser', publisher: 'Toyota Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: 'bZ4X priser og WLTP-data pr. udstyrsniveau og motor; trækkrog som tilvalg.' },
 ];
 const prev = existsSync(srcPath) ? JSON.parse(readFileSync(srcPath, 'utf8')) : [];

@@ -4,7 +4,7 @@ export type EvidenceKind = 'factory' | 'independent' | 'estimate' | 'demo';
 export type Applicability = 'exact' | 'equivalent' | 'model_level' | 'unknown';
 export type MissingReason = 'not_published' | 'not_tested' | 'not_applicable' | 'source_unavailable' | null;
 export type OrderStatus = 'orderable' | 'sold_out' | 'announced' | 'discontinued' | 'unknown';
-export type Drivetrain = 'fwd' | 'rwd' | 'awd';
+export type Drivetrain = 'fwd' | 'rwd' | 'awd' | 'unknown';
 
 export interface Variant {
   variant_id: string;

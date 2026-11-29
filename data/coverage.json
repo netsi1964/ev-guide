@@ -1,13 +1,20 @@
 {
-  "brands_reviewed": ["Volkswagen (kun ID.3 Neo)", "Toyota (kun bZ4X)"],
-  "brands_missing_note": "Pilot: kun to modeller er gennemgået (12 varianter) ud fra importørernes egne priser og WLTP-data. Resten af det danske marked mangler stadig.",
+  "brands_reviewed": [
+    "Volkswagen (kun ID.3 Neo)",
+    "Toyota (kun bZ4X)",
+    "Xpeng (kun G6)",
+    "Leapmotor (B03X, B05, B10)"
+  ],
+  "brands_missing_note": "Pilot: kun fire mærker og få modeller er gennemgået (21 varianter), ud fra importørernes egne priser og WLTP-data. Resten af det danske marked, herunder de fleste kinesiske mærker, mangler stadig.",
   "source_date": "2026-11-29",
   "gaps": [
-    "Alle øvrige mærker og modeller mangler (bl.a. Kia, Tesla, Hyundai, Skoda, BYD, Renault, Peugeot, Citroën, BMW, Mercedes, Volvo)",
-    "Kia EV3: importørsiden er JavaScript-renderet, og data kan ikke hentes automatisk – kræver anden kilde eller manuel indtastning",
-    "Mangler for begge modeller: sæder, ISOFIX, bagagerum, benplads, dimensioner, trækvægt, Euro NCAP og vinterrækkevidde",
-    "Ingen uafhængige tests er koblet til varianter endnu (FDM/NAF-tests dækker andre udgaver; variantmatch skal afklares)",
-    "VW-priser er vejledende og uden specificeret leveringsomkostning; bestillingsstatus er ikke dokumenteret",
+    "Kinesiske mærker i Danmark uden data endnu: BYD, MG, Nio, Firefly, Zeekr, Polestar (Geely), Omoda/Jaecoo, Hongqi, Exlantix, Denza, JAC, Maxus, Navor, Dongfeng, Farizon, Aiways, Deepal (mærkeliste: FDM, sep. 2025). Deres importørsider er JavaScript-renderede eller kun tilgængelige som «fra»-priser uden variantdata",
+    "Øvrige mærker uden data: Tesla (blokerer automatisk adgang), Hyundai (kun «fra»-priser), Skoda (JavaScript-side), Kia (JavaScript-side), Renault, Peugeot, Citroën, BMW, Mercedes, Volvo m.fl.",
+    "Xpeng G6-priser stammer fra en prisliste-PDF dateret 2025-12-05; aktualitet i dag er ikke bekræftet",
+    "Leapmotor B10 oplyser forskellige ladeeffekter på samme side (160 kW vs. 140/168 kW i ladetekst) – afklares redaktionelt",
+    "Mangler for de fleste modeller: sæder, ISOFIX, benplads, dimensioner, Euro NCAP og vinterrækkevidde",
+    "Ingen uafhængige tests er koblet til varianter endnu (variantmatch skal afklares)",
+    "VW-, Xpeng- og Leapmotor-priser er vejledende/fra-priser uden specificeret leveringsomkostning",
     "Ingen billeder – rettigheder er uafklarede"
   ]
 }

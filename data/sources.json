@@ -9,6 +9,42 @@
     "scope": "Prisliste ID.3 Neo, udskrevet pr. 2026-11-29: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift."
   },
   {
+    "source_id": "src-xpeng-g6-prisliste",
+    "url": "https://s-cdn.xpeng.com/commoncms/prod/2025-12-05/4567c77317fb4f9bb6ded77c08ab7be2.pdf",
+    "publisher": "Xpeng Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste-PDF for G6 (publiceret 2025-12-05): frapriser, WLTP, ladeeffekt, trækvægt, forbrug, ejerafgift. Nyere prisliste kan findes."
+  },
+  {
+    "source_id": "src-leapmotor-b03x",
+    "url": "https://leapmotor.dk/modeller/b03x/",
+    "publisher": "Leapmotor Danmark (Wismo Group)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside B03X: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
+  },
+  {
+    "source_id": "src-leapmotor-b05",
+    "url": "https://leapmotor.dk/modeller/b05/",
+    "publisher": "Leapmotor Danmark (Wismo Group)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside B05: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
+  },
+  {
+    "source_id": "src-leapmotor-b10",
+    "url": "https://leapmotor.dk/modeller/b10/",
+    "publisher": "Leapmotor Danmark (Wismo Group)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside B10: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
+  },
+  {
     "source_id": "src-toyota-bz4x-priser",
     "url": "https://www.toyota.dk/nye-biler/bz4x/priser",
     "publisher": "Toyota Danmark",

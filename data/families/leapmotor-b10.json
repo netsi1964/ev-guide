@@ -1,0 +1,211 @@
+{
+  "family": "leapmotor-b10",
+  "variants": [
+    {
+      "variant_id": "leapmotor-b10-life",
+      "market": "DK",
+      "brand": "Leapmotor",
+      "model": "B10",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Life",
+      "battery_key": "56.2kwh",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "leapmotor-b10-design",
+      "market": "DK",
+      "brand": "Leapmotor",
+      "model": "B10",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Design",
+      "battery_key": "67.1kwh",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "leapmotor-b10-life-list",
+      "variant_id": "leapmotor-b10-life",
+      "kind": "list",
+      "price_dkk": 199990,
+      "delivery_dkk": null,
+      "conditions": "Fra-pris på modelside inkl. Oplad 15 fra Norlys; gælder så længe lager haves. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-leapmotor-b10",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "leapmotor-b10-design-list",
+      "variant_id": "leapmotor-b10-design",
+      "kind": "list",
+      "price_dkk": 234990,
+      "delivery_dkk": null,
+      "conditions": "Fra-pris på modelside inkl. Oplad 15 fra Norlys; gælder så længe lager haves. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-leapmotor-b10",
+      "checked_at": "2026-11-29T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "leapmotor-b10-life",
+      "facet_id": "range_wltp_km",
+      "value": 361,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b10",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b10-life",
+      "facet_id": "consumption_mixed",
+      "value": 17.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b10",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b10-life",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b10",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b10-life",
+      "facet_id": "dc_peak_kw",
+      "value": 160,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b10",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Feltet «Maks. ladeeffekt DC»; ladetekst på samme side nævner en anden effekt – variantmatch afklares redaktionelt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b10-life",
+      "facet_id": "trunk_l",
+      "value": 525,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b10",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra markedsføringstekst; målemetode ikke angivet"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b10-design",
+      "facet_id": "range_wltp_km",
+      "value": 434,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b10",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b10-design",
+      "facet_id": "consumption_mixed",
+      "value": 17.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b10",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b10-design",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b10",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b10-design",
+      "facet_id": "dc_peak_kw",
+      "value": 160,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b10",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Feltet «Maks. ladeeffekt DC»; ladetekst på samme side nævner en anden effekt – variantmatch afklares redaktionelt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b10-design",
+      "facet_id": "trunk_l",
+      "value": 525,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b10",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra markedsføringstekst; målemetode ikke angivet"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}

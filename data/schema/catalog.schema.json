@@ -25,7 +25,7 @@
           "model_year": { "type": ["integer", "null"] },
           "trim": { "type": "string" },
           "battery_key": { "type": "string" },
-          "drivetrain": { "enum": ["fwd", "rwd", "awd"] },
+          "drivetrain": { "enum": ["fwd", "rwd", "awd", "unknown"] },
           "order_status": { "enum": ["orderable", "sold_out", "announced", "discontinued", "unknown"] },
           "predecessor_id": { "type": ["string", "null"] },
           "status": { "enum": ["active", "discontinued"] }
