@@ -90,6 +90,87 @@
     "scope": "Prisliste Twingo E-Tech, gældende 2026-08-28 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
   },
   {
+    "source_id": "src-ford-explorer-prisliste",
+    "url": "https://katalog.ford.dk/prislister/personbiler/explorer/",
+    "publisher": "Ford Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste Explorer d. 2026-09-28: pris inkl. levering, rækkevidde, trækvægt, ejerafgift, batteri (netto), ladeeffekt og -tid."
+  },
+  {
+    "source_id": "src-ford-capri-prisliste",
+    "url": "https://katalog.ford.dk/prislister/personbiler/capri/",
+    "publisher": "Ford Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste Capri d. 2026-09-28: pris inkl. levering, rækkevidde, trækvægt, ejerafgift, batteri (netto), ladeeffekt og -tid."
+  },
+  {
+    "source_id": "src-ford-mustang-mach-e-prisliste",
+    "url": "https://katalog.ford.dk/prislister/personbiler/mustang-mach-e/",
+    "publisher": "Ford Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste Mustang Mach-E d. 2026-08-18: pris inkl. levering, rækkevidde, trækvægt, ejerafgift, batteri (netto), ladeeffekt og -tid."
+  },
+  {
+    "source_id": "src-cupra-born-prisliste",
+    "url": "https://www.cupra.dk/prisliste/born/",
+    "publisher": "Cupra Danmark (Skandinavisk Motor Co.)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste Cupra born: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift."
+  },
+  {
+    "source_id": "src-cupra-tavascan-prisliste",
+    "url": "https://www.cupra.dk/prisliste/tavascan/",
+    "publisher": "Cupra Danmark (Skandinavisk Motor Co.)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste Cupra tavascan: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift."
+  },
+  {
+    "source_id": "src-cupra-raval-prisliste",
+    "url": "https://www.cupra.dk/prisliste/raval/",
+    "publisher": "Cupra Danmark (Skandinavisk Motor Co.)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste Cupra raval: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift."
+  },
+  {
+    "source_id": "src-nissan-leaf-prisliste",
+    "url": "https://www-europe.nissan-cdn.net/content/dam/Nissan/nissan_europe/vehicles/leaf/Leaf2025/Pricelist/LEAF_Kundeprisliste.pdf",
+    "publisher": "Nissan Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste Leaf dateret 2026-03-19: pris inkl. levering, WLTP-rækkevidde, ejerafgift pr. variant."
+  },
+  {
+    "source_id": "src-nissan-ariya-prisliste",
+    "url": "https://www-europe.nissan-cdn.net/content/dam/Nissan/dk/brochures/cpls/ARIYA_Prisliste.pdf",
+    "publisher": "Nissan Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste Ariya dateret 2026-01-01: pris inkl. levering, WLTP-rækkevidde, ejerafgift pr. variant."
+  },
+  {
+    "source_id": "src-nissan-micra-prisliste",
+    "url": "https://www-europe.nissan-cdn.net/content/dam/Nissan/dk/brochures/cpls/Nissan_MICRA__Kundeprisliste.pdf",
+    "publisher": "Nissan Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste Micra dateret 2026-01-01: pris inkl. levering, WLTP-rækkevidde, ejerafgift pr. variant."
+  },
+  {
     "source_id": "src-toyota-bz4x-priser",
     "url": "https://www.toyota.dk/nye-biler/bz4x/priser",
     "publisher": "Toyota Danmark",

@@ -1,0 +1,1145 @@
+{
+  "family": "ford-explorer",
+  "variants": [
+    {
+      "variant_id": "ford-explorer-style-rwd-sr",
+      "market": "DK",
+      "brand": "Ford",
+      "model": "Explorer",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Style RWD SR",
+      "battery_key": "58kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-sr",
+      "market": "DK",
+      "brand": "Ford",
+      "model": "Explorer",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Premium RWD SR",
+      "battery_key": "58kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "ford-explorer-select-rwd-ur",
+      "market": "DK",
+      "brand": "Ford",
+      "model": "Explorer",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Select RWD UR",
+      "battery_key": "79kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "ford-explorer-collection-rwd-ur",
+      "market": "DK",
+      "brand": "Ford",
+      "model": "Explorer",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Collection RWD UR",
+      "battery_key": "79kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-ur",
+      "market": "DK",
+      "brand": "Ford",
+      "model": "Explorer",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Premium RWD UR",
+      "battery_key": "79kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "ford-explorer-select-awd-ur",
+      "market": "DK",
+      "brand": "Ford",
+      "model": "Explorer",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Select AWD UR",
+      "battery_key": "77kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "ford-explorer-collection-awd-ur",
+      "market": "DK",
+      "brand": "Ford",
+      "model": "Explorer",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Collection AWD UR",
+      "battery_key": "77kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "ford-explorer-premium-awd-ur",
+      "market": "DK",
+      "brand": "Ford",
+      "model": "Explorer",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Premium AWD UR",
+      "battery_key": "77kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "ford-explorer-style-rwd-sr-list",
+      "variant_id": "ford-explorer-style-rwd-sr",
+      "kind": "list",
+      "price_dkk": 264990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste d. 2026-09-28; inkl. levering. Gælder så længe lager haves ved registrering i 2026.",
+      "option_ids": [],
+      "valid_from": "2026-09-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "ford-explorer-premium-rwd-sr-list",
+      "variant_id": "ford-explorer-premium-rwd-sr",
+      "kind": "list",
+      "price_dkk": 284990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste d. 2026-09-28; inkl. levering. Gælder så længe lager haves ved registrering i 2026.",
+      "option_ids": [],
+      "valid_from": "2026-09-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "ford-explorer-select-rwd-ur-list",
+      "variant_id": "ford-explorer-select-rwd-ur",
+      "kind": "list",
+      "price_dkk": 299990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste d. 2026-09-28; inkl. levering. Gælder så længe lager haves ved registrering i 2026.",
+      "option_ids": [],
+      "valid_from": "2026-09-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "ford-explorer-collection-rwd-ur-list",
+      "variant_id": "ford-explorer-collection-rwd-ur",
+      "kind": "list",
+      "price_dkk": 319990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste d. 2026-09-28; inkl. levering. Gælder så længe lager haves ved registrering i 2026.",
+      "option_ids": [],
+      "valid_from": "2026-09-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "ford-explorer-premium-rwd-ur-list",
+      "variant_id": "ford-explorer-premium-rwd-ur",
+      "kind": "list",
+      "price_dkk": 314990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste d. 2026-09-28; inkl. levering. Gælder så længe lager haves ved registrering i 2026.",
+      "option_ids": [],
+      "valid_from": "2026-09-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "ford-explorer-select-awd-ur-list",
+      "variant_id": "ford-explorer-select-awd-ur",
+      "kind": "list",
+      "price_dkk": 319990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste d. 2026-09-28; inkl. levering. Gælder så længe lager haves ved registrering i 2026.",
+      "option_ids": [],
+      "valid_from": "2026-09-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "ford-explorer-collection-awd-ur-list",
+      "variant_id": "ford-explorer-collection-awd-ur",
+      "kind": "list",
+      "price_dkk": 339990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste d. 2026-09-28; inkl. levering. Gælder så længe lager haves ved registrering i 2026.",
+      "option_ids": [],
+      "valid_from": "2026-09-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "ford-explorer-premium-awd-ur-list",
+      "variant_id": "ford-explorer-premium-awd-ur",
+      "kind": "list",
+      "price_dkk": 334990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste d. 2026-09-28; inkl. levering. Gælder så længe lager haves ved registrering i 2026.",
+      "option_ids": [],
+      "valid_from": "2026-09-28",
+      "valid_until": "2026-12-31",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "ford-explorer-style-rwd-sr",
+      "facet_id": "range_wltp_km",
+      "value": 444,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-style-rwd-sr",
+      "facet_id": "tow_braked_kg",
+      "value": 1800,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. anhængervægt med bremser"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-style-rwd-sr",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-style-rwd-sr",
+      "facet_id": "usable_kwh",
+      "value": 58,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "basis": "netto"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-style-rwd-sr",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-style-rwd-sr",
+      "facet_id": "dc_peak_kw",
+      "value": 105,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-style-rwd-sr",
+      "facet_id": "dc_10_80_min",
+      "value": 26,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-style-rwd-sr",
+      "facet_id": "consumption_mixed",
+      "value": 15.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Wh/km omregnet; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-sr",
+      "facet_id": "range_wltp_km",
+      "value": 417,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-sr",
+      "facet_id": "tow_braked_kg",
+      "value": 1800,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. anhængervægt med bremser"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-sr",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-sr",
+      "facet_id": "usable_kwh",
+      "value": 58,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "basis": "netto"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-sr",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-sr",
+      "facet_id": "dc_peak_kw",
+      "value": 105,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-sr",
+      "facet_id": "dc_10_80_min",
+      "value": 26,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-sr",
+      "facet_id": "consumption_mixed",
+      "value": 16.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Wh/km omregnet; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-rwd-ur",
+      "facet_id": "range_wltp_km",
+      "value": 602,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-rwd-ur",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. anhængervægt med bremser"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-rwd-ur",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-rwd-ur",
+      "facet_id": "usable_kwh",
+      "value": 79,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "basis": "netto"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-rwd-ur",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-rwd-ur",
+      "facet_id": "dc_peak_kw",
+      "value": 183,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-rwd-ur",
+      "facet_id": "dc_10_80_min",
+      "value": 29,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-rwd-ur",
+      "facet_id": "consumption_mixed",
+      "value": 14.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Wh/km omregnet; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-rwd-ur",
+      "facet_id": "range_wltp_km",
+      "value": 579,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-rwd-ur",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. anhængervægt med bremser"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-rwd-ur",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-rwd-ur",
+      "facet_id": "usable_kwh",
+      "value": 79,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "basis": "netto"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-rwd-ur",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-rwd-ur",
+      "facet_id": "dc_peak_kw",
+      "value": 183,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-rwd-ur",
+      "facet_id": "dc_10_80_min",
+      "value": 29,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-rwd-ur",
+      "facet_id": "consumption_mixed",
+      "value": 15.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Wh/km omregnet; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-ur",
+      "facet_id": "range_wltp_km",
+      "value": 573,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-ur",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. anhængervægt med bremser"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-ur",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-ur",
+      "facet_id": "usable_kwh",
+      "value": 79,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "basis": "netto"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-ur",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-ur",
+      "facet_id": "dc_peak_kw",
+      "value": 183,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-ur",
+      "facet_id": "dc_10_80_min",
+      "value": 29,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-ur",
+      "facet_id": "consumption_mixed",
+      "value": 15.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Wh/km omregnet; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-awd-ur",
+      "facet_id": "range_wltp_km",
+      "value": 553,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-awd-ur",
+      "facet_id": "tow_braked_kg",
+      "value": 2200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. anhængervægt med bremser"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-awd-ur",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-awd-ur",
+      "facet_id": "usable_kwh",
+      "value": 77,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "basis": "netto"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-awd-ur",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-awd-ur",
+      "facet_id": "dc_peak_kw",
+      "value": 185,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-awd-ur",
+      "facet_id": "dc_10_80_min",
+      "value": 27,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-awd-ur",
+      "facet_id": "consumption_mixed",
+      "value": 16.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Wh/km omregnet; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-awd-ur",
+      "facet_id": "range_wltp_km",
+      "value": 526,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-awd-ur",
+      "facet_id": "tow_braked_kg",
+      "value": 2200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. anhængervægt med bremser"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-awd-ur",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-awd-ur",
+      "facet_id": "usable_kwh",
+      "value": 77,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "basis": "netto"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-awd-ur",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-awd-ur",
+      "facet_id": "dc_peak_kw",
+      "value": 185,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-awd-ur",
+      "facet_id": "dc_10_80_min",
+      "value": 27,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-awd-ur",
+      "facet_id": "consumption_mixed",
+      "value": 17.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Wh/km omregnet; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-awd-ur",
+      "facet_id": "range_wltp_km",
+      "value": 519,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-awd-ur",
+      "facet_id": "tow_braked_kg",
+      "value": 2200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. anhængervægt med bremser"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-awd-ur",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-awd-ur",
+      "facet_id": "usable_kwh",
+      "value": 77,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "basis": "netto"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-awd-ur",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-awd-ur",
+      "facet_id": "dc_peak_kw",
+      "value": 185,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-awd-ur",
+      "facet_id": "dc_10_80_min",
+      "value": 27,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-awd-ur",
+      "facet_id": "consumption_mixed",
+      "value": 17.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-explorer-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Wh/km omregnet; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}

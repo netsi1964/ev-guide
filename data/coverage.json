@@ -4,22 +4,26 @@
     "Toyota (kun bZ4X)",
     "Xpeng (kun G6)",
     "Leapmotor (B03X, B05, B10)",
-    "Renault (5, 4, Megane, Scenic, Twingo)"
+    "Renault (5, 4, Megane, Scenic, Twingo)",
+    "Nissan (Leaf, Ariya, Micra)",
+    "Ford (Explorer, Capri, Mustang Mach-E)",
+    "Cupra (Born, Tavascan, Raval)"
   ],
-  "brands_missing_note": "Pilot: fem mærker er gennemgået (51 varianter) ud fra importørernes egne priser og WLTP-data. Resten af det danske marked, herunder de fleste kinesiske mærker, mangler stadig.",
+  "brands_missing_note": "Pilot: otte mærker er gennemgået (95 varianter) ud fra importørernes egne priser og WLTP-data. Resten af det danske marked, herunder de fleste kinesiske mærker, mangler stadig.",
   "source_date": "2026-11-29",
   "gaps": [
-    "Mærker uden data: Nissan, Ford, Cupra, Seat, Citroën, Peugeot, Fiat, Kia, Tesla, Hyundai, Skoda, BYD, MG, Polestar, Nio, Zeekr, Omoda/Jaecoo, Hongqi, BMW, Mercedes, Volvo m.fl.",
+    "Mærker uden data: Seat, Citroën, Peugeot, Fiat, Kia, Tesla, Hyundai, Skoda, BYD, MG, Polestar, Nio, Zeekr, Omoda/Jaecoo, Hongqi, Exlantix, Denza, JAC, Maxus, Navor, Dongfeng, Farizon, Aiways, BMW, Mercedes, Volvo m.fl.",
     "Citroën, Peugeot, Fiat og Tesla blokerer automatisk adgang til deres sider (HTTP 403)",
-    "Nissan, Ford, Cupra: prisdata ligger dybt i JavaScript-data eller på særskilte katalogdomæner (katalog.ford.dk, cupra.dk) og er endnu ikke trukket ud; Hyundai, MG og Seat viser kun «fra»-priser pr. model",
-    "Skoda, Kia, BYD, Polestar: sider er JavaScript-renderede uden prisdata i HTML",
-    "Kinesiske mærker uden data endnu: BYD, MG, Nio, Firefly, Zeekr, Polestar, Omoda, Jaecoo, Hongqi, Exlantix, Denza, JAC, Maxus, Navor, Dongfeng, Farizon, Aiways, Deepal (mærkeliste: FDM, sep. 2025)",
+    "Ford Puma Gen-E (personbil) mangler: prislisten kunne ikke findes; katalog.ford.dk har kun en varebilsudgave",
+    "Hyundai, MG og Seat viser kun «fra»-priser pr. model; Skoda, Kia, BYD og Polestar er JavaScript-renderede uden prisdata i HTML",
+    "Cupra Terramar er en plugin-hybrid og er ikke med",
+    "Nissan Leaf/Ariya/Micra-prislister er dateret 2026-01-01 til 2026-03-19; aktualitet i dag er ikke bekræftet",
     "Xpeng G6-priser stammer fra en prisliste-PDF dateret 2025-12-05; aktualitet i dag er ikke bekræftet",
-    "Renault: lagerbilspriser og almindelige priser er adskilte varianter (id med «-lager»); drivlinje er ikke oplyst i prislisterne",
+    "Renault, Nissan: lagerbilspriser og almindelige priser er adskilte varianter (id med «-lager»); drivlinje er ikke oplyst i Renaults prislister",
+    "Ford Mustang Mach-E og Nissan: forbrug og ladedata mangler i prislisterne",
     "Leapmotor B10 oplyser forskellige ladeeffekter på samme side – afklares redaktionelt",
-    "Mangler for de fleste modeller: sæder, ISOFIX, benplads, dimensioner, Euro NCAP, vinterrækkevidde og hurtigladetid",
+    "Mangler for de fleste modeller: sæder, ISOFIX, benplads, dimensioner, Euro NCAP og vinterrækkevidde",
     "Ingen uafhængige tests er koblet til varianter endnu (variantmatch skal afklares)",
-    "Priser er vejledende/fra-priser uden specificeret leveringsomkostning",
     "Ingen billeder – rettigheder er uafklarede"
   ]
 }

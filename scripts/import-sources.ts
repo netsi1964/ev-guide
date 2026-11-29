@@ -289,11 +289,162 @@ function renault() {
 }
 const renaultSources: any[] = [];
 
+// ---------- Ford (katalog.ford.dk prislister) ----------
+const extraSources: any[] = [];
+function ford() {
+  for (const [key, model] of [['explorer', 'Explorer'], ['capri', 'Capri'], ['mustang-mach-e', 'Mustang Mach-E']]) {
+    const url = `https://katalog.ford.dk/prislister/personbiler/${key}/`;
+    const html = curl(url);
+    const pt = html.match(/"pageTexts":\["((?:[^"\\]|\\.)*)"/);
+    if (!pt) throw new Error(`Ford ${model}: pageTexts ikke fundet`);
+    const text: string = JSON.parse(`"${pt[1]}"`);
+    const date = text.match(/Vejl\. prisliste d\. (\d+)\/(\d+)-(\d{4})/);
+    if (!date) throw new Error(`Ford ${model}: prislistedato ikke fundet`);
+    const listDate = `${date[3]}-${date[2].padStart(2, '0')}-${date[1].padStart(2, '0')}`;
+    const hStart = text.indexOf('Vejl. udsalgspris Elbil');
+    const head = text.slice(hStart, text.indexOf('SR = Standard'));
+    const names = [...head.matchAll(/(Style|Select|Collection|Premium|GT) (RWD|AWD) (SR|UR)/g)].map((m) => ({ trim: m[1], drive: m[2], rng: m[3] }));
+    const n = names.length;
+    const take = (re: RegExp) => [...head.matchAll(re)].slice(0, n);
+    const hk = take(/(\d+) kW\/(\d+) hk/g);
+    const range = take(/(\d{3}) km/g).map((m) => Number(m[1]));
+    const tow = take(/([\d.]+) \/ ([\d.]+) kg/g).map((m) => num(m[1]));
+    const tax = take(/(?<![\d.])(\d{3}) kr\./g).map((m) => Number(m[1]));
+    const price = take(/(\d{3}\.\d{3}) kr\./g).map((m) => num(m[1]));
+    if (![hk, range, tow, tax, price].every((a) => a.length === n)) throw new Error(`Ford ${model}: kolonneantal passer ikke (${n})`);
+    const tech = text.slice(text.indexOf('Tekniske specifikationer'));
+    const labels = [...tech.slice(0, tech.indexOf('Batterikapacitet')).matchAll(/((?:Style|Select|Collection|Premium|GT) )?(RWD|AWD) (SR|UR)/g)].map((m) => `${m[1] ?? ''}${m[2]} ${m[3]}`.trim());
+    const nums = (re: RegExp) => [...(tech.match(re)?.[1] ?? '').matchAll(/\d+/g)].map((m) => Number(m[0]));
+    const batt = nums(/Batterikapacitet \(Netto\) ((?:\d+ kWh ?)+)/);
+    const acdc = [...(tech.match(/Maks\. lade effekt \(AC\/DC\) ((?:\d+ \/ \d+ kW ?)+)/)?.[1] ?? '').matchAll(/(\d+) \/ (\d+) kW/g)].map((m) => [Number(m[1]), Number(m[2])]);
+    const dcMin = nums(/Lade tid \(DC\) \(10-80%\) ((?:\d+ min\. ?)+)/);
+    if (!labels.length || batt.length !== labels.length || acdc.length !== labels.length || dcMin.length !== labels.length) throw new Error(`Ford ${model}: tekniske kolonner passer ikke`);
+    const colOf = (v: { trim: string; drive: string; rng: string }) => {
+      const full = labels.indexOf(`${v.trim} ${v.drive} ${v.rng}`);
+      return full >= 0 ? full : labels.indexOf(`${v.drive} ${v.rng}`);
+    };
+    // Forbrug (Wh/km): layoutet varierer pr. model → afprøv række-/kolonnemajor og kræv fysisk rimelighed
+    const cReg = tech.slice(tech.indexOf('Lade tid (DC)'), tech.indexOf('Bilens forbrug'));
+    const tok = [...cReg.matchAll(/(\d{3}) Wh\/km|(?<=\s)-(?=\s)/g)].map((m) => (m[1] ? Number(m[1]) : null));
+    const rowOf = (t: string) => (t === 'Style' || t === 'Select' ? 0 : t === 'Collection' ? 1 : 2);
+    let cons: (number | null)[] | null = null;
+    if (tok.length === 9 && labels.length === 3) {
+      for (const layout of ['row', 'col']) {
+        const vals = names.map((v, i) => {
+          const c = colOf(v), r = rowOf(v.trim);
+          return tok[layout === 'row' ? r * 3 + c : c * 3 + r];
+        });
+        const ok = vals.every((x, i) => {
+          if (x == null) return false;
+          const ratio = (batt[colOf(names[i])] * 1000) / range[i] / x;
+          return ratio > 0.7 && ratio < 0.97;
+        });
+        if (ok) { cons = vals; break; }
+      }
+    }
+    const sid = `src-ford-${key}-prisliste`;
+    const { observations, add } = mk(sid);
+    const variants: any[] = [], offers: any[] = [];
+    names.forEach((v, i) => {
+      const id = `ford-${key}-${slug(v.trim)}-${v.drive.toLowerCase()}-${v.rng.toLowerCase()}`;
+      const c = colOf(v);
+      variants.push({ variant_id: id, market: 'DK', brand: 'Ford', model, generation: 'Nuværende', model_year: null, trim: `${v.trim} ${v.drive} ${v.rng}`, battery_key: `${batt[c]}kwh-netto`, drivetrain: v.drive === 'AWD' ? 'awd' : 'rwd', order_status: 'orderable', predecessor_id: null, status: 'active' });
+      offers.push({ offer_id: `${id}-list`, variant_id: id, kind: 'list', price_dkk: price[i], delivery_dkk: 0, conditions: `Vejledende pris fra prisliste d. ${listDate}; inkl. levering. Gælder så længe lager haves ved registrering i 2026.`, option_ids: [], valid_from: listDate, valid_until: '2026-12-31', source_id: sid, checked_at: now });
+      add(id, 'range_wltp_km', range[i], { context: { method: 'WLTP' } });
+      add(id, 'tow_braked_kg', tow[i], { context: { note: 'Maks. anhængervægt med bremser' } });
+      add(id, 'tax_half_year_dkk', tax[i]);
+      add(id, 'usable_kwh', batt[c], { context: { basis: 'netto' } });
+      add(id, 'ac_kw', acdc[c][0]);
+      add(id, 'dc_peak_kw', acdc[c][1]);
+      add(id, 'dc_10_80_min', dcMin[c], { context: { soc: '10-80%' } });
+      if (cons?.[i] != null) add(id, 'consumption_mixed', cons[i]! / 10, { context: { method: 'WLTP', note: 'Wh/km omregnet; regnes som målt ved stik' } });
+    });
+    writeFamily(`ford-${key}.json`, { family: `ford-${key}`, variants, offers, observations });
+    extraSources.push({ source_id: sid, url, publisher: 'Ford Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ${model} d. ${listDate}: pris inkl. levering, rækkevidde, trækvægt, ejerafgift, batteri (netto), ladeeffekt og -tid.` });
+  }
+}
+
+// ---------- Cupra (cupra.dk prislister, samme format som VW) ----------
+function cupra() {
+  for (const key of ['born', 'tavascan', 'raval']) {
+    const url = `https://www.cupra.dk/prisliste/${key}/`;
+    const html = curl(url);
+    const text = decode(html.replace(/<script[^>]*>[\s\S]*?<\/script>|<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
+    const re = /CUPRA ([A-Za-z]+)(?: ([A-Za-z0-9+ ]+?))? (\d+) hk (\d+) km Rækkevidde \d+ HK Ydelse (\d+) kW \/ (\d+) kW Ladeeffekt \(AC\/DC\) ([\d,]+) kWh\/100km Forbrug [^L]*?\/ (\d+) min Ladetid \(AC 0-100% \/ DC 10-80%\) (\d+) kWh \/ (\d+) kWh Batterikapacitet \(Netto\/Brutto\) (\d+) kr\. Halvårlig CO 2 -ejerafgift Vejledende pris ([\d.]+) kr/g;
+    const sid = `src-cupra-${key}-prisliste`;
+    const { observations, add } = mk(sid);
+    const variants: any[] = [], offers: any[] = [];
+    const stockOnly = /gælder kun for biler på lager/.test(text);
+    for (const m of text.matchAll(re)) {
+      const [, model, trim, hk, range, ac, dc, cons, dcMin, net, gross, tax, price] = m;
+      const id = `cupra-${key}-${slug(trim ?? 'basis')}-${hk}hk`;
+      if (variants.some((v) => v.variant_id === id)) continue;
+      variants.push({ variant_id: id, market: 'DK', brand: 'Cupra', model, generation: 'Nuværende', model_year: null, trim: `${trim ?? 'Basis'} ${hk} hk`, battery_key: `${net}kwh-netto`, drivetrain: 'unknown', order_status: 'orderable', predecessor_id: null, status: 'active' });
+      offers.push({ offer_id: `${id}-list`, variant_id: id, kind: 'list', price_dkk: num(price), delivery_dkk: null, conditions: `Vejledende pris, gældende ved levering i 2026${stockOnly ? '; gælder kun biler på lager' : ''}. Levering ikke specificeret.`, option_ids: [], valid_from: null, valid_until: '2026-12-31', source_id: sid, checked_at: now });
+      add(id, 'range_wltp_km', Number(range), { context: { method: 'WLTP' } });
+      add(id, 'consumption_mixed', num(cons), { context: { method: 'WLTP', note: 'Regnes som målt ved stik' } });
+      add(id, 'ac_kw', Number(ac));
+      add(id, 'dc_peak_kw', Number(dc));
+      add(id, 'dc_10_80_min', Number(dcMin), { context: { soc: '10-80%' } });
+      add(id, 'usable_kwh', Number(net), { context: { gross_kwh: Number(gross) } });
+      add(id, 'tax_half_year_dkk', num(tax));
+    }
+    if (!variants.length) {
+      console.warn(`Cupra ${key}: ingen BEV-varianter parset (springes over)`);
+      continue;
+    }
+    writeFamily(`cupra-${key}.json`, { family: `cupra-${key}`, variants, offers, observations });
+    extraSources.push({ source_id: sid, url, publisher: 'Cupra Danmark (Skandinavisk Motor Co.)', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste Cupra ${key}: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift.` });
+  }
+}
+
+// ---------- Nissan (prisliste-PDF'er) ----------
+function nissan() {
+  const N = 'https://www-europe.nissan-cdn.net/content/dam';
+  const lists: [string, string, string][] = [
+    ['leaf', 'Leaf', `${N}/Nissan/nissan_europe/vehicles/leaf/Leaf2025/Pricelist/LEAF_Kundeprisliste.pdf`],
+    ['ariya', 'Ariya', `${N}/Nissan/dk/brochures/cpls/ARIYA_Prisliste.pdf`],
+    ['micra', 'Micra', `${N}/Nissan/dk/brochures/cpls/Nissan_MICRA__Kundeprisliste.pdf`],
+  ];
+  for (const [key, model, url] of lists) {
+    const file = join(tmpdir(), `nissan-${key}.pdf`);
+    execFileSync('curl', ['-sL', '-m', '60', '-A', UA, '-o', file, url]);
+    const text = execFileSync('pdftotext', ['-layout', file, '-'], { encoding: 'utf8' });
+    const listDate = text.match(/^(\d{4}-\d{2}-\d{2})\s/m)?.[1];
+    if (!listDate) throw new Error(`Nissan ${model}: prislistedato ikke fundet`);
+    const sid = `src-nissan-${key}-prisliste`;
+    const { observations, add } = mk(sid);
+    const variants: any[] = [], offers: any[] = [];
+    const lines = text.split('\n');
+    let stockNext = false;
+    for (const line of lines) {
+      if (/Lagerkampagne/i.test(line)) { stockNext = true; continue; }
+      const m = line.match(/^\s*(?:[A-Z]+ )?(\d+) kWh\s+Elektrisk\s+(.+?)\s{2,}(\S+)\s+(\d{3})\s+(\d{3})\s+([\d. ]+?)(?: kr\.)?\s*$/);
+      if (!m) continue;
+      const [, kwh, trim, drive, range, tax, price] = m;
+      const stock = stockNext;
+      stockNext = false;
+      const id = `nissan-${key}-${slug(trim)}-${kwh}kwh${stock ? '-lager' : ''}`;
+      if (variants.some((v) => v.variant_id === id)) continue;
+      variants.push({ variant_id: id, market: 'DK', brand: 'Nissan', model, generation: 'Nuværende', model_year: null, trim: `${trim} ${kwh} kWh`, battery_key: `${kwh}kwh`, drivetrain: /4WD|4x4|Firehjul/i.test(drive) ? 'awd' : /2WD|Forhjul/i.test(drive) ? 'fwd' : 'unknown', order_status: 'orderable', predecessor_id: null, status: 'active' });
+      offers.push({ offer_id: `${id}-list`, variant_id: id, kind: 'list', price_dkk: num(price.replace(/\s/g, '')), delivery_dkk: 0, conditions: `Vejledende pris fra prisliste dateret ${listDate}; inkl. moms, registreringsafgift og levering (4.680 kr.)${stock ? '; lagerkampagne, begrænset antal' : ''}. Aktualitet efter prislistens dato er ikke bekræftet.`, option_ids: [], valid_from: listDate, valid_until: null, source_id: sid, checked_at: now });
+      add(id, 'range_wltp_km', Number(range), { context: { method: 'WLTP' } });
+      add(id, 'tax_half_year_dkk', Number(tax));
+    }
+    if (!variants.length) throw new Error(`Nissan ${model}: ingen varianter parset`);
+    writeFamily(`nissan-${key}.json`, { family: `nissan-${key}`, variants, offers, observations });
+    extraSources.push({ source_id: sid, url, publisher: 'Nissan Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ${model} dateret ${listDate}: pris inkl. levering, WLTP-rækkevidde, ejerafgift pr. variant.` });
+  }
+}
+
 const listDate = vw();
 toyota();
 xpeng();
 leapmotor();
 renault();
+ford();
+cupra();
+nissan();
 
 // Kilder og dækning
 const srcPath = join(root, 'data/sources.json');
@@ -302,6 +453,7 @@ const sources = [
   { source_id: 'src-xpeng-g6-prisliste', url: 'https://s-cdn.xpeng.com/commoncms/prod/2025-12-05/4567c77317fb4f9bb6ded77c08ab7be2.pdf', publisher: 'Xpeng Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: 'Prisliste-PDF for G6 (publiceret 2025-12-05): frapriser, WLTP, ladeeffekt, trækvægt, forbrug, ejerafgift. Nyere prisliste kan findes.' },
   ...['b03x', 'b05', 'b10'].map((m) => ({ source_id: `src-leapmotor-${m}`, url: `https://leapmotor.dk/modeller/${m}/`, publisher: 'Leapmotor Danmark (Wismo Group)', kind: 'importer_spec', reuse_status: 'link_only', verified_on: today, scope: `Modelside ${m.toUpperCase()}: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau.` })),
   ...renaultSources,
+  ...extraSources,
   { source_id: 'src-toyota-bz4x-priser', url: 'https://www.toyota.dk/nye-biler/bz4x/priser', publisher: 'Toyota Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: 'bZ4X priser og WLTP-data pr. udstyrsniveau og motor; trækkrog som tilvalg.' },
 ];
 const prev = existsSync(srcPath) ? JSON.parse(readFileSync(srcPath, 'utf8')) : [];

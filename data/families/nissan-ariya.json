@@ -1,0 +1,119 @@
+{
+  "family": "nissan-ariya",
+  "variants": [
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "market": "DK",
+      "brand": "Nissan",
+      "model": "Ariya",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Engage Plus 63 kWh",
+      "battery_key": "63kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "market": "DK",
+      "brand": "Nissan",
+      "model": "Ariya",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Advance 87 kWh",
+      "battery_key": "87kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "nissan-ariya-engage-plus-63kwh-list",
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "kind": "list",
+      "price_dkk": 299900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste dateret 2026-01-01; inkl. moms, registreringsafgift og levering (4.680 kr.). Aktualitet efter prislistens dato er ikke bekræftet.",
+      "option_ids": [],
+      "valid_from": "2026-01-01",
+      "valid_until": null,
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "nissan-ariya-advance-87kwh-list",
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "kind": "list",
+      "price_dkk": 329900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste dateret 2026-01-01; inkl. moms, registreringsafgift og levering (4.680 kr.). Aktualitet efter prislistens dato er ikke bekræftet.",
+      "option_ids": [],
+      "valid_from": "2026-01-01",
+      "valid_until": null,
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "range_wltp_km",
+      "value": 402,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "range_wltp_km",
+      "value": 535,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "family": "nissan-micra",
+  "variants": [
+    {
+      "variant_id": "nissan-micra-engage-40kwh-lager",
+      "market": "DK",
+      "brand": "Nissan",
+      "model": "Micra",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Engage 40 kWh",
+      "battery_key": "40kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "nissan-micra-engage-40kwh",
+      "market": "DK",
+      "brand": "Nissan",
+      "model": "Micra",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Engage 40 kWh",
+      "battery_key": "40kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "nissan-micra-advance-40kwh",
+      "market": "DK",
+      "brand": "Nissan",
+      "model": "Micra",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Advance 40 kWh",
+      "battery_key": "40kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "nissan-micra-advance-52kwh",
+      "market": "DK",
+      "brand": "Nissan",
+      "model": "Micra",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Advance 52 kWh",
+      "battery_key": "52kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "nissan-micra-evolve-52kwh",
+      "market": "DK",
+      "brand": "Nissan",
+      "model": "Micra",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Evolve 52 kWh",
+      "battery_key": "52kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "nissan-micra-engage-40kwh-lager-list",
+      "variant_id": "nissan-micra-engage-40kwh-lager",
+      "kind": "list",
+      "price_dkk": 179900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste dateret 2026-01-01; inkl. moms, registreringsafgift og levering (4.680 kr.); lagerkampagne, begrænset antal. Aktualitet efter prislistens dato er ikke bekræftet.",
+      "option_ids": [],
+      "valid_from": "2026-01-01",
+      "valid_until": null,
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "nissan-micra-engage-40kwh-list",
+      "variant_id": "nissan-micra-engage-40kwh",
+      "kind": "list",
+      "price_dkk": 189900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste dateret 2026-01-01; inkl. moms, registreringsafgift og levering (4.680 kr.). Aktualitet efter prislistens dato er ikke bekræftet.",
+      "option_ids": [],
+      "valid_from": "2026-01-01",
+      "valid_until": null,
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "nissan-micra-advance-40kwh-list",
+      "variant_id": "nissan-micra-advance-40kwh",
+      "kind": "list",
+      "price_dkk": 210900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste dateret 2026-01-01; inkl. moms, registreringsafgift og levering (4.680 kr.). Aktualitet efter prislistens dato er ikke bekræftet.",
+      "option_ids": [],
+      "valid_from": "2026-01-01",
+      "valid_until": null,
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "nissan-micra-advance-52kwh-list",
+      "variant_id": "nissan-micra-advance-52kwh",
+      "kind": "list",
+      "price_dkk": 226900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste dateret 2026-01-01; inkl. moms, registreringsafgift og levering (4.680 kr.). Aktualitet efter prislistens dato er ikke bekræftet.",
+      "option_ids": [],
+      "valid_from": "2026-01-01",
+      "valid_until": null,
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "nissan-micra-evolve-52kwh-list",
+      "variant_id": "nissan-micra-evolve-52kwh",
+      "kind": "list",
+      "price_dkk": 237900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende pris fra prisliste dateret 2026-01-01; inkl. moms, registreringsafgift og levering (4.680 kr.). Aktualitet efter prislistens dato er ikke bekræftet.",
+      "option_ids": [],
+      "valid_from": "2026-01-01",
+      "valid_until": null,
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "nissan-micra-engage-40kwh-lager",
+      "facet_id": "range_wltp_km",
+      "value": 316,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-engage-40kwh-lager",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-engage-40kwh",
+      "facet_id": "range_wltp_km",
+      "value": 316,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-engage-40kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-advance-40kwh",
+      "facet_id": "range_wltp_km",
+      "value": 316,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-advance-40kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-advance-52kwh",
+      "facet_id": "range_wltp_km",
+      "value": 415,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-advance-52kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-evolve-52kwh",
+      "facet_id": "range_wltp_km",
+      "value": 415,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-evolve-52kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}
