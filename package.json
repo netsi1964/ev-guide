@@ -12,7 +12,7 @@
     "test": "vitest run",
     "check": "svelte-check --tsconfig ./tsconfig.json",
     "fetch": "node scripts/fetch-local.mjs",
-    "fetch:snapshots": "node scripts/fetch-local.mjs --snapshots"
+    "fetch:snapshots": "node scripts/snapshot-browser.mjs"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.3.2",

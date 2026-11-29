@@ -2,8 +2,9 @@
 // Henter prisliste- og specifikationsdata på din egen computer og opdaterer data/families.
 //   node scripts/fetch-local.mjs                       → kør alle importører (VW, Toyota, Xpeng, Leapmotor, Renault, Ford, Cupra, Nissan)
 //   node scripts/fetch-local.mjs --only=ford,nissan     → kun udvalgte importører
-//   node scripts/fetch-local.mjs --snapshots            → hent også gengivne sider (browser) fra JavaScript-tunge mærker
-//   node scripts/fetch-local.mjs --snapshots --brand=kia,skoda
+//   node scripts/fetch-local.mjs --no-snapshots         → spring browser-delen over
+//   node scripts/fetch-local.mjs --brand=kia,skoda      → begræns browser-delen til udvalgte mærker
+// Standard: kører importørerne OG henter gengivne sider (browser) fra de JavaScript-tunge mærker og pakker dem i snapshots.tgz
 import { spawnSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 
@@ -33,12 +34,15 @@ if (run('npx', ['tsx', 'scripts/import-sources.ts', ...(only ? [only] : [])]).st
 console.log('\n== Validering ==');
 if (run('npm', ['run', '--silent', 'validate']).status !== 0) failed = true;
 
-if (args.includes('--snapshots')) {
+if (!args.includes('--no-snapshots')) {
   console.log('\n== Browser-snapshots (JavaScript-tunge sider) ==');
   const b = flag('brand');
   run('npx', ['playwright', 'install', 'chromium']);
-  if (run('node', ['scripts/snapshot-browser.mjs', ...(b ? [b] : [])]).status !== 0) failed = true;
-  console.log('\nSnapshots ligger i snapshots/. Zip mappen og send den, eller commit med: git add -f snapshots');
+  if (run('node', ['scripts/snapshot-browser.mjs', ...(b ? [b] : [])]).status !== 0) console.warn('Browser-snapshots fejlede helt eller delvist (enkelte sider kan være blokeret).');
+  const tar = run('tar', ['-czf', 'snapshots.tgz', 'snapshots']);
+  console.log(tar.status === 0
+    ? '\nSnapshots ligger i snapshots/ og er pakket i snapshots.tgz.\nSend snapshots.tgz (eller mappen) til Claude, eller commit den: git add -f snapshots && git commit -m "Tilføj snapshots" && git push'
+    : '\nSnapshots ligger i snapshots/ – send mappen til Claude.');
 }
 
 console.log('\n== Ændringer i data/ ==');

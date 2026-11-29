@@ -8,6 +8,8 @@ Serveren i skyen har kun adgang til de domæner, der er godkendt i miljøet. På
 - `pdftotext` (poppler): `brew install poppler` · `sudo apt install poppler-utils` · `scoop install poppler`
 - Kun til browser-snapshots: `npx playwright install chromium`
 
+`npm run fetch` gør nu begge dele: importørerne og browser-snapshots, og pakker snapshots i `snapshots.tgz`. Brug `--no-snapshots` for kun at køre importørerne.
+
 ## Importører (tekst- og PDF-prislister)
 ```bash
 npm run fetch                      # alle importører + validering + oversigt over ændringer
@@ -15,12 +17,13 @@ node scripts/fetch-local.mjs --only=ford,hyundai
 npx tsx scripts/import-sources.ts --only=nissan
 ```
 Importørerne: `vw, toyota, xpeng, leapmotor, renault, ford, cupra, nissan, hyundai`.
-Hver importør er uafhængig. Hvis en kilde har ændret layout, fejler kun den ene, og de andre mærkers data bevares. Uændrede kilder efterlader filerne urørte, så `git diff data` kun viser rigtige ændringer.
+Hver importør er uafhængig. Advarsler som «Ioniq 6 N: modelprogram ikke fundet» er ufarlige: den ene model har en anden prislisteopbygning og springes over. «Ændringer i data/» er tom, når alt allerede er opdateret.
+Hvis en kilde har ændret layout, fejler kun den ene, og de andre mærkers data bevares. Uændrede kilder efterlader filerne urørte, så `git diff data` kun viser rigtige ændringer.
 
 ## Browser-snapshots (Kia, Skoda, BYD, MG, Seat, Polestar, Tesla, Peugeot, Citroën, Fiat m.fl.)
 Disse sider viser først priser og specifikationer efter JavaScript. Scriptet åbner dem i Chromium, accepterer cookies, gemmer sidetekst og de JSON-svar siden henter, og følger links til modelsider:
 ```bash
-npm run fetch:snapshots
+npm run fetch
 node scripts/snapshot-browser.mjs --brand=kia,skoda --max-pages=20
 node scripts/snapshot-browser.mjs --brand=tesla --headed      # se browseren
 ```
