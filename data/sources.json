@@ -1,11 +1,20 @@
 [
   {
-    "source_id": "src-demo",
-    "url": "https://example.org/demodata",
-    "publisher": "Eksempeldata (ikke verificeret)",
-    "kind": "demo",
-    "reuse_status": "demo",
+    "source_id": "src-vw-id3-neo-prisliste",
+    "url": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/",
+    "publisher": "Volkswagen Danmark (Skandinavisk Motor Co.)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
     "verified_on": "2026-11-29",
-    "scope": "Fiktive biler til prototypen. Må ikke erstatte dokumenterede kilder."
+    "scope": "Prisliste ID.3 Neo, udskrevet pr. 2026-11-29: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift."
+  },
+  {
+    "source_id": "src-toyota-bz4x-priser",
+    "url": "https://www.toyota.dk/nye-biler/bz4x/priser",
+    "publisher": "Toyota Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "bZ4X priser og WLTP-data pr. udstyrsniveau og motor; trækkrog som tilvalg."
   }
 ]

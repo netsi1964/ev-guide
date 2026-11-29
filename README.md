@@ -14,7 +14,7 @@ npm run build      # statisk build i dist/ (SPA-fallback: public/_redirects)
 ## Status
 Implementeret: variantkatalog med tilbud/observationer/kilder, Find min bil (guide, krav/præference, lempelser), Udforsk (URL-delbare facetter), sammenligning (op til 3), ejerøkonomi, inspiration, dækningsside, lokal profil (kan slettes), CI og dokumenteret ugentlig opdatering.
 
-**Katalogindholdet er fiktive demodata.** Den rigtige variantbestand, billedrettigheder og dataaftaler afklares i datapiloten (PRD fase 1) – se `data/README.md`. Åbne beslutninger (host, repository-opsætning, Claude-plan, redaktør) står i `docs/weekly-update.md`.
+**Kataloget er en pilot med rigtige data:** 12 varianter (VW ID.3 Neo, Toyota bZ4X) hentet fra importørernes sider med `npx tsx scripts/import-sources.ts` (kræver adgang til www.volkswagen.dk og www.toyota.dk). Dækning og huller ses i appen under «Dækning og kilder». Testfixtures med demodata ligger i `tests/fixtures/demo`. Resten af markedet, billedrettigheder og dataaftaler afklares videre i datapiloten – se `data/README.md`. Åbne beslutninger (host, repository-opsætning, Claude-plan, redaktør) står i `docs/weekly-update.md`.
 
 ## Arkitektur
 - `src/lib/economics.ts`, `recommend.ts`, `catalog.ts` – deterministiske TypeScript-moduler, testet i `tests/`.

@@ -253,5 +253,16 @@
     "practical_da": "Påvirker pris, ladevaner og kuldefølsomhed, men siger ikke alene noget om levetid.",
     "comparability_rules": "Kemi alene bruges ikke til at udlede vinterydelse.",
     "filterable": true
+  },
+  {
+    "facet_id": "tax_half_year_dkk",
+    "type": "number",
+    "unit": "kr.",
+    "group": "Økonomi og aftryk",
+    "label_da": "Ejerafgift pr. halvår",
+    "definition_da": "Halvårlig ejerafgift (CO₂/grøn ejerafgift) som oplyst af importøren.",
+    "practical_da": "Bruges direkte i ejerøkonomien (ganget med 2 pr. år), når den er oplyst.",
+    "comparability_rules": "Satser ændres ved afgiftsændringer; kontroldato skal følge værdien.",
+    "filterable": false
   }
 ]

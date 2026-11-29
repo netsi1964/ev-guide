@@ -114,9 +114,10 @@
   function reset() {
     router.replaceQuery(new URLSearchParams());
   }
-  function range(f: Facet): { min: number; max: number } {
-    const vals = catalog.observations.filter((o) => o.facet_id === f.facet_id && typeof o.value === 'number').map((o) => o.value as number);
-    return { min: Math.min(...vals), max: Math.max(...vals) };
+  function range(f: Facet): { min: number; max: number; empty: boolean } {
+    const vals = catalog.observations.filter((o) => o.facet_id === f.facet_id && typeof o.value === 'number' && o.applicability !== 'model_level' && o.applicability !== 'unknown').map((o) => o.value as number);
+    if (!vals.length) return { min: 0, max: 0, empty: true };
+    return { min: Math.min(...vals), max: Math.max(...vals), empty: false };
   }
   function enumValues(f: Facet): string[] {
     return [...new Set(catalog.observations.filter((o) => o.facet_id === f.facet_id && o.value !== null).map((o) => String(o.value)))].sort();
@@ -146,7 +147,7 @@
       {@const r = range(f)}
       <label class="field" style="margin:0">
         {f.label_da} ({f.direction === 'lower' ? 'højst' : 'mindst'}, {f.unit})
-        <input type="number" min={r.min} max={r.max} step="any" inputmode="decimal" value={params.get(paramFor(f)) ?? ''} placeholder="{r.min}–{r.max}" onchange={(e) => set(paramFor(f), e.currentTarget.value)} />
+        <input type="number" disabled={r.empty && !params.get(paramFor(f))} min={r.min} max={r.max} step="any" inputmode="decimal" value={params.get(paramFor(f)) ?? ''} placeholder={r.empty ? 'Ingen data endnu' : `${r.min}–${r.max}`} onchange={(e) => set(paramFor(f), e.currentTarget.value)} />
       </label>
     {/if}
     <details><summary class="small muted">Hvad betyder det?</summary>

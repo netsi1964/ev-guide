@@ -1,7 +1,7 @@
 # Katalogdata – regler
 
 Dette er den redigerbare kilde til katalogs data. `npm run catalog` validerer og bygger `src/generated/catalog.json`.
-**Nuværende indhold er fiktive demodata** (kilde `src-demo`) og skal erstattes i datapiloten (fase 1).
+**Indhold er pilotdata hentet fra importørernes sider (VW ID.3 Neo, Toyota bZ4X) via `npx tsx scripts/import-sources.ts`. Demodata til tests ligger i `tests/fixtures/demo`.
 
 ## Struktur
 - `families/<familie>.json` – variantfamilie med `variants`, `offers`, `observations` (en lille diff pr. ændring).

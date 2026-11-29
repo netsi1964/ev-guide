@@ -6,7 +6,8 @@ import { defaultProfile } from '../src/lib/profile';
 import { load, validate } from '../scripts/build-catalog';
 import type { Catalog } from '../src/lib/types';
 
-const base = load() as unknown as Catalog;
+import { join } from 'node:path';
+const base = load(join(__dirname, 'fixtures', 'demo')) as unknown as Catalog;
 const idx = new CatalogIndex({ ...base, catalog_version: 't', generated_at: '', demo: true });
 const today = '2026-11-29';
 

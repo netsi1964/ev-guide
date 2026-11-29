@@ -1,10 +1,13 @@
 {
-  "brands_reviewed": [],
-  "brands_missing_note": "Ingen danske mærker er endnu gennemgået. Kataloget indeholder kun fiktive demodata til prototypen.",
+  "brands_reviewed": ["Volkswagen (kun ID.3 Neo)", "Toyota (kun bZ4X)"],
+  "brands_missing_note": "Pilot: kun to modeller er gennemgået (12 varianter) ud fra importørernes egne priser og WLTP-data. Resten af det danske marked mangler stadig.",
   "source_date": "2026-11-29",
   "gaps": [
-    "Alle danske mærker og varianter mangler datapilot (fase 1)",
-    "Ingen billedrettigheder er afklaret",
-    "Ingen uafhængige testdata er indlæst"
+    "Alle øvrige mærker og modeller mangler (bl.a. Kia, Tesla, Hyundai, Skoda, BYD, Renault, Peugeot, Citroën, BMW, Mercedes, Volvo)",
+    "Kia EV3: importørsiden er JavaScript-renderet, og data kan ikke hentes automatisk – kræver anden kilde eller manuel indtastning",
+    "Mangler for begge modeller: sæder, ISOFIX, bagagerum, benplads, dimensioner, trækvægt, Euro NCAP og vinterrækkevidde",
+    "Ingen uafhængige tests er koblet til varianter endnu (FDM/NAF-tests dækker andre udgaver; variantmatch skal afklares)",
+    "VW-priser er vejledende og uden specificeret leveringsomkostning; bestillingsstatus er ikke dokumenteret",
+    "Ingen billeder – rettigheder er uafklarede"
   ]
 }

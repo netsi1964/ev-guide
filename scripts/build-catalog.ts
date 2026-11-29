@@ -7,12 +7,11 @@ import Ajv from 'ajv';
 import type { Catalog } from '../src/lib/types.ts';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const dataDir = join(root, 'data');
+const defaultDataDir = join(root, 'data');
 const checkOnly = process.argv.includes('--check');
 
-const read = <T,>(f: string): T => JSON.parse(readFileSync(join(dataDir, f), 'utf8')) as T;
-
-export function load(): Omit<Catalog, 'catalog_version' | 'generated_at' | 'demo'> {
+export function load(dataDir = defaultDataDir): Omit<Catalog, 'catalog_version' | 'generated_at' | 'demo'> {
+  const read = <T,>(f: string): T => JSON.parse(readFileSync(join(dataDir, f), 'utf8')) as T;
   const families = readdirSync(join(dataDir, 'families')).filter((f) => f.endsWith('.json')).sort();
   const merged = { variants: [] as any[], offers: [] as any[], observations: [] as any[] };
   for (const f of families) {
@@ -38,7 +37,7 @@ export function load(): Omit<Catalog, 'catalog_version' | 'generated_at' | 'demo
 export function validate(c: any): string[] {
   const errors: string[] = [];
   const ajv = new Ajv({ allErrors: true, strict: false });
-  const schema = JSON.parse(readFileSync(join(dataDir, 'schema', 'catalog.schema.json'), 'utf8'));
+  const schema = JSON.parse(readFileSync(join(defaultDataDir, 'schema', 'catalog.schema.json'), 'utf8'));
   const ok = ajv.validate(schema, c);
   if (!ok) for (const e of ajv.errors ?? []) errors.push(`Skema: ${e.instancePath} ${e.message}`);
 

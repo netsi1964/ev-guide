@@ -1,0 +1,257 @@
+[
+  {
+    "facet_id": "range_wltp_km",
+    "type": "number",
+    "unit": "km",
+    "group": "Forbrug og rækkevidde",
+    "label_da": "Rækkevidde (WLTP)",
+    "definition_da": "Fabrikantens WLTP-rækkevidde for varianten med standarddæk.",
+    "practical_da": "Et teoretisk øvre loft. Reel rækkevidde er lavere, især ved motorvejsfart og kulde.",
+    "comparability_rules": "Sammenlignes kun med samme testmetode (WLTP).",
+    "filterable": true,
+    "direction": "higher",
+    "thresholds": {
+      "min": 200,
+      "best": 500,
+      "rationale": "Under 200 km er sjældent nok til daglig brug uden hyppig opladning; over 500 km giver mindre praktisk gevinst."
+    }
+  },
+  {
+    "facet_id": "range_winter_km",
+    "type": "number",
+    "unit": "km",
+    "group": "Forbrug og rækkevidde",
+    "label_da": "Vinterrækkevidde",
+    "definition_da": "Rækkevidde ved lav temperatur og motorvejsfart, jf. måle­betingelserne i observationen.",
+    "practical_da": "Viser hvor langt bilen kan køre en kold dag. Afgørende for langture om vinteren.",
+    "comparability_rules": "Sammenlignes kun mellem observationer med samme test og temperatur; ellers vises forskellen.",
+    "filterable": true,
+    "prominent": true,
+    "direction": "higher",
+    "thresholds": {
+      "min": 200,
+      "best": 450,
+      "rationale": "200 km er grænsen for en kort vintertur uden stop; 450 km dækker de fleste danske langture."
+    }
+  },
+  {
+    "facet_id": "consumption_mixed",
+    "type": "number",
+    "unit": "kWh/100 km",
+    "group": "Forbrug og rækkevidde",
+    "label_da": "Forbrug (blandet)",
+    "definition_da": "Energiforbrug i blandet kørsel. Målepunktet (batteri eller stik) fremgår af konteksten.",
+    "practical_da": "Bruges til at beregne ladeomkostning pr. kilometer.",
+    "comparability_rules": "Batterimåling og stikmåling er forskellige målegrænser og lægges ikke sammen.",
+    "filterable": true,
+    "direction": "lower",
+    "thresholds": {
+      "min": 22,
+      "best": 14,
+      "rationale": "14 kWh/100 km er meget effektivt, 22 er højt for personbiler."
+    }
+  },
+  {
+    "facet_id": "consumption_highway",
+    "type": "number",
+    "unit": "kWh/100 km",
+    "group": "Forbrug og rækkevidde",
+    "label_da": "Forbrug (motorvej)",
+    "definition_da": "Energiforbrug ved konstant motorvejsfart (ca. 110–130 km/t).",
+    "practical_da": "Bruges i økonomien, når en stor del af kørslen er motorvej.",
+    "comparability_rules": "Samme hastighed og målegrænse kræves.",
+    "filterable": true
+  },
+  {
+    "facet_id": "consumption_winter",
+    "type": "number",
+    "unit": "kWh/100 km",
+    "group": "Forbrug og rækkevidde",
+    "label_da": "Forbrug (vinter)",
+    "definition_da": "Energiforbrug ved lav temperatur i blandet kørsel.",
+    "practical_da": "Viser hvor meget kulde øger forbruget.",
+    "comparability_rules": "Samme temperaturinterval og målegrænse kræves.",
+    "filterable": true
+  },
+  {
+    "facet_id": "usable_kwh",
+    "type": "number",
+    "unit": "kWh",
+    "group": "Batteri",
+    "label_da": "Brugbar batterikapacitet",
+    "definition_da": "Den del af batteriets energi, som kan bruges i kørsel (netto).",
+    "practical_da": "Afgør rækkevidde og ladetid sammen med forbruget.",
+    "comparability_rules": "Brutto og netto må ikke blandes.",
+    "filterable": true
+  },
+  {
+    "facet_id": "dc_peak_kw",
+    "type": "number",
+    "unit": "kW",
+    "group": "Opladning",
+    "label_da": "Maksimal DC-effekt",
+    "definition_da": "Højeste effekt bilen kan modtage ved hurtigladning. Gælder kun i en del af ladekurven.",
+    "practical_da": "Højt tal betyder ikke altid hurtig opladning; se 10–80 %-tiden og gennemsnitseffekten.",
+    "comparability_rules": "Sammenlignes sammen med 10–80 %-tid.",
+    "filterable": true
+  },
+  {
+    "facet_id": "dc_10_80_min",
+    "type": "number",
+    "unit": "min",
+    "group": "Opladning",
+    "label_da": "Hurtigladning 10–80 %",
+    "definition_da": "Tid fra 10 % til 80 % ved optimal hurtiglader og forvarmet batteri.",
+    "practical_da": "Giver et realistisk billede af ladestoppets længde.",
+    "comparability_rules": "Samme temperatur og forvarmningstilstand kræves.",
+    "filterable": true,
+    "prominent": true,
+    "direction": "lower",
+    "thresholds": {
+      "min": 45,
+      "best": 18,
+      "rationale": "45 min er et langt ladestop; under 20 min er blandt de hurtigste i dag."
+    }
+  },
+  {
+    "facet_id": "ac_kw",
+    "type": "number",
+    "unit": "kW",
+    "group": "Opladning",
+    "label_da": "AC-ladeeffekt",
+    "definition_da": "Højeste effekt ved ladning på almindelig ladeboks (AC).",
+    "practical_da": "Afgør hvor hurtigt bilen lader hjemme og på arbejde, hvis standeren kan levere det.",
+    "comparability_rules": "Standerens ydelse og bilens modtageevne er forskellige.",
+    "filterable": true
+  },
+  {
+    "facet_id": "seats",
+    "type": "number",
+    "unit": "stk.",
+    "group": "Kabine og bagsæder",
+    "label_da": "Sædepladser",
+    "definition_da": "Antal siddepladser inkl. fører.",
+    "practical_da": "Afgør om familien kan være der.",
+    "comparability_rules": "Tredje række er ofte kun egnet til børn; tjek komfort.",
+    "filterable": true
+  },
+  {
+    "facet_id": "isofix_count",
+    "type": "number",
+    "unit": "stk.",
+    "group": "Kabine og bagsæder",
+    "label_da": "ISOFIX-pladser",
+    "definition_da": "Antal sædepladser med ISOFIX-beslag.",
+    "practical_da": "Afgør hvor mange børnesæder der kan monteres sikkert.",
+    "comparability_rules": "Antal og placering skal tjekkes sammen med den konkrete autostol.",
+    "filterable": true
+  },
+  {
+    "facet_id": "rear_legroom_mm",
+    "type": "number",
+    "unit": "mm",
+    "group": "Kabine og bagsæder",
+    "label_da": "Benplads bagi",
+    "definition_da": "Benplads til bagsæde målt af fabrikant eller test; målemetoden fremgår af konteksten.",
+    "practical_da": "Vigtig for høje passagerer og bagudvendte autostole.",
+    "comparability_rules": "Fabrikantmål og testmål er forskellige metoder.",
+    "filterable": true,
+    "direction": "higher",
+    "thresholds": {
+      "min": 700,
+      "best": 950,
+      "rationale": "Under 700 mm er trangt for voksne; over 950 mm er rummeligt."
+    }
+  },
+  {
+    "facet_id": "trunk_l",
+    "type": "number",
+    "unit": "l",
+    "group": "Last, hund og træk",
+    "label_da": "Bagagerum",
+    "definition_da": "Bagagerum i liter efter fabrikantens målemetode (VDA).",
+    "practical_da": "Giver et groft billede; gulvmål og åbning kan betyde mere for hundebur og klapvogn.",
+    "comparability_rules": "Sammenlignes kun ved samme målemetode.",
+    "filterable": true,
+    "prominent": true,
+    "direction": "higher",
+    "thresholds": {
+      "min": 250,
+      "best": 600,
+      "rationale": "250 l rummer en weekendtur for to; 600 l rummer en familie med klapvogn."
+    }
+  },
+  {
+    "facet_id": "tow_braked_kg",
+    "type": "number",
+    "unit": "kg",
+    "group": "Last, hund og træk",
+    "label_da": "Anhængervægt (med bremser)",
+    "definition_da": "Maksimal vægt på anhænger med bremser.",
+    "practical_da": "Afgør om bilen kan trække campingvogn eller trailer.",
+    "comparability_rules": "Kræver dokumenteret trækudstyr og at vogntogsvægten overholdes.",
+    "filterable": true,
+    "prominent": true
+  },
+  {
+    "facet_id": "tow_hitch_available",
+    "type": "boolean",
+    "unit": null,
+    "group": "Last, hund og træk",
+    "label_da": "Trækkrog fås",
+    "definition_da": "Om en godkendt trækkrog kan bestilles, inkl. dokumenteret pris.",
+    "practical_da": "Uden krog kan bilen ikke trække.",
+    "comparability_rules": "Kun opfyldt hvis konfigurationen er dokumenteret.",
+    "filterable": true
+  },
+  {
+    "facet_id": "width_mm",
+    "type": "number",
+    "unit": "mm",
+    "group": "Dimensioner og kørekomfort",
+    "label_da": "Bredde (uden spejle)",
+    "definition_da": "Bilens bredde uden sidespejle.",
+    "practical_da": "Vigtig i trange p-pladser og carporte.",
+    "comparability_rules": "Mål med og uden spejle må ikke blandes.",
+    "filterable": true
+  },
+  {
+    "facet_id": "length_mm",
+    "type": "number",
+    "unit": "mm",
+    "group": "Dimensioner og kørekomfort",
+    "label_da": "Længde",
+    "definition_da": "Bilens samlede længde.",
+    "practical_da": "Afgør parkering og garageplads.",
+    "comparability_rules": "—",
+    "filterable": true
+  },
+  {
+    "facet_id": "euroncap_stars",
+    "type": "number",
+    "unit": "stk.",
+    "group": "Sikkerhed og tilgængelighed",
+    "label_da": "Euro NCAP-stjerner",
+    "definition_da": "Samlet stjernerating fra Euro NCAP for den testede konfiguration.",
+    "practical_da": "Stjerner fra forskellige protokolår kan ikke sammenlignes direkte.",
+    "comparability_rules": "Vis protokolår og testudstyr sammen med stjernerne.",
+    "filterable": true,
+    "direction": "higher",
+    "thresholds": {
+      "min": 3,
+      "best": 5,
+      "rationale": "3 stjerner er laveste fornuftige niveau; 5 er maksimum."
+    }
+  },
+  {
+    "facet_id": "battery_chemistry",
+    "type": "enum",
+    "unit": null,
+    "group": "Batteri",
+    "label_da": "Batterikemi",
+    "definition_da": "Overordnet cellekemi (fx LFP eller NMC).",
+    "practical_da": "Påvirker pris, ladevaner og kuldefølsomhed, men siger ikke alene noget om levetid.",
+    "comparability_rules": "Kemi alene bruges ikke til at udlede vinterydelse.",
+    "filterable": true
+  }
+]

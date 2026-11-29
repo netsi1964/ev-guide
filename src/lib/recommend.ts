@@ -66,16 +66,19 @@ export function carCostsFor(idx: CatalogIndex, variantId: string, p: Profile, to
   );
   if (w.value == null) return null;
   const basis = mixed?.obs.context?.measured_at;
+  const taxObs = idx.resolve(variantId, 'tax_half_year_dkk');
+  const notes = [...w.assumptions];
+  if (taxObs) notes.push('Ejerafgift fra importørens oplysning');
   const start = price.price;
   return {
-    notes: w.assumptions,
+    notes,
     car: {
       fuel: 'ev',
       start_value: start,
       residual_value: (start * a.residual_pct_ev) / 100,
       consumption: w.value,
       consumption_at_battery: basis === 'battery',
-      tax_per_year: a.tax_per_year_ev,
+      tax_per_year: taxObs ? (taxObs.value as number) * 2 : a.tax_per_year_ev,
       insurance_per_year: a.insurance_per_year,
       service_per_year: a.service_per_year,
       tires_per_year: a.tires_per_year,

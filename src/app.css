@@ -16,6 +16,8 @@ main { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 6rem; o
 .skip { position: absolute; left: -999px; } .skip:focus { left: 8px; top: 8px; background: #fff; padding: .5rem; z-index: 10; }
 header.top { background: var(--surface); border-bottom: 1px solid var(--line); }
 header.top nav { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: .25rem 1rem; padding: .5rem 1rem; align-items: center; }
+@media (max-width: 700px) { header.top nav { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; gap: .25rem 1rem; } header.top .logo { margin-right: .5rem; } }
+.tile { font-size: 1.6rem; line-height: 1; margin-bottom: .4rem; }
 header.top .logo { font-weight: 700; text-decoration: none; color: var(--ink); margin-right: auto; }
 header.top a.navlink { text-decoration: none; padding: .35rem .2rem; }
 header.top a[aria-current='page'] { border-bottom: 3px solid var(--brand); font-weight: 600; }
@@ -31,7 +33,7 @@ header.top a[aria-current='page'] { border-bottom: 3px solid var(--brand); font-
 .badge { display: inline-block; font-size: .75rem; font-weight: 600; padding: .1rem .5rem; border-radius: 999px; border: 1px solid var(--line); background: var(--accent); white-space: nowrap; }
 .badge.demo { background: var(--warn-bg); border-color: #e3c36b; color: var(--warn); }
 .badge.ok { color: var(--ok); } .badge.bad { color: var(--bad); }
-.thumb { aspect-ratio: 16/9; background: repeating-linear-gradient(45deg, #ecebe5, #ecebe5 10px, #f4f3ee 10px, #f4f3ee 20px); border-radius: 8px; display: grid; place-items: center; color: var(--muted); font-size: .8rem; margin-bottom: .6rem; }
+.thumb { aspect-ratio: 21/6; background: repeating-linear-gradient(45deg, #ecebe5, #ecebe5 10px, #f4f3ee 10px, #f4f3ee 20px); border-radius: 8px; display: grid; place-items: center; color: var(--muted); font-size: .8rem; margin-bottom: .6rem; }
 label.field { display: block; margin: .8rem 0; font-weight: 600; }
 label.field .hint { display: block; font-weight: 400; color: var(--muted); font-size: .875rem; }
 input[type='number'], input[type='text'], input[type='search'], select { font: inherit; padding: .5rem; min-height: 44px; border: 1px solid #8a8f94; border-radius: 6px; max-width: 100%; background: #fff; }

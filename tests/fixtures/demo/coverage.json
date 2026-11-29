@@ -1,0 +1,10 @@
+{
+  "brands_reviewed": [],
+  "brands_missing_note": "Ingen danske mærker er endnu gennemgået. Kataloget indeholder kun fiktive demodata til prototypen.",
+  "source_date": "2026-11-29",
+  "gaps": [
+    "Alle danske mærker og varianter mangler datapilot (fase 1)",
+    "Ingen billedrettigheder er afklaret",
+    "Ingen uafhængige testdata er indlæst"
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "family": "toyota-bz4x",
+  "variants": [
+    {
+      "variant_id": "toyota-bz4x-active-123kw-2wd",
+      "market": "DK",
+      "brand": "Toyota",
+      "model": "bZ4X",
+      "generation": "2026",
+      "model_year": null,
+      "trim": "Active 123 kW 4x2",
+      "battery_key": "57.7kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-165kw-2wd",
+      "market": "DK",
+      "brand": "Toyota",
+      "model": "bZ4X",
+      "generation": "2026",
+      "model_year": null,
+      "trim": "Active Tech 165 kW 4x2",
+      "battery_key": "73.1kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-252kw-4wd",
+      "market": "DK",
+      "brand": "Toyota",
+      "model": "bZ4X",
+      "generation": "2026",
+      "model_year": null,
+      "trim": "Active Tech 252 kW 4x4",
+      "battery_key": "73.1kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-165kw-2wd",
+      "market": "DK",
+      "brand": "Toyota",
+      "model": "bZ4X",
+      "generation": "2026",
+      "model_year": null,
+      "trim": "Executive 165 kW 4x2",
+      "battery_key": "73.1kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-252kw-4wd",
+      "market": "DK",
+      "brand": "Toyota",
+      "model": "bZ4X",
+      "generation": "2026",
+      "model_year": null,
+      "trim": "Executive 252 kW 4x4",
+      "battery_key": "73.1kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "toyota-bz4x-active-123kw-2wd-list",
+      "variant_id": "toyota-bz4x-active-123kw-2wd",
+      "kind": "list",
+      "price_dkk": 299990,
+      "delivery_dkk": 0,
+      "conditions": "Pris inkl. moms, registreringsafgift og levering; baseret på 2026-afgifter. Kan ændres uden varsel.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "toyota-bz4x-active-tech-165kw-2wd-list",
+      "variant_id": "toyota-bz4x-active-tech-165kw-2wd",
+      "kind": "list",
+      "price_dkk": 324990,
+      "delivery_dkk": 0,
+      "conditions": "Pris inkl. moms, registreringsafgift og levering; baseret på 2026-afgifter. Kan ændres uden varsel.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "toyota-bz4x-active-tech-252kw-4wd-list",
+      "variant_id": "toyota-bz4x-active-tech-252kw-4wd",
+      "kind": "list",
+      "price_dkk": 344990,
+      "delivery_dkk": 0,
+      "conditions": "Pris inkl. moms, registreringsafgift og levering; baseret på 2026-afgifter. Kan ændres uden varsel.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "toyota-bz4x-executive-165kw-2wd-list",
+      "variant_id": "toyota-bz4x-executive-165kw-2wd",
+      "kind": "list",
+      "price_dkk": 344990,
+      "delivery_dkk": 0,
+      "conditions": "Pris inkl. moms, registreringsafgift og levering; baseret på 2026-afgifter. Kan ændres uden varsel.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "toyota-bz4x-executive-252kw-4wd-list",
+      "variant_id": "toyota-bz4x-executive-252kw-4wd",
+      "kind": "list",
+      "price_dkk": 364990,
+      "delivery_dkk": 0,
+      "conditions": "Pris inkl. moms, registreringsafgift og levering; baseret på 2026-afgifter. Kan ændres uden varsel.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "toyota-bz4x-active-123kw-2wd",
+      "facet_id": "range_wltp_km",
+      "value": 444,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-123kw-2wd",
+      "facet_id": "consumption_mixed",
+      "value": 13.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Wh/km omregnet til kWh/100 km; WLTP regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-123kw-2wd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "Udstyrsliste for udstyrsniveauet"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-123kw-2wd",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "Udstyrsliste for udstyrsniveauet"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-123kw-2wd",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Cirka 30 min. oplyst for modellen, ikke pr. variant",
+        "soc": "10-80%"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-123kw-2wd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "option": "Anhængertræk, med aftagelig kugle. Vertical",
+        "option_price_dkk": 14995
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-165kw-2wd",
+      "facet_id": "range_wltp_km",
+      "value": 569,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-165kw-2wd",
+      "facet_id": "consumption_mixed",
+      "value": 13.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Wh/km omregnet til kWh/100 km; WLTP regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-165kw-2wd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "Udstyrsliste for udstyrsniveauet"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-165kw-2wd",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "Udstyrsliste for udstyrsniveauet"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-165kw-2wd",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Cirka 30 min. oplyst for modellen, ikke pr. variant",
+        "soc": "10-80%"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-165kw-2wd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "option": "Anhængertræk, med aftagelig kugle. Vertical",
+        "option_price_dkk": 14995
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-252kw-4wd",
+      "facet_id": "range_wltp_km",
+      "value": 516,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-252kw-4wd",
+      "facet_id": "consumption_mixed",
+      "value": 14.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Wh/km omregnet til kWh/100 km; WLTP regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-252kw-4wd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "Udstyrsliste for udstyrsniveauet"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-252kw-4wd",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "Udstyrsliste for udstyrsniveauet"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-252kw-4wd",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Cirka 30 min. oplyst for modellen, ikke pr. variant",
+        "soc": "10-80%"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-252kw-4wd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "option": "Anhængertræk, med aftagelig kugle. Vertical",
+        "option_price_dkk": 14995
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-165kw-2wd",
+      "facet_id": "range_wltp_km",
+      "value": 511,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "range_note": "511 - 559 km afhængigt af hjul/udstyr; laveste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-165kw-2wd",
+      "facet_id": "consumption_mixed",
+      "value": 15.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Wh/km omregnet til kWh/100 km; WLTP regnes som målt ved stik",
+        "range_note": "141 - 154 Wh/km; højeste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-165kw-2wd",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "Udstyrsliste for udstyrsniveauet"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-165kw-2wd",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "Udstyrsliste for udstyrsniveauet"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-165kw-2wd",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Cirka 30 min. oplyst for modellen, ikke pr. variant",
+        "soc": "10-80%"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-165kw-2wd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "option": "Anhængertræk, med aftagelig kugle. Vertical",
+        "option_price_dkk": 14995
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-252kw-4wd",
+      "facet_id": "range_wltp_km",
+      "value": 468,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "range_note": "468 - 506 km afhængigt af hjul/udstyr; laveste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-252kw-4wd",
+      "facet_id": "consumption_mixed",
+      "value": 15.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Wh/km omregnet til kWh/100 km; WLTP regnes som målt ved stik",
+        "range_note": "148 - 159 Wh/km; højeste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-252kw-4wd",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "Udstyrsliste for udstyrsniveauet"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-252kw-4wd",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "Udstyrsliste for udstyrsniveauet"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-252kw-4wd",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Cirka 30 min. oplyst for modellen, ikke pr. variant",
+        "soc": "10-80%"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-252kw-4wd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-priser",
+      "checked_at": "2026-11-29T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "option": "Anhængertræk, med aftagelig kugle. Vertical",
+        "option_price_dkk": 14995
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}

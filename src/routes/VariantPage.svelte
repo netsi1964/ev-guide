@@ -44,7 +44,7 @@
       {/each}
     </tbody>
   </table></div>
-  <p class="small muted">Bestillingsstatus: {v.order_status === 'unknown' ? 'ikke dokumenteret' : v.order_status}</p>
+  <p class="small muted">Bestillingsstatus: {({ orderable: 'kan bestilles (ifølge importøren)', sold_out: 'udsolgt', announced: 'annonceret', discontinued: 'udgået', unknown: 'ikke dokumenteret' } as Record<string, string>)[v.order_status]}</p>
 
   <h2>Ejerøkonomi ({app.profile.horizon_months} mdr., {(app.profile.expected_usage.km_per_year ?? 0).toLocaleString('da-DK')} km/år)</h2>
   {#if cost?.cost}
