@@ -3,10 +3,62 @@
 //   npm run extract                 → alle mærker i snapshots/ med brugbart indhold
 //   npm run extract -- kia skoda    → udvalgte mærker (ét Claude-kald pr. mærke)
 //   npm run extract -- --list       → vis mærker og hvor meget indhold de har
+//   npm run extract -- --changes    → vis hvad der er ændret i data/ siden sidste commit (nye/ændrede/fjernede varianter)
 // Viser løbende hvad Claude læser og skriver, så du kan se at den arbejder.
 import { spawn, spawnSync } from 'node:child_process';
 import { readdirSync, readFileSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+
+
+// ---- --changes: læsbar oversigt over hvad der er ændret i data/ siden sidste commit (kalder ikke Claude) ----
+if (process.argv.includes('--changes')) {
+  const git = (a) => spawnSync('git', a, { encoding: 'utf8', shell: process.platform === 'win32', maxBuffer: 64 * 1024 * 1024 });
+  const tracked = git(['diff', '--name-only', 'HEAD', '--', 'data']).stdout.split('\n').filter(Boolean);
+  const untracked = git(['ls-files', '--others', '--exclude-standard', '--', 'data']).stdout.split('\n').filter(Boolean);
+  const files = [...new Set([...tracked, ...untracked])].filter((f) => f.endsWith('.json'));
+  if (!files.length) { console.log('Ingen ændringer i data/ siden sidste commit.'); process.exit(0); }
+  const old = (f) => { const r = git(['show', `HEAD:${f}`]); return r.status === 0 ? JSON.parse(r.stdout) : null; };
+  const kr = (n) => `${Number(n).toLocaleString('da-DK')} kr.`;
+  let nv = 0, rv = 0, cv = 0;
+  for (const f of files) {
+    let cur;
+    try { cur = JSON.parse(readFileSync(f, 'utf8')); } catch { console.log(`⚠ ${f}: ugyldig JSON`); continue; }
+    const prev = old(f);
+    if (f.includes('/families/')) {
+      const pv = new Map((prev?.variants ?? []).map((v) => [v.variant_id, v]));
+      const cvm = new Map(cur.variants.map((v) => [v.variant_id, v]));
+      const price = (d, id) => d?.offers?.filter((o) => o.variant_id === id).map((o) => o.price_dkk).sort((a, b) => a - b)[0];
+      const obsN = (d, id) => d?.observations?.filter((o) => o.variant_id === id && o.value !== null).length ?? 0;
+      const get = (d, id, fa) => d?.observations?.find((o) => o.variant_id === id && o.facet_id === fa)?.value;
+      const lines = [];
+      for (const [id, v] of cvm) {
+        if (!pv.has(id)) { lines.push(`  + ${v.brand} ${v.model} ${v.trim}  ${price(cur, id) ? kr(price(cur, id)) : 'ingen pris'} · ${get(cur, id, 'range_wltp_km') ?? '?'} km · ${obsN(cur, id)} værdier`); nv++; }
+        else {
+          const d = [];
+          if (price(prev, id) !== price(cur, id)) d.push(`pris ${price(prev, id) ? kr(price(prev, id)) : '–'} → ${price(cur, id) ? kr(price(cur, id)) : '–'}`);
+          if (obsN(prev, id) !== obsN(cur, id)) d.push(`værdier ${obsN(prev, id)} → ${obsN(cur, id)}`);
+          for (const fa of ['range_wltp_km', 'length_mm', 'height_mm', 'turning_radius_m']) if (get(prev, id, fa) !== get(cur, id, fa)) d.push(`${fa} ${get(prev, id, fa) ?? '–'} → ${get(cur, id, fa) ?? '–'}`);
+          if (d.length) { lines.push(`  ~ ${v.brand} ${v.model} ${v.trim}: ${d.join('; ')}`); cv++; }
+        }
+      }
+      for (const [id, v] of pv) if (!cvm.has(id)) { lines.push(`  − ${v.brand} ${v.model} ${v.trim} (fjernet)`); rv++; }
+      if (lines.length || !prev) console.log(`\n${prev ? '✎' : '★ ny'} ${f}`), lines.forEach((l) => console.log(l));
+    } else if (f.endsWith('sources.json')) {
+      const ids = new Set((prev ?? []).map((x) => x.source_id));
+      const added = cur.filter((x) => !ids.has(x.source_id));
+      if (added.length) console.log(`\n✎ ${f}: ${added.length} nye kilder\n${added.map((x) => `  + ${x.source_id}  ${x.url}`).join('\n')}`);
+    } else if (f.endsWith('facets.json')) {
+      const ids = new Set((prev ?? []).map((x) => x.facet_id));
+      const added = cur.filter((x) => !ids.has(x.facet_id));
+      if (added.length) console.log(`\n✎ ${f}: nye facetter: ${added.map((x) => x.facet_id).join(', ')}`);
+    } else if (f.endsWith('coverage.json')) {
+      console.log(`\n✎ ${f}: mærker: ${cur.brands_reviewed.join(', ')}`);
+    }
+  }
+  console.log(`\nI alt: ${nv} nye varianter, ${cv} ændrede, ${rv} fjernede.  (Detaljer: git diff data)`);
+  console.log(`Næste: npm run validate && npm test, derefter commit.`);
+  process.exit(0);
+}
 
 if (!existsSync('snapshots')) { console.error('Ingen snapshots/. Kør først: npm run fetch'); process.exit(1); }
 const win = process.platform === 'win32';
