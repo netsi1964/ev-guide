@@ -264,5 +264,111 @@
     "practical_da": "Bruges direkte i ejerøkonomien (ganget med 2 pr. år), når den er oplyst.",
     "comparability_rules": "Satser ændres ved afgiftsændringer; kontroldato skal følge værdien.",
     "filterable": false
+  },
+  {
+    "facet_id": "height_mm",
+    "type": "number",
+    "unit": "mm",
+    "group": "Dimensioner og kørekomfort",
+    "label_da": "Højde",
+    "definition_da": "Bilens samlede højde uden tagbøjler.",
+    "practical_da": "Afgør om bilen kan stå i carport, garage eller p-hus med højdebegrænsning.",
+    "comparability_rules": "Kun sammenlignelig hvis begge er målt uden tagbox/bøjler og i tjenstvægt.",
+    "filterable": true
+  },
+  {
+    "facet_id": "width_mirrors_mm",
+    "type": "number",
+    "unit": "mm",
+    "group": "Dimensioner og kørekomfort",
+    "label_da": "Bredde (med spejle)",
+    "definition_da": "Bilens bredde inkl. sidespejle.",
+    "practical_da": "Bestemmer om bilen kan passere gennem smalle porte og parkeringshuse.",
+    "comparability_rules": "Må ikke blandes med bredde uden spejle.",
+    "filterable": true
+  },
+  {
+    "facet_id": "wheelbase_mm",
+    "type": "number",
+    "unit": "mm",
+    "group": "Dimensioner og kørekomfort",
+    "label_da": "Akselafstand",
+    "definition_da": "Afstand mellem for- og bagaksel.",
+    "practical_da": "Lang akselafstand giver typisk mere plads i kabinen, men større vendecirkel.",
+    "comparability_rules": "—",
+    "filterable": true
+  },
+  {
+    "facet_id": "turning_radius_m",
+    "type": "number",
+    "unit": "m",
+    "group": "Dimensioner og kørekomfort",
+    "label_da": "Venderadius",
+    "definition_da": "Mindste vendecirkelradius (kantstens- eller vægstensmål efter kildens angivelse).",
+    "practical_da": "Lille radius gør bilen lettere at vende i smalle gader og parkere.",
+    "comparability_rules": "Radius og diameter er forskellige mål (diameter = 2 × radius); kantsten og væg er forskellige målemetoder.",
+    "filterable": true,
+    "direction": "lower",
+    "thresholds": {
+      "min": 12,
+      "best": 9.5,
+      "rationale": "Under 10 m radius er meget manøvredygtig; over 12 m kræver ofte flere vendinger i by."
+    }
+  },
+  {
+    "facet_id": "turning_circle_m",
+    "type": "number",
+    "unit": "m",
+    "group": "Dimensioner og kørekomfort",
+    "label_da": "Vendediameter",
+    "definition_da": "Mindste vendecirkel som diameter.",
+    "practical_da": "Bruges til at vurdere om du kan vende i en gade eller indkørsel.",
+    "comparability_rules": "Se venderadius; konverteres ikke automatisk mellem de to.",
+    "filterable": true,
+    "direction": "lower",
+    "thresholds": {
+      "min": 12,
+      "best": 10,
+      "rationale": "Under 10,5 m er meget manøvredygtig; over 12 m er stor."
+    }
+  },
+  {
+    "facet_id": "trunk_seats_down_l",
+    "type": "number",
+    "unit": "l",
+    "group": "Dimensioner og kørekomfort",
+    "label_da": "Bagagerum (sæder lagt ned)",
+    "definition_da": "Maksimalt bagagerumsvolumen med bagsæderne foldet ned.",
+    "practical_da": "Vigtig ved store ting, cykler og flytning.",
+    "comparability_rules": "Samme målemetode (VDA) kræves.",
+    "filterable": true,
+    "direction": "higher",
+    "thresholds": {
+      "min": 700,
+      "best": 1500,
+      "rationale": "700 l er en lille bil; over 1.500 l giver varevognslignende plads."
+    }
+  },
+  {
+    "facet_id": "ground_clearance_mm",
+    "type": "number",
+    "unit": "mm",
+    "group": "Dimensioner og kørekomfort",
+    "label_da": "Frihøjde",
+    "definition_da": "Afstand mellem vejen og bilens laveste punkt under normal last.",
+    "practical_da": "Betyder noget for skrå indkørsler, grusveje og fartbump.",
+    "comparability_rules": "Målt i tjenstvægt; kilder kan bruge forskellige belastningstilstande.",
+    "filterable": true
+  },
+  {
+    "facet_id": "kerb_weight_kg",
+    "type": "number",
+    "unit": "kg",
+    "group": "Dimensioner og kørekomfort",
+    "label_da": "Egenvægt",
+    "definition_da": "Bilens vægt klar til kørsel (inkl. fører og væsker) efter kildens definition.",
+    "practical_da": "Påvirker forbrug, dækslid og trækevne.",
+    "comparability_rules": "Definitionen af egenvægt varierer mellem kilder (med/uden fører); vis kilden.",
+    "filterable": true
   }
 ]

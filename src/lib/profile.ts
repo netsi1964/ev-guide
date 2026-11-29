@@ -151,6 +151,24 @@ export const WISH_DEFS: WishDef[] = [
     build: (a) => (num(a.parking_width_mm) && num(a.parking_width_mm)! > 0 ? { facet_id: 'width_mm', op: 'lte', value: num(a.parking_width_mm)!, label_da: `Højst ${a.parking_width_mm} mm bred (uden spejle)` } : null),
   },
   {
+    key: 'length',
+    label_da: 'Maks. længde (garage/carport)',
+    defaultImportance: 'requirement',
+    build: (a) => (num(a.max_length_mm) && num(a.max_length_mm)! > 0 ? { facet_id: 'length_mm', op: 'lte', value: num(a.max_length_mm)!, label_da: `Højst ${a.max_length_mm} mm lang` } : null),
+  },
+  {
+    key: 'height',
+    label_da: 'Maks. højde (garage/p-hus)',
+    defaultImportance: 'requirement',
+    build: (a) => (num(a.max_height_mm) && num(a.max_height_mm)! > 0 ? { facet_id: 'height_mm', op: 'lte', value: num(a.max_height_mm)!, label_da: `Højst ${a.max_height_mm} mm høj` } : null),
+  },
+  {
+    key: 'small_turning',
+    label_da: 'Lille venderadius (nem at manøvrere)',
+    defaultImportance: 'preference',
+    build: () => ({ facet_id: 'turning_radius_m', op: 'lte', value: 10.5, label_da: 'Lille venderadius' }),
+  },
+  {
     key: 'no_stop_trip',
     label_da: 'Længste tur uden ladestop (vinter)',
     defaultImportance: 'preference',

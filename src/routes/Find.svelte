@@ -190,12 +190,14 @@
 {:else if step === 'parking'}
   <h2>Parkering og træk</h2>
   <label class="field">Største bredde du kan parkere (mm, uden spejle)<input type="number" min="0" bind:value={p.answers.parking_width_mm} /></label>
+  <label class="field">Største længde (mm)<span class="hint">Garage/carport. Tom = «Ved ikke».</span><input type="number" min="0" bind:value={p.answers.max_length_mm} /></label>
+  <label class="field">Største højde (mm)<span class="hint">Fx p-hus eller garageport.</span><input type="number" min="0" bind:value={p.answers.max_height_mm} /></label>
   <label class="field">Træk: vægt på anhænger/campingvogn (kg, med bremser)<span class="hint">0 eller tom = intet træk.</span><input type="number" min="0" bind:value={p.answers.tow_kg} /></label>
   <label><input type="checkbox" checked={p.answers.no_stop_trip === true} onchange={(e) => (p.answers.no_stop_trip = e.currentTarget.checked)} /> Min længste tur ({p.expected_usage.longest_trip_km ?? '?'} km) skal kunne køres uden ladestop om vinteren</label>
 {:else if step === 'priorities'}
   <h2>Hvad betyder mest?</h2>
   <p class="muted">Vælg for hvert ønske om det er et krav, en præference eller uden betydning.</p>
-  {#each WISH_DEFS.filter((d) => ['fast_charge', 'winter_range', 'ncap', 'rear_space', 'efficiency'].includes(d.key)) as d}
+  {#each WISH_DEFS.filter((d) => ['fast_charge', 'winter_range', 'ncap', 'rear_space', 'efficiency', 'small_turning'].includes(d.key)) as d}
     <label class="field">{d.label_da}
       <select value={imp(d.key, d.defaultImportance)} onchange={(e) => (p.answers[`imp_${d.key}`] = e.currentTarget.value)}>
         <option value="requirement">Krav</option><option value="preference">Præference</option><option value="none">Uden betydning</option>

@@ -150,7 +150,7 @@ function xpeng() {
   const cons = row('Energiforbrug (kWh/100 km)').map((x) => num(x));
   const tax = Number(text.match(/Halvårlig grøn ejerafgift (\d+) kr/)?.[1]);
   const chem = row('Batteritype')[0];
-  const len = row('Længde x bredde x højde (mm)').map((x) => Number(x.split('x')[0].trim()));
+  const dims = row('Længde x bredde x højde (mm)').map((x) => x.split('x').map((n) => Number(n.trim())));
   const { observations, add } = mk('src-xpeng-g6-prisliste');
   const variants: any[] = [], offers: any[] = [];
   names.forEach((n, i) => {
@@ -164,7 +164,8 @@ function xpeng() {
     add(id, 'dc_10_80_min', dcMin[i], { context: { soc: '10-80%' } });
     add(id, 'tow_braked_kg', tow[i], { context: { note: 'Oplyst som trækvægt' } });
     add(id, 'battery_chemistry', chem);
-    add(id, 'length_mm', len[i]);
+    add(id, 'length_mm', dims[i][0]);
+    add(id, 'height_mm', dims[i][2]);
     add(id, 'tax_half_year_dkk', tax);
   });
   if (variants.length < 2) throw new Error('Xpeng: for få varianter');
@@ -432,30 +433,163 @@ function nissan() {
       add(id, 'tax_half_year_dkk', Number(tax));
     }
     if (!variants.length) throw new Error(`Nissan ${model}: ingen varianter parset`);
+    if (key === 'micra') {
+      const techUrl = `${N}/Nissan/nissan_europe/vehicles/micra/Micra2025/PDFTechSpecs/DK%20_Tekniske_data_m%C3%A5l_og_specifikationer.pdf`;
+      const tf = join(tmpdir(), 'nissan-micra-tech.pdf');
+      execFileSync('curl', ['-sL', '-m', '60', '-A', UA, '-o', tf, techUrl]);
+      const tt = execFileSync('pdftotext', ['-layout', tf, '-'], { encoding: 'utf8' });
+      // to kolonner: 40 kWh (standard) og 52 kWh (udvidet)
+      const pairs = (label: RegExp): number[][] => {
+        const line = tt.split('\n').find((l) => label.test(l));
+        if (!line) return [];
+        return line.split(/\s{2,}/).slice(1).map((c) => [...c.matchAll(/\d+(?:,\d+)?/g)].map((m) => Number(m[0].replace(',', '.'))));
+      };
+      const col = (label: RegExp, c: number, k = 0) => pairs(label)[c]?.[k];
+      const tsid = 'src-nissan-micra-tekniske-data';
+      const t = mk(tsid);
+      for (const v of variants) {
+        const c = v.battery_key === '40kwh' ? 0 : 1;
+        const put = (facet: string, val: number | undefined, ctx: Record<string, any> = {}) => { if (val != null && Number.isFinite(val)) t.add(v.variant_id, facet, val, { context: ctx }); };
+        put('length_mm', col(/Total længde/, c));
+        put('width_mirrors_mm', col(/Samlet bredde med spejle/, c, 0));
+        put('width_mm', col(/Samlet bredde med spejle/, c, 1), { note: 'Uden spejle' });
+        put('height_mm', col(/Samlet højde/, c));
+        put('wheelbase_mm', col(/Akselafstand/, c));
+        put('turning_radius_m', col(/Mindste venderadius/, c), { note: 'Som oplyst i tekniske data' });
+        put('trunk_l', col(/Bagagerumsvolumen \(liter\)/, c), { method: 'ikke angivet' });
+        put('trunk_seats_down_l', col(/nedfældede/, c));
+        put('seats', col(/Antal sæder/, c));
+        put('tow_braked_kg', col(/Maks\. påhængsvægt \(med bremser\)/, c));
+        put('ac_kw', col(/Standardopladning \(AC-lader\)/, c));
+        put('dc_peak_kw', col(/Hurtigopladning \(DC-lader\)/, c));
+      }
+      observations.push(...t.observations);
+      extraSources.push({ source_id: tsid, url: techUrl, publisher: 'Nissan Danmark', kind: 'importer_spec', reuse_status: 'link_only', verified_on: today, scope: 'Micra tekniske data, mål og specifikationer 2025: dimensioner, venderadius, bagagerum, træk, ladeeffekt.' });
+    }
     writeFamily(`nissan-${key}.json`, { family: `nissan-${key}`, variants, offers, observations });
     extraSources.push({ source_id: sid, url, publisher: 'Nissan Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ${model} dateret ${listDate}: pris inkl. levering, WLTP-rækkevidde, ejerafgift pr. variant.` });
   }
 }
 
-const listDate = vw();
-toyota();
-xpeng();
-leapmotor();
-renault();
-ford();
-cupra();
-nissan();
+// ---------- Hyundai (katalog.hyundai.dk «Priser, udstyr og specifikationer») ----------
+function hyundai() {
+  const models: [string, string][] = [
+    ['inster', 'Inster'], ['kona-electric', 'Kona Electric'], ['ioniq-3', 'Ioniq 3'], ['ioniq-5-my2025', 'Ioniq 5'],
+    ['ioniq-6-2026', 'Ioniq 6'], ['ioniq-9', 'Ioniq 9'], ['ioniq-5-n', 'Ioniq 5 N'], ['ioniq-6-n', 'Ioniq 6 N'],
+  ];
+  const GRADES = /(N Line EVO|N Line|Essential|Advanced|Ultimate|Select|Trend|Prime|Cross|Style|Comfort|Premium|Plus|Exclusive|Executive|Base|N)(?![a-z])/g;
+  const problems: string[] = [];
+  for (const [slugName, model] of models) {
+    try {
+      const url = `https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/${slugName}/`;
+      const html = curl(url);
+      const pt = html.match(/"pageTexts":\[((?:"(?:[^"\\]|\\.)*",?)+)\]/);
+      if (!pt) throw new Error('pageTexts ikke fundet');
+      const pages: string[] = JSON.parse(`[${pt[1]}]`);
+      const prog = pages.find((p) => /Modelprogram|Vejledende udsalgspriser/.test(p) && /Forbrug/.test(p));
+      if (!prog) throw new Error('modelprogram ikke fundet');
+      const head = prog.slice(prog.indexOf('Batteri og motor'), prog.indexOf('Garanti'));
+      const fIdx = head.indexOf('Forbrug');
+      const lead = head.slice(0, fIdx);
+      const batt = [...lead.matchAll(/(\d+(?:[.,]\d+)?) kWh (\d+) hk/g)];
+      const nameSeg = lead.slice(lead.lastIndexOf('hk') + 2);
+      const names = [...nameSeg.matchAll(GRADES)].map((m) => m[1]);
+      const rest = head.slice(fIdx);
+      const cons = [...rest.matchAll(/(\d{3}) Wh pr\. km/g)].map((m) => Number(m[1]));
+      const range = [...rest.matchAll(/\d g (\d{3}) km/g)].map((m) => Number(m[1]));
+      const tax = [...rest.matchAll(/(\d{3}),-/g)].map((m) => Number(m[1])).filter((v) => v < 1000);
+      const price = [...rest.matchAll(/(\d{3}\.\d{3}),-/g)].map((m) => num(m[1]));
+      const n = batt.length;
+      if (!n || ![names, cons, range, price].every((a) => a.length === n)) throw new Error(`kolonner passer ikke (${n} / ${names.length} / ${cons.length} / ${range.length} / ${price.length})`);
+      const rev = prog.match(/Sidst revideret: (\d{2})-(\d{2})-(\d{4})/);
+      const revised = rev ? `${rev[3]}-${rev[2]}-${rev[1]}` : null;
+      const sid = `src-hyundai-${slugName}-specifikationer`;
+      const { observations, add } = mk(sid);
+      const variants: any[] = [], offers: any[] = [];
+      for (let i = 0; i < n; i++) {
+        const kwh = batt[i][1].replace(',', '.');
+        const seats5 = /5-personers/.test(lead) && i === n - 1 && /5-personers\s+\S+\s+\S+\s+\d/.test(lead);
+        const id = `hyundai-${slugName.replace(/-(my)?20\d\d$/, '')}-${slug(names[i])}-${kwh.replace('.', '-')}kwh-${batt[i][2]}hk${seats5 ? '-5p' : ''}`;
+        if (variants.some((v) => v.variant_id === id)) continue;
+        variants.push({ variant_id: id, market: 'DK', brand: 'Hyundai', model, generation: 'Nuværende', model_year: null, trim: `${names[i]} ${kwh} kWh ${batt[i][2]} hk${seats5 ? ' (5 pers.)' : ''}`, battery_key: `${kwh}kwh`, drivetrain: 'unknown', order_status: 'orderable', predecessor_id: null, status: 'active' });
+        offers.push({ offer_id: `${id}-list`, variant_id: id, kind: 'list', price_dkk: price[i], delivery_dkk: 0, conditions: `Vejledende pris inkl. leveringsomkostninger, ekskl. metallak. Prisliste sidst revideret ${revised ?? 'ukendt dato'}.`, option_ids: [], valid_from: revised, valid_until: null, source_id: sid, checked_at: now });
+        add(id, 'range_wltp_km', range[i], { context: { method: 'WLTP', note: 'Beregnet med standardfælge' } });
+        add(id, 'consumption_mixed', cons[i] / 10, { context: { method: 'WLTP', note: 'Wh/km omregnet; regnes som målt ved stik' } });
+        add(id, 'tax_half_year_dkk', tax[i]);
+        if (seats5) add(id, 'seats', 5);
+      }
+      // Dimensioner: kun hvor tilknytning til kolonner er entydig
+      const tech = pages.find((p) => /Tekniske specifikationer/.test(p) && /Dimensioner/.test(p));
+      if (tech) {
+        const tuples = [...tech.matchAll(/(\d\.\d{3})\/(\d\.\d{3})\/(\d\.\d{3})\/(\d\.\d{3})/g)].map((m) => m.slice(1).map((x) => num(x)));
+        const colSeg = tech.slice(tech.indexOf('Maks. ydelse'), tech.indexOf('Ladetider'));
+        const cols = [...colSeg.matchAll(/(\d+(?:[.,]\d+)?) kWh(?: \(?(N Line|Cross)\)?)? (\d+) hk/g)].map((m) => ({ kwh: m[1].replace(',', '.'), special: m[2] ?? null }));
+        const specialCols = cols.filter((c) => c.special).length;
+        const ok = tuples.length === cols.length || (tuples.length === 2 && specialCols === 1 && cols[cols.length - 1].special);
+        if (ok) {
+          const dimFor = (ci: number) => (tuples.length === cols.length ? tuples[ci] : cols[ci].special ? tuples[1] : tuples[0]);
+          for (const v of variants) {
+            const kwh = v.battery_key.replace('kwh', '');
+            const special = /Cross|N Line/.test(v.trim) ? v.trim.match(/Cross|N Line/)![0] : null;
+            const ci = cols.findIndex((c) => (special ? c.special === special && c.kwh === kwh : !c.special && c.kwh === kwh));
+            const d = ci >= 0 ? dimFor(ci) : null;
+            if (!d) continue;
+            add(v.variant_id, 'length_mm', d[0], { context: { source_text: 'Længde/bredde/højde/akselafstand' } });
+            add(v.variant_id, 'width_mm', d[1], { context: { note: 'Bredde; spejlstatus ikke angivet i kilden' } });
+            add(v.variant_id, 'height_mm', d[2]);
+            add(v.variant_id, 'wheelbase_mm', d[3]);
+          }
+        } else problems.push(`${model}: dimensioner springet over (${tuples.length} mål / ${cols.length} kolonner)`);
+      }
+      writeFamily(`hyundai-${slugName.replace(/-(my)?20\d\d$/, '')}.json`, { family: `hyundai-${slugName}`, variants, offers, observations });
+      extraSources.push({ source_id: sid, url, publisher: 'Hyundai Danmark (Nic. Christiansen Gruppen)', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Priser, udstyr og specifikationer ${model} (revideret ${revised ?? '?'}): pris inkl. levering, rækkevidde, forbrug, ejerafgift, mål.` });
+    } catch (e) {
+      problems.push(`${model}: ${(e as Error).message}`);
+    }
+  }
+  problems.forEach((p) => console.warn(`  ! Hyundai ${p}`));
+}
 
-// Kilder og dækning
+// ---------- Kørsel: hver importør er uafhængig; fejl i én stopper ikke de andre ----------
+const importers: Record<string, () => unknown> = { vw, toyota, xpeng, leapmotor, renault, ford, cupra, nissan, hyundai };
+const only = process.argv.find((a) => a.startsWith('--only='))?.slice(7).split(',').filter(Boolean) ?? Object.keys(importers);
+const failures: string[] = [];
+const ran = new Set<string>();
+let vwListDate = '';
+for (const name of only) {
+  if (!importers[name]) {
+    console.error(`Ukendt importør «${name}». Mulige: ${Object.keys(importers).join(', ')}`);
+    process.exit(2);
+  }
+  try {
+    const r = importers[name]();
+    if (name === 'vw') vwListDate = r as string;
+    ran.add(name);
+  } catch (e) {
+    failures.push(`${name}: ${(e as Error).message}`);
+    console.error(`✗ ${name}: ${(e as Error).message}`);
+  }
+}
+
+// Kilder: opdatér kun poster for importører der kørte; bevar øvrige
 const srcPath = join(root, 'data/sources.json');
-const sources = [
-  { source_id: 'src-vw-id3-neo-prisliste', url: 'https://www.volkswagen.dk/app/da/prisliste/id3-neo/', publisher: 'Volkswagen Danmark (Skandinavisk Motor Co.)', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ID.3 Neo, udskrevet pr. ${listDate}: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift.` },
-  { source_id: 'src-xpeng-g6-prisliste', url: 'https://s-cdn.xpeng.com/commoncms/prod/2025-12-05/4567c77317fb4f9bb6ded77c08ab7be2.pdf', publisher: 'Xpeng Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: 'Prisliste-PDF for G6 (publiceret 2025-12-05): frapriser, WLTP, ladeeffekt, trækvægt, forbrug, ejerafgift. Nyere prisliste kan findes.' },
-  ...['b03x', 'b05', 'b10'].map((m) => ({ source_id: `src-leapmotor-${m}`, url: `https://leapmotor.dk/modeller/${m}/`, publisher: 'Leapmotor Danmark (Wismo Group)', kind: 'importer_spec', reuse_status: 'link_only', verified_on: today, scope: `Modelside ${m.toUpperCase()}: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau.` })),
-  ...renaultSources,
-  ...extraSources,
-  { source_id: 'src-toyota-bz4x-priser', url: 'https://www.toyota.dk/nye-biler/bz4x/priser', publisher: 'Toyota Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: 'bZ4X priser og WLTP-data pr. udstyrsniveau og motor; trækkrog som tilvalg.' },
-];
-const prev = existsSync(srcPath) ? JSON.parse(readFileSync(srcPath, 'utf8')) : [];
-const same = JSON.stringify(prev.map((s: any) => ({ ...s, verified_on: '' }))) === JSON.stringify(sources.map((s) => ({ ...s, verified_on: '' })));
-if (!same) writeFileSync(srcPath, JSON.stringify(sources, null, 2) + '\n');
+const fresh: any[] = [];
+if (ran.has('vw')) fresh.push({ source_id: 'src-vw-id3-neo-prisliste', url: 'https://www.volkswagen.dk/app/da/prisliste/id3-neo/', publisher: 'Volkswagen Danmark (Skandinavisk Motor Co.)', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ID.3 Neo, udskrevet pr. ${vwListDate}: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift.` });
+if (ran.has('xpeng')) fresh.push({ source_id: 'src-xpeng-g6-prisliste', url: 'https://s-cdn.xpeng.com/commoncms/prod/2025-12-05/4567c77317fb4f9bb6ded77c08ab7be2.pdf', publisher: 'Xpeng Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: 'Prisliste-PDF for G6 (publiceret 2025-12-05): frapriser, WLTP, ladeeffekt, trækvægt, længde, højde, forbrug, ejerafgift. Nyere prisliste kan findes.' });
+if (ran.has('leapmotor')) for (const m of ['b03x', 'b05', 'b10']) fresh.push({ source_id: `src-leapmotor-${m}`, url: `https://leapmotor.dk/modeller/${m}/`, publisher: 'Leapmotor Danmark (Wismo Group)', kind: 'importer_spec', reuse_status: 'link_only', verified_on: today, scope: `Modelside ${m.toUpperCase()}: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau.` });
+if (ran.has('toyota')) fresh.push({ source_id: 'src-toyota-bz4x-priser', url: 'https://www.toyota.dk/nye-biler/bz4x/priser', publisher: 'Toyota Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: 'bZ4X priser og WLTP-data pr. udstyrsniveau og motor; trækkrog som tilvalg.' });
+if (ran.has('renault')) fresh.push(...renaultSources);
+for (const k of ['ford', 'cupra', 'nissan', 'hyundai']) if (ran.has(k)) fresh.push(...extraSources.filter((x) => x.source_id.startsWith(`src-${k}-`)));
+const prev: any[] = existsSync(srcPath) ? JSON.parse(readFileSync(srcPath, 'utf8')) : [];
+const byId = new Map(prev.map((x) => [x.source_id, x]));
+for (const f of fresh) {
+  const old = byId.get(f.source_id);
+  const same = old && JSON.stringify({ ...old, verified_on: '' }) === JSON.stringify({ ...f, verified_on: '' });
+  if (!same) byId.set(f.source_id, f);
+}
+const merged = [...byId.values()].sort((a, b) => a.source_id.localeCompare(b.source_id));
+if (JSON.stringify(merged) !== JSON.stringify(prev)) writeFileSync(srcPath, JSON.stringify(merged, null, 2) + '\n');
+if (failures.length) {
+  console.error(`\n${failures.length} importør(er) fejlede:\n- ${failures.join('\n- ')}`);
+  process.exit(1);
+}
