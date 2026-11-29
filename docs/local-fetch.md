@@ -39,3 +39,12 @@ Facetterne `length_mm`, `width_mm`, `width_mirrors_mm`, `height_mm`, `wheelbase_
 npm run validate && npm test && git diff --stat data
 git add data && git commit -m "Opdatér katalogdata"
 ```
+
+## Udtræk med Claude Code (anbefalet for de JavaScript-tunge mærker)
+Snapshots indeholder nu tre filer pr. side: `.txt` (sidetekst), `.html` (renset gengivet HTML) og `.json` (JSON-svar). Prompten `prompts/extract-snapshots.md` får Claude Code til at omsætte dem til katalogdata efter datareglerne og køre valideringen.
+```bash
+npm run fetch                     # importører + snapshots
+npm run extract                   # alle mærker i snapshots/ (kræver claude-kommandoen)
+npm run extract -- kia skoda      # udvalgte mærker
+```
+Uden kommandoen: åbn Claude Code i repositoryet og skriv `Følg prompts/extract-snapshots.md for mærkerne: kia, skoda`. Gennemgå bagefter `git diff --stat data` og `npm run validate` før du committer.

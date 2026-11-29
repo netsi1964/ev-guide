@@ -88,6 +88,14 @@ for (const brand of wanted) {
       const text = (await page.evaluate(() => document.body.innerText)).replace(/\n{3,}/g, '\n\n');
       const base = `${String(n + 1).padStart(2, '0')}-${slug(url)}`;
       writeFileSync(join(dir, `${base}.txt`), `URL: ${url}\nDATO: ${new Date().toISOString()}\n\n${text}`);
+      // Renset gengivet HTML (uden script/style/svg) til udtræk med Claude Code
+      const html = await page.evaluate(() => {
+        const c = document.documentElement.cloneNode(true);
+        c.querySelectorAll('script,style,svg,noscript,link,meta,iframe,video,picture source').forEach((e) => e.remove());
+        c.querySelectorAll('*').forEach((e) => { for (const a of [...e.attributes]) if (!/^(href|alt|title|aria-label|data-(price|name|model|variant|trim|range|kwh|label))$/i.test(a.name)) e.removeAttribute(a.name); });
+        return c.outerHTML.replace(/\s{2,}/g, ' ');
+      });
+      writeFileSync(join(dir, `${base}.html`), `<!-- URL: ${url} DATO: ${new Date().toISOString()} -->\n${html.slice(0, 3_000_000)}`);
       if (json.length) writeFileSync(join(dir, `${base}.json`), JSON.stringify(json, null, 1));
       const links = await page.evaluate(() => [...document.querySelectorAll('a[href]')].map((a) => a.href));
       for (const l of links) {
