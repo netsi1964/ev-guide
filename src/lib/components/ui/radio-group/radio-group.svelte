@@ -1,19 +1,9 @@
 <script lang="ts">
-	import { RadioGroup as RadioGroupPrimitive } from "bits-ui";
+	import type { ComponentProps } from "svelte";
+	import { RadioGroup as RadioGroupPrimitive } from "@ui-sdk/svelte/radio";
 	import { cn } from "$lib/utils.js";
 
-	let {
-		ref = $bindable(null),
-		class: className,
-		value = $bindable(""),
-		...restProps
-	}: RadioGroupPrimitive.RootProps = $props();
+	let { value = $bindable(null), class: className, ...restProps }: ComponentProps<typeof RadioGroupPrimitive> = $props();
 </script>
 
-<RadioGroupPrimitive.Root
-	bind:ref
-	bind:value
-	data-slot="radio-group"
-	class={cn("grid gap-2 w-full", className)}
-	{...restProps}
-/>
+<RadioGroupPrimitive bind:value class={cn("grid w-full gap-2", className as string)} {...restProps} />

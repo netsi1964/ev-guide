@@ -1,11 +1,8 @@
 <script lang="ts">
-	import { Collapsible as CollapsiblePrimitive } from "bits-ui";
+	import type { ComponentProps } from "svelte";
+	import { Collapsible as CollapsiblePrimitive } from "@ui-sdk/svelte/collapsible";
 
-	let {
-		ref = $bindable(null),
-		open = $bindable(false),
-		...restProps
-	}: CollapsiblePrimitive.RootProps = $props();
+	let { open = $bindable(false), ...restProps }: ComponentProps<typeof CollapsiblePrimitive> = $props();
 </script>
 
-<CollapsiblePrimitive.Root bind:ref bind:open data-slot="collapsible" {...restProps} />
+<CollapsiblePrimitive bind:open {...restProps} />

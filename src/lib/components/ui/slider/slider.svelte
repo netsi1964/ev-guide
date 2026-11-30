@@ -1,54 +1,24 @@
 <script lang="ts">
-	import { Slider as SliderPrimitive } from "bits-ui";
-	import { cn, type WithoutChildrenOrChild } from "$lib/utils.js";
+	import type { ComponentProps } from "svelte";
+	import { Slider as SliderPrimitive, SliderControl, SliderIndicator, SliderThumb, SliderTrack } from "@ui-sdk/svelte/slider";
+	import { cn } from "$lib/utils.js";
 
-	let {
-		ref = $bindable(null),
-		value = $bindable(),
-		orientation = "horizontal",
-		class: className,
-		thumbLabel,
-		...restProps
-	}: WithoutChildrenOrChild<SliderPrimitive.RootProps> & { thumbLabel?: string } = $props();
+	interface Props extends Omit<ComponentProps<typeof SliderPrimitive>, "value" | "children"> {
+		value?: number;
+		thumbLabel?: string;
+	}
+
+	let { value = $bindable(0), thumbLabel, class: className, ...restProps }: Props = $props();
 </script>
 
-<!--
-Discriminated Unions + Destructing (required for bindable) do not
-get along, so we shut typescript up by casting `value` to `never`.
--->
-<SliderPrimitive.Root
-	bind:ref
-	bind:value={value as never}
-	data-slot="slider"
-	{orientation}
-	class={cn(
-		"data-vertical:min-h-40 relative flex w-full touch-none items-center select-none data-disabled:opacity-50 data-vertical:h-full data-vertical:w-auto data-vertical:flex-col",
-		className
-	)}
-	{...restProps}
->
-	{#snippet children({ thumbItems })}
-		<span
-			data-slot="slider-track"
-			data-orientation={orientation}
-			class={cn(
-				"bg-muted rounded-full data-horizontal:h-1.5 data-horizontal:w-full data-vertical:h-full data-vertical:w-1 relative grow overflow-hidden data-horizontal:w-full data-vertical:h-full"
-			)}
-		>
-			<SliderPrimitive.Range
-				data-slot="slider-range"
-				class={cn(
-					"bg-primary absolute select-none data-horizontal:h-full data-vertical:w-full"
-				)}
-			/>
-		</span>
-		{#each thumbItems as thumb (thumb.index)}
-			<SliderPrimitive.Thumb
-				data-slot="slider-thumb"
-				index={thumb.index}
+<SliderPrimitive bind:value={() => value, (v) => (value = Array.isArray(v) ? v[0] : v)} class={cn("w-full data-disabled:opacity-50", className as string)} {...restProps}>
+	<SliderControl class="flex h-8 w-full touch-none items-center select-none">
+		<SliderTrack class="bg-muted relative h-1.5 w-full rounded-full">
+			<SliderIndicator class="bg-primary h-full rounded-full" />
+			<SliderThumb
 				aria-label={thumbLabel}
-				class="border-ring ring-ring/50 relative size-5 rounded-full border bg-white transition-[color,box-shadow] after:absolute after:-inset-2 hover:ring-3 focus-visible:ring-3 focus-visible:outline-hidden active:ring-3 block shrink-0 select-none disabled:pointer-events-none disabled:opacity-50"
+				class="border-ring ring-ring/50 top-1/2 block size-5 -translate-y-1/2 rounded-full border bg-white transition-[box-shadow] hover:ring-3 has-[:focus-visible]:ring-3 data-dragging:ring-3"
 			/>
-		{/each}
-	{/snippet}
-</SliderPrimitive.Root>
+		</SliderTrack>
+	</SliderControl>
+</SliderPrimitive>

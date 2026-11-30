@@ -11,13 +11,20 @@
   import { Checkbox } from '$lib/components/ui/checkbox';
   import { Input } from '$lib/components/ui/input';
   import { Label } from '$lib/components/ui/label';
-  import { NativeSelect, NativeSelectOption } from '$lib/components/ui/native-select';
+  import { Select } from '$lib/components/ui/select';
+  import { NumberInput } from '$lib/components/ui/number-input';
   import { Separator } from '$lib/components/ui/separator';
   import CarCard from '../components/CarCard.svelte';
   import Explain from '../components/Explain.svelte';
   import { cn } from '$lib/utils';
 
   let filtersOpen = $state(false);
+  const SORTS = [
+    { value: 'price', label: 'Pris, lav til høj' },
+    { value: 'price_desc', label: 'Pris, høj til lav' },
+    { value: 'winter', label: 'Vinterrækkevidde' },
+    { value: 'name', label: 'Navn' },
+  ];
   const params = $derived(router.params);
   const q = $derived(params.get('q') ?? '');
   const sort = $derived(params.get('sort') ?? 'price');
@@ -168,7 +175,7 @@
     {:else}
       {@const r = range(f)}
       <Label for={pid} class="block">{f.label_da} <span class="font-normal text-muted-foreground">({f.direction === 'lower' ? 'højst' : 'mindst'}, {f.unit})</span></Label>
-      <Input id={pid} type="number" disabled={r.empty && !params.get(pid)} min={r.min} max={r.max} step="any" inputmode="decimal" value={params.get(pid) ?? ''} placeholder={r.empty ? 'Ingen data endnu' : `${r.min}–${r.max}`} onchange={(e) => set(pid, e.currentTarget.value)} />
+      <NumberInput id={pid} disabled={r.empty && !params.get(pid)} min={r.min} max={r.max} step={0.1} value={params.get(pid) ? Number(params.get(pid)) : null} placeholder={r.empty ? 'Ingen data endnu' : `${r.min}–${r.max}`} onValueChange={(v) => set(pid, v == null ? null : String(v))} />
     {/if}
     <Explain label="Hvad betyder det?" small>
       <p class="text-sm"><strong>Definition:</strong> {f.definition_da}<br /><strong>I praksis:</strong> {f.practical_da}<br /><strong>Sammenlignelighed:</strong> {f.comparability_rules}</p>
@@ -186,11 +193,11 @@
       <form class="space-y-4" id="filters" onsubmit={(e) => e.preventDefault()} aria-label="Filtre">
         <div class="space-y-1.5">
           <Label for="q">Søg mærke eller model</Label>
-          <Input id="q" type="search" value={q} oninput={(e) => set('q', e.currentTarget.value)} />
+          <Input id="q" type="search" value={q} onValueChange={(v) => set('q', v)} />
         </div>
         <div class="space-y-1.5">
           <Label for="price">Maks. pris (kr.)</Label>
-          <Input id="price" type="number" step="1000" min="0" inputmode="numeric" value={priceMax ?? ''} onchange={(e) => set('price', e.currentTarget.value)} />
+          <NumberInput id="price" min={0} largeStep={10000} value={priceMax ?? null} onValueChange={(v) => set('price', v == null ? null : String(v))} />
         </div>
         {#each prominent as f}{@render control(f)}{/each}
         <Separator />
@@ -216,12 +223,7 @@
       <h2 id="res" class="m-0" aria-live="polite">{sorted.length} resultater</h2>
       <div class="grid gap-1.5">
         <Label for="sort">Sortér</Label>
-        <NativeSelect id="sort" value={sort} onchange={(e) => set('sort', e.currentTarget.value)}>
-          <NativeSelectOption value="price">Pris, lav til høj</NativeSelectOption>
-          <NativeSelectOption value="price_desc">Pris, høj til lav</NativeSelectOption>
-          <NativeSelectOption value="winter">Vinterrækkevidde</NativeSelectOption>
-          <NativeSelectOption value="name">Navn</NativeSelectOption>
-        </NativeSelect>
+        <Select id="sort" value={sort} onValueChange={(v) => set('sort', v)} class="min-w-52" items={SORTS} />
       </div>
     </div>
     {#if active.length}

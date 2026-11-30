@@ -12,9 +12,9 @@
   import * as Table from '$lib/components/ui/table';
   import { Badge } from '$lib/components/ui/badge';
   import { Button } from '$lib/components/ui/button';
-  import { Input } from '$lib/components/ui/input';
   import { Label } from '$lib/components/ui/label';
-  import { NativeSelect, NativeSelectOption } from '$lib/components/ui/native-select';
+  import { Select } from '$lib/components/ui/select';
+  import { NumberInput } from '$lib/components/ui/number-input';
   import { Progress } from '$lib/components/ui/progress';
   import { Slider } from '$lib/components/ui/slider';
   import CheckField from '../components/CheckField.svelte';
@@ -25,6 +25,18 @@
   import { cn } from '$lib/utils';
 
   const p = app.profile;
+  const ans = (x: unknown) => (typeof x === 'number' ? x : null);
+  const FUELS: { value: 'petrol' | 'diesel' | 'hybrid' | 'ev'; label: string }[] = [
+    { value: 'petrol', label: 'Benzin' },
+    { value: 'diesel', label: 'Diesel' },
+    { value: 'hybrid', label: 'Hybrid' },
+    { value: 'ev', label: 'Elbil' },
+  ];
+  const IMPORTANCE = [
+    { value: 'requirement', label: 'Krav' },
+    { value: 'preference', label: 'Præference' },
+    { value: 'none', label: 'Uden betydning' },
+  ];
   const stepIds = ['today', 'expected', 'budget', 'charging', 'family', 'parking', 'priorities', 'result'] as const;
   type Step = (typeof stepIds)[number];
   let step = $state<Step>('today');
@@ -112,17 +124,16 @@
   </Card.Root>
 {/snippet}
 
-{#snippet num(id: string, label: string, get: () => number | null | undefined, put: (v: number | null) => void, opts: { hint?: string; min?: number; max?: number; step?: number | string } = {})}
+{#snippet num(id: string, label: string, get: () => number | null | undefined, put: (v: number | null) => void, opts: { hint?: string; min?: number; max?: number; step?: number } = {})}
   <FormField {id} {label} hint={opts.hint}>
-    <Input {id} type="number" inputmode="decimal" min={opts.min ?? 0} max={opts.max} step={opts.step} aria-describedby={opts.hint ? `${id}-hint` : undefined}
-      value={get() ?? ''} oninput={(e) => put(e.currentTarget.value === '' ? null : Number(e.currentTarget.value))} />
+    <NumberInput {id} min={opts.min ?? 0} max={opts.max} step={opts.step} bind:value={() => get() ?? null, put} />
   </FormField>
 {/snippet}
 
 <h1>Find min bil</h1>
 {#if app.storage !== 'ok'}<Notice role="alert" class="mb-3">Lokal lagring er {app.storage === 'full' ? 'fuld' : 'blokeret'} – din profil gemmes ikke.</Notice>{/if}
 <p class="m-0 text-sm text-muted-foreground" id="status">Trin {pos + 1} af {visible.length}</p>
-<Progress class="mt-2 mb-6" value={pos + 1} max={visible.length} aria-label="Fremdrift" aria-valuetext="Trin {pos + 1} af {visible.length}" />
+<Progress class="mt-2 mb-6" value={pos + 1} min={0} max={visible.length} aria-label="Fremdrift" format={(v: number) => `Trin ${v} af ${visible.length}`} />
 
 <Card.Root class="text-base">
 <Card.Content>
@@ -138,19 +149,17 @@
       <fieldset class="mt-4 rounded-lg border p-4">
         <legend class="px-1 font-semibold">Nuværende bil (ingen nummerplade nødvendig)</legend>
         <FormField id="fuel" label="Drivmiddel">
-          <NativeSelect id="fuel" bind:value={car.fuel}>
-            <NativeSelectOption value="petrol">Benzin</NativeSelectOption><NativeSelectOption value="diesel">Diesel</NativeSelectOption><NativeSelectOption value="hybrid">Hybrid</NativeSelectOption><NativeSelectOption value="ev">Elbil</NativeSelectOption>
-          </NativeSelect>
+          <Select id="fuel" bind:value={car.fuel} items={FUELS} />
         </FormField>
         <div class="grid gap-x-6 sm:grid-cols-2">
-          <FormField id="car-sale" label="Salgsværdi i dag (kr.)" hint="Historisk købspris og afdrag indgår ikke."><Input id="car-sale" type="number" min="0" aria-describedby="car-sale-hint" bind:value={car.sale_value_today} /></FormField>
-          <FormField id="car-resid" label="Forventet restværdi ved skiftet horisont (kr.)"><Input id="car-resid" type="number" min="0" bind:value={car.residual_at_horizon} /></FormField>
-          <FormField id="car-cons" label="Forbrug ({car.fuel === 'ev' ? 'kWh' : 'l'}/100 km)"><Input id="car-cons" type="number" step="0.1" min="0" bind:value={car.consumption} /></FormField>
-          <FormField id="car-tax" label="Afgift pr. år (kr.)"><Input id="car-tax" type="number" min="0" bind:value={car.tax_per_year} /></FormField>
-          <FormField id="car-ins" label="Forsikring pr. år (kr.)"><Input id="car-ins" type="number" min="0" bind:value={car.insurance_per_year} /></FormField>
-          <FormField id="car-serv" label="Service og reparation pr. år (kr.)"><Input id="car-serv" type="number" min="0" bind:value={car.service_per_year} /></FormField>
-          <FormField id="car-tires" label="Dæk pr. år (kr.)"><Input id="car-tires" type="number" min="0" bind:value={car.tires_per_year} /></FormField>
-          <FormField id="car-fin" label="Resterende renter og gebyrer (kr.)"><Input id="car-fin" type="number" min="0" bind:value={car.remaining_financing_cost} /></FormField>
+          <FormField id="car-sale" label="Salgsværdi i dag (kr.)" hint="Historisk købspris og afdrag indgår ikke."><NumberInput id="car-sale" min={0} bind:value={car.sale_value_today} /></FormField>
+          <FormField id="car-resid" label="Forventet restværdi ved skiftet horisont (kr.)"><NumberInput id="car-resid" min={0} bind:value={car.residual_at_horizon} /></FormField>
+          <FormField id="car-cons" label="Forbrug ({car.fuel === 'ev' ? 'kWh' : 'l'}/100 km)"><NumberInput id="car-cons" step={0.1} min={0} bind:value={car.consumption} /></FormField>
+          <FormField id="car-tax" label="Afgift pr. år (kr.)"><NumberInput id="car-tax" min={0} bind:value={car.tax_per_year} /></FormField>
+          <FormField id="car-ins" label="Forsikring pr. år (kr.)"><NumberInput id="car-ins" min={0} bind:value={car.insurance_per_year} /></FormField>
+          <FormField id="car-serv" label="Service og reparation pr. år (kr.)"><NumberInput id="car-serv" min={0} bind:value={car.service_per_year} /></FormField>
+          <FormField id="car-tires" label="Dæk pr. år (kr.)"><NumberInput id="car-tires" min={0} bind:value={car.tires_per_year} /></FormField>
+          <FormField id="car-fin" label="Resterende renter og gebyrer (kr.)"><NumberInput id="car-fin" min={0} bind:value={car.remaining_financing_cost} /></FormField>
         </div>
       </fieldset>
     {/if}
@@ -169,78 +178,74 @@
       </RadioGroup.Root>
     </fieldset>
     {#if mode === 'direct'}
-      <FormField id="exp-km" label="Km pr. år"><Input id="exp-km" type="number" min="0" bind:value={p.expected_usage.km_per_year} /></FormField>
+      <FormField id="exp-km" label="Km pr. år"><NumberInput id="exp-km" min={0} bind:value={p.expected_usage.km_per_year} /></FormField>
     {:else}
-      <FormField id="exp-week" label="Typisk uge (km)"><Input id="exp-week" type="number" min="0" bind:value={p.expected_usage.km_per_week} /></FormField>
-      <FormField id="exp-trips" label="Ekstra lange ture pr. år" hint="Tælles oven i ugerne (48 uger regnet), så de ikke tælles to gange."><Input id="exp-trips" type="number" min="0" aria-describedby="exp-trips-hint" bind:value={p.expected_usage.extra_trips_per_year} /></FormField>
-      <FormField id="exp-tripkm" label="Km pr. ekstra tur (tur-retur)"><Input id="exp-tripkm" type="number" min="0" bind:value={p.expected_usage.extra_trip_km} /></FormField>
+      <FormField id="exp-week" label="Typisk uge (km)"><NumberInput id="exp-week" min={0} bind:value={p.expected_usage.km_per_week} /></FormField>
+      <FormField id="exp-trips" label="Ekstra lange ture pr. år" hint="Tælles oven i ugerne (48 uger regnet), så de ikke tælles to gange."><NumberInput id="exp-trips" min={0} bind:value={p.expected_usage.extra_trips_per_year} /></FormField>
+      <FormField id="exp-tripkm" label="Km pr. ekstra tur (tur-retur)"><NumberInput id="exp-tripkm" min={0} bind:value={p.expected_usage.extra_trip_km} /></FormField>
       <p>Beregnet: <strong>{annualKm({ km_per_week: p.expected_usage.km_per_week ?? 0, extra_trips_per_year: p.expected_usage.extra_trips_per_year ?? 0, extra_trip_km: p.expected_usage.extra_trip_km ?? 0 }).toLocaleString('da-DK')} km/år</strong></p>
     {/if}
   {/if}
-  <FormField id="exp-longest" label="Længste almindelige tur (km)"><Input id="exp-longest" type="number" min="0" bind:value={p.expected_usage.longest_trip_km} /></FormField>
+  <FormField id="exp-longest" label="Længste almindelige tur (km)"><NumberInput id="exp-longest" min={0} bind:value={p.expected_usage.longest_trip_km} /></FormField>
   <div class="my-5 max-w-md space-y-3">
     <p class="m-0 text-sm font-medium" id="hw-label">Andel motorvej: {pct(p.highway_share)} %</p>
-    <Slider type="single" bind:value={p.highway_share} min={0} max={1} step={0.05} thumbLabel="Andel motorvej" />
+    <Slider bind:value={p.highway_share} min={0} max={1} step={0.05} thumbLabel="Andel motorvej" format={{ style: 'percent' }} />
   </div>
   <div class="my-5 max-w-md space-y-3">
     <p class="m-0 text-sm font-medium">Andel vinterkørsel: {pct(p.winter_share)} %</p>
-    <Slider type="single" bind:value={p.winter_share} min={0} max={1} step={0.05} thumbLabel="Andel vinterkørsel" />
+    <Slider bind:value={p.winter_share} min={0} max={1} step={0.05} thumbLabel="Andel vinterkørsel" format={{ style: 'percent' }} />
   </div>
   <FormField id="horizon" label="Ejertid (måneder)">
-    <NativeSelect id="horizon" value={String(p.horizon_months)} onchange={(e) => (p.horizon_months = Number(e.currentTarget.value))}>
-      {#each [24, 36, 48, 60, 72] as m}<NativeSelectOption value={String(m)}>{m}</NativeSelectOption>{/each}
-    </NativeSelect>
+    <Select id="horizon" value={String(p.horizon_months)} onValueChange={(v) => (p.horizon_months = Number(v))} items={[24, 36, 48, 60, 72].map((m) => ({ value: String(m), label: `${m} måneder` }))} />
   </FormField>
 {:else if step === 'budget'}
   <h2 class="mt-0">Budget</h2>
-  {@render num('max-price', 'Højeste kontantpris (kr.)', () => p.budget.max_price_dkk, (v) => (p.budget.max_price_dkk = v), { hint: 'Tom = ingen grænse / «Ved ikke».', step: 5000 })}
+  {@render num('max-price', 'Højeste kontantpris (kr.)', () => p.budget.max_price_dkk, (v) => (p.budget.max_price_dkk = v), { hint: 'Tom = ingen grænse / «Ved ikke».' })}
   <FormField id="fin-cost" label="Nettofinansieringsomkostning over ejertiden (kr.)" hint="Renter og gebyrer. 0 ved kontantkøb. Finansieringskampagner medtages kun, hvis du angiver et beløb over 0.">
-    <Input id="fin-cost" type="number" min="0" aria-describedby="fin-cost-hint" bind:value={p.assumptions.financing_net_cost} />
+    <NumberInput id="fin-cost" min={0} bind:value={p.assumptions.financing_net_cost} />
   </FormField>
 {:else if step === 'charging'}
   <h2 class="mt-0">Opladning</h2>
   <p class="text-muted-foreground">Fordel din energi mellem ladeformer. Summen skal være 100 %.</p>
   <div class="grid gap-x-4 sm:grid-cols-2 lg:grid-cols-4">
-    <FormField id="mix-home" label="Hjemme (%)"><Input id="mix-home" type="number" min="0" max="100" bind:value={p.charging_mix.home} /></FormField>
-    <FormField id="mix-work" label="Arbejde (%)"><Input id="mix-work" type="number" min="0" max="100" bind:value={p.charging_mix.work} /></FormField>
-    <FormField id="mix-ac" label="Offentlig AC (%)"><Input id="mix-ac" type="number" min="0" max="100" bind:value={p.charging_mix.public_ac} /></FormField>
-    <FormField id="mix-dc" label="Hurtigladning (%)"><Input id="mix-dc" type="number" min="0" max="100" bind:value={p.charging_mix.dc} /></FormField>
+    <FormField id="mix-home" label="Hjemme (%)"><NumberInput id="mix-home" min={0} max={100} bind:value={p.charging_mix.home} /></FormField>
+    <FormField id="mix-work" label="Arbejde (%)"><NumberInput id="mix-work" min={0} max={100} bind:value={p.charging_mix.work} /></FormField>
+    <FormField id="mix-ac" label="Offentlig AC (%)"><NumberInput id="mix-ac" min={0} max={100} bind:value={p.charging_mix.public_ac} /></FormField>
+    <FormField id="mix-dc" label="Hurtigladning (%)"><NumberInput id="mix-dc" min={0} max={100} bind:value={p.charging_mix.dc} /></FormField>
   </div>
   <p role={mixOk ? undefined : 'alert'}>
     <Badge variant={mixOk ? 'secondary' : 'destructive'} class={cn('text-sm', mixOk && 'text-success')}>{mixOk ? '✓' : '✗'} Sum: {mixSum} %</Badge>
   </p>
   <Explain label="Priser pr. kWh (skøn – ret til dine egne)" open class="my-4">
     <div class="grid gap-x-4 sm:grid-cols-2 lg:grid-cols-4">
-      <FormField id="kwh-home" label="Hjemme"><Input id="kwh-home" type="number" step="0.1" bind:value={p.assumptions.price_kwh.home} /></FormField>
-      <FormField id="kwh-work" label="Arbejde"><Input id="kwh-work" type="number" step="0.1" bind:value={p.assumptions.price_kwh.work} /></FormField>
-      <FormField id="kwh-ac" label="Offentlig AC"><Input id="kwh-ac" type="number" step="0.1" bind:value={p.assumptions.price_kwh.public_ac} /></FormField>
-      <FormField id="kwh-dc" label="Hurtigladning"><Input id="kwh-dc" type="number" step="0.1" bind:value={p.assumptions.price_kwh.dc} /></FormField>
+      <FormField id="kwh-home" label="Hjemme"><NumberInput id="kwh-home" step={0.01} bind:value={p.assumptions.price_kwh.home} /></FormField>
+      <FormField id="kwh-work" label="Arbejde"><NumberInput id="kwh-work" step={0.01} bind:value={p.assumptions.price_kwh.work} /></FormField>
+      <FormField id="kwh-ac" label="Offentlig AC"><NumberInput id="kwh-ac" step={0.01} bind:value={p.assumptions.price_kwh.public_ac} /></FormField>
+      <FormField id="kwh-dc" label="Hurtigladning"><NumberInput id="kwh-dc" step={0.01} bind:value={p.assumptions.price_kwh.dc} /></FormField>
     </div>
   </Explain>
-  <FormField id="install" label="Installation af ladeboks (kr., vises særskilt)"><Input id="install" type="number" min="0" bind:value={p.assumptions.installation_dkk} /></FormField>
-  <FormField id="subscr" label="Ladeabonnement (kr./md., vises særskilt)"><Input id="subscr" type="number" min="0" bind:value={p.assumptions.subscription_per_month} /></FormField>
+  <FormField id="install" label="Installation af ladeboks (kr., vises særskilt)"><NumberInput id="install" min={0} bind:value={p.assumptions.installation_dkk} /></FormField>
+  <FormField id="subscr" label="Ladeabonnement (kr./md., vises særskilt)"><NumberInput id="subscr" min={0} bind:value={p.assumptions.subscription_per_month} /></FormField>
 {:else if step === 'family'}
   <h2 class="mt-0">Familie, sæder og bagage</h2>
   <p class="text-muted-foreground">Tom = «Ved ikke». Ukendt bekræfter aldrig et krav.</p>
-  <FormField id="seats" label="Antal sæder du skal bruge"><Input id="seats" type="number" min="1" max="9" bind:value={p.answers.seats} /></FormField>
-  <FormField id="isofix" label="ISOFIX-pladser (børnesæder)"><Input id="isofix" type="number" min="0" max="4" bind:value={p.answers.isofix} /></FormField>
-  <FormField id="trunk" label="Bagagerum mindst (liter)" hint="Fx 400 l til klapvogn, 500 l til hundebur."><Input id="trunk" type="number" min="0" aria-describedby="trunk-hint" bind:value={p.answers.trunk_l} /></FormField>
+  <FormField id="seats" label="Antal sæder du skal bruge"><NumberInput id="seats" min={1} max={9} bind:value={() => ans(p.answers.seats), (v) => (p.answers.seats = v)} /></FormField>
+  <FormField id="isofix" label="ISOFIX-pladser (børnesæder)"><NumberInput id="isofix" min={0} max={4} bind:value={() => ans(p.answers.isofix), (v) => (p.answers.isofix = v)} /></FormField>
+  <FormField id="trunk" label="Bagagerum mindst (liter)" hint="Fx 400 l til klapvogn, 500 l til hundebur."><NumberInput id="trunk" min={0} bind:value={() => ans(p.answers.trunk_l), (v) => (p.answers.trunk_l = v)} /></FormField>
   <CheckField id="rear" label="Høje bagsædepassagerer (benplads er en præference)" checked={p.answers.imp_rear_space === 'preference'} onCheckedChange={(c) => (p.answers.imp_rear_space = c ? 'preference' : 'none')} />
 {:else if step === 'parking'}
   <h2 class="mt-0">Parkering og træk</h2>
-  <FormField id="pw" label="Største bredde du kan parkere (mm, uden spejle)"><Input id="pw" type="number" min="0" bind:value={p.answers.parking_width_mm} /></FormField>
-  <FormField id="pl" label="Største længde (mm)" hint="Garage/carport. Tom = «Ved ikke»."><Input id="pl" type="number" min="0" aria-describedby="pl-hint" bind:value={p.answers.max_length_mm} /></FormField>
-  <FormField id="ph" label="Største højde (mm)" hint="Fx p-hus eller garageport."><Input id="ph" type="number" min="0" aria-describedby="ph-hint" bind:value={p.answers.max_height_mm} /></FormField>
-  <FormField id="tow" label="Træk: vægt på anhænger/campingvogn (kg, med bremser)" hint="0 eller tom = intet træk."><Input id="tow" type="number" min="0" aria-describedby="tow-hint" bind:value={p.answers.tow_kg} /></FormField>
+  <FormField id="pw" label="Største bredde du kan parkere (mm, uden spejle)"><NumberInput id="pw" min={0} bind:value={() => ans(p.answers.parking_width_mm), (v) => (p.answers.parking_width_mm = v)} /></FormField>
+  <FormField id="pl" label="Største længde (mm)" hint="Garage/carport. Tom = «Ved ikke»."><NumberInput id="pl" min={0} bind:value={() => ans(p.answers.max_length_mm), (v) => (p.answers.max_length_mm = v)} /></FormField>
+  <FormField id="ph" label="Største højde (mm)" hint="Fx p-hus eller garageport."><NumberInput id="ph" min={0} bind:value={() => ans(p.answers.max_height_mm), (v) => (p.answers.max_height_mm = v)} /></FormField>
+  <FormField id="tow" label="Træk: vægt på anhænger/campingvogn (kg, med bremser)" hint="0 eller tom = intet træk."><NumberInput id="tow" min={0} bind:value={() => ans(p.answers.tow_kg), (v) => (p.answers.tow_kg = v)} /></FormField>
   <CheckField id="nostop" label="Min længste tur ({p.expected_usage.longest_trip_km ?? '?'} km) skal kunne køres uden ladestop om vinteren" checked={p.answers.no_stop_trip === true} onCheckedChange={(c) => (p.answers.no_stop_trip = c)} />
 {:else if step === 'priorities'}
   <h2 class="mt-0">Hvad betyder mest?</h2>
   <p class="text-muted-foreground">Vælg for hvert ønske om det er et krav, en præference eller uden betydning.</p>
   {#each WISH_DEFS.filter((d) => ['fast_charge', 'winter_range', 'ncap', 'rear_space', 'efficiency', 'small_turning'].includes(d.key)) as d}
     <FormField id="imp-{d.key}" label={d.label_da}>
-      <NativeSelect id="imp-{d.key}" value={imp(d.key, d.defaultImportance)} onchange={(e) => (p.answers[`imp_${d.key}`] = e.currentTarget.value)}>
-        <NativeSelectOption value="requirement">Krav</NativeSelectOption><NativeSelectOption value="preference">Præference</NativeSelectOption><NativeSelectOption value="none">Uden betydning</NativeSelectOption>
-      </NativeSelect>
+      <Select id="imp-{d.key}" value={imp(d.key, d.defaultImportance)} onValueChange={(v) => (p.answers[`imp_${d.key}`] = v)} items={IMPORTANCE} />
     </FormField>
   {/each}
   {#if p.charging_mix.home < 50}<p class="text-sm">Du lader mest uden for hjemmet – hurtig hurtigopladning er forvalgt som præference.</p>{/if}

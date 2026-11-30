@@ -4,7 +4,7 @@
   import * as Collapsible from '$lib/components/ui/collapsible';
   import { cn } from '$lib/utils';
 
-  /** Fold-ud-sektion (bits-ui Collapsible) med tilgængelig knap og aria-expanded. */
+  /** Fold-ud-sektion (UI SDK Collapsible) med tilgængelig knap og aria-expanded. */
   let { label, open = $bindable(false), small = false, class: cls = '', children }: { label: string; open?: boolean; small?: boolean; class?: string; children: Snippet } = $props();
 </script>
 
@@ -15,7 +15,7 @@
       small ? 'text-muted-foreground text-sm' : 'text-foreground'
     )}
   >
-    <ChevronRight class="size-4 shrink-0 transition-transform group-data-[state=open]:rotate-90" aria-hidden="true" />
+    <ChevronRight class="size-4 shrink-0 transition-transform group-data-open:rotate-90" aria-hidden="true" />
     {label}
   </Collapsible.Trigger>
   <Collapsible.Content class="pt-1">{@render children()}</Collapsible.Content>

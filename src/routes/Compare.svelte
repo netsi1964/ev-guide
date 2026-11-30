@@ -12,7 +12,8 @@
   import { Button } from '$lib/components/ui/button';
   import { Checkbox } from '$lib/components/ui/checkbox';
   import { Label } from '$lib/components/ui/label';
-  import { NativeSelect, NativeSelectOption } from '$lib/components/ui/native-select';
+  import { Select } from '$lib/components/ui/select';
+  import { Combobox } from '$lib/components/ui/combobox';
   import Evidence from '../components/Evidence.svelte';
   import Explain from '../components/Explain.svelte';
   import AskChatGpt from '../components/AskChatGpt.svelte';
@@ -20,6 +21,11 @@
   const urlIds = $derived((router.params.get('ids') ?? '').split(',').filter((x) => x && idx.variant(x)).slice(0, 3));
   const ids = $derived(urlIds.length ? urlIds : app.compare);
   let onlyDiff = $state(false);
+  const SCENARIOS: { value: 'low' | 'mid' | 'high'; label: string }[] = [
+    { value: 'low', label: 'Lavt omkostningsskøn' },
+    { value: 'mid', label: 'Middel' },
+    { value: 'high', label: 'Højt omkostningsskøn' },
+  ];
 
   function setIds(next: string[]) {
     app.setCompare(next);
@@ -75,19 +81,12 @@
     </div>
     <div class="grid gap-1.5">
       <Label for="scenario">Scenarie</Label>
-      <NativeSelect id="scenario" value={scenario} onchange={(e) => setScenario(e.currentTarget.value as 'low' | 'mid' | 'high')}>
-        <NativeSelectOption value="low">Lavt omkostningsskøn</NativeSelectOption>
-        <NativeSelectOption value="mid">Middel</NativeSelectOption>
-        <NativeSelectOption value="high">Højt omkostningsskøn</NativeSelectOption>
-      </NativeSelect>
+      <Select id="scenario" value={scenario} onValueChange={setScenario} class="min-w-56" items={SCENARIOS} />
     </div>
     {#if ids.length < 3}
-      <div class="grid gap-1.5">
+      <div class="grid min-w-72 flex-1 gap-1.5">
         <Label for="add-variant">Tilføj variant</Label>
-        <NativeSelect id="add-variant" onchange={(e) => { if (e.currentTarget.value) setIds([...ids, e.currentTarget.value]); e.currentTarget.value = ''; }}>
-          <NativeSelectOption value="">Vælg…</NativeSelectOption>
-          {#each remaining as v}<NativeSelectOption value={v.variant_id}>{variantName(v)}</NativeSelectOption>{/each}
-        </NativeSelect>
+        <Combobox id="add-variant" placeholder="Søg mærke, model eller udstyr…" items={remaining.map((v) => ({ value: v.variant_id, label: variantName(v) }))} onPick={(id) => setIds([...ids, id])} />
       </div>
     {/if}
   </div>

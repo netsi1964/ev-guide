@@ -1,45 +1,41 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { Button } from '$lib/components/ui/button';
+  import { AlertDialog, AlertDialogBackdrop, AlertDialogClose, AlertDialogContent, AlertDialogDescription, AlertDialogTitle } from '@ui-sdk/svelte/alert-dialog';
+  import { buttonVariants } from '$lib/components/ui/button';
   import DisclaimerText from './DisclaimerText.svelte';
 
-  /** Vises ved første besøg og skal accepteres. Accepten gemmes lokalt; er lagring blokeret, vises den ved hvert besøg. */
+  // Accepten gemmes lokalt; er lagring blokeret, vises dialogen ved hvert besøg.
   const KEY = 'elbil-guide:disclaimer-accepted:v1';
-  let dialog: HTMLDialogElement;
+  let open = $state(false);
 
   onMount(() => {
-    let accepted = false;
     try {
-      accepted = localStorage.getItem(KEY) === '1';
+      open = localStorage.getItem(KEY) !== '1';
     } catch {
-      /* lokal lagring kan være blokeret */
+      open = true;
     }
-    if (!accepted) dialog.showModal();
   });
 
   function accept() {
     try {
       localStorage.setItem(KEY, '1');
     } catch {
-      /* ignoreres */
+      /* lokal lagring kan være blokeret */
     }
-    dialog.close();
   }
 </script>
 
-<dialog
-  bind:this={dialog}
-  aria-labelledby="disclaimer-title"
-  oncancel={(e) => e.preventDefault()}
-  class="m-auto w-[min(36rem,calc(100vw-2rem))] rounded-xl border bg-card p-0 text-card-foreground shadow-xl backdrop:bg-foreground/40"
->
-  <div class="space-y-4 p-5 sm:p-6">
-    <h2 id="disclaimer-title" class="mt-0">Før du bruger Elbil-guiden</h2>
-    <p class="text-sm text-muted-foreground">Elbil-guiden er et gratis hjælpeværktøj. Læs og acceptér følgende:</p>
-    <div class="text-sm"><DisclaimerText /></div>
-    <div class="flex flex-wrap items-center justify-end gap-3">
-      <span class="mr-auto text-xs text-muted-foreground">Teksten kan altid læses igen under «Dækning og kilder».</span>
-      <Button onclick={accept} autofocus>Jeg forstår og accepterer</Button>
+<AlertDialog bind:open dismissible={false} onOpenChange={(o, d) => !o && d.returnValue === 'confirm' && accept()}>
+  <AlertDialogBackdrop class="fixed inset-0 bg-foreground/40" />
+  <AlertDialogContent class="fixed top-1/2 left-1/2 m-0 w-[min(36rem,calc(100vw-2rem))] -translate-x-1/2 -translate-y-1/2 rounded-xl border bg-card p-5 text-card-foreground shadow-xl outline-none sm:p-6">
+    <div class="space-y-4">
+      <AlertDialogTitle class="mt-0 text-xl font-semibold">Før du bruger Elbil-guiden</AlertDialogTitle>
+      <AlertDialogDescription class="text-sm text-muted-foreground">Elbil-guiden er et gratis hjælpeværktøj. Læs og acceptér følgende:</AlertDialogDescription>
+      <div class="text-sm"><DisclaimerText /></div>
+      <div class="flex flex-wrap items-center justify-end gap-3">
+        <span class="mr-auto text-xs text-muted-foreground">Teksten kan altid læses igen under «Dækning og kilder».</span>
+        <AlertDialogClose value="confirm" class={buttonVariants()}>Jeg forstår og accepterer</AlertDialogClose>
+      </div>
     </div>
-  </div>
-</dialog>
+  </AlertDialogContent>
+</AlertDialog>

@@ -1,20 +1,12 @@
 <script lang="ts">
-	import { Label as LabelPrimitive } from "bits-ui";
+	import type { ComponentProps } from "svelte";
+	import { Label as LabelPrimitive } from "@ui-sdk/svelte/label";
 	import { cn } from "$lib/utils.js";
 
-	let {
-		ref = $bindable(null),
-		class: className,
-		...restProps
-	}: LabelPrimitive.RootProps = $props();
+	let { class: className, ...restProps }: ComponentProps<typeof LabelPrimitive> = $props();
 </script>
 
-<LabelPrimitive.Root
-	bind:ref
-	data-slot="label"
-	class={cn(
-		"gap-2 text-sm leading-none font-medium group-data-[disabled=true]:opacity-50 peer-disabled:opacity-50 flex items-center select-none group-data-[disabled=true]:pointer-events-none peer-disabled:cursor-not-allowed",
-		className
-	)}
+<LabelPrimitive
+	class={cn("gap-2 text-sm leading-none font-medium flex items-center select-none peer-data-disabled:cursor-not-allowed peer-data-disabled:opacity-50", className as string)}
 	{...restProps}
 />

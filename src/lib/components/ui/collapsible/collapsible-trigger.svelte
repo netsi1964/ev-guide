@@ -1,7 +1,8 @@
 <script lang="ts">
-	import { Collapsible as CollapsiblePrimitive } from "bits-ui";
+	import type { ComponentProps } from "svelte";
+	import { CollapsibleTrigger } from "@ui-sdk/svelte/collapsible";
 
-	let { ref = $bindable(null), ...restProps }: CollapsiblePrimitive.TriggerProps = $props();
+	let props: ComponentProps<typeof CollapsibleTrigger> = $props();
 </script>
 
-<CollapsiblePrimitive.Trigger bind:ref data-slot="collapsible-trigger" {...restProps} />
+<CollapsibleTrigger {...props} />
