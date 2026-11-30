@@ -9,6 +9,7 @@
   import Explain from '../components/Explain.svelte';
   import Notice from '../components/Notice.svelte';
   import CompareToggle from '../components/CompareToggle.svelte';
+  import CarImage from '../components/CarImage.svelte';
 
   let { id }: { id: string } = $props();
   const v = $derived(idx.variant(id));
@@ -25,8 +26,13 @@
   <h1>Variant ikke fundet</h1>
   <p>Linket peger på en variant, der ikke findes i kataloget. <a href="/explore">Udforsk biler</a></p>
 {:else}
-  <h1>{variantName(v)}</h1>
-  <p class="text-muted-foreground">{v.generation} · {v.model_year ?? 'årgang ukendt'} · batteri {v.battery_key} · {v.drivetrain.toUpperCase()}</p>
+  <div class="grid items-start gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
+    <div>
+      <h1>{variantName(v)}</h1>
+      <p class="text-muted-foreground">{v.generation} · {v.model_year ?? 'årgang ukendt'} · batteri {v.battery_key} · {v.drivetrain.toUpperCase()}</p>
+    </div>
+    <CarImage {id} credit="full" eager />
+  </div>
   {#if v.status === 'discontinued'}
     <Notice class="my-3">Denne variant er udgået. Id'et bevares, så gamle sammenligningslinks virker.</Notice>
   {/if}

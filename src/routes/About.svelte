@@ -40,6 +40,16 @@
   </Table.Root>
 </Card.Root>
 
+{#if catalog.images.length}
+  <h2>Fotokreditering</h2>
+  <p class="text-sm text-muted-foreground">Fotos er fra Wikimedia Commons under fri licens. Fotos på modelniveau mærkes «illustrativt», fordi farve, fælge og udstyr kan afvige fra den konkrete variant.</p>
+  <ul class="text-sm">
+    {#each catalog.images as img}
+      <li>{img.alt_da}: {img.attribution} · {#if img.license_url}<a href={img.license_url} rel="noopener noreferrer license">{img.rights}</a>{:else}{img.rights}{/if}{#if img.source_url} · <a href={img.source_url} rel="noopener noreferrer">kilde</a>{/if}</li>
+    {/each}
+  </ul>
+{/if}
+
 <h2>Evidenstyper</h2>
 <ul>
   <li><strong>Fabriksoplysning</strong> – fra importør eller producent.</li>

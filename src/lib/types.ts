@@ -85,9 +85,16 @@ export interface ImageRecord {
   asset_path: string;
   view: 'front' | 'cabin' | 'rear_seat' | 'trunk';
   source_id: string;
+  /** Licensnavn, fx «CC BY-SA 4.0». */
   rights: string;
+  /** Fotograf/ophav som krævet af licensen. */
   attribution: string;
   alt_da: string;
+  /** Mediets egen side (fx Wikimedia Commons-filside). */
+  source_url?: string;
+  license_url?: string;
+  /** Sand når fotoet er på modelniveau og kan afvige fra den konkrete variant (PRD-FEAT-006). */
+  illustrative?: boolean;
 }
 
 export interface Inspiration {

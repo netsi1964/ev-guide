@@ -1,4 +1,4 @@
-import type { Catalog, Criterion, Facet, Observation, Offer, Variant } from './types';
+import type { Catalog, Criterion, Facet, ImageRecord, Observation, Offer, Variant } from './types';
 import { activeOffer } from './economics';
 
 export const EVIDENCE_LABEL: Record<Observation['evidence_kind'], string> = {
@@ -23,6 +23,7 @@ export class CatalogIndex {
   obsByKey = new Map<string, Observation[]>();
   offersByVariant = new Map<string, Offer[]>();
   facetById = new Map<string, Facet>();
+  imagesByKey = new Map<string, ImageRecord[]>();
 
   constructor(public catalog: Catalog) {
     for (const v of catalog.variants) this.byVariant.set(v.variant_id, v);
@@ -33,6 +34,12 @@ export class CatalogIndex {
       arr.push(o);
       this.obsByKey.set(k, arr);
     }
+    for (const img of catalog.images ?? []) {
+      const k = img.variant_id ? `v:${img.variant_id}` : `m:${img.model_key}`;
+      const arr = this.imagesByKey.get(k) ?? [];
+      arr.push(img);
+      this.imagesByKey.set(k, arr);
+    }
     for (const o of catalog.offers) {
       const arr = this.offersByVariant.get(o.variant_id) ?? [];
       arr.push(o);
@@ -42,6 +49,15 @@ export class CatalogIndex {
 
   variant(id: string) {
     return this.byVariant.get(id);
+  }
+
+  /** Foto til varianten: eget foto først, ellers modelniveau (mærket illustrativt). */
+  image(variantId: string, view: ImageRecord['view'] = 'front'): ImageRecord | null {
+    const v = this.byVariant.get(variantId);
+    const own = this.imagesByKey.get(`v:${variantId}`)?.find((i) => i.view === view);
+    if (own) return own;
+    const model = v ? this.imagesByKey.get(`m:${modelKey(v)}`)?.find((i) => i.view === view) : undefined;
+    return model ? { ...model, illustrative: model.illustrative ?? true } : null;
   }
 
   observations(variantId: string, facetId: string): Observation[] {
@@ -104,6 +120,16 @@ export function formatValue(v: number | string | boolean | null | undefined, uni
   if (typeof v === 'boolean') return v ? 'Ja' : 'Nej';
   if (typeof v === 'number') return `${v.toLocaleString('da-DK')}${unit ? ' ' + unit : ''}`;
   return String(v);
+}
+
+/** Stabil nøgle for en model, fx «Citroën ë-C3» → «citroen-e-c3». Bruges af billeder på modelniveau. */
+export function modelKey(v: Pick<Variant, 'brand' | 'model'>): string {
+  return `${v.brand} ${v.model}`
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
 }
 
 export function dkk(n: number): string {

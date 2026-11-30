@@ -1,5 +1,6 @@
 // Bygger src/generated/catalog.json fra data/ og validerer kilder, ids, enheder og billedrettigheder (PRD-FEAT-007).
-import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { modelKey } from '../src/lib/catalog';
 import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,6 +10,8 @@ import type { Catalog } from '../src/lib/types.ts';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const defaultDataDir = join(root, 'data');
 const checkOnly = process.argv.includes('--check');
+/** Fri licenser der må vises med kreditering (PRD-FEAT-006). */
+const FREE_LICENSE = /^(CC BY(-SA)? [0-9.]+|CC0( 1\.0)?|Public domain)$/;
 
 export function load(dataDir = defaultDataDir): Omit<Catalog, 'catalog_version' | 'generated_at' | 'demo'> {
   const read = <T,>(f: string): T => JSON.parse(readFileSync(join(dataDir, f), 'utf8')) as T;
@@ -34,7 +37,7 @@ export function load(dataDir = defaultDataDir): Omit<Catalog, 'catalog_version' 
   } as any;
 }
 
-export function validate(c: any): string[] {
+export function validate(c: any, checkAssets = true): string[] {
   const errors: string[] = [];
   const ajv = new Ajv({ allErrors: true, strict: false });
   const schema = JSON.parse(readFileSync(join(defaultDataDir, 'schema', 'catalog.schema.json'), 'utf8'));
@@ -89,10 +92,18 @@ export function validate(c: any): string[] {
     if (s && ob.evidence_kind === 'demo' && s.kind !== 'demo') errors.push(`Observation ${key}: demo-evidens kræver demo-kilde`);
   }
   for (const f of c.facets) if (f.thresholds && f.thresholds.min === f.thresholds.best) errors.push(`Facet ${f.facet_id}: min = best`);
+  const modelKeys = new Set(c.variants.map((v: any) => modelKey(v)));
+  const primary = new Set<string>();
   for (const img of c.images) {
     if (!sources.has(img.source_id)) errors.push(`Billede ${img.image_id}: ukendt kilde`);
     if (!img.variant_id && !img.model_key) errors.push(`Billede ${img.image_id}: variant_id eller model_key kræves`);
     if (img.variant_id && !variants.has(img.variant_id)) errors.push(`Billede ${img.image_id}: ukendt variant`);
+    if (img.model_key && !modelKeys.has(img.model_key)) errors.push(`Billede ${img.image_id}: ukendt model_key ${img.model_key}`);
+    if (!FREE_LICENSE.test(img.rights) && sources.get(img.source_id)?.reuse_status !== 'own_measurement') errors.push(`Billede ${img.image_id}: licens «${img.rights}» er ikke en godkendt fri licens`);
+    if (checkAssets && !existsSync(join(root, 'public', img.asset_path))) errors.push(`Billede ${img.image_id}: filen public${img.asset_path} findes ikke`);
+    const key = `${img.variant_id ?? img.model_key}|${img.view}`;
+    if (primary.has(key)) errors.push(`Billede ${img.image_id}: mere end ét ${img.view}-foto for ${key}`);
+    primary.add(key);
   }
   for (const i of c.inspirations) for (const cr of i.criteria) if (cr.facet_id !== 'price_dkk' && !facets.has(cr.facet_id)) errors.push(`Inspiration ${i.inspiration_id}: ukendt facet ${cr.facet_id}`);
   return errors;

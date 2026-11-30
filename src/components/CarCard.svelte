@@ -5,6 +5,7 @@
   import { Badge } from '$lib/components/ui/badge';
   import { Button } from '$lib/components/ui/button';
   import CompareToggle from './CompareToggle.svelte';
+  import CarImage from './CarImage.svelte';
 
   let { id, note = '' }: { id: string; note?: string } = $props();
   const v = $derived(idx.variant(id)!);
@@ -13,13 +14,7 @@
 </script>
 
 <Card.Root class="text-base">
-  <div
-    class="mx-4 grid aspect-[21/6] place-items-center rounded-lg bg-[repeating-linear-gradient(45deg,var(--muted),var(--muted)_10px,var(--background)_10px,var(--background)_20px)] text-xs text-muted-foreground"
-    role="img"
-    aria-label="Intet billede tilgængeligt for {variantName(v)}"
-  >
-    Billede mangler
-  </div>
+  <CarImage {id} class="mx-4" />
   <Card.Header>
     <Card.Title class="text-lg"><a href="/variant/{id}">{variantName(v)}</a></Card.Title>
     <Card.Description>{v.generation} · {v.model_year ?? 'årgang ukendt'} · {v.drivetrain.toUpperCase()}</Card.Description>

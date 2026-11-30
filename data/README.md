@@ -8,6 +8,7 @@ Dette er den redigerbare kilde til katalogs data. `npm run catalog` validerer og
 - `facets.json` – definitioner, enheder, sammenlignelighedsregler, filterbarhed og scoringstærskler.
 - `sources.json` – alle kilder (URL, udgiver, genbrugsstatus, kontrolleret dato).
 - `images.json` – billeder med kilde, licens, kreditering og alt-tekst (højst ét primært foto pr. variant).
+  Modelfotos hentes fra Wikimedia Commons med `python3 -I scripts/import-commons-images.py scripts/commons-images.json`. `scripts/commons-images.json` angiver det redaktionelt valgte Commons-filnavn pr. `model_key` (fx `citroen-e-c3`), og skriptet læser licens og fotograf fra Commons, afviser ikke-frie licenser, beskærer til 16:9 og gemmer WebP i `public/images/models/`. Tjek altid visuelt, at fotoet viser den rigtige generation.
 - `inspirations.json`, `coverage.json` – redaktionelt indhold og dækningsoversigt.
 - `schema/catalog.schema.json` – JSON Schema for det sammensatte katalog.
 

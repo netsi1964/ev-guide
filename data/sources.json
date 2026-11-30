@@ -313,5 +313,14 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Konfigurator Honda e:Ny1: vejledende udsalgspris pr. udstyrsniveau (Elegance, Advance), farvetillæg og grøn ejerafgift pr. år. Ingen prislistedato; levering ikke oplyst."
+  },
+  {
+    "source_id": "src-wikimedia-commons",
+    "url": "https://commons.wikimedia.org/wiki/Commons:Reuse",
+    "publisher": "Wikimedia Commons",
+    "kind": "editorial",
+    "reuse_status": "licensed",
+    "verified_on": "2026-11-30",
+    "scope": "Modelfotos under fri licens (CC BY, CC BY-SA, CC0 eller public domain). Fotograf, licens og filside angives pr. billede under Fotokreditering. Fotos er på modelniveau og mærkes illustrative."
   }
 ]

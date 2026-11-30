@@ -132,7 +132,10 @@
           "source_id": { "$ref": "#/definitions/id" },
           "rights": { "type": "string", "minLength": 1 },
           "attribution": { "type": "string", "minLength": 1 },
-          "alt_da": { "type": "string", "minLength": 1 }
+          "alt_da": { "type": "string", "minLength": 1 },
+          "source_url": { "type": "string", "pattern": "^https://" },
+          "license_url": { "type": "string" },
+          "illustrative": { "type": "boolean" }
         }
       }
     },
