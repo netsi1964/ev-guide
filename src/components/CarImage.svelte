@@ -13,7 +13,7 @@
   {#if img}
     <div class="relative overflow-hidden rounded-lg bg-muted">
       <img
-        src={img.asset_path}
+        src={import.meta.env.BASE_URL + img.asset_path.replace(/^\//, '')}
         alt={img.alt_da}
         width="960"
         height="540"

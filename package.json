@@ -13,7 +13,8 @@
     "check": "svelte-check --tsconfig ./tsconfig.json",
     "fetch": "node scripts/fetch-local.mjs",
     "fetch:snapshots": "node scripts/snapshot-browser.mjs",
-    "extract": "node scripts/extract-local.mjs"
+    "extract": "node scripts/extract-local.mjs",
+    "build:artifact": "node scripts/build-artifact.mjs"
   },
   "devDependencies": {
     "@fontsource-variable/geist": "^5.3.0",

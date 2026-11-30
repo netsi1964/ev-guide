@@ -1,4 +1,4 @@
-import raw from '../generated/catalog.json';
+import raw from './source/catalog';
 import { CatalogIndex } from './catalog';
 import { defaultProfile, deleteProfile, loadProfile, saveProfile, type StorageStatus } from './profile';
 import type { Catalog, Profile } from './types';

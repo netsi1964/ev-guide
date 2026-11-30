@@ -22,22 +22,21 @@
   const url = $derived(chatGptUrl(prompt));
   const tooLong = $derived(url.length > MAX_URL_LENGTH);
 
-  function open() {
+  // Et rigtigt link (ikke window.open), så knappen også virker i sandkasser som en Claude-Artifact.
+  // Er prompten for lang, kopieres den i samme klik, mens linket åbner en tom ChatGPT.
+  function onclick() {
     if (!tooLong) {
       outcome = 'idle';
-      window.open(url, '_blank', 'noopener');
       return;
     }
-    // Kopiér og åbn i samme klik, så popup-blokering ikke slår til.
-    if (navigator.clipboard) {
+    try {
       navigator.clipboard.writeText(prompt).then(
         () => (outcome = 'copied'),
         () => (outcome = 'copy_failed')
       );
-    } else {
+    } catch {
       outcome = 'copy_failed';
     }
-    window.open('https://chatgpt.com/', '_blank', 'noopener');
   }
 </script>
 
@@ -49,7 +48,7 @@
     <Label for="ask-profile" class="block font-normal">Send min profil med (kørsel, opladning, krav og ønsker). <span class="text-muted-foreground">Ellers sendes kun bildata.</span></Label>
   </div>
   <div class="flex flex-wrap items-center gap-3">
-    <Button onclick={open}><ExternalLink aria-hidden="true" /> Åbn sammenligning i ChatGPT</Button>
+    <Button href={tooLong ? 'https://chatgpt.com/' : url} target="_blank" rel="noopener noreferrer" {onclick}><ExternalLink aria-hidden="true" /> Åbn sammenligning i ChatGPT</Button>
     {#if tooLong}<span class="text-sm text-muted-foreground">Prompten er for lang til et link og kopieres i stedet.</span>{/if}
   </div>
 
