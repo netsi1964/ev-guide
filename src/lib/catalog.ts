@@ -142,6 +142,14 @@ export function drivetrainLabel(v: Pick<Variant, 'drivetrain'>): string {
   return DRIVETRAIN_DA[v.drivetrain];
 }
 
+export function batteryLabel(key: string): string {
+  return key
+    .replace(/^(\d+)[-.](\d+)kwh/i, '$1,$2 kWh')
+    .replace(/^(\d+)kwh/i, '$1 kWh')
+    .replace(/-netto$/, ' netto')
+    .replace(/-brutto$/, ' brutto');
+}
+
 export function variantName(v: Variant): string {
   return `${v.brand} ${v.model} ${v.trim}`.trim();
 }

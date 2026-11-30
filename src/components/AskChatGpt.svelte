@@ -40,20 +40,22 @@
   }
 </script>
 
-<section aria-labelledby="ask-ai" class="mt-4 space-y-3">
-  <h2 id="ask-ai">Få en second opinion</h2>
-  <p class="text-sm text-muted-foreground">ChatGPT får bilernes data fra kataloget (med evidenstype og kilde) og bliver bedt om at kommentere forskellene, usikkerhederne og næste skridt – på dansk og uden at finde på tal. Svaret er ikke en del af Elbil-guiden; kontrollér det mod tabellen.</p>
-  <div class="flex items-start gap-2">
+<section aria-labelledby="ask-ai" class="mt-10 grid gap-4 rounded-lg border bg-surface-low p-6 max-sm:p-4">
+  <div class="flex flex-wrap items-start justify-between gap-4">
+    <div class="max-w-[65ch]">
+      <h2 id="ask-ai" class="m-0 text-xl leading-7 font-semibold">Få en second opinion</h2>
+      <p class="mb-0 text-sm text-muted-foreground">ChatGPT får bilernes data fra kataloget (med evidenstype og kilde) og bliver bedt om at kommentere forskellene, usikkerhederne og næste skridt – på dansk og uden at finde på tal. Svaret er ikke en del af Elbil-guiden; kontrollér det mod tabellen.</p>
+    </div>
+    <Button variant="outline" href={tooLong ? 'https://chatgpt.com/' : url} target="_blank" rel="noopener noreferrer" {onclick}><ExternalLink aria-hidden="true" /> Åbn sammenligning i ChatGPT</Button>
+  </div>
+  <div class="flex items-start gap-3">
     <Checkbox id="ask-profile" bind:checked={withProfile} class="mt-0.5" />
-    <Label for="ask-profile" class="block font-normal">Send min profil med (kørsel, opladning, krav og ønsker). <span class="text-muted-foreground">Ellers sendes kun bildata.</span></Label>
+    <Label for="ask-profile" class="block leading-5 font-normal">Send min profil med (kørsel, opladning, krav og ønsker). <span class="text-muted-foreground">Ellers sendes kun bildata.</span></Label>
   </div>
-  <div class="flex flex-wrap items-center gap-3">
-    <Button href={tooLong ? 'https://chatgpt.com/' : url} target="_blank" rel="noopener noreferrer" {onclick}><ExternalLink aria-hidden="true" /> Åbn sammenligning i ChatGPT</Button>
-    {#if tooLong}<span class="text-sm text-muted-foreground">Prompten er for lang til et link og kopieres i stedet.</span>{/if}
-  </div>
+  {#if tooLong}<p class="m-0 text-sm text-muted-foreground">Prompten er for lang til et link og kopieres i stedet.</p>{/if}
 
   {#if outcome === 'copied'}
-    <Alert.Root role="status">
+    <Alert.Root role="status" variant="success">
       <ClipboardCheck aria-hidden="true" />
       <Alert.Title>Prompten er kopieret – sæt den ind i ChatGPT</Alert.Title>
       <Alert.Description>
@@ -65,13 +67,13 @@
       </Alert.Description>
     </Alert.Root>
   {:else if outcome === 'copy_failed'}
-    <Alert.Root role="alert">
+    <Alert.Root role="alert" variant="warning">
       <Alert.Title>Browseren tillod ikke kopiering</Alert.Title>
       <Alert.Description>Markér teksten nedenfor (klik i feltet og tryk <kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>A</kbd>), kopiér den med <kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>C</kbd>, og sæt den ind i ChatGPT.</Alert.Description>
     </Alert.Root>
   {/if}
 
   <Explain label="Se prompten, der sendes" small open={outcome === 'copy_failed'}>
-    <textarea readonly aria-label="Prompt til ChatGPT" class="h-64 w-full rounded-md border bg-card p-2 font-mono text-xs" value={prompt}></textarea>
+    <textarea readonly aria-label="Prompt til ChatGPT" class="h-64 w-full rounded-md border border-input bg-card p-3 font-mono text-xs" value={prompt}></textarea>
   </Explain>
 </section>

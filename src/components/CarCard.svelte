@@ -1,46 +1,49 @@
 <script lang="ts">
   import { idx, today } from '../lib/state.svelte';
   import { dkk, variantName, formatValue, drivetrainLabel } from '../lib/catalog';
-  import * as Card from '$lib/components/ui/card';
   import { Badge } from '$lib/components/ui/badge';
   import { Button } from '$lib/components/ui/button';
-  import CompareToggle from './CompareToggle.svelte';
   import CarImage from './CarImage.svelte';
+  import CompareToggle from './CompareToggle.svelte';
 
   let { id, note = '' }: { id: string; note?: string } = $props();
   const v = $derived(idx.variant(id)!);
   const price = $derived(idx.price(id, today));
-  const keys = ['range_winter_km', 'dc_10_80_min', 'trunk_l'];
+  const keys = [
+    ['range_winter_km', 'Vinter'],
+    ['dc_10_80_min', '10–80 %'],
+    ['trunk_l', 'Bagagerum'],
+  ] as const;
 </script>
 
-<Card.Root class="text-base">
-  <CarImage {id} class="mx-4" />
-  <Card.Header>
-    <Card.Title class="text-lg"><a href="/variant/{id}">{variantName(v)}</a></Card.Title>
-    <Card.Description>{v.generation} · {v.model_year ?? 'årgang ukendt'} · {drivetrainLabel(v)}</Card.Description>
-  </Card.Header>
-  <Card.Content class="space-y-2">
+<article class="flex h-full flex-col overflow-hidden rounded-lg border bg-card">
+  <CarImage {id} flush />
+  <div class="flex flex-1 flex-col gap-3 p-6 max-sm:p-4">
+    <p class="eyebrow m-0">{v.generation} · {v.model_year ?? 'årgang ukendt'} · {drivetrainLabel(v)}</p>
+    <h3 class="m-0 text-xl leading-7 font-semibold"><a href="/variant/{id}" class="text-foreground no-underline hover:underline">{variantName(v)}</a></h3>
     <p class="m-0 flex flex-wrap items-center gap-2">
-      <strong class="text-lg">{price ? dkk(price.price) : 'Pris ukendt'}</strong>
-      {#if price && !price.delivery_known}<span class="text-sm text-muted-foreground">(levering ukendt)</span>{/if}
+      <strong class="text-2xl font-bold tabular-nums">{price ? dkk(price.price) : 'Pris ukendt'}</strong>
       {#if price?.offer.valid_until && price.offer.valid_until < today}
-        <Badge class="bg-warning-bg text-warning border-warning-border">Prisliste udløbet</Badge>
+        <Badge variant="warning">Prisliste udløbet</Badge>
       {:else if price && price.offer.kind !== 'list'}
-        <Badge variant="secondary">Kampagne til {price.offer.valid_until}</Badge>
+        <Badge variant="info">Kampagne til {price.offer.valid_until}</Badge>
       {/if}
+      {#if price && !price.delivery_known}<span class="text-sm text-muted-foreground">(levering ukendt)</span>{/if}
     </p>
-    <dl class="m-0 grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5 text-sm">
-      {#each keys as k}
+    <dl class="m-0 grid grid-cols-3 gap-2 border-t pt-3">
+      {#each keys as [k, label]}
         {@const f = idx.facetById.get(k)}
         {@const r = idx.resolve(id, k)}
-        <dt class="text-muted-foreground">{f?.label_da}</dt>
-        <dd class="m-0 font-medium">{formatValue(r?.value, f?.unit)}</dd>
+        <div>
+          <dt class="text-xs text-muted-foreground" title={f?.label_da}>{label}</dt>
+          <dd class="m-0 font-mono text-sm {r ? 'text-foreground' : 'text-unknown-foreground'}">{r ? formatValue(r.value, f?.unit) : 'Ukendt'}</dd>
+        </div>
       {/each}
     </dl>
-    {#if note}<p class="text-sm">{note}</p>{/if}
-  </Card.Content>
-  <Card.Footer class="flex-wrap gap-2">
-    <CompareToggle {id} />
-    <Button variant="ghost" size="sm" href="/variant/{id}">Detaljer</Button>
-  </Card.Footer>
-</Card.Root>
+    {#if note}<p class="m-0 text-sm">{note}</p>{/if}
+    <div class="mt-auto flex flex-wrap items-center gap-2 pt-2">
+      <CompareToggle {id} wide />
+      <Button variant="link" href="/variant/{id}">Detaljer</Button>
+    </div>
+  </div>
+</article>

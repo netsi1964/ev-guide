@@ -1,44 +1,107 @@
 @layer ui-sdk;
 @import "tailwindcss";
 @import "tw-animate-css";
-@import "@fontsource-variable/geist";
+@import "@fontsource-variable/dm-sans/wght.css";
+@import "@fontsource/noto-serif/latin-700.css";
+@import "@fontsource/dm-mono/latin-500.css";
 
 @custom-variant dark (&:is(.dark *));
 
-/* Elbil-guiden: shadcn-svelte-tokens med appens blå brandfarve og varme baggrund. */
+/* «Nordisk Evidens» (Stitch-designsystemet). Shadcn-navnene bevares, så komponenterne kan bruge dem. */
 :root {
-  --radius: 0.625rem;
-  --background: oklch(0.975 0.006 95);
-  --foreground: oklch(0.24 0.01 240);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.24 0.01 240);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.24 0.01 240);
-  --primary: oklch(0.45 0.11 240);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.95 0.02 230);
-  --secondary-foreground: oklch(0.35 0.09 240);
-  --muted: oklch(0.94 0.008 95);
-  --muted-foreground: oklch(0.47 0.015 240);
-  --accent: oklch(0.95 0.02 230);
-  --accent-foreground: oklch(0.3 0.08 240);
-  --destructive: oklch(0.5 0.17 25);
-  --success: oklch(0.47 0.11 150);
-  --warning: oklch(0.5 0.1 70);
-  --warning-bg: oklch(0.97 0.05 90);
-  --warning-border: oklch(0.83 0.11 85);
-  --border: oklch(0.88 0.012 95);
-  --input: oklch(0.72 0.01 240);
-  --ring: oklch(0.78 0.16 75);
-  --diff: oklch(0.97 0.05 90);
+  --radius: 0.5rem;
+  --background: #f8f9ff;
+  --foreground: #0b1c30;
+  --card: #ffffff;
+  --card-foreground: #0b1c30;
+  --popover: #ffffff;
+  --popover-foreground: #0b1c30;
+  --primary: #00288e;
+  --primary-foreground: #ffffff;
+  --primary-container: #1e40af;
+  --secondary: #eff4ff;
+  --secondary-foreground: #00288e;
+  --muted: #e5eeff;
+  --muted-foreground: #444653;
+  --accent: #eff4ff;
+  --accent-foreground: #00288e;
+  --surface-low: #eff4ff;
+  --surface-high: #dce9ff;
+  --teal: #86f2e4;
+  --teal-foreground: #003732;
+  --destructive: #ba1a1a;
+  --destructive-container: #ffdad6;
+  --success: #15803d;
+  --success-bg: #dcfce7;
+  --success-foreground: #14532d;
+  --warning: #b45309;
+  --warning-bg: #fef3c7;
+  --warning-foreground: #78350f;
+  --warning-border: #e9b44c;
+  --info: #0369a1;
+  --info-bg: #e0f2fe;
+  --info-foreground: #0c4a6e;
+  --info-border: #7cc4ec;
+  --diff: #fef9c3;
+  --diff-foreground: #422006;
+  --unknown: #f1f5f9;
+  --unknown-foreground: #475569;
+  --border: #c4c5d5;
+  --input: #5c5e6b;
+  --ring: #00288e;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #031427;
+  --foreground: #d3e4fe;
+  --card: #0b1c30;
+  --card-foreground: #d3e4fe;
+  --popover: #102034;
+  --popover-foreground: #d3e4fe;
+  --primary: #b8c4ff;
+  --primary-foreground: #002584;
+  --primary-container: #1e40af;
+  --secondary: #102034;
+  --secondary-foreground: #b8c4ff;
+  --muted: #1b2b3f;
+  --muted-foreground: #c4c5d5;
+  --accent: #102034;
+  --accent-foreground: #b8c4ff;
+  --surface-low: #0b1c30;
+  --surface-high: #1b2b3f;
+  --teal: #005049;
+  --teal-foreground: #b3fff3;
+  --destructive: #ffb4ab;
+  --destructive-container: #93000a;
+  --success: #86efac;
+  --success-bg: #14532d;
+  --success-foreground: #dcfce7;
+  --warning: #fcd34d;
+  --warning-bg: #422006;
+  --warning-foreground: #fef3c7;
+  --warning-border: #92400e;
+  --info: #7dd3fc;
+  --info-bg: #0c3a5a;
+  --info-foreground: #e0f2fe;
+  --info-border: #0369a1;
+  --diff: #422006;
+  --diff-foreground: #fef08a;
+  --unknown: #1e293b;
+  --unknown-foreground: #cbd5e1;
+  --border: #444653;
+  --input: #8e909f;
+  --ring: #b8c4ff;
 }
 
 @theme inline {
-  --font-sans: 'Geist Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: 'DM Sans Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Noto Serif', Georgia, 'Times New Roman', serif;
+  --font-mono: 'DM Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -47,18 +110,34 @@
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
+  --color-primary-container: var(--primary-container);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  --color-surface-low: var(--surface-low);
+  --color-surface-high: var(--surface-high);
+  --color-teal: var(--teal);
+  --color-teal-foreground: var(--teal-foreground);
   --color-destructive: var(--destructive);
+  --color-destructive-container: var(--destructive-container);
   --color-success: var(--success);
+  --color-success-bg: var(--success-bg);
+  --color-success-foreground: var(--success-foreground);
   --color-warning: var(--warning);
   --color-warning-bg: var(--warning-bg);
+  --color-warning-foreground: var(--warning-foreground);
   --color-warning-border: var(--warning-border);
+  --color-info: var(--info);
+  --color-info-bg: var(--info-bg);
+  --color-info-foreground: var(--info-foreground);
+  --color-info-border: var(--info-border);
   --color-diff: var(--diff);
+  --color-diff-foreground: var(--diff-foreground);
+  --color-unknown: var(--unknown);
+  --color-unknown-foreground: var(--unknown-foreground);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
@@ -66,20 +145,22 @@
 
 @layer base {
   * { @apply border-border; }
-  html { scroll-padding-top: 4rem; }
-  body { @apply bg-background text-foreground font-sans antialiased; min-width: 320px; line-height: 1.5; }
-  h1 { @apply text-3xl font-semibold tracking-tight mt-1 mb-4; line-height: 1.2; }
-  h2 { @apply text-xl font-semibold tracking-tight mt-8 mb-3; }
-  h3 { @apply text-lg font-semibold mt-4 mb-2; }
-  h4 { @apply text-sm font-semibold mt-4 mb-1; }
+  html { scroll-padding-top: 5rem; }
+  body { @apply bg-background text-foreground font-sans antialiased; min-width: 320px; font-size: 16px; line-height: 1.5; }
+  h1 { @apply font-serif text-[30px] leading-[38px] font-bold tracking-[-0.25px] mt-1 mb-4 lg:text-[44px] lg:leading-[52px] lg:tracking-[-0.5px]; text-wrap: balance; }
+  h2 { @apply text-2xl leading-8 font-bold tracking-[-0.15px] mt-10 mb-4; text-wrap: balance; }
+  h3 { @apply text-xl leading-7 font-semibold mt-6 mb-2; }
+  h4 { @apply text-base font-semibold mt-4 mb-1; }
   p { @apply my-2; }
   ul { @apply list-disc pl-5 my-2; }
-  a:not([data-slot]) { @apply text-primary underline-offset-4 hover:underline; }
-  :focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
-  details > summary { @apply cursor-pointer font-medium; min-height: 32px; }
+  a:not([data-slot]) { @apply text-primary underline underline-offset-4 decoration-1 hover:decoration-2; }
+  :focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; }
+  }
 }
 
 @layer components {
-  /* Udvidelsespil (details/summary) bruges i tabeller og filtre; holdes indbygget for tilgængelighed. */
   .hint { @apply text-sm font-normal text-muted-foreground; }
+  .eyebrow { @apply text-xs font-semibold tracking-[0.2px] text-muted-foreground; }
 }

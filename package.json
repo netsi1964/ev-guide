@@ -17,7 +17,6 @@
     "build:artifact": "node scripts/build-artifact.mjs"
   },
   "devDependencies": {
-    "@fontsource-variable/geist": "^5.3.0",
     "@internationalized/date": "^3.12.4",
     "@lucide/svelte": "^1.84.0",
     "@sveltejs/vite-plugin-svelte": "^7.3.2",
@@ -42,6 +41,9 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.0",
+    "@fontsource/dm-mono": "^5.3.0",
+    "@fontsource/noto-serif": "^5.3.0",
     "@ui-sdk/core": "^0.1.0-beta.23",
     "@ui-sdk/svelte": "^0.1.0-beta.23"
   }

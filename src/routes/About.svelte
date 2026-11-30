@@ -5,9 +5,12 @@
   import { Button } from '$lib/components/ui/button';
   import Notice from '../components/Notice.svelte';
   import DisclaimerText from '../components/DisclaimerText.svelte';
+  import Evidence from '../components/Evidence.svelte';
+  import Unknown from '../components/Unknown.svelte';
   let confirmed = $state(false);
 </script>
 
+<div class="mx-auto max-w-5xl">
 <h1>Dækning, kilder, ansvar og privatliv</h1>
 <h2>Ansvarsfraskrivelse</h2>
 <Card.Root class="text-base">
@@ -57,24 +60,28 @@
 {/if}
 
 <h2>Evidenstyper</h2>
-<ul>
-  <li><strong>Fabriksoplysning</strong> – fra importør eller producent.</li>
-  <li><strong>Uafhængig måling</strong> – fra en test med angivne betingelser.</li>
-  <li><strong>Estimat</strong> – beregnet eller overført; forskelle angives.</li>
-  <li><strong>Demodata</strong> – fiktive eksempeldata til prototypen.</li>
-</ul>
+<dl class="m-0 grid gap-3 rounded-lg border bg-card p-6 max-sm:p-4 sm:grid-cols-[auto_1fr] sm:items-center">
+  <dt><Evidence kind="factory" /></dt><dd class="m-0">Fra importør eller producent.</dd>
+  <dt><Evidence kind="independent" /></dt><dd class="m-0">Fra en test med angivne betingelser.</dd>
+  <dt><Evidence kind="estimate" /></dt><dd class="m-0">Beregnet eller overført; forskelle angives.</dd>
+  <dt><Evidence kind="demo" /></dt><dd class="m-0">Fiktive eksempeldata til prototypen.</dd>
+  <dt><Unknown /></dt><dd class="m-0">Ingen dokumenteret værdi. Ukendt bekræfter aldrig et krav.</dd>
+</dl>
 
-<h2>Privatliv</h2>
+<section class="mt-10 rounded-lg border bg-surface-low p-6 max-sm:p-4" aria-labelledby="privacy">
+<h2 id="privacy" class="mt-0">Privatliv</h2>
 <p>Ingen konti, ingen brugersporing og ingen annoncer. Din profil, dit budget og din nuværende bil gemmes kun i denne browser (LocalStorage) og sendes aldrig i delingslinks. Bruger du «Åbn sammenligning i ChatGPT», sendes bildata til ChatGPT (OpenAI) – og din profil kun, hvis du selv sætter flueben ved det. Hosten kan føre almindelig serverlog (fx IP-adresse og tidspunkt) efter sin egen standard. Anbefalinger påvirkes aldrig af betalte placeringer.</p>
 {#if app.storage !== 'ok'}
   <Notice role="alert" class="my-3">Lokal lagring er {app.storage === 'full' ? 'fuld' : 'blokeret'}. Din profil kan ikke gemmes; den gælder kun, til du lukker siden.</Notice>
 {/if}
 <div class="flex flex-wrap items-center gap-3">
   {#if !confirmed}
-    <Button variant="outline" onclick={() => (confirmed = true)}>Slet min gemte profil</Button>
+    <Button variant="destructive" onclick={() => (confirmed = true)}>Slet min gemte profil</Button>
   {:else}
     <span>Er du sikker?</span>
-    <Button variant="destructive" onclick={() => { app.resetProfile(); confirmed = false; }}>Ja, slet</Button>
+    <Button class="bg-destructive text-white hover:bg-destructive/90 dark:text-[#690005]" onclick={() => { app.resetProfile(); confirmed = false; }}>Ja, slet</Button>
     <Button variant="outline" onclick={() => (confirmed = false)}>Annullér</Button>
   {/if}
+</div>
+</section>
 </div>

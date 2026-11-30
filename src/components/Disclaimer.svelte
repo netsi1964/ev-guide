@@ -26,10 +26,10 @@
 </script>
 
 <AlertDialog bind:open dismissible={false} onOpenChange={(o, d) => !o && d.returnValue === 'confirm' && accept()}>
-  <AlertDialogBackdrop class="fixed inset-0 bg-foreground/40" />
-  <AlertDialogContent class="fixed top-1/2 left-1/2 m-0 w-[min(36rem,calc(100vw-2rem))] -translate-x-1/2 -translate-y-1/2 rounded-xl border bg-card p-5 text-card-foreground shadow-xl outline-none sm:p-6">
+  <AlertDialogBackdrop class="fixed inset-0 bg-[#0b1c30]/50" />
+  <AlertDialogContent class="fixed top-1/2 left-1/2 m-0 w-[min(36rem,calc(100vw-2rem))] -translate-x-1/2 -translate-y-1/2 max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-lg border bg-card p-4 text-card-foreground shadow-xl outline-none sm:p-6">
     <div class="space-y-4">
-      <AlertDialogTitle class="mt-0 text-xl font-semibold">Før du bruger Elbil-guiden</AlertDialogTitle>
+      <AlertDialogTitle class="mt-0 font-serif text-[26px] leading-[34px] font-bold">Før du bruger Elbil-guiden</AlertDialogTitle>
       <AlertDialogDescription class="text-sm text-muted-foreground">Elbil-guiden er et gratis hjælpeværktøj. Læs og acceptér følgende:</AlertDialogDescription>
       <div class="text-sm"><DisclaimerText /></div>
       <div class="flex flex-wrap items-center justify-end gap-3">

@@ -30,7 +30,7 @@
 		{id}
 		aria-label={ariaLabel}
 		class={cn(
-			"border-input focus-visible:border-ring focus-visible:ring-ring/50 flex h-11 w-full min-w-0 items-center justify-between gap-2 rounded-lg border bg-card px-3 text-left text-base outline-none focus-visible:ring-3 md:text-sm data-placeholder:text-muted-foreground",
+			"border-input focus-visible:border-ring focus-visible:ring-ring/30 flex h-11 w-full min-w-0 items-center justify-between gap-2 rounded-md border bg-card px-3 text-left text-base outline-none focus-visible:ring-3 md:text-sm data-placeholder:text-muted-foreground",
 			className
 		)}
 	>
@@ -41,12 +41,12 @@
 		side="bottom"
 		align="start"
 		sideOffset={4}
-		class="bg-popover text-popover-foreground z-50 max-h-[min(24rem,var(--available-height))] min-w-(--anchor-width) overflow-y-auto rounded-lg border p-1 shadow-md"
+		class="bg-popover text-popover-foreground z-50 max-h-[min(24rem,var(--available-height))] min-w-(--anchor-width) overflow-y-auto rounded-lg border p-1 shadow-lg shadow-foreground/5"
 	>
 		{#each items as item (item.value)}
 			<SelectItem
 				value={item.value}
-				class="data-highlighted:bg-muted relative flex min-h-9 cursor-default items-center gap-2 rounded-md py-1.5 pr-8 pl-2 text-sm outline-none select-none"
+				class="data-highlighted:bg-surface-low relative flex min-h-9 cursor-default items-center gap-2 rounded-md py-1.5 pr-8 pl-2 text-sm outline-none select-none"
 			>
 				{item.label}
 				<SelectItemIndicator class="absolute right-2 flex size-4 items-center justify-center">

@@ -1,11 +1,16 @@
 <script lang="ts">
   import X from '@lucide/svelte/icons/x';
   import Zap from '@lucide/svelte/icons/zap';
+  import Moon from '@lucide/svelte/icons/moon';
+  import Sun from '@lucide/svelte/icons/sun';
+  import MenuIcon from '@lucide/svelte/icons/menu';
+  import ShieldCheck from '@lucide/svelte/icons/shield-check';
+  import { Menu, MenuContent, MenuItem, MenuTrigger } from '@ui-sdk/svelte/menu';
   import { router } from './lib/router.svelte';
   import { app, catalog, idx } from './lib/state.svelte';
+  import { theme } from './lib/theme.svelte';
   import { variantName } from './lib/catalog';
-  import { Badge } from '$lib/components/ui/badge';
-  import { Button } from '$lib/components/ui/button';
+  import { Button, buttonVariants } from '$lib/components/ui/button';
   import { cn } from '$lib/utils';
   import Notice from './components/Notice.svelte';
   import Disclaimer from './components/Disclaimer.svelte';
@@ -25,64 +30,95 @@
     ['/about', 'Dækning og kilder'],
   ];
   const variantId = $derived(router.path.startsWith('/variant/') ? decodeURIComponent(router.path.slice(9)) : null);
+  const short = (s: string) => (s.length > 28 ? s.slice(0, 26).trimEnd() + '…' : s);
 </script>
 
-<a class="sr-only z-50 rounded-md bg-card p-2 shadow focus:not-sr-only focus:absolute focus:top-2 focus:left-2" href="#main"
-  >Spring til indhold</a
->
+<a class="sr-only z-50 rounded-md bg-primary px-4 py-2 font-semibold text-primary-foreground focus:not-sr-only focus:fixed focus:top-2 focus:left-2" href="#main">Spring til indhold</a>
 {#if catalog.demo}
   <Notice title="Demodata" class="rounded-none border-x-0 border-t-0">
     Kataloget indeholder kun fiktive eksempelbiler til prototypen. Tal er ikke verificerede og må ikke bruges til købsbeslutninger.
   </Notice>
 {/if}
-<header class="sticky top-0 z-20 border-b bg-card/95 backdrop-blur">
-  <nav
-    aria-label="Hovedmenu"
-    class="mx-auto flex max-w-6xl items-center gap-1 overflow-x-auto px-4 py-2 whitespace-nowrap md:flex-wrap md:overflow-visible"
-  >
-    <a href="/" class="mr-auto flex items-center gap-1.5 pr-3 font-bold text-foreground no-underline hover:no-underline">
-      <Zap class="size-5 fill-primary text-primary" aria-hidden="true" /> Elbil-guiden
-    </a>
-    {#each links as [href, label]}
-      <a
-        {href}
-        aria-current={router.path === href ? 'page' : undefined}
-        class={cn(
-          'inline-flex min-h-11 items-center rounded-md px-3 text-sm font-medium text-muted-foreground no-underline hover:bg-muted hover:text-foreground hover:no-underline',
-          router.path === href && 'bg-secondary text-secondary-foreground'
-        )}>{label}</a
-      >
-    {/each}
-  </nav>
-</header>
-<main id="main" tabindex="-1" class="mx-auto max-w-6xl p-4 pb-28 outline-none">
-  {#if router.path === '/'}<Home />
-  {:else if router.path === '/find'}<Find />
-  {:else if router.path === '/explore'}<Explore />
-  {:else if router.path === '/inspiration'}<Inspiration />
-  {:else if variantId}<VariantPage id={variantId} />
-  {:else if router.path === '/compare'}<Compare />
-  {:else if router.path === '/about'}<About />
-  {:else}
-    <h1>Siden findes ikke</h1>
-    <p><a href="/">Gå til forsiden</a></p>
-  {/if}
-</main>
+
+<div class="flex min-h-dvh flex-col">
+  <header class="sticky top-0 z-40 border-b bg-card">
+    <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-6 px-4 lg:px-8">
+      <a href="/" class="inline-flex min-h-11 items-center gap-2 pr-2 text-foreground no-underline">
+        <span class="flex size-9 items-center justify-center rounded-sm bg-primary text-primary-foreground"><Zap class="size-5" aria-hidden="true" /></span>
+        <span class="text-xl font-semibold">Elbil-guiden</span>
+      </a>
+      <nav aria-label="Hovedmenu" class="hidden items-center gap-1 lg:flex">
+        {#each links as [href, label]}
+          <a
+            {href}
+            aria-current={router.path === href ? 'page' : undefined}
+            class={cn(
+              'inline-flex min-h-11 items-center rounded-md px-4 text-sm font-semibold text-foreground no-underline hover:bg-surface-low',
+              router.path === href && 'bg-surface-low text-primary'
+            )}>{label}</a
+          >
+        {/each}
+      </nav>
+      <div class="flex items-center gap-2">
+        <Button variant="outline" class="max-lg:size-11 max-lg:px-0" onclick={() => theme.toggle()} aria-label={theme.current === 'dark' ? 'Lyst tema' : 'Mørkt tema'}>
+          {#if theme.current === 'dark'}<Sun aria-hidden="true" />{:else}<Moon aria-hidden="true" />{/if}
+          <span class="max-lg:hidden">{theme.current === 'dark' ? 'Lyst tema' : 'Mørkt tema'}</span>
+        </Button>
+        <Menu>
+          <MenuTrigger class={cn(buttonVariants({ variant: 'outline' }), 'gap-2 px-3 lg:hidden')}>
+            <MenuIcon aria-hidden="true" /> Menu
+          </MenuTrigger>
+          <MenuContent side="bottom" align="end" sideOffset={6} class="z-50 min-w-56 rounded-lg border bg-popover p-1 text-popover-foreground shadow-lg shadow-foreground/5">
+            {#each links as [href, label] (href)}
+              <MenuItem class="flex min-h-11 items-center rounded-md px-3 text-sm font-semibold outline-none data-highlighted:bg-surface-low">
+                {#snippet render({ props })}
+                  <a {...props} {href} aria-current={router.path === href ? 'page' : undefined} class={cn(props.class as string, 'text-foreground no-underline', router.path === href && 'text-primary')}>{label}</a>
+                {/snippet}
+              </MenuItem>
+            {/each}
+          </MenuContent>
+        </Menu>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="mx-auto w-full max-w-7xl flex-1 px-4 pt-6 pb-32 outline-none lg:px-8 lg:pt-8">
+    {#if router.path === '/'}<Home />
+    {:else if router.path === '/find'}<Find />
+    {:else if router.path === '/explore'}<Explore />
+    {:else if router.path === '/inspiration'}<Inspiration />
+    {:else if variantId}<VariantPage id={variantId} />
+    {:else if router.path === '/compare'}<Compare />
+    {:else if router.path === '/about'}<About />
+    {:else}
+      <h1>Siden findes ikke</h1>
+      <p>Adressen findes ikke i Elbil-guiden.</p>
+      <Button href="/">Gå til forsiden</Button>
+    {/if}
+  </main>
+
+  <footer class="border-t bg-surface-low">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-6 text-sm text-muted-foreground lg:px-8">
+      <p class="m-0 flex items-start gap-2"><ShieldCheck class="mt-0.5 size-4 shrink-0 text-success" aria-hidden="true" /> Ingen konti, ingen sporing. Din profil og økonomi gemmes kun på din egen enhed.</p>
+      <p class="m-0 text-xs font-semibold">Ingen betalte placeringer</p>
+    </div>
+  </footer>
+</div>
+
 {#if app.compare.length && router.path !== '/compare'}
-  <aside
-    class="fixed inset-x-0 bottom-0 z-30 border-t-2 border-primary bg-card/95 shadow-lg backdrop-blur"
-    aria-label="Sammenligningsbakke"
-  >
-    <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-4 py-2">
+  <aside class="fixed inset-x-0 bottom-0 z-30 border-t bg-card shadow-[0_-4px_16px] shadow-foreground/5" aria-label="Sammenligningsbakke">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center gap-x-3 gap-y-2 px-4 py-3 lg:px-8">
       <strong class="text-sm">Sammenlign ({app.compare.length}/3):</strong>
-      {#each app.compare as id}
-        {@const name = idx.variant(id) ? variantName(idx.variant(id)!) : id}
-        <Badge variant="secondary" class="h-auto gap-1 py-0.5 pr-0.5 text-sm">
-          {name}
-          <Button variant="ghost" size="icon-xs" aria-label="Fjern {name} fra sammenligning" onclick={() => app.toggleCompare(id)}><X /></Button>
-        </Badge>
-      {/each}
-      <Button size="sm" class="ml-auto" href="/compare?ids={app.compare.join(',')}">Åbn sammenligning</Button>
+      <ul class="m-0 flex list-none flex-wrap gap-2 p-0 max-sm:order-last max-sm:basis-full">
+        {#each app.compare as id (id)}
+          {@const name = idx.variant(id) ? variantName(idx.variant(id)!) : id}
+          <li class="inline-flex h-8 items-center gap-1 rounded-full bg-secondary pr-1 pl-3 text-xs font-semibold text-secondary-foreground" title={name}>
+            {short(name)}
+            <Button variant="ghost" size="icon-xs" class="rounded-full text-current" aria-label="Fjern {name} fra sammenligning" onclick={() => app.toggleCompare(id)}><X /></Button>
+          </li>
+        {/each}
+      </ul>
+      <Button class="ml-auto" href="/compare?ids={app.compare.join(',')}">Åbn sammenligning</Button>
     </div>
   </aside>
 {/if}

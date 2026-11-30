@@ -7,7 +7,9 @@
   import type { Importance } from '../lib/types';
   import ArrowLeft from '@lucide/svelte/icons/arrow-left';
   import ArrowRight from '@lucide/svelte/icons/arrow-right';
-  import * as Card from '$lib/components/ui/card';
+  import CircleCheck from '@lucide/svelte/icons/circle-check';
+  import CircleX from '@lucide/svelte/icons/circle-x';
+  import { SegmentedControl } from '$lib/components/ui/segmented-control';
   import * as RadioGroup from '$lib/components/ui/radio-group';
   import * as Table from '$lib/components/ui/table';
   import { Badge } from '$lib/components/ui/badge';
@@ -25,6 +27,22 @@
   import { cn } from '$lib/utils';
 
   const p = app.profile;
+  const STEP_TITLES: Record<Step, string> = {
+    today: 'Din kørsel i dag',
+    expected: 'Forventet kørsel fremover',
+    budget: 'Budget',
+    charging: 'Opladning',
+    family: 'Familie, sæder og bagage',
+    parking: 'Parkering og træk',
+    priorities: 'Hvad betyder mest?',
+    result: 'Dit resultat',
+  };
+  const MIX = [
+    { key: 'home', label: 'Hjemme', hint: 'Egen ladeboks', color: 'bg-primary' },
+    { key: 'work', label: 'Arbejde', hint: 'Arbejdsplads', color: 'bg-[#006a61] dark:bg-[#6bd8cb]' },
+    { key: 'public_ac', label: 'Offentlig AC', hint: 'Gadeladere', color: 'bg-info' },
+    { key: 'dc', label: 'Hurtigladning', hint: 'DC på langtur', color: 'bg-warning' },
+  ] as const;
   const ans = (x: unknown) => (typeof x === 'number' ? x : null);
   const FUELS: { value: 'petrol' | 'diesel' | 'hybrid' | 'ev'; label: string }[] = [
     { value: 'petrol', label: 'Benzin' },
@@ -61,9 +79,15 @@
       }
     }
     step = visible[Math.min(pos + 1, visible.length - 1)];
+    toTop();
   }
   function back() {
     step = visible[Math.max(pos - 1, 0)];
+    toTop();
+  }
+  function toTop() {
+    window.scrollTo(0, 0);
+    queueMicrotask(() => document.getElementById('step-title')?.focus({ preventScroll: true }));
   }
   function toggleCar(on: boolean) {
     withCar = on;
@@ -88,25 +112,32 @@
 </script>
 
 {#snippet candidate(c: Candidate, primary: boolean)}
-  <Card.Root class={cn('text-base', primary && 'ring-2 ring-primary')}>
-    <Card.Header>
-      <Badge variant={primary ? 'default' : 'secondary'}>{c.role ?? 'Alternativ'}</Badge>
-      <Card.Title class="text-lg"><a href="/variant/{c.variant_id}">{c.name}</a> · {dkk(c.price)}</Card.Title>
-      {#if c.cost}<Card.Description class="text-base"><strong class="text-foreground">{dkk(c.cost.monthly)}</strong> pr. måned · {dkk(c.cost.total)} over {p.horizon_months} mdr.</Card.Description>{/if}
-    </Card.Header>
-    <Card.Content>
-      <h4>Vigtigste grunde</h4>
-      <ul>{#each c.reasons as r}<li>{r}</li>{/each}</ul>
-      {#if c.compromises.length}<h4>Kompromiser</h4><ul>{#each c.compromises as r}<li>{r}</li>{/each}</ul>{/if}
-      <h4>Antagelser</h4>
+  <article class={cn('rounded-lg bg-card p-6 text-base max-sm:p-4', primary ? 'border-2 border-primary' : 'border')}>
+    <div class="flex flex-wrap items-start justify-between gap-4">
+      <div class="min-w-0">
+        <Badge variant={primary ? 'default' : 'teal'} class="h-auto min-h-6 py-0.5 whitespace-normal">{c.role ?? 'Alternativ'}</Badge>
+        <h3 class="mt-2 mb-1 text-2xl leading-8 font-bold"><a href="/variant/{c.variant_id}" class="text-foreground no-underline hover:underline">{c.name}</a></h3>
+        <p class="m-0">Pris: <strong class="tabular-nums">{dkk(c.price)}</strong>{#if c.cost} · Ca. <strong class="tabular-nums">{dkk(c.cost.monthly)}/md.</strong> · ca. {dkk(c.cost.total)} i alt over {p.horizon_months} mdr. (skøn){/if}</p>
+      </div>
+      <CompareToggle id={c.variant_id} primary={primary} />
+    </div>
+    <div class="mt-4 grid gap-x-8 gap-y-2 border-t pt-4 md:grid-cols-2">
+      <div>
+        <h4 class="mt-0">Vigtigste grunde</h4>
+        <ul class="text-sm text-muted-foreground">{#each c.reasons as r}<li>{r}</li>{/each}</ul>
+      </div>
+      <div>
+        <h4 class="mt-0">Kompromiser og tjek på prøveturen</h4>
+        <ul class="text-sm text-muted-foreground">{#each c.compromises as r}<li>{r}</li>{/each}{#each c.checks as r}<li>{r}</li>{/each}</ul>
+      </div>
+    </div>
+    <Explain label="Antagelser og beregningsgrundlag (skøn over {p.horizon_months} mdr.)" large class="mt-2 rounded-md border px-4">
+      <h4 class="mt-2">Antagelser</h4>
       <ul class="text-sm">
         <li>Forbrug vægtet efter {pct(p.highway_share)} % motorvej og {pct(p.winter_share)} % vinter. {c.cost_notes.join(' ')}</li>
         <li>Restværdi {p.assumptions.residual_pct_ev} % af anskaffelsen; energipriser og øvrige poster er dine redigerbare skøn.</li>
         {#if c.total_prefs}<li>{c.assessed} af {c.total_prefs} valgte præferencer kunne vurderes med dokumenteret data.</li>{/if}
       </ul>
-      <h4>Tjek på prøveturen</h4>
-      <ul class="text-sm">{#each c.checks as r}<li>{r}</li>{/each}</ul>
-      <Explain label="Beregningsgrundlag" class="mt-3">
         {#if c.cost}
           <Table.Root class="max-w-md">
             <Table.Body>
@@ -118,10 +149,8 @@
           </Table.Root>
         {/if}
         <p class="text-sm"><a href="/variant/{c.variant_id}">Se kilder og metode for hver værdi</a></p>
-      </Explain>
-    </Card.Content>
-    <Card.Footer><CompareToggle id={c.variant_id} /></Card.Footer>
-  </Card.Root>
+    </Explain>
+  </article>
 {/snippet}
 
 {#snippet num(id: string, label: string, get: () => number | null | undefined, put: (v: number | null) => void, opts: { hint?: string; min?: number; max?: number; step?: number } = {})}
@@ -130,15 +159,20 @@
   </FormField>
 {/snippet}
 
-<h1>Find min bil</h1>
-{#if app.storage !== 'ok'}<Notice role="alert" class="mb-3">Lokal lagring er {app.storage === 'full' ? 'fuld' : 'blokeret'} – din profil gemmes ikke.</Notice>{/if}
-<p class="m-0 text-sm text-muted-foreground" id="status">Trin {pos + 1} af {visible.length}</p>
-<Progress class="mt-2 mb-6" value={pos + 1} min={0} max={visible.length} aria-label="Fremdrift" format={(v: number) => `Trin ${v} af ${visible.length}`} />
+<div class="mx-auto max-w-4xl">
+{#if app.storage !== 'ok'}<Notice role="alert" class="mb-4">Lokal lagring er {app.storage === 'full' ? 'fuld' : 'blokeret'} – din profil gemmes ikke.</Notice>{/if}
+<div class="mb-2 flex items-center justify-between gap-3 text-sm">
+  <p class="eyebrow m-0" id="status">Find min bil · Trin {pos + 1} af {visible.length}</p>
+  <span class="font-mono text-xs font-semibold text-primary">{Math.round(((pos + 1) / visible.length) * 100)} %</span>
+</div>
+<Progress value={pos + 1} min={0} max={visible.length} aria-label="Fremdrift" format={(v: number) => `Trin ${v} af ${visible.length}`} />
+<div class="mt-6 mb-4 flex flex-wrap items-start justify-between gap-4">
+  <h1 id="step-title" tabindex="-1" class="m-0 outline-none">{STEP_TITLES[step]}</h1>
+  {#if step === 'result'}<Button variant="destructive" onclick={restart}>Start forfra og slet profil</Button>{/if}
+</div>
 
-<Card.Root class="text-base">
-<Card.Content>
+<div class={cn(step !== 'result' && 'rounded-lg border bg-card p-6 max-sm:p-4')}>
 {#if step === 'today'}
-  <h2 class="mt-0">Din kørsel i dag</h2>
   <CheckField id="first-time" label="Jeg har ingen bil i dag (førstegangskøber)" bind:checked={p.first_time_buyer} />
   {#if !p.first_time_buyer}
     {@render num('cur-km', 'Km pr. år', () => p.current_usage?.km_per_year, (v) => { p.current_usage = { km_per_year: v, km_per_week: null, extra_trips_per_year: null, extra_trip_km: null, longest_trip_km: p.current_usage?.longest_trip_km ?? null }; }, { hint: 'Tom = «Ved ikke». Du kan beregne det i næste trin.' })}
@@ -165,7 +199,6 @@
     {/if}
   {/if}
 {:else if step === 'expected'}
-  <h2 class="mt-0">Forventet kørsel fremover</h2>
   {#if !p.first_time_buyer && p.current_usage?.km_per_year}
     <CheckField id="reuse" label="Genbrug mit nuværende kilometertal ({p.current_usage.km_per_year.toLocaleString('da-DK')} km/år)" checked={reuse} onCheckedChange={(c) => { reuse = c; reuseUsage(); }} />
   {/if}
@@ -199,23 +232,33 @@
     <Select id="horizon" value={String(p.horizon_months)} onValueChange={(v) => (p.horizon_months = Number(v))} items={[24, 36, 48, 60, 72].map((m) => ({ value: String(m), label: `${m} måneder` }))} />
   </FormField>
 {:else if step === 'budget'}
-  <h2 class="mt-0">Budget</h2>
   {@render num('max-price', 'Højeste kontantpris (kr.)', () => p.budget.max_price_dkk, (v) => (p.budget.max_price_dkk = v), { hint: 'Tom = ingen grænse / «Ved ikke».' })}
   <FormField id="fin-cost" label="Nettofinansieringsomkostning over ejertiden (kr.)" hint="Renter og gebyrer. 0 ved kontantkøb. Finansieringskampagner medtages kun, hvis du angiver et beløb over 0.">
     <NumberInput id="fin-cost" min={0} bind:value={p.assumptions.financing_net_cost} />
   </FormField>
 {:else if step === 'charging'}
-  <h2 class="mt-0">Opladning</h2>
-  <p class="text-muted-foreground">Fordel din energi mellem ladeformer. Summen skal være 100 %.</p>
-  <div class="grid gap-x-4 sm:grid-cols-2 lg:grid-cols-4">
-    <FormField id="mix-home" label="Hjemme (%)"><NumberInput id="mix-home" min={0} max={100} bind:value={p.charging_mix.home} /></FormField>
-    <FormField id="mix-work" label="Arbejde (%)"><NumberInput id="mix-work" min={0} max={100} bind:value={p.charging_mix.work} /></FormField>
-    <FormField id="mix-ac" label="Offentlig AC (%)"><NumberInput id="mix-ac" min={0} max={100} bind:value={p.charging_mix.public_ac} /></FormField>
-    <FormField id="mix-dc" label="Hurtigladning (%)"><NumberInput id="mix-dc" min={0} max={100} bind:value={p.charging_mix.dc} /></FormField>
+  <p class="mt-0 text-muted-foreground">Fordel din forventede opladning på de fire steder, så vi kan beregne dit energi-skøn. Summen skal være 100 %.</p>
+  <div class="my-4 flex h-3 overflow-hidden rounded-full bg-muted" aria-hidden="true">
+    {#each MIX as m}<div class={m.color} style="width: {Math.max(0, Math.min(100, p.charging_mix[m.key] ?? 0))}%"></div>{/each}
   </div>
-  <p role={mixOk ? undefined : 'alert'}>
-    <Badge variant={mixOk ? 'secondary' : 'destructive'} class={cn('text-sm', mixOk && 'text-success')}>{mixOk ? '✓' : '✗'} Sum: {mixSum} %</Badge>
+  <p role={mixOk ? 'status' : 'alert'} class={cn('my-4 flex items-center justify-between gap-3 rounded-md px-3 py-2 text-sm font-semibold', mixOk ? 'bg-success-bg text-success-foreground' : 'bg-destructive-container text-destructive')}>
+    <span class="inline-flex items-center gap-2">{#if mixOk}<CircleCheck class="size-4" aria-hidden="true" />{:else}<CircleX class="size-4" aria-hidden="true" />{/if} Sum: {mixSum} %</span>
+    <span class="font-normal">{mixOk ? 'Klar til næste trin' : `Mangler ${100 - mixSum} %`}</span>
   </p>
+  <ul class="m-0 grid list-none gap-3 p-0">
+    {#each MIX as m}
+      <li class="flex flex-wrap items-center justify-between gap-3 rounded-md border p-3">
+        <span class="flex items-center gap-3">
+          <span class={cn('size-3 shrink-0 rounded-full', m.color)} aria-hidden="true"></span>
+          <span><span class="block font-semibold" id="mix-{m.key}-label">{m.label}</span><span class="block text-sm text-muted-foreground">{m.hint}</span></span>
+        </span>
+        <span class="flex items-center gap-2">
+          <NumberInput id="mix-{m.key}" steppers step={5} min={0} max={100} aria-label="{m.label} (%)" bind:value={() => p.charging_mix[m.key], (v) => (p.charging_mix[m.key] = v ?? 0)} />
+          <span class="font-mono text-sm" aria-hidden="true">%</span>
+        </span>
+      </li>
+    {/each}
+  </ul>
   <Explain label="Priser pr. kWh (skøn – ret til dine egne)" open class="my-4">
     <div class="grid gap-x-4 sm:grid-cols-2 lg:grid-cols-4">
       <FormField id="kwh-home" label="Hjemme"><NumberInput id="kwh-home" step={0.01} bind:value={p.assumptions.price_kwh.home} /></FormField>
@@ -227,47 +270,51 @@
   <FormField id="install" label="Installation af ladeboks (kr., vises særskilt)"><NumberInput id="install" min={0} bind:value={p.assumptions.installation_dkk} /></FormField>
   <FormField id="subscr" label="Ladeabonnement (kr./md., vises særskilt)"><NumberInput id="subscr" min={0} bind:value={p.assumptions.subscription_per_month} /></FormField>
 {:else if step === 'family'}
-  <h2 class="mt-0">Familie, sæder og bagage</h2>
   <p class="text-muted-foreground">Tom = «Ved ikke». Ukendt bekræfter aldrig et krav.</p>
   <FormField id="seats" label="Antal sæder du skal bruge"><NumberInput id="seats" min={1} max={9} bind:value={() => ans(p.answers.seats), (v) => (p.answers.seats = v)} /></FormField>
   <FormField id="isofix" label="ISOFIX-pladser (børnesæder)"><NumberInput id="isofix" min={0} max={4} bind:value={() => ans(p.answers.isofix), (v) => (p.answers.isofix = v)} /></FormField>
   <FormField id="trunk" label="Bagagerum mindst (liter)" hint="Fx 400 l til klapvogn, 500 l til hundebur."><NumberInput id="trunk" min={0} bind:value={() => ans(p.answers.trunk_l), (v) => (p.answers.trunk_l = v)} /></FormField>
   <CheckField id="rear" label="Høje bagsædepassagerer (benplads er en præference)" checked={p.answers.imp_rear_space === 'preference'} onCheckedChange={(c) => (p.answers.imp_rear_space = c ? 'preference' : 'none')} />
 {:else if step === 'parking'}
-  <h2 class="mt-0">Parkering og træk</h2>
   <FormField id="pw" label="Største bredde du kan parkere (mm, uden spejle)"><NumberInput id="pw" min={0} bind:value={() => ans(p.answers.parking_width_mm), (v) => (p.answers.parking_width_mm = v)} /></FormField>
   <FormField id="pl" label="Største længde (mm)" hint="Garage/carport. Tom = «Ved ikke»."><NumberInput id="pl" min={0} bind:value={() => ans(p.answers.max_length_mm), (v) => (p.answers.max_length_mm = v)} /></FormField>
   <FormField id="ph" label="Største højde (mm)" hint="Fx p-hus eller garageport."><NumberInput id="ph" min={0} bind:value={() => ans(p.answers.max_height_mm), (v) => (p.answers.max_height_mm = v)} /></FormField>
   <FormField id="tow" label="Træk: vægt på anhænger/campingvogn (kg, med bremser)" hint="0 eller tom = intet træk."><NumberInput id="tow" min={0} bind:value={() => ans(p.answers.tow_kg), (v) => (p.answers.tow_kg = v)} /></FormField>
   <CheckField id="nostop" label="Min længste tur ({p.expected_usage.longest_trip_km ?? '?'} km) skal kunne køres uden ladestop om vinteren" checked={p.answers.no_stop_trip === true} onCheckedChange={(c) => (p.answers.no_stop_trip = c)} />
 {:else if step === 'priorities'}
-  <h2 class="mt-0">Hvad betyder mest?</h2>
-  <p class="text-muted-foreground">Vælg for hvert ønske om det er et krav, en præference eller uden betydning.</p>
-  {#each WISH_DEFS.filter((d) => ['fast_charge', 'winter_range', 'ncap', 'rear_space', 'efficiency', 'small_turning'].includes(d.key)) as d}
-    <FormField id="imp-{d.key}" label={d.label_da}>
-      <Select id="imp-{d.key}" value={imp(d.key, d.defaultImportance)} onValueChange={(v) => (p.answers[`imp_${d.key}`] = v)} items={IMPORTANCE} />
-    </FormField>
-  {/each}
+  <p class="mt-0 text-muted-foreground">Vælg for hvert ønske, om det er et krav, en præference eller uden betydning. Et krav frasorterer biler; en præference påvirker kun rækkefølgen.</p>
+  <ul class="m-0 list-none divide-y rounded-md border p-0">
+    {#each WISH_DEFS.filter((d) => ['fast_charge', 'winter_range', 'ncap', 'rear_space', 'efficiency', 'small_turning'].includes(d.key)) as d (d.key)}
+      <li class="flex flex-wrap items-center justify-between gap-3 p-3">
+        <span class="font-semibold" id="imp-{d.key}-label">{d.label_da}</span>
+        <SegmentedControl aria-labelledby="imp-{d.key}-label" value={imp(d.key, d.defaultImportance)} onValueChange={(v) => (p.answers[`imp_${d.key}`] = v)} items={IMPORTANCE} />
+      </li>
+    {/each}
+  </ul>
   {#if p.charging_mix.home < 50}<p class="text-sm">Du lader mest uden for hjemmet – hurtig hurtigopladning er forvalgt som præference.</p>{/if}
 {:else if rec}
-  <h2 class="mt-0">Dit resultat</h2>
-  <p class="text-sm text-muted-foreground">Katalogversion {rec.catalog_version}. Samme input og katalog giver altid samme resultat. Ingen betalte placeringer.</p>
-  <div class="mb-4 rounded-lg bg-muted/60 p-4">
-    <div><strong>Dine krav:</strong>
-    {#if rec.hard.length}<ul>{#each rec.hard as h}<li>{h.label_da}</li>{/each}</ul>{:else}<span> ingen</span>{/if}</div>
-    <div class="mt-2"><strong>Præferencer:</strong>
-    {#if rec.prefs.length}<ul>{#each rec.prefs as h}<li>{h.label_da}</li>{/each}</ul>{:else}<span> ingen</span>{/if}</div>
-    {#if p.relaxed.length}<p class="text-sm">Godkendte lempelser: {p.relaxed.join(', ')} <Button variant="outline" size="sm" onclick={() => (p.relaxed = [])}>Fortryd lempelser</Button></p>{/if}
-    <p class="text-sm">{#if rec.coverage.total}Vurderbare præferencer: {rec.coverage.assessed} af {rec.coverage.total}.{/if} {#if rec.coverage.may_change_ranking}<strong class="text-warning">⚠ Manglende oplysninger kan ændre rangeringen.</strong>{/if}</p>
+  <p class="mt-0 text-sm text-muted-foreground">Katalogversion {rec.catalog_version} · Samme input og katalog giver altid samme resultat. Ingen betalte placeringer.</p>
+  <div class="my-6 grid gap-4 md:grid-cols-2">
+    <section class="rounded-lg border bg-surface-low p-4">
+      <h2 class="m-0 text-base font-semibold">Dine krav</h2>
+      {#if rec.hard.length}<ul class="mb-0 text-sm">{#each rec.hard as h}<li>{h.label_da}</li>{/each}</ul>{:else}<p class="mb-0 text-sm text-muted-foreground">Ingen</p>{/if}
+    </section>
+    <section class="rounded-lg border bg-surface-low p-4">
+      <h2 class="m-0 text-base font-semibold">Præferencer og dækning</h2>
+      {#if rec.prefs.length}<ul class="text-sm">{#each rec.prefs as h}<li>{h.label_da}</li>{/each}</ul>{:else}<p class="text-sm text-muted-foreground">Ingen</p>{/if}
+      {#if rec.coverage.total}<p class="mb-0 text-sm">Vurderbare præferencer: <strong>{rec.coverage.assessed} af {rec.coverage.total}</strong></p>{/if}
+    </section>
   </div>
+  {#if p.relaxed.length}<p class="flex flex-wrap items-center gap-2 text-sm">Godkendte lempelser: {p.relaxed.join(', ')} <Button variant="outline" size="sm" onclick={() => (p.relaxed = [])}>Fortryd lempelser</Button></p>{/if}
+  {#if rec.coverage.may_change_ranking}<Notice class="mb-6">Manglende oplysninger kan ændre rangeringen.</Notice>{/if}
   {#if rec.primary}
     {@render candidate(rec.primary, true)}
     {#if rec.alternatives.length}
       <h2>Reelle alternativer</h2>
-      <div class="grid grid-cols-[repeat(auto-fill,minmax(280px,1fr))] gap-4">{#each rec.alternatives as c}{@render candidate(c, false)}{/each}</div>
+      <div class="grid gap-4">{#each rec.alternatives as c (c.variant_id)}{@render candidate(c, false)}{/each}</div>
     {/if}
   {:else}
-    <div class="rounded-lg border p-4" role="status">
+    <div class="rounded-lg border bg-card p-6 max-sm:p-4" role="status">
       <h3 class="mt-0">Ingen egnede biler</h3>
       <p>Ingen variant opfylder alle krav med dokumenteret data.</p>
       {#each rec.relaxations as r}
@@ -286,15 +333,15 @@
       <ul>{#each rec.blocked as u}<li>{u.name}: ✗ {u.failed.map((x) => x.label_da).join('; ')}</li>{/each}</ul>
     </Explain>
   {/if}
-  <p class="mt-4"><Button variant="destructive" size="sm" onclick={restart}>Start forfra og slet profil</Button></p>
 {/if}
-</Card.Content>
-</Card.Root>
-
-<div class="mt-6 flex flex-wrap gap-3">
-  {#if pos > 0}<Button variant="outline" onclick={back}><ArrowLeft aria-hidden="true" /> Tilbage</Button>{/if}
-  {#if step !== 'result'}
-    <Button onclick={next} disabled={step === 'charging' && !mixOk}>{step === 'priorities' ? 'Se resultat' : 'Næste'} <ArrowRight aria-hidden="true" /></Button>
-    {#if ['family', 'parking', 'priorities'].includes(step)}<Button variant="ghost" onclick={next}>Spring over</Button>{/if}
-  {/if}
+{#if step !== 'result'}
+  <div class="mt-6 flex flex-wrap items-center gap-3 border-t pt-4">
+    {#if pos > 0}<Button variant="outline" onclick={back}><ArrowLeft aria-hidden="true" /> Tilbage</Button>{/if}
+    {#if ['family', 'parking', 'priorities'].includes(step)}<Button variant="ghost" class="ml-auto" onclick={next}>Spring over</Button>{/if}
+    <Button class={cn(!['family', 'parking', 'priorities'].includes(step) && 'ml-auto')} onclick={next} disabled={step === 'charging' && !mixOk}>{step === 'priorities' ? 'Se resultat' : 'Næste'} <ArrowRight aria-hidden="true" /></Button>
+  </div>
+{:else}
+  <div class="mt-8"><Button variant="outline" onclick={back}><ArrowLeft aria-hidden="true" /> Tilbage til prioriteter</Button></div>
+{/if}
+</div>
 </div>

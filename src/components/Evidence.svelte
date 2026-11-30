@@ -1,16 +1,20 @@
 <script lang="ts">
-  import type { Observation } from '../lib/types';
+  import Factory from '@lucide/svelte/icons/factory';
+  import Microscope from '@lucide/svelte/icons/microscope';
+  import Calculator from '@lucide/svelte/icons/calculator';
+  import TriangleAlert from '@lucide/svelte/icons/triangle-alert';
+  import { Badge, type BadgeVariant } from '$lib/components/ui/badge';
   import { EVIDENCE_LABEL } from '../lib/catalog';
-  import { Badge } from '$lib/components/ui/badge';
-  import { cn } from '$lib/utils';
-  let { obs }: { obs: Observation } = $props();
-  const icon = { factory: '🏭', independent: '🔬', estimate: '≈', demo: '⚠' } as const;
+  import type { Observation } from '../lib/types';
+
+  let { obs, kind }: { obs?: Observation; kind?: Observation['evidence_kind'] } = $props();
+  const k = $derived(obs?.evidence_kind ?? kind ?? 'factory');
+  const icon = { factory: Factory, independent: Microscope, estimate: Calculator, demo: TriangleAlert } as const;
+  const variant: Record<Observation['evidence_kind'], BadgeVariant> = { factory: 'outline', independent: 'teal', estimate: 'info', demo: 'warning' };
+  const Icon = $derived(icon[k]);
 </script>
 
-<Badge
-  variant="secondary"
-  class={cn(obs.evidence_kind === 'demo' && 'bg-warning-bg text-warning border-warning-border')}
-  title="Kilde {obs.source_id}, kontrolleret {obs.checked_at.slice(0, 10)}"
->
-  <span aria-hidden="true">{icon[obs.evidence_kind]}</span> {EVIDENCE_LABEL[obs.evidence_kind]}
+<Badge variant={variant[k]} title={obs ? `Kilde ${obs.source_id}, kontrolleret ${obs.checked_at.slice(0, 10)}` : undefined}>
+  <Icon aria-hidden="true" />
+  {EVIDENCE_LABEL[k]}
 </Badge>

@@ -13,7 +13,8 @@
   import { Label } from '$lib/components/ui/label';
   import { Select } from '$lib/components/ui/select';
   import { NumberInput } from '$lib/components/ui/number-input';
-  import { Separator } from '$lib/components/ui/separator';
+  import ChevronDown from '@lucide/svelte/icons/chevron-down';
+  import Notice from '../components/Notice.svelte';
   import CarCard from '../components/CarCard.svelte';
   import Explain from '../components/Explain.svelte';
   import { cn } from '$lib/utils';
@@ -141,9 +142,12 @@
   function enumValues(f: Facet): string[] {
     return [...new Set(catalog.observations.filter((o) => o.facet_id === f.facet_id && o.value !== null).map((o) => String(o.value)))].sort();
   }
+  let copied = $state(false);
   async function copy() {
     try {
       await navigator.clipboard.writeText(location.href);
+      copied = true;
+      setTimeout(() => (copied = false), 2000);
     } catch {
       /* manuel kopiering fra adresselinjen */
     }
@@ -152,20 +156,20 @@
 
 {#snippet control(f: Facet)}
   {@const pid = paramFor(f)}
-  <div class="space-y-1.5">
+  <div class="grid gap-1.5">
     {#if f.type === 'boolean'}
-      <div class="flex min-h-11 items-center gap-2">
+      <div class="flex min-h-11 items-center gap-3">
         <Checkbox id={pid} checked={params.get(pid) === '1'} onCheckedChange={(c) => set(pid, c ? '1' : null)} />
         <Label for={pid}>{f.label_da}</Label>
       </div>
     {:else if f.type === 'enum'}
       {@const cur = (params.get(pid) ?? '').split(',').filter(Boolean)}
       <fieldset class="m-0 border-0 p-0">
-        <legend class="mb-1 text-sm font-medium">{f.label_da}</legend>
+        <legend class="mb-1 text-sm font-semibold">{f.label_da}</legend>
         <div class="flex flex-wrap gap-x-4 gap-y-1">
           {#each enumValues(f) as val}
             {@const vid = `${pid}-${val}`}
-            <div class="flex min-h-9 items-center gap-2">
+            <div class="flex min-h-11 items-center gap-3">
               <Checkbox id={vid} checked={cur.includes(val)} onCheckedChange={(c) => set(pid, (c ? [...cur, val] : cur.filter((x) => x !== val)).join(',') || null)} />
               <Label for={vid} class="font-normal">{val}</Label>
             </div>
@@ -174,55 +178,60 @@
       </fieldset>
     {:else}
       {@const r = range(f)}
-      <Label for={pid} class="block">{f.label_da} <span class="font-normal text-muted-foreground">({f.direction === 'lower' ? 'højst' : 'mindst'}, {f.unit})</span></Label>
+      <Label for={pid} class="block leading-5 font-semibold">{f.label_da} <span class="font-normal text-muted-foreground">({f.direction === 'lower' ? 'højst' : 'mindst'}, {f.unit})</span></Label>
       <NumberInput id={pid} disabled={r.empty && !params.get(pid)} min={r.min} max={r.max} step={0.1} value={params.get(pid) ? Number(params.get(pid)) : null} placeholder={r.empty ? 'Ingen data endnu' : `${r.min}–${r.max}`} onValueChange={(v) => set(pid, v == null ? null : String(v))} />
     {/if}
     <Explain label="Hvad betyder det?" small>
-      <p class="text-sm"><strong>Definition:</strong> {f.definition_da}<br /><strong>I praksis:</strong> {f.practical_da}<br /><strong>Sammenlignelighed:</strong> {f.comparability_rules}</p>
+      <p class="text-sm text-muted-foreground"><strong class="text-foreground">Definition:</strong> {f.definition_da}<br /><strong class="text-foreground">I praksis:</strong> {f.practical_da}<br /><strong class="text-foreground">Sammenlignelighed:</strong> {f.comparability_rules}</p>
     </Explain>
   </div>
 {/snippet}
 
-<h1>Udforsk biler</h1>
-<Button variant="outline" class="mb-4 lg:hidden" aria-expanded={filtersOpen} aria-controls="filters" onclick={() => (filtersOpen = !filtersOpen)}>
-  <SlidersHorizontal aria-hidden="true" /> Filtre {active.length ? `(${active.length})` : ''} · {sorted.length} resultater
+<h1 class="lg:sr-only">Udforsk biler</h1>
+<Button variant="outline" class="mb-4 w-full justify-between lg:hidden" aria-expanded={filtersOpen} aria-controls="filters" onclick={() => (filtersOpen = !filtersOpen)}>
+  <span class="inline-flex items-center gap-2"><SlidersHorizontal aria-hidden="true" /> Filtre {active.length ? `(${active.length})` : ''} · {sorted.length} resultater</span>
+  <ChevronDown class={cn('transition-transform', filtersOpen && 'rotate-180')} aria-hidden="true" />
 </Button>
-<div class="grid items-start gap-6 lg:grid-cols-[300px_1fr]">
-  <Card.Root class={cn('text-base lg:sticky lg:top-20 lg:block lg:max-h-[calc(100dvh-6rem)] lg:overflow-y-auto lg:overscroll-contain', !filtersOpen && 'hidden')}>
-    <Card.Content>
-      <form class="space-y-4" id="filters" onsubmit={(e) => e.preventDefault()} aria-label="Filtre">
-        <div class="space-y-1.5">
-          <Label for="q">Søg mærke eller model</Label>
-          <Input id="q" type="search" value={q} onValueChange={(v) => set('q', v)} />
+<div class="grid items-start gap-8 lg:grid-cols-12">
+  <aside aria-label="Filtre" class={cn('rounded-lg border bg-card p-6 max-sm:p-4 lg:sticky lg:top-24 lg:col-span-4 lg:block lg:max-h-[calc(100dvh-7rem)] lg:overflow-y-auto lg:overscroll-contain', !filtersOpen && 'hidden')}>
+    <form class="grid gap-4" id="filters" onsubmit={(e) => e.preventDefault()}>
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="m-0 text-xl leading-7 font-semibold">Filtre</h2>
+        <div class="flex items-center gap-1">
+          <Button variant="link" size="sm" onclick={reset}>Nulstil filtre</Button>
+          <Button variant="outline" size="sm" onclick={copy}>{copied ? 'Link kopieret' : 'Kopiér link'}</Button>
         </div>
-        <div class="space-y-1.5">
-          <Label for="price">Maks. pris (kr.)</Label>
-          <NumberInput id="price" min={0} largeStep={10000} value={priceMax ?? null} onValueChange={(v) => set('price', v == null ? null : String(v))} />
-        </div>
+      </div>
+      <div class="grid gap-1.5">
+        <Label for="q" class="font-semibold">Søg mærke eller model</Label>
+        <Input id="q" type="search" placeholder="Fx Ioniq 5, Škoda" value={q} onValueChange={(v) => set('q', v)} />
+      </div>
+      <div class="grid gap-1.5">
+        <Label for="price" class="font-semibold">Maks. pris (kr.)</Label>
+        <NumberInput id="price" min={0} largeStep={10000} value={priceMax ?? null} onValueChange={(v) => set('price', v == null ? null : String(v))} />
+      </div>
+      <div class="grid gap-4 border-t pt-4">
         {#each prominent as f}{@render control(f)}{/each}
-        <Separator />
-        <Explain label="Avancerede filtre">
-          <div class="space-y-4">
+      </div>
+      <div class="border-t pt-2">
+        <Explain label="Avancerede filtre ({advanced.length} egenskaber)" large>
+          <div class="grid gap-4 pt-2">
             {#each groups as g}
-              <h3 class="mb-0">{g}</h3>
+              <h3 class="eyebrow m-0 mt-2 uppercase">{g}</h3>
               {#each advanced.filter((f) => f.group === g) as f}{@render control(f)}{/each}
             {/each}
           </div>
         </Explain>
-        <div class="flex flex-wrap gap-2">
-          <Button variant="outline" size="sm" onclick={reset}>Nulstil filtre</Button>
-          <Button variant="outline" size="sm" onclick={copy}>Kopiér link</Button>
-        </div>
-        <p class="text-sm text-muted-foreground">Filtre i forskellige grupper kombineres med OG; flere valg i samme gruppe med ELLER. Linket indeholder kun offentlige filtre.</p>
-      </form>
-    </Card.Content>
-  </Card.Root>
+      </div>
+      <p class="m-0 text-sm text-muted-foreground">Filtre i forskellige grupper kombineres med OG; flere valg i samme gruppe med ELLER. Linket indeholder kun offentlige filtre.</p>
+    </form>
+  </aside>
 
-  <section aria-labelledby="res" class="space-y-4">
-    <div class="flex flex-wrap items-end justify-between gap-3">
-      <h2 id="res" class="m-0" aria-live="polite">{sorted.length} resultater</h2>
-      <div class="grid gap-1.5">
-        <Label for="sort">Sortér</Label>
+  <section aria-labelledby="res" class="grid gap-4 lg:col-span-8">
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <h2 id="res" class="m-0 tabular-nums" aria-live="polite">{sorted.length} resultater</h2>
+      <div class="flex items-center gap-3">
+        <Label for="sort" class="font-semibold">Sortér</Label>
         <Select id="sort" value={sort} onValueChange={(v) => set('sort', v)} class="min-w-52" items={SORTS} />
       </div>
     </div>
@@ -230,19 +239,19 @@
       <ul class="m-0 flex list-none flex-wrap gap-2 p-0" aria-label="Aktive filtre">
         {#each active as a}
           <li>
-            <Badge variant="secondary" class="h-auto gap-1 py-0.5 pr-0.5 text-sm">
+            <Badge variant="secondary" class="h-8 gap-1 pr-1 pl-3">
               {a.label}
-              <Button variant="ghost" size="icon-xs" aria-label="Fjern filter {a.label}" onclick={() => set(a.key, null)}><X /></Button>
+              <Button variant="ghost" size="icon-xs" class="rounded-full text-current" aria-label="Fjern filter {a.label}" onclick={() => set(a.key, null)}><X /></Button>
             </Badge>
           </li>
         {/each}
       </ul>
     {/if}
     {#if result.unknownOnly}
-      <p class="text-sm" role="status">ℹ {result.unknownOnly} bil(er) udelukkes alene fordi en filterværdi er ukendt (ikke fordi de fejler filteret).</p>
+      <Notice tone="info" role="status">{result.unknownOnly} bil(er) udelukkes alene fordi en filterværdi er ukendt (ikke fordi de fejler filteret).</Notice>
     {/if}
     {#if sorted.length}
-      <div class="grid grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-4">{#each sorted as id (id)}<CarCard {id} />{/each}</div>
+      <div class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,300px),1fr))] gap-6 max-sm:gap-4">{#each sorted as id (id)}<CarCard {id} />{/each}</div>
     {:else}
       <Card.Root role="status" class="text-base">
         <Card.Content>
