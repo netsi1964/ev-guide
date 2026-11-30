@@ -188,7 +188,7 @@
   <SlidersHorizontal aria-hidden="true" /> Filtre {active.length ? `(${active.length})` : ''} · {sorted.length} resultater
 </Button>
 <div class="grid items-start gap-6 lg:grid-cols-[300px_1fr]">
-  <Card.Root class={cn('text-base lg:sticky lg:top-20 lg:block', !filtersOpen && 'hidden')}>
+  <Card.Root class={cn('text-base lg:sticky lg:top-20 lg:block lg:max-h-[calc(100dvh-6rem)] lg:overflow-y-auto lg:overscroll-contain', !filtersOpen && 'hidden')}>
     <Card.Content>
       <form class="space-y-4" id="filters" onsubmit={(e) => e.preventDefault()} aria-label="Filtre">
         <div class="space-y-1.5">
