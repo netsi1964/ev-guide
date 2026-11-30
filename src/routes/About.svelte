@@ -59,7 +59,7 @@
 </ul>
 
 <h2>Privatliv</h2>
-<p>Ingen konti, ingen brugersporing og ingen annoncer. Din profil, dit budget og din nuværende bil gemmes kun i denne browser (LocalStorage) og sendes aldrig i delingslinks. Hosten kan føre almindelig serverlog (fx IP-adresse og tidspunkt) efter sin egen standard. Anbefalinger påvirkes aldrig af betalte placeringer.</p>
+<p>Ingen konti, ingen brugersporing og ingen annoncer. Din profil, dit budget og din nuværende bil gemmes kun i denne browser (LocalStorage) og sendes aldrig i delingslinks. Bruger du «Åbn sammenligning i ChatGPT», sendes bildata til ChatGPT (OpenAI) – og din profil kun, hvis du selv sætter flueben ved det. Hosten kan føre almindelig serverlog (fx IP-adresse og tidspunkt) efter sin egen standard. Anbefalinger påvirkes aldrig af betalte placeringer.</p>
 {#if app.storage !== 'ok'}
   <Notice role="alert" class="my-3">Lokal lagring er {app.storage === 'full' ? 'fuld' : 'blokeret'}. Din profil kan ikke gemmes; den gælder kun, til du lukker siden.</Notice>
 {/if}

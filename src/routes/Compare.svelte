@@ -15,6 +15,7 @@
   import { NativeSelect, NativeSelectOption } from '$lib/components/ui/native-select';
   import Evidence from '../components/Evidence.svelte';
   import Explain from '../components/Explain.svelte';
+  import AskChatGpt from '../components/AskChatGpt.svelte';
 
   const urlIds = $derived((router.params.get('ids') ?? '').split(',').filter((x) => x && idx.variant(x)).slice(0, 3));
   const ids = $derived(urlIds.length ? urlIds : app.compare);
@@ -110,7 +111,10 @@
     </Card.Content>
   </Card.Root>
 
-  <Card.Root class="mt-4 py-0">
+  <AskChatGpt {ids} />
+
+  <h2>Alle kriterier</h2>
+  <Card.Root class="py-0">
     <Table.Root>
       <Table.Caption class="sr-only">Sammenligning af valgte varianter</Table.Caption>
       <Table.Header class="bg-muted/60">
