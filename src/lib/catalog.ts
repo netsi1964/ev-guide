@@ -136,6 +136,12 @@ export function dkk(n: number): string {
   return `${Math.round(n).toLocaleString('da-DK')} kr.`;
 }
 
+const DRIVETRAIN_DA: Record<Variant['drivetrain'], string> = { fwd: 'forhjulstræk', rwd: 'baghjulstræk', awd: 'firhjulstræk', unknown: 'træk ukendt' };
+
+export function drivetrainLabel(v: Pick<Variant, 'drivetrain'>): string {
+  return DRIVETRAIN_DA[v.drivetrain];
+}
+
 export function variantName(v: Variant): string {
   return `${v.brand} ${v.model} ${v.trim}`.trim();
 }

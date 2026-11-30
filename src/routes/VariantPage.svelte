@@ -1,6 +1,6 @@
 <script lang="ts">
   import { app, catalog, idx, today } from '../lib/state.svelte';
-  import { dkk, formatValue, variantName } from '../lib/catalog';
+  import { dkk, formatValue, variantName, drivetrainLabel } from '../lib/catalog';
   import { costFor } from '../lib/recommend';
   import * as Card from '$lib/components/ui/card';
   import * as Table from '$lib/components/ui/table';
@@ -29,7 +29,7 @@
   <div class="grid items-start gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
     <div>
       <h1>{variantName(v)}</h1>
-      <p class="text-muted-foreground">{v.generation} · {v.model_year ?? 'årgang ukendt'} · batteri {v.battery_key} · {v.drivetrain.toUpperCase()}</p>
+      <p class="text-muted-foreground">{v.generation} · {v.model_year ?? 'årgang ukendt'} · batteri {v.battery_key} · {drivetrainLabel(v)}</p>
     </div>
     <CarImage {id} credit="full" eager />
   </div>

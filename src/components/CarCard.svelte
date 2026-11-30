@@ -1,6 +1,6 @@
 <script lang="ts">
   import { idx, today } from '../lib/state.svelte';
-  import { dkk, variantName, formatValue } from '../lib/catalog';
+  import { dkk, variantName, formatValue, drivetrainLabel } from '../lib/catalog';
   import * as Card from '$lib/components/ui/card';
   import { Badge } from '$lib/components/ui/badge';
   import { Button } from '$lib/components/ui/button';
@@ -17,7 +17,7 @@
   <CarImage {id} class="mx-4" />
   <Card.Header>
     <Card.Title class="text-lg"><a href="/variant/{id}">{variantName(v)}</a></Card.Title>
-    <Card.Description>{v.generation} · {v.model_year ?? 'årgang ukendt'} · {v.drivetrain.toUpperCase()}</Card.Description>
+    <Card.Description>{v.generation} · {v.model_year ?? 'årgang ukendt'} · {drivetrainLabel(v)}</Card.Description>
   </Card.Header>
   <Card.Content class="space-y-2">
     <p class="m-0 flex flex-wrap items-center gap-2">
