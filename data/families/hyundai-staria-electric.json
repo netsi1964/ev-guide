@@ -1,0 +1,129 @@
+{
+  "family": "hyundai-staria-electric",
+  "variants": [
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "market": "DK",
+      "brand": "Hyundai",
+      "model": "Staria Electric",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Shuttle 84 kWh 218 hk (9 pers.)",
+      "battery_key": "84kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "hyundai-staria-electric-shuttle-84kwh-218hk-list",
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "kind": "list",
+      "price_dkk": 429995,
+      "delivery_dkk": null,
+      "conditions": "Startpris ifølge modelsiden: «STARIA Electric har en startpris på 429.995 kr. for Shuttle-modellen» (også vist som «Fra 429.995 kr.»). Leveringsomkostninger ikke oplyst. Ingen prislistedato oplyst – aflæst 2026-11-29. Luxury og VIP har ingen pris i kilden.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-hyundai-staria-electric-modelside",
+      "checked_at": "2026-11-29T20:06:24Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "range_wltp_km",
+      "value": 430,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-electric-modelside",
+      "checked_at": "2026-11-29T20:06:24Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Kilden: «forventet WLTP-rækkevidde på op til 430 km»; oplyst for STARIA Electric 84 kWh, 218 hk uden udstyrsniveau"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "consumption_mixed",
+      "value": 21.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-electric-modelside",
+      "checked_at": "2026-11-29T20:06:24Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "218 Wh/km omregnet; oplyst for «Staria PV BEV» uden udstyrsniveau"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "seats",
+      "value": 9,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-electric-modelside",
+      "checked_at": "2026-11-29T20:06:24Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "STARIA Electric Shuttle har plads til op til 9 personer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-electric-modelside",
+      "checked_at": "2026-11-29T20:06:24Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "11 kW AC-ombordlader"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "dc_10_80_min",
+      "value": 20,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-electric-modelside",
+      "checked_at": "2026-11-29T20:06:24Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "note": "Kilden: «fra 10 til 80 % på omkring 20 minutter» under optimale forhold (cirka-værdi)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-electric-modelside",
+      "checked_at": "2026-11-29T20:06:24Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "anhængervægt på op til 2.000 kg (med bremser)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

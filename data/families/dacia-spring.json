@@ -1,0 +1,44 @@
+{
+  "family": "dacia-spring",
+  "variants": [
+    {
+      "variant_id": "dacia-spring-27-5kwh-80hk",
+      "market": "DK",
+      "brand": "Dacia",
+      "model": "Spring",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "27,5 kWh 80 hk",
+      "battery_key": "27.5kwh",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "dacia-spring-27-5kwh-80hk-list",
+      "variant_id": "dacia-spring-27-5kwh-80hk",
+      "kind": "list",
+      "price_dkk": 145990,
+      "delivery_dkk": null,
+      "conditions": "«Fra»-pris fra modelsiden («Ny Spring fra 145.990 Kr.*»), stjernenoten gælder Dacia Spring 27,5 kWh, 80 hk. Udstyrsniveau ikke oplyst. Leveringsomkostninger ikke oplyst. Ingen prislistedato oplyst – aflæst 2026-11-29 (prisliste-PDF er linket, men ikke hentet).",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-dacia-spring-modelside",
+      "checked_at": "2026-11-29T20:30:00Z"
+    }
+  ],
+  "observations": [
+    { "variant_id": "dacia-spring-27-5kwh-80hk", "facet_id": "range_wltp_km", "value": 250, "unit": "km", "evidence_kind": "factory", "source_id": "src-dacia-spring-modelside", "checked_at": "2026-11-29T20:30:00Z", "tested_at": null, "context": { "method": "WLTP", "source_text": "«rækkevidde op til 250 km (bl. kørsel WLTP)»", "range_note": "Kilden angiver «op til» og «afhængigt af version»; ingen lavere værdi oplyst" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "dacia-spring-27-5kwh-80hk", "facet_id": "consumption_mixed", "value": 12.7, "unit": "kWh/100 km", "evidence_kind": "factory", "source_id": "src-dacia-spring-modelside", "checked_at": "2026-11-29T20:30:00Z", "tested_at": null, "context": { "method": "WLTP", "source_text": "«forbrug 12,7 kWh/100 km»" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "dacia-spring-27-5kwh-80hk", "facet_id": "tax_half_year_dkk", "value": 460, "unit": "kr.", "evidence_kind": "factory", "source_id": "src-dacia-spring-modelside", "checked_at": "2026-11-29T20:30:00Z", "tested_at": null, "context": { "source_text": "«CO₂-ejerafgift 460 kr./halvår»" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "dacia-spring-27-5kwh-80hk", "facet_id": "dc_10_80_min", "value": null, "unit": "min", "evidence_kind": "factory", "source_id": "src-dacia-spring-modelside", "checked_at": "2026-11-29T20:30:00Z", "tested_at": null, "context": { "note": "Kilden oplyser kun «ladetid 15-80 % v. max-DC: 28 min.» – ikke 10–80 %. Maks. DC-effekt i kW er ikke oplyst." }, "applicability": "exact", "missing_reason": "not_published" },
+    { "variant_id": "dacia-spring-27-5kwh-80hk", "facet_id": "seats", "value": 4, "unit": "stk.", "evidence_kind": "factory", "source_id": "src-dacia-spring-modelside", "checked_at": "2026-11-29T20:30:00Z", "tested_at": null, "context": { "source_text": "«4 sæder i fuld størrelse»" }, "applicability": "model_level", "missing_reason": null },
+    { "variant_id": "dacia-spring-27-5kwh-80hk", "facet_id": "trunk_l", "value": 325, "unit": "l", "evidence_kind": "factory", "source_id": "src-dacia-spring-modelside", "checked_at": "2026-11-29T20:30:00Z", "tested_at": null, "context": { "source_text": "«et bagagerum på 325 liter²»", "note": "Samme side angiver også «Op til 337 L» som maksimal volumen uden bagagerumsafdækning og med dækreparationssæt" }, "applicability": "model_level", "missing_reason": null },
+    { "variant_id": "dacia-spring-27-5kwh-80hk", "facet_id": "length_mm", "value": 3850, "unit": "mm", "evidence_kind": "factory", "source_id": "src-dacia-spring-modelside", "checked_at": "2026-11-29T20:30:00Z", "tested_at": null, "context": { "source_text": "«en længde på 3,85 m»", "note": "Angivet i meter med to decimaler" }, "applicability": "model_level", "missing_reason": null },
+    { "variant_id": "dacia-spring-27-5kwh-80hk", "facet_id": "turning_radius_m", "value": 9.9, "unit": "m", "evidence_kind": "factory", "source_id": "src-dacia-spring-modelside", "checked_at": "2026-11-29T20:30:00Z", "tested_at": null, "context": { "source_text": "«en venderadius på 9,90 m»", "note": "Kilden kalder det radius; størrelsen tyder på at det reelt er vendediameter – bør verificeres redaktionelt. Kantsten/væg ikke angivet" }, "applicability": "model_level", "missing_reason": null }
+  ]
+}

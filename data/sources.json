@@ -1,5 +1,14 @@
 [
   {
+    "source_id": "src-dacia-spring-modelside",
+    "url": "https://www.dacia.dk/biler/spring",
+    "publisher": "Dacia Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside Dacia Spring: «fra»-pris, WLTP-rækkevidde, forbrug, ejerafgift, ladetid 15–80 %, antal sæder, bagagerum, længde og venderadius. Ingen prislistedato; udstyrsniveau ikke oplyst."
+  },
+  {
     "source_id": "src-cupra-born-prisliste",
     "url": "https://www.cupra.dk/prisliste/born/",
     "publisher": "Cupra Danmark (Skandinavisk Motor Co.)",
@@ -88,6 +97,24 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Priser, udstyr og specifikationer Ioniq 6 (revideret ?): pris inkl. levering, rækkevidde, forbrug, ejerafgift, mål."
+  },
+  {
+    "source_id": "src-hyundai-ioniq-5-n-modelside",
+    "url": "https://www.hyundai.dk/modeller/ioniq-5-n",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside Ioniq 5 N: vejl. udsalgspris (billånseksempel), rækkevidde, forbrug, motor, batteri, ladeeffekt, ladetid 10–80 % og mål. Ingen prislistedato."
+  },
+  {
+    "source_id": "src-hyundai-staria-electric-modelside",
+    "url": "https://www.hyundai.dk/modeller/staria-electric",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside Staria Electric: startpris for Shuttle, forventet WLTP-rækkevidde, forbrug, batteri/motor, AC-lader, ladetid 10–80 % (ca.), sæder, bagagerum og anhængervægt. Ingen prislistedato; kun Shuttle har pris."
   },
   {
     "source_id": "src-leapmotor-b03x",
@@ -223,5 +250,68 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Prisliste-PDF for G6 (publiceret 2025-12-05): frapriser, WLTP, ladeeffekt, trækvægt, længde, højde, forbrug, ejerafgift. Nyere prisliste kan findes."
+  },
+  {
+    "source_id": "src-citroen-e-c3-modelside",
+    "url": "https://www.citroen.dk/modeller/e-C3.html",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside Citroën ë-C3: fremhævede varianter med kontantpris, WLTP-rækkevidde, forbrug, ejerafgift, ladeeffekt; FAQ med længde, frihøjde, bagagerum og antal pladser. Ingen prislistedato."
+  },
+  {
+    "source_id": "src-citroen-e-c3-aircross-modelside",
+    "url": "https://www.citroen.dk/modeller/e-c3-aircross.html",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside Citroën ë-C3 Aircross: udstyrsniveauer med kontantpris, kampagne (gyldig til 2026-12-31), WLTP-rækkevidde, forbrug, ejerafgift, ladeeffekt; FAQ med længde, højde og bagagerum. Ingen prislistedato."
+  },
+  {
+    "source_id": "src-citroen-e-c5-aircross-modelside",
+    "url": "https://www.citroen.dk/modeller/e-c5-aircross.html",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside Citroën ë-C5 Aircross: fremhævede varianter med kontantpris, effekt, batteri, WLTP-rækkevidde, forbrug, ejerafgift, ladeeffekt; FAQ med mål, bagagerum og anhængervægt. Ingen prislistedato."
+  },
+  {
+    "source_id": "src-citroen-e-berlingo-modelside",
+    "url": "https://www.citroen.dk/modeller/e-berlingo.html",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside Citroën ë-Berlingo (personbil): fremhævede varianter med kontantpris, WLTP-rækkevidde, forbrug, ejerafgift og DC-ladeeffekt. Ingen prislistedato."
+  },
+  {
+    "source_id": "src-fiat-grande-panda-modelside",
+    "url": "https://www.fiat.dk/modeller/grande-panda-electric",
+    "publisher": "Fiat Danmark (Wismo Automotive A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside Fiat Grande Panda (elektrisk): La Prima 113 hk med kontantpris («gælder så længe lager haves»), WLTP-rækkevidde, forbrug, ejerafgift, AC/DC-ladeeffekt; tekniske specifikationer med længde, bredde, højde, bagagerum og antal pladser. Ingen prislistedato."
+  },
+  {
+    "source_id": "src-honda-e-ny1-specifikationer",
+    "url": "https://www.honda.dk/cars/new/e-ny1-electric-suv/specifications.html",
+    "publisher": "Honda Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Specifikationsside Honda e:Ny1 (Elegance, Advance): «fra»-pris, WLTP-rækkevidde, forbrug, batteri (brutto/ikke angivet), DC/AC-ladeeffekt, ladetid 10–80 %, mål, frihøjde, venderadius, bagagerum (VDA), vægt og sæder."
+  },
+  {
+    "source_id": "src-honda-e-ny1-konfigurator",
+    "url": "https://www.honda.dk/cars/new/e-ny1-electric-suv/configurator.html",
+    "publisher": "Honda Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Konfigurator Honda e:Ny1: vejledende udsalgspris pr. udstyrsniveau (Elegance, Advance), farvetillæg og grøn ejerafgift pr. år. Ingen prislistedato; levering ikke oplyst."
   }
 ]

@@ -1,0 +1,83 @@
+{
+  "family": "citroen-e-c3",
+  "variants": [
+    {
+      "variant_id": "citroen-e-c3-iconic-30kwh",
+      "market": "DK",
+      "brand": "Citroën",
+      "model": "ë-C3",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Iconic 30 kWh 113 hk",
+      "battery_key": "30kwh",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "citroen-e-c3-vtr-sport-44kwh",
+      "market": "DK",
+      "brand": "Citroën",
+      "model": "ë-C3",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "VTR Sport 44 kWh 113 hk",
+      "battery_key": "44kwh",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "citroen-e-c3-iconic-30kwh-list",
+      "variant_id": "citroen-e-c3-iconic-30kwh",
+      "kind": "list",
+      "price_dkk": 142990,
+      "delivery_dkk": null,
+      "conditions": "Kontantpris fra modelsiden; «Prisen gælder så længe lager haves». Inkl. 8 års serviceaktiveret garanti (Citroën Care). Leveringsomkostninger ikke oplyst. Ingen prislistedato oplyst – aflæst 2026-11-29.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-citroen-e-c3-modelside",
+      "checked_at": "2026-11-29T19:55:00Z"
+    },
+    {
+      "offer_id": "citroen-e-c3-vtr-sport-44kwh-list",
+      "variant_id": "citroen-e-c3-vtr-sport-44kwh",
+      "kind": "list",
+      "price_dkk": 169990,
+      "delivery_dkk": null,
+      "conditions": "Kontantpris fra modelsiden; «Prisen gælder så længe lager haves». Inkl. 8 års serviceaktiveret garanti (Citroën Care). Leveringsomkostninger ikke oplyst. Ingen prislistedato oplyst – aflæst 2026-11-29. Varianttitlen siger «42 kWh», men modelsidens elspecifikationer og FAQ angiver 44 kWh for 320 km-versionen.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-citroen-e-c3-modelside",
+      "checked_at": "2026-11-29T19:55:00Z"
+    }
+  ],
+  "observations": [
+    { "variant_id": "citroen-e-c3-iconic-30kwh", "facet_id": "range_wltp_km", "value": 204, "unit": "km", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "method": "WLTP", "range_note": "Varianttitlen siger «op til 206 km», mens forbrugsteksten og elspecifikationerne siger 204 km; laveste værdi er brugt" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-iconic-30kwh", "facet_id": "consumption_mixed", "value": 17.3, "unit": "kWh/100 km", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "method": "WLTP" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-iconic-30kwh", "facet_id": "tax_half_year_dkk", "value": 460, "unit": "kr.", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": {}, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-iconic-30kwh", "facet_id": "dc_peak_kw", "value": 30, "unit": "kW", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "note": "Ladetid DC maks. 30 kW, 20–80 % ned til 36 min." }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-iconic-30kwh", "facet_id": "ac_kw", "value": 11, "unit": "kW", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "note": "Ladetid AC maks. 11 kW, 20–80 % ned til 1 t. 40 min." }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-iconic-30kwh", "facet_id": "length_mm", "value": 4010, "unit": "mm", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«en kompakt længde på 4,01 meter»", "note": "Angivet i meter med to decimaler" }, "applicability": "model_level", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-iconic-30kwh", "facet_id": "ground_clearance_mm", "value": 163, "unit": "mm", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«Den forhøjede frihøjde på 163 mm»" }, "applicability": "model_level", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-iconic-30kwh", "facet_id": "trunk_l", "value": 310, "unit": "l", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«Bagagerummet rummer 310 liter, uanset hvilken drivlinje du vælger»", "note": "Under bagagerumshylden" }, "applicability": "model_level", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-iconic-30kwh", "facet_id": "trunk_seats_down_l", "value": 1180, "unit": "l", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«bagsæderne kan klappes ned, så bagagerumsvolumen vokser til op til 1.180 liter»" }, "applicability": "model_level", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-iconic-30kwh", "facet_id": "seats", "value": 5, "unit": "stk.", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«ë-C3 godkendt til fem personer»" }, "applicability": "model_level", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-vtr-sport-44kwh", "facet_id": "range_wltp_km", "value": 320, "unit": "km", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "method": "WLTP" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-vtr-sport-44kwh", "facet_id": "consumption_mixed", "value": 16.8, "unit": "kWh/100 km", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "method": "WLTP" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-vtr-sport-44kwh", "facet_id": "tax_half_year_dkk", "value": 460, "unit": "kr.", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": {}, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-vtr-sport-44kwh", "facet_id": "dc_peak_kw", "value": 100, "unit": "kW", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "note": "Ladetid DC maks. 100 kW, 20–80 % ned til 26 min." }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-vtr-sport-44kwh", "facet_id": "ac_kw", "value": 11, "unit": "kW", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "note": "Ladetid AC maks. 11 kW, 20–80 % ned til 2 t. 50 min." }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-vtr-sport-44kwh", "facet_id": "length_mm", "value": 4010, "unit": "mm", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«en kompakt længde på 4,01 meter»", "note": "Angivet i meter med to decimaler" }, "applicability": "model_level", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-vtr-sport-44kwh", "facet_id": "ground_clearance_mm", "value": 163, "unit": "mm", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«Den forhøjede frihøjde på 163 mm»" }, "applicability": "model_level", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-vtr-sport-44kwh", "facet_id": "trunk_l", "value": 310, "unit": "l", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«Bagagerummet rummer 310 liter, uanset hvilken drivlinje du vælger»", "note": "Under bagagerumshylden" }, "applicability": "model_level", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-vtr-sport-44kwh", "facet_id": "trunk_seats_down_l", "value": 1180, "unit": "l", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«bagsæderne kan klappes ned, så bagagerumsvolumen vokser til op til 1.180 liter»" }, "applicability": "model_level", "missing_reason": null },
+    { "variant_id": "citroen-e-c3-vtr-sport-44kwh", "facet_id": "seats", "value": 5, "unit": "stk.", "evidence_kind": "factory", "source_id": "src-citroen-e-c3-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«ë-C3 godkendt til fem personer»" }, "applicability": "model_level", "missing_reason": null }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "family": "honda-e-ny1",
+  "variants": [
+    {
+      "variant_id": "honda-e-ny1-elegance-68-8kwh",
+      "market": "DK",
+      "brand": "Honda",
+      "model": "e:Ny1",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Elegance 68,8 kWh 204 hk",
+      "battery_key": "68-8kwh",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "honda-e-ny1-advance-68-8kwh",
+      "market": "DK",
+      "brand": "Honda",
+      "model": "e:Ny1",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Advance 68,8 kWh 204 hk",
+      "battery_key": "68-8kwh",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "honda-e-ny1-elegance-68-8kwh-list",
+      "variant_id": "honda-e-ny1-elegance-68-8kwh",
+      "kind": "list",
+      "price_dkk": 229900,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris fra konfiguratoren, ekskl. monteringsomkostninger for valgt ekstraudstyr; metallak (Crystal Black Pearl m.fl.) +5.000 kr., Aqua Topaz metallic 0 kr. Levering ikke oplyst. Honda markedsfører prisen som «pakkepris» inkl. vinterhjul (min. værdi 14.250 kr.) og 5 års service (maks. 100.000 km) uden slutdato. Ingen prislistedato.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-honda-e-ny1-konfigurator",
+      "checked_at": "2026-11-29T19:32:10Z"
+    },
+    {
+      "offer_id": "honda-e-ny1-advance-68-8kwh-list",
+      "variant_id": "honda-e-ny1-advance-68-8kwh",
+      "kind": "list",
+      "price_dkk": 254900,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris fra konfiguratoren, ekskl. monteringsomkostninger for valgt ekstraudstyr; metallak (Crystal Black Pearl m.fl.) +5.000 kr., Aqua Topaz metallic 0 kr. Levering ikke oplyst. Honda markedsfører prisen som «pakkepris» inkl. vinterhjul (min. værdi 14.250 kr.) og 5 års service (maks. 100.000 km) uden slutdato. Ingen prislistedato.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-honda-e-ny1-konfigurator",
+      "checked_at": "2026-11-29T19:32:10Z"
+    }
+  ],
+  "observations": [
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "range_wltp_km", "value": 412, "unit": "km", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "method": "WLTP", "note": "Blandet kørsel" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "consumption_mixed", "value": 18.2, "unit": "kWh/100 km", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "method": "WLTP", "note": "Blandet kørsel («EV Driftseffektivitet»)" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "dc_peak_kw", "value": 78, "unit": "kW", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "source_text": "Maks DC hurtigopladnings kapacitet (kW): 78 Kw" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "dc_10_80_min", "value": 45, "unit": "min", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "soc": "10-80%", "charger_kw": 100, "temperature_c": 25, "note": "«ca. 45 minutter» med 100 kW DC-oplader under optimale forhold (ca. 25 °C)" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "ac_kw", "value": 11, "unit": "kW", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "note": "Indbygget oplader 11 kW AC, 1- og 3-faset; 10–80 % ca. 6 timer" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "tax_half_year_dkk", "value": 420, "unit": "kr.", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-konfigurator", "checked_at": "2026-11-29T19:32:10Z", "tested_at": null, "context": { "note": "Kilden oplyser «Grøn ejerafgift kr. 840,- pr. år» for modellen; halveret til halvår" }, "applicability": "model_level", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "length_mm", "value": 4387, "unit": "mm", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": {}, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "width_mm", "value": 1790, "unit": "mm", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "note": "«Samlet bredde»; spejlstatus ikke angivet i kilden" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "height_mm", "value": 1584, "unit": "mm", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "note": "Ulæsset" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "wheelbase_mm", "value": 2607, "unit": "mm", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": {}, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "ground_clearance_mm", "value": 135, "unit": "mm", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "note": "Ulastet; fuldt lastet 111,3 mm" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "turning_radius_m", "value": 11.6, "unit": "m", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "source_text": "Venderadius - ved karosseri", "note": "Målt ved karosseri (vægmål)" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "seats", "value": 5, "unit": "stk.", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": {}, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "trunk_l", "value": 361, "unit": "l", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "method": "VDA", "note": "Bagsæde oprejst" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "trunk_seats_down_l", "value": 1176, "unit": "l", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "method": "VDA", "note": "Bagsæde klappet ned, læsset til tag; til vindueshøjde 801 l" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-elegance-68-8kwh", "facet_id": "kerb_weight_kg", "value": 1730, "unit": "kg", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "source_text": "Køreklar vægt", "note": "Totalvægt 2.080 kg" }, "applicability": "exact", "missing_reason": null },
+
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "range_wltp_km", "value": 412, "unit": "km", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "method": "WLTP", "note": "Blandet kørsel" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "consumption_mixed", "value": 18.2, "unit": "kWh/100 km", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "method": "WLTP", "note": "Blandet kørsel («EV Driftseffektivitet»)" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "dc_peak_kw", "value": 78, "unit": "kW", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "source_text": "Maks DC hurtigopladnings kapacitet (kW): 78 Kw" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "dc_10_80_min", "value": 45, "unit": "min", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "soc": "10-80%", "charger_kw": 100, "temperature_c": 25, "note": "«ca. 45 minutter» med 100 kW DC-oplader under optimale forhold (ca. 25 °C)" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "ac_kw", "value": 11, "unit": "kW", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "note": "Indbygget oplader 11 kW AC, 1- og 3-faset; 10–80 % ca. 6 timer" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "tax_half_year_dkk", "value": 420, "unit": "kr.", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-konfigurator", "checked_at": "2026-11-29T19:32:10Z", "tested_at": null, "context": { "note": "Kilden oplyser «Grøn ejerafgift kr. 840,- pr. år» for modellen; halveret til halvår" }, "applicability": "model_level", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "length_mm", "value": 4387, "unit": "mm", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": {}, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "width_mm", "value": 1790, "unit": "mm", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "note": "«Samlet bredde»; spejlstatus ikke angivet i kilden" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "height_mm", "value": 1584, "unit": "mm", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "note": "Ulæsset" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "wheelbase_mm", "value": 2607, "unit": "mm", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": {}, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "ground_clearance_mm", "value": 135, "unit": "mm", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "note": "Ulastet; fuldt lastet 112,6 mm" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "turning_radius_m", "value": 11.6, "unit": "m", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "source_text": "Venderadius - ved karosseri", "note": "Målt ved karosseri (vægmål)" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "seats", "value": 5, "unit": "stk.", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": {}, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "trunk_l", "value": 344, "unit": "l", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "method": "VDA", "note": "Bagsæde oprejst" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "trunk_seats_down_l", "value": 1136, "unit": "l", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "method": "VDA", "note": "Bagsæde klappet ned, læsset til tag; til vindueshøjde 784 l" }, "applicability": "exact", "missing_reason": null },
+    { "variant_id": "honda-e-ny1-advance-68-8kwh", "facet_id": "kerb_weight_kg", "value": 1730, "unit": "kg", "evidence_kind": "factory", "source_id": "src-honda-e-ny1-specifikationer", "checked_at": "2026-11-29T19:32:04Z", "tested_at": null, "context": { "source_text": "Køreklar vægt", "note": "Totalvægt 2.080 kg" }, "applicability": "exact", "missing_reason": null }
+  ]
+}

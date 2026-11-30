@@ -1,0 +1,161 @@
+{
+  "family": "hyundai-ioniq-5-n",
+  "variants": [
+    {
+      "variant_id": "hyundai-ioniq-5-n-84kwh",
+      "market": "DK",
+      "brand": "Hyundai",
+      "model": "Ioniq 5 N",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "N 84 kWh 478 kW (op til 650 hk med N Grin Boost)",
+      "battery_key": "84kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "hyundai-ioniq-5-n-84kwh-list",
+      "variant_id": "hyundai-ioniq-5-n-84kwh",
+      "kind": "list",
+      "price_dkk": 539995,
+      "delivery_dkk": null,
+      "conditions": "Vejl. udsalgspris for IONIQ 5 N 84 kWh ifølge billånseksemplet på modelsiden (også vist som «Fra 539.995 kr.»). Leveringsomkostninger ikke oplyst. Ingen prislistedato oplyst – aflæst 2026-11-29.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-hyundai-ioniq-5-n-modelside",
+      "checked_at": "2026-11-29T20:06:24Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "hyundai-ioniq-5-n-84kwh",
+      "facet_id": "range_wltp_km",
+      "value": 448,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-5-n-modelside",
+      "checked_at": "2026-11-29T20:06:24Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Kilden: «Op til 448 km elektrisk rækkevidde»; WLTP nævnes ikke udtrykkeligt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-n-84kwh",
+      "facet_id": "consumption_mixed",
+      "value": 21.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-5-n-modelside",
+      "checked_at": "2026-11-29T20:06:24Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "212 Wh/km omregnet (lovpligtig forbrugsnote på modelsiden)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-n-84kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 220,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-5-n-modelside",
+      "checked_at": "2026-11-29T20:06:24Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden: «Op til 220 kW ved brug af 350 kW ladestander»"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-n-84kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 18,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-5-n-modelside",
+      "checked_at": "2026-11-29T20:06:24Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "note": "Kilden: «10-80% på ned til 18 minutter»"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-n-84kwh",
+      "facet_id": "length_mm",
+      "value": 4715,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-5-n-modelside",
+      "checked_at": "2026-11-29T20:06:24Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "Længde: 4,715 m"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-n-84kwh",
+      "facet_id": "width_mm",
+      "value": 1940,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-5-n-modelside",
+      "checked_at": "2026-11-29T20:06:24Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "Bredde: 1,940 m",
+        "note": "Bredde; spejlstatus ikke angivet i kilden"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-n-84kwh",
+      "facet_id": "height_mm",
+      "value": 1585,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-5-n-modelside",
+      "checked_at": "2026-11-29T20:06:24Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "Højde: 1,585 m"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-n-84kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 3000,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-5-n-modelside",
+      "checked_at": "2026-11-29T20:06:24Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "Akselafstand: 3 m",
+        "note": "Kilden angiver kun «3 m» (afrundet)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}
