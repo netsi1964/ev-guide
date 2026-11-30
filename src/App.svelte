@@ -8,6 +8,7 @@
   import { Button } from '$lib/components/ui/button';
   import { cn } from '$lib/utils';
   import Notice from './components/Notice.svelte';
+  import Disclaimer from './components/Disclaimer.svelte';
   import Home from './routes/Home.svelte';
   import Find from './routes/Find.svelte';
   import Explore from './routes/Explore.svelte';
@@ -85,3 +86,4 @@
     </div>
   </aside>
 {/if}
+<Disclaimer />

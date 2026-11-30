@@ -4,10 +4,16 @@
   import * as Table from '$lib/components/ui/table';
   import { Button } from '$lib/components/ui/button';
   import Notice from '../components/Notice.svelte';
+  import DisclaimerText from '../components/DisclaimerText.svelte';
   let confirmed = $state(false);
 </script>
 
-<h1>Dækning, kilder og privatliv</h1>
+<h1>Dækning, kilder, ansvar og privatliv</h1>
+<h2>Ansvarsfraskrivelse</h2>
+<Card.Root class="text-base">
+  <Card.Content><DisclaimerText /></Card.Content>
+</Card.Root>
+
 <h2>Katalogets dækning</h2>
 <Card.Root class="text-base">
   <Card.Content>
