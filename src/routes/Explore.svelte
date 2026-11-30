@@ -3,7 +3,19 @@
   import { catalog, idx, today } from '../lib/state.svelte';
   import { variantName } from '../lib/catalog';
   import type { Criterion, Facet } from '../lib/types';
+  import X from '@lucide/svelte/icons/x';
+  import SlidersHorizontal from '@lucide/svelte/icons/sliders-horizontal';
+  import * as Card from '$lib/components/ui/card';
+  import { Badge } from '$lib/components/ui/badge';
+  import { Button } from '$lib/components/ui/button';
+  import { Checkbox } from '$lib/components/ui/checkbox';
+  import { Input } from '$lib/components/ui/input';
+  import { Label } from '$lib/components/ui/label';
+  import { NativeSelect, NativeSelectOption } from '$lib/components/ui/native-select';
+  import { Separator } from '$lib/components/ui/separator';
   import CarCard from '../components/CarCard.svelte';
+  import Explain from '../components/Explain.svelte';
+  import { cn } from '$lib/utils';
 
   let filtersOpen = $state(false);
   const params = $derived(router.params);
@@ -132,89 +144,113 @@
 </script>
 
 {#snippet control(f: Facet)}
-  <div style="margin:.8rem 0">
+  {@const pid = paramFor(f)}
+  <div class="space-y-1.5">
     {#if f.type === 'boolean'}
-      <label><input type="checkbox" checked={params.get(paramFor(f)) === '1'} onchange={(e) => set(paramFor(f), e.currentTarget.checked ? '1' : null)} /> {f.label_da}</label>
+      <div class="flex min-h-11 items-center gap-2">
+        <Checkbox id={pid} checked={params.get(pid) === '1'} onCheckedChange={(c) => set(pid, c ? '1' : null)} />
+        <Label for={pid}>{f.label_da}</Label>
+      </div>
     {:else if f.type === 'enum'}
-      <fieldset style="margin:0">
-        <legend>{f.label_da}</legend>
-        {#each enumValues(f) as val}
-          {@const cur = (params.get(paramFor(f)) ?? '').split(',').filter(Boolean)}
-          <label style="margin-right:.8rem"><input type="checkbox" checked={cur.includes(val)} onchange={(e) => set(paramFor(f), (e.currentTarget.checked ? [...cur, val] : cur.filter((x) => x !== val)).join(',') || null)} /> {val}</label>
-        {/each}
+      {@const cur = (params.get(pid) ?? '').split(',').filter(Boolean)}
+      <fieldset class="m-0 border-0 p-0">
+        <legend class="mb-1 text-sm font-medium">{f.label_da}</legend>
+        <div class="flex flex-wrap gap-x-4 gap-y-1">
+          {#each enumValues(f) as val}
+            {@const vid = `${pid}-${val}`}
+            <div class="flex min-h-9 items-center gap-2">
+              <Checkbox id={vid} checked={cur.includes(val)} onCheckedChange={(c) => set(pid, (c ? [...cur, val] : cur.filter((x) => x !== val)).join(',') || null)} />
+              <Label for={vid} class="font-normal">{val}</Label>
+            </div>
+          {/each}
+        </div>
       </fieldset>
     {:else}
       {@const r = range(f)}
-      <label class="field" style="margin:0">
-        {f.label_da} ({f.direction === 'lower' ? 'højst' : 'mindst'}, {f.unit})
-        <input type="number" disabled={r.empty && !params.get(paramFor(f))} min={r.min} max={r.max} step="any" inputmode="decimal" value={params.get(paramFor(f)) ?? ''} placeholder={r.empty ? 'Ingen data endnu' : `${r.min}–${r.max}`} onchange={(e) => set(paramFor(f), e.currentTarget.value)} />
-      </label>
+      <Label for={pid} class="block">{f.label_da} <span class="font-normal text-muted-foreground">({f.direction === 'lower' ? 'højst' : 'mindst'}, {f.unit})</span></Label>
+      <Input id={pid} type="number" disabled={r.empty && !params.get(pid)} min={r.min} max={r.max} step="any" inputmode="decimal" value={params.get(pid) ?? ''} placeholder={r.empty ? 'Ingen data endnu' : `${r.min}–${r.max}`} onchange={(e) => set(pid, e.currentTarget.value)} />
     {/if}
-    <details><summary class="small muted">Hvad betyder det?</summary>
-      <p class="small"><strong>Definition:</strong> {f.definition_da}<br /><strong>I praksis:</strong> {f.practical_da}<br /><strong>Sammenlignelighed:</strong> {f.comparability_rules}</p>
-    </details>
+    <Explain label="Hvad betyder det?" small>
+      <p class="text-sm"><strong>Definition:</strong> {f.definition_da}<br /><strong>I praksis:</strong> {f.practical_da}<br /><strong>Sammenlignelighed:</strong> {f.comparability_rules}</p>
+    </Explain>
   </div>
 {/snippet}
 
 <h1>Udforsk biler</h1>
-<button class="btn filter-toggle" aria-expanded={filtersOpen} aria-controls="filters" onclick={() => (filtersOpen = !filtersOpen)}>
-  Filtre {active.length ? `(${active.length})` : ''} · {sorted.length} resultater
-</button>
-<div class="explore">
-  <form class="filters card" class:open={filtersOpen} id="filters" onsubmit={(e) => e.preventDefault()} aria-label="Filtre">
-    <label class="field">Søg mærke eller model
-      <input type="search" value={q} oninput={(e) => set('q', e.currentTarget.value)} />
-    </label>
-    <label class="field">Maks. pris (kr.)
-      <input type="number" step="1000" min="0" inputmode="numeric" value={priceMax ?? ''} onchange={(e) => set('price', e.currentTarget.value)} />
-    </label>
-    {#each prominent as f}{@render control(f)}{/each}
-    <details>
-      <summary>Avancerede filtre</summary>
-      {#each groups as g}
-        <h3>{g}</h3>
-        {#each advanced.filter((f) => f.group === g) as f}{@render control(f)}{/each}
-      {/each}
-    </details>
-    <div class="row" style="margin-top:1rem">
-      <button type="button" class="btn small" onclick={reset}>Nulstil filtre</button>
-      <button type="button" class="btn small" onclick={copy}>Kopiér link</button>
-    </div>
-    <p class="small muted">Filtre i forskellige grupper kombineres med OG; flere valg i samme gruppe med ELLER. Linket indeholder kun offentlige filtre.</p>
-  </form>
+<Button variant="outline" class="mb-4 lg:hidden" aria-expanded={filtersOpen} aria-controls="filters" onclick={() => (filtersOpen = !filtersOpen)}>
+  <SlidersHorizontal aria-hidden="true" /> Filtre {active.length ? `(${active.length})` : ''} · {sorted.length} resultater
+</Button>
+<div class="grid items-start gap-6 lg:grid-cols-[300px_1fr]">
+  <Card.Root class={cn('text-base lg:sticky lg:top-20 lg:block', !filtersOpen && 'hidden')}>
+    <Card.Content>
+      <form class="space-y-4" id="filters" onsubmit={(e) => e.preventDefault()} aria-label="Filtre">
+        <div class="space-y-1.5">
+          <Label for="q">Søg mærke eller model</Label>
+          <Input id="q" type="search" value={q} oninput={(e) => set('q', e.currentTarget.value)} />
+        </div>
+        <div class="space-y-1.5">
+          <Label for="price">Maks. pris (kr.)</Label>
+          <Input id="price" type="number" step="1000" min="0" inputmode="numeric" value={priceMax ?? ''} onchange={(e) => set('price', e.currentTarget.value)} />
+        </div>
+        {#each prominent as f}{@render control(f)}{/each}
+        <Separator />
+        <Explain label="Avancerede filtre">
+          <div class="space-y-4">
+            {#each groups as g}
+              <h3 class="mb-0">{g}</h3>
+              {#each advanced.filter((f) => f.group === g) as f}{@render control(f)}{/each}
+            {/each}
+          </div>
+        </Explain>
+        <div class="flex flex-wrap gap-2">
+          <Button variant="outline" size="sm" onclick={reset}>Nulstil filtre</Button>
+          <Button variant="outline" size="sm" onclick={copy}>Kopiér link</Button>
+        </div>
+        <p class="text-sm text-muted-foreground">Filtre i forskellige grupper kombineres med OG; flere valg i samme gruppe med ELLER. Linket indeholder kun offentlige filtre.</p>
+      </form>
+    </Card.Content>
+  </Card.Root>
 
-  <section aria-labelledby="res">
-    <div class="row" style="justify-content:space-between">
-      <h2 id="res" style="margin:0" aria-live="polite">{sorted.length} resultater</h2>
-      <label>Sortér
-        <select value={sort} onchange={(e) => set('sort', e.currentTarget.value)}>
-          <option value="price">Pris, lav til høj</option>
-          <option value="price_desc">Pris, høj til lav</option>
-          <option value="winter">Vinterrækkevidde</option>
-          <option value="name">Navn</option>
-        </select>
-      </label>
+  <section aria-labelledby="res" class="space-y-4">
+    <div class="flex flex-wrap items-end justify-between gap-3">
+      <h2 id="res" class="m-0" aria-live="polite">{sorted.length} resultater</h2>
+      <div class="grid gap-1.5">
+        <Label for="sort">Sortér</Label>
+        <NativeSelect id="sort" value={sort} onchange={(e) => set('sort', e.currentTarget.value)}>
+          <NativeSelectOption value="price">Pris, lav til høj</NativeSelectOption>
+          <NativeSelectOption value="price_desc">Pris, høj til lav</NativeSelectOption>
+          <NativeSelectOption value="winter">Vinterrækkevidde</NativeSelectOption>
+          <NativeSelectOption value="name">Navn</NativeSelectOption>
+        </NativeSelect>
+      </div>
     </div>
     {#if active.length}
-      <ul class="row" style="list-style:none;padding:0">
+      <ul class="m-0 flex list-none flex-wrap gap-2 p-0" aria-label="Aktive filtre">
         {#each active as a}
-          <li class="badge">{a.label} <button class="btn small" style="min-height:24px;padding:0 .4rem;border:0" aria-label="Fjern filter {a.label}" onclick={() => set(a.key, null)}>✕</button></li>
+          <li>
+            <Badge variant="secondary" class="h-auto gap-1 py-0.5 pr-0.5 text-sm">
+              {a.label}
+              <Button variant="ghost" size="icon-xs" aria-label="Fjern filter {a.label}" onclick={() => set(a.key, null)}><X /></Button>
+            </Badge>
+          </li>
         {/each}
       </ul>
     {/if}
     {#if result.unknownOnly}
-      <p class="small" role="status">ℹ {result.unknownOnly} bil(er) udelukkes alene fordi en filterværdi er ukendt (ikke fordi de fejler filteret).</p>
+      <p class="text-sm" role="status">ℹ {result.unknownOnly} bil(er) udelukkes alene fordi en filterværdi er ukendt (ikke fordi de fejler filteret).</p>
     {/if}
     {#if sorted.length}
-      <div class="grid">{#each sorted as id (id)}<CarCard {id} />{/each}</div>
+      <div class="grid grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-4">{#each sorted as id (id)}<CarCard {id} />{/each}</div>
     {:else}
-      <div class="card" role="status">
-        <p><strong>Ingen biler matcher.</strong></p>
-        {#if suggestion}
-          <p>Hvis du fjerner «{suggestion.label}», får du {suggestion.n} resultat(er). Bilerne opfylder så ikke længere dette filter.</p>
-          <button class="btn" onclick={() => set(suggestion.key, null)}>Fjern «{suggestion.label}»</button>
-        {/if}
-      </div>
+      <Card.Root role="status" class="text-base">
+        <Card.Content>
+          <p><strong>Ingen biler matcher.</strong></p>
+          {#if suggestion}
+            <p>Hvis du fjerner «{suggestion.label}», får du {suggestion.n} resultat(er). Bilerne opfylder så ikke længere dette filter.</p>
+            <Button variant="outline" onclick={() => set(suggestion.key, null)}>Fjern «{suggestion.label}»</Button>
+          {/if}
+        </Card.Content>
+      </Card.Root>
     {/if}
   </section>
 </div>

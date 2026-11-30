@@ -1,7 +1,13 @@
 <script lang="ts">
+  import X from '@lucide/svelte/icons/x';
+  import Zap from '@lucide/svelte/icons/zap';
   import { router } from './lib/router.svelte';
   import { app, catalog, idx } from './lib/state.svelte';
   import { variantName } from './lib/catalog';
+  import { Badge } from '$lib/components/ui/badge';
+  import { Button } from '$lib/components/ui/button';
+  import { cn } from '$lib/utils';
+  import Notice from './components/Notice.svelte';
   import Home from './routes/Home.svelte';
   import Find from './routes/Find.svelte';
   import Explore from './routes/Explore.svelte';
@@ -20,21 +26,35 @@
   const variantId = $derived(router.path.startsWith('/variant/') ? decodeURIComponent(router.path.slice(9)) : null);
 </script>
 
-<a class="skip" href="#main">Spring til indhold</a>
+<a class="sr-only z-50 rounded-md bg-card p-2 shadow focus:not-sr-only focus:absolute focus:top-2 focus:left-2" href="#main"
+  >Spring til indhold</a
+>
 {#if catalog.demo}
-  <div class="banner" role="note">
-    <strong>Demodata:</strong> kataloget indeholder kun fiktive eksempelbiler til prototypen. Tal er ikke verificerede og må ikke bruges til købsbeslutninger.
-  </div>
+  <Notice title="Demodata" class="rounded-none border-x-0 border-t-0">
+    Kataloget indeholder kun fiktive eksempelbiler til prototypen. Tal er ikke verificerede og må ikke bruges til købsbeslutninger.
+  </Notice>
 {/if}
-<header class="top">
-  <nav aria-label="Hovedmenu">
-    <a class="logo" href="/">⚡ Elbil-guiden</a>
+<header class="sticky top-0 z-20 border-b bg-card/95 backdrop-blur">
+  <nav
+    aria-label="Hovedmenu"
+    class="mx-auto flex max-w-6xl items-center gap-1 overflow-x-auto px-4 py-2 whitespace-nowrap md:flex-wrap md:overflow-visible"
+  >
+    <a href="/" class="mr-auto flex items-center gap-1.5 pr-3 font-bold text-foreground no-underline hover:no-underline">
+      <Zap class="size-5 fill-primary text-primary" aria-hidden="true" /> Elbil-guiden
+    </a>
     {#each links as [href, label]}
-      <a class="navlink" {href} aria-current={router.path === href ? 'page' : undefined}>{label}</a>
+      <a
+        {href}
+        aria-current={router.path === href ? 'page' : undefined}
+        class={cn(
+          'inline-flex min-h-11 items-center rounded-md px-3 text-sm font-medium text-muted-foreground no-underline hover:bg-muted hover:text-foreground hover:no-underline',
+          router.path === href && 'bg-secondary text-secondary-foreground'
+        )}>{label}</a
+      >
     {/each}
   </nav>
 </header>
-<main id="main" tabindex="-1">
+<main id="main" tabindex="-1" class="mx-auto max-w-6xl p-4 pb-28 outline-none">
   {#if router.path === '/'}<Home />
   {:else if router.path === '/find'}<Find />
   {:else if router.path === '/explore'}<Explore />
@@ -48,14 +68,20 @@
   {/if}
 </main>
 {#if app.compare.length && router.path !== '/compare'}
-  <aside class="tray" aria-label="Sammenligningsbakke">
-    <strong>Sammenlign ({app.compare.length}/3):</strong>
-    {#each app.compare as id}
-      <span class="badge">
-        {idx.variant(id) ? variantName(idx.variant(id)!) : id}
-        <button class="btn small" style="min-height:24px;padding:0 .4rem;border:0" aria-label="Fjern {id} fra sammenligning" onclick={() => app.toggleCompare(id)}>✕</button>
-      </span>
-    {/each}
-    <a class="btn primary small" href="/compare?ids={app.compare.join(',')}">Åbn sammenligning</a>
+  <aside
+    class="fixed inset-x-0 bottom-0 z-30 border-t-2 border-primary bg-card/95 shadow-lg backdrop-blur"
+    aria-label="Sammenligningsbakke"
+  >
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-4 py-2">
+      <strong class="text-sm">Sammenlign ({app.compare.length}/3):</strong>
+      {#each app.compare as id}
+        {@const name = idx.variant(id) ? variantName(idx.variant(id)!) : id}
+        <Badge variant="secondary" class="h-auto gap-1 py-0.5 pr-0.5 text-sm">
+          {name}
+          <Button variant="ghost" size="icon-xs" aria-label="Fjern {name} fra sammenligning" onclick={() => app.toggleCompare(id)}><X /></Button>
+        </Badge>
+      {/each}
+      <Button size="sm" class="ml-auto" href="/compare?ids={app.compare.join(',')}">Åbn sammenligning</Button>
+    </div>
   </aside>
 {/if}

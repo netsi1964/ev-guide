@@ -1,26 +1,33 @@
 <script lang="ts">
   import { catalog } from '../lib/state.svelte';
+  import * as Card from '$lib/components/ui/card';
+  import { Button } from '$lib/components/ui/button';
+  import Notice from '../components/Notice.svelte';
   const icons: Record<string, string> = { 'uden-egen-lader': '🔌', 'familie-bagsaede': '👨‍👩‍👧', hundebur: '🐕', 'langtur-campingvogn': '🏕️' };
 </script>
 
-<section class="hero">
-  <h1>Find den rigtige elbil til din hverdag</h1>
-  <p class="banner" role="note">{catalog.coverage.brands_missing_note} <a href="/about">Se dækning og kilder</a></p>
-  <p class="muted">Vælg ud fra din kørsel, din opladning og din økonomi. Alle anbefalinger kan efterprøves med kilder og antagelser.</p>
-  <div class="actions">
-    <a class="btn primary" href="/find">Find min bil</a>
-    <a class="btn" href="/explore">Udforsk biler</a>
+<section class="grid gap-4 py-6">
+  <h1 class="text-4xl">Find den rigtige elbil til din hverdag</h1>
+  <Notice>{catalog.coverage.brands_missing_note} <a href="/about">Se dækning og kilder</a></Notice>
+  <p class="text-lg text-muted-foreground">Vælg ud fra din kørsel, din opladning og din økonomi. Alle anbefalinger kan efterprøves med kilder og antagelser.</p>
+  <div class="flex flex-wrap gap-3">
+    <Button size="lg" href="/find">Find min bil</Button>
+    <Button size="lg" variant="outline" href="/explore">Udforsk biler</Button>
   </div>
 </section>
 
 <h2>Inspiration</h2>
-<div class="grid">
+<div class="grid grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-4">
   {#each catalog.inspirations as i}
-    <a class="card" href="/inspiration?i={i.inspiration_id}" style="text-decoration:none;color:inherit">
-      <div class="tile" aria-hidden="true">{icons[i.inspiration_id] ?? '🚗'}</div>
-      <strong>{i.title_da}</strong>
-      <p class="small muted" style="margin:.3rem 0 0">{i.rationale_da}</p>
+    <a href="/inspiration?i={i.inspiration_id}" class="group rounded-xl text-inherit no-underline hover:no-underline">
+      <Card.Root class="h-full transition-shadow group-hover:ring-primary/40 group-hover:shadow-md">
+        <Card.Header>
+          <div class="text-3xl leading-none" aria-hidden="true">{icons[i.inspiration_id] ?? '🚗'}</div>
+          <Card.Title>{i.title_da}</Card.Title>
+          <Card.Description>{i.rationale_da}</Card.Description>
+        </Card.Header>
+      </Card.Root>
     </a>
   {/each}
 </div>
-<p class="small muted" style="margin-top:2rem">Ingen konti, ingen sporing. Din profil og økonomi gemmes kun på din egen enhed.</p>
+<p class="mt-8 text-sm text-muted-foreground">Ingen konti, ingen sporing. Din profil og økonomi gemmes kun på din egen enhed.</p>

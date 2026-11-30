@@ -5,7 +5,16 @@
   import { costFor, currentCarCosts, recommend } from '../lib/recommend';
   import { ownershipCost } from '../lib/economics';
   import { applyScenario, expectedKm } from '../lib/profile';
+  import X from '@lucide/svelte/icons/x';
+  import * as Card from '$lib/components/ui/card';
+  import * as Table from '$lib/components/ui/table';
+  import { Badge } from '$lib/components/ui/badge';
+  import { Button } from '$lib/components/ui/button';
+  import { Checkbox } from '$lib/components/ui/checkbox';
+  import { Label } from '$lib/components/ui/label';
+  import { NativeSelect, NativeSelectOption } from '$lib/components/ui/native-select';
   import Evidence from '../components/Evidence.svelte';
+  import Explain from '../components/Explain.svelte';
 
   const urlIds = $derived((router.params.get('ids') ?? '').split(',').filter((x) => x && idx.variant(x)).slice(0, 3));
   const ids = $derived(urlIds.length ? urlIds : app.compare);
@@ -58,73 +67,89 @@
 {#if !ids.length}
   <p>Du har ikke valgt nogen varianter endnu. Tilføj op til tre fra <a href="/explore">Udforsk biler</a>, <a href="/inspiration">Inspiration</a> eller <a href="/find">Find min bil</a>.</p>
 {:else}
-  <div class="row">
-    <label><input type="checkbox" bind:checked={onlyDiff} /> Vis kun forskelle</label>
-    <label>Scenarie
-      <select value={scenario} onchange={(e) => setScenario(e.currentTarget.value as 'low' | 'mid' | 'high')}>
-        <option value="low">Lavt omkostningsskøn</option><option value="mid">Middel</option><option value="high">Højt omkostningsskøn</option>
-      </select>
-    </label>
+  <div class="flex flex-wrap items-end gap-4">
+    <div class="flex min-h-11 items-center gap-2">
+      <Checkbox id="only-diff" bind:checked={onlyDiff} />
+      <Label for="only-diff">Vis kun forskelle</Label>
+    </div>
+    <div class="grid gap-1.5">
+      <Label for="scenario">Scenarie</Label>
+      <NativeSelect id="scenario" value={scenario} onchange={(e) => setScenario(e.currentTarget.value as 'low' | 'mid' | 'high')}>
+        <NativeSelectOption value="low">Lavt omkostningsskøn</NativeSelectOption>
+        <NativeSelectOption value="mid">Middel</NativeSelectOption>
+        <NativeSelectOption value="high">Højt omkostningsskøn</NativeSelectOption>
+      </NativeSelect>
+    </div>
     {#if ids.length < 3}
-      <label>Tilføj variant
-        <select onchange={(e) => { if (e.currentTarget.value) setIds([...ids, e.currentTarget.value]); e.currentTarget.value = ''; }}>
-          <option value="">Vælg…</option>
-          {#each remaining as v}<option value={v.variant_id}>{variantName(v)}</option>{/each}
-        </select>
-      </label>
+      <div class="grid gap-1.5">
+        <Label for="add-variant">Tilføj variant</Label>
+        <NativeSelect id="add-variant" onchange={(e) => { if (e.currentTarget.value) setIds([...ids, e.currentTarget.value]); e.currentTarget.value = ''; }}>
+          <NativeSelectOption value="">Vælg…</NativeSelectOption>
+          {#each remaining as v}<NativeSelectOption value={v.variant_id}>{variantName(v)}</NativeSelectOption>{/each}
+        </NativeSelect>
+      </div>
     {/if}
   </div>
 
   <h2>Konklusion ud fra dine kriterier</h2>
-  <div class="card">
-    <ul>
-      {#each ids as id, i}
-        {@const s = statusOf(id)}
-        <li><strong>{variantName(idx.variant(id)!)}</strong>: {s.label}
-          {#if costs[i].cost}· {dkk(costs[i].cost!.monthly)}/md.
-            {#if i === cheapest && ids.length > 1}<span class="badge ok">Laveste månedlige omkostning</span>{:else if cheapest >= 0 && ids.length > 1}· {dkk(costs[i].cost!.monthly - costs[cheapest].cost!.monthly)}/md. mere end billigste{/if}
-          {/if}
-          {#if current && costs[i].cost}· {costs[i].cost!.monthly - current.monthly >= 0 ? '+' : '−'}{dkk(Math.abs(costs[i].cost!.monthly - current.monthly))}/md. ift. din nuværende bil{/if}
-        </li>
-      {/each}
-    </ul>
-    <p class="small muted">Konklusionen bruger din profil ({app.profile.horizon_months} mdr., {expectedKm(app.profile).toLocaleString('da-DK')} km/år). <a href="/find">Ret profil</a> · Ejerøkonomi er et skøn med redigerbare antagelser. En billigere bil passer bedre, hvis dens plads, vinterrækkevidde og opladning stadig dækker dit behov.</p>
-  </div>
+  <Card.Root class="text-base">
+    <Card.Content>
+      <ul class="space-y-1">
+        {#each ids as id, i}
+          {@const s = statusOf(id)}
+          <li><strong>{variantName(idx.variant(id)!)}</strong>:
+            <span class={s.t === 'ok' ? 'text-success' : s.t === 'bad' ? 'text-destructive' : 'text-muted-foreground'}>{s.label}</span>
+            {#if costs[i].cost}· {dkk(costs[i].cost!.monthly)}/md.
+              {#if i === cheapest && ids.length > 1}<Badge variant="secondary" class="text-success">Laveste månedlige omkostning</Badge>{:else if cheapest >= 0 && ids.length > 1}· {dkk(costs[i].cost!.monthly - costs[cheapest].cost!.monthly)}/md. mere end billigste{/if}
+            {/if}
+            {#if current && costs[i].cost}· {costs[i].cost!.monthly - current.monthly >= 0 ? '+' : '−'}{dkk(Math.abs(costs[i].cost!.monthly - current.monthly))}/md. ift. din nuværende bil{/if}
+          </li>
+        {/each}
+      </ul>
+      <p class="text-sm text-muted-foreground">Konklusionen bruger din profil ({app.profile.horizon_months} mdr., {expectedKm(app.profile).toLocaleString('da-DK')} km/år). <a href="/find">Ret profil</a> · Ejerøkonomi er et skøn med redigerbare antagelser. En billigere bil passer bedre, hvis dens plads, vinterrækkevidde og opladning stadig dækker dit behov.</p>
+    </Card.Content>
+  </Card.Root>
 
-  <div class="scroll" style="margin-top:1rem">
-    <table>
-      <caption class="sr">Sammenligning af valgte varianter</caption>
-      <thead>
-        <tr><th scope="col">Kriterium</th>
+  <Card.Root class="mt-4 py-0">
+    <Table.Root>
+      <Table.Caption class="sr-only">Sammenligning af valgte varianter</Table.Caption>
+      <Table.Header class="bg-muted/60">
+        <Table.Row>
+          <Table.Head scope="col" class="sticky left-0 bg-muted">Kriterium</Table.Head>
           {#each ids as id}
-            <th scope="col"><a href="/variant/{id}">{variantName(idx.variant(id)!)}</a>
-              <button class="btn small" style="min-height:28px" onclick={() => setIds(ids.filter((x) => x !== id))} aria-label="Fjern {variantName(idx.variant(id)!)}">Fjern</button></th>
+            {@const name = variantName(idx.variant(id)!)}
+            <Table.Head scope="col" class="h-auto min-w-48 py-2 whitespace-normal">
+              <div class="flex items-start justify-between gap-2">
+                <a href="/variant/{id}">{name}</a>
+                <Button variant="ghost" size="icon-sm" onclick={() => setIds(ids.filter((x) => x !== id))} aria-label="Fjern {name}"><X /></Button>
+              </div>
+            </Table.Head>
           {/each}
-        </tr>
-      </thead>
-      <tbody>
-        <tr><th scope="row">Pris</th>{#each ids as id}{@const p = idx.price(id, today)}<td>{p ? dkk(p.price) : 'Ukendt'}</td>{/each}</tr>
-        <tr><th scope="row">Månedlig omkostning</th>{#each costs as c}<td>{c.cost ? dkk(c.cost.monthly) : 'Ukendt'}</td>{/each}</tr>
-        <tr><th scope="row">Samlet ({app.profile.horizon_months} mdr.)</th>{#each costs as c}<td>{c.cost ? dkk(c.cost.total) : 'Ukendt'}</td>{/each}</tr>
+        </Table.Row>
+      </Table.Header>
+      <Table.Body>
+        <Table.Row><Table.Head scope="row" class="sticky left-0 bg-card">Pris</Table.Head>{#each ids as id}{@const p = idx.price(id, today)}<Table.Cell>{p ? dkk(p.price) : 'Ukendt'}</Table.Cell>{/each}</Table.Row>
+        <Table.Row><Table.Head scope="row" class="sticky left-0 bg-card">Månedlig omkostning</Table.Head>{#each costs as c}<Table.Cell>{c.cost ? dkk(c.cost.monthly) : 'Ukendt'}</Table.Cell>{/each}</Table.Row>
+        <Table.Row><Table.Head scope="row" class="sticky left-0 bg-card">Samlet ({app.profile.horizon_months} mdr.)</Table.Head>{#each costs as c}<Table.Cell>{c.cost ? dkk(c.cost.total) : 'Ukendt'}</Table.Cell>{/each}</Table.Row>
         {#each groups as g}
-          <tr><th scope="colgroup" colspan={ids.length + 1} style="background:var(--accent)">{g}</th></tr>
+          <Table.Row class="bg-secondary hover:bg-secondary"><Table.Head scope="colgroup" colspan={ids.length + 1} class="text-secondary-foreground">{g}</Table.Head></Table.Row>
           {#each rows.filter((r) => r.f.group === g && (!onlyDiff || r.differs)) as r}
-            <tr class:diff={r.differs}>
-              <th scope="row">{r.f.label_da} {#if r.f.unit}<span class="muted small">({r.f.unit})</span>{/if}</th>
+            <Table.Row class={r.differs ? 'bg-diff hover:bg-diff' : ''}>
+              <Table.Head scope="row" class="sticky left-0 h-auto min-w-40 py-2 align-top whitespace-normal {r.differs ? 'bg-diff' : 'bg-card'}">{r.f.label_da} {#if r.f.unit}<span class="text-sm font-normal text-muted-foreground">({r.f.unit})</span>{/if}</Table.Head>
               {#each r.cells as c}
-                <td>
+                <Table.Cell class="align-top whitespace-normal">
                   {#if c}{formatValue(c.value, null)} <Evidence obs={c.obs} />
-                    {#if r.methodDiff}<div class="small muted">Metode: {Object.entries(c.obs.context).map(([k, v]) => `${k}=${v}`).join(', ') || 'ikke angivet'}</div>{/if}
+                    {#if r.methodDiff}<div class="text-sm text-muted-foreground">Metode: {Object.entries(c.obs.context).map(([k, v]) => `${k}=${v}`).join(', ') || 'ikke angivet'}</div>{/if}
                   {:else}
-                    <details><summary>Ukendt</summary><span class="small">Ingen dokumenteret observation for denne variant.</span></details>
+                    <Explain label="Ukendt" small><span class="text-sm">Ingen dokumenteret observation for denne variant.</span></Explain>
                   {/if}
-                </td>
+                </Table.Cell>
               {/each}
-            </tr>
+            </Table.Row>
           {/each}
         {/each}
-      </tbody>
-    </table>
-  </div>
-  <p class="small muted">Gule rækker viser forskelle. {#if rows.some((r) => r.methodDiff)}Hvor testmetode eller målegrænse afviger, vises metoden i cellen.{/if}</p>
+      </Table.Body>
+    </Table.Root>
+  </Card.Root>
+  <p class="text-sm text-muted-foreground">Gule rækker viser forskelle. {#if rows.some((r) => r.methodDiff)}Hvor testmetode eller målegrænse afviger, vises metoden i cellen.{/if}</p>
 {/if}
