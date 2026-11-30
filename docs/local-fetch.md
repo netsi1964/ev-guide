@@ -16,11 +16,13 @@ npm run fetch                      # alle importører + validering + oversigt ov
 node scripts/fetch-local.mjs --only=ford,hyundai
 npx tsx scripts/import-sources.ts --only=nissan
 ```
-Importørerne: `vw, toyota, xpeng, leapmotor, renault, ford, cupra, nissan, hyundai`.
+Importørerne: `vw, toyota, xpeng, leapmotor, renault, ford, cupra, nissan, hyundai, mg, kia, skoda`. Bagefter kører `scripts/import-euroncap.ts`, som henter Euro NCAP-stjerner fra euroncap.com og skriver dem i `data/families/euroncap.json` (kun observationer, så importørerne kan overskrive deres egne filer uden at miste dem). Kør den igen, når der er kommet nye modeller, og tilføj modellen i `MODELS` øverst i scriptet.
 Hver importør er uafhængig. Advarsler som «Ioniq 6 N: modelprogram ikke fundet» er ufarlige: den ene model har en anden prislisteopbygning og springes over. «Ændringer i data/» er tom, når alt allerede er opdateret.
 Hvis en kilde har ændret layout, fejler kun den ene, og de andre mærkers data bevares. Uændrede kilder efterlader filerne urørte, så `git diff data` kun viser rigtige ændringer.
 
-## Browser-snapshots (Kia, Skoda, BYD, MG, Seat, Polestar, Tesla, Peugeot, Citroën, Fiat m.fl.)
+## Browser-snapshots (BYD, Seat, Polestar, Tesla, Peugeot, Citroën, Fiat m.fl.)
+Kia og MG hentes nu som PDF-prislister og -datablade (api.kiaonline.dk / api.mgmotors.dk), Škoda som HTML-prislister (ww4.skoda.dk/prislister/) – de kræver ikke browser.
+
 Disse sider viser først priser og specifikationer efter JavaScript. Scriptet åbner dem i Chromium, accepterer cookies, gemmer sidetekst og de JSON-svar siden henter, og følger links til modelsider:
 ```bash
 npm run fetch
@@ -33,7 +35,7 @@ Output ligger i `snapshots/<mærke>/` (ikke i git). Zip mappen og send den, elle
 Hvis en hjemmeside blokerer scriptet (fx Tesla, Peugeot, Citroën, Fiat), så prøv `--headed`, eller gem prislisten som PDF og læg den i `snapshots/<mærke>/`.
 
 ## Mål (længde, højde, venderadius m.m.)
-Facetterne `length_mm`, `width_mm`, `width_mirrors_mm`, `height_mm`, `wheelbase_mm`, `turning_radius_m`, `turning_circle_m`, `trunk_seats_down_l`, `ground_clearance_mm` og `kerb_weight_kg` er indbygget i kataloget og vises på variant-, sammenlignings- og filtersiden. I dag har importørerne mål for Nissan Micra, Hyundai Inster og Ioniq 3 og Xpeng G6 (længde/højde). Producenternes tekniske datablade (typisk PDF) er den bedste kilde; ligger de i snapshots, bygges importører til dem.
+Facetterne `length_mm`, `width_mm`, `width_mirrors_mm`, `height_mm`, `wheelbase_mm`, `turning_radius_m`, `turning_circle_m`, `trunk_seats_down_l`, `ground_clearance_mm` og `kerb_weight_kg` er indbygget i kataloget og vises på variant-, sammenlignings- og filtersiden. I dag har importørerne mål for Nissan (Micra, Leaf, Ariya), Hyundai (Inster, Ioniq 3, Ioniq 5, Ioniq 6 uden længde), Kia, MG og Xpeng G6 (længde/højde). Renault-prislisternes målskitse er et billede og kan ikke læses. Producenternes tekniske datablade (typisk PDF) er den bedste kilde; ligger de i snapshots, bygges importører til dem.
 
 ## Efter hentning
 ```bash

@@ -1,0 +1,861 @@
+{
+  "family": "skoda-epiq",
+  "variants": [
+    {
+      "variant_id": "skoda-epiq-35-essence",
+      "market": "DK",
+      "brand": "Škoda",
+      "model": "Epiq",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "35 Essence 116 hk",
+      "battery_key": "37kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "unknown",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "skoda-epiq-40-sportline",
+      "market": "DK",
+      "brand": "Škoda",
+      "model": "Epiq",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "40 Sportline 135 hk",
+      "battery_key": "37kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "unknown",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-intro-edition",
+      "market": "DK",
+      "brand": "Škoda",
+      "model": "Epiq",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "55 Selection Intro Edition 211 hk",
+      "battery_key": "51.7kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "unknown",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-plus",
+      "market": "DK",
+      "brand": "Škoda",
+      "model": "Epiq",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "55 Selection Plus 211 hk",
+      "battery_key": "51.7kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "unknown",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "skoda-epiq-55-sportline",
+      "market": "DK",
+      "brand": "Škoda",
+      "model": "Epiq",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "55 Sportline 211 hk",
+      "battery_key": "51.7kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "unknown",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "skoda-epiq-40-selection",
+      "market": "DK",
+      "brand": "Škoda",
+      "model": "Epiq",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "40 Selection 135 hk",
+      "battery_key": "37kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "unknown",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "skoda-epiq-35-essence-list",
+      "variant_id": "skoda-epiq-35-essence",
+      "kind": "list",
+      "price_dkk": 189995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris for levering i 2027, beregnet efter de i dag gældende regler for registreringsafgift i 2027; Škoda tager forbehold for lovændringer. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z"
+    },
+    {
+      "offer_id": "skoda-epiq-40-sportline-list",
+      "variant_id": "skoda-epiq-40-sportline",
+      "kind": "list",
+      "price_dkk": 249995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris for levering i 2027, beregnet efter de i dag gældende regler for registreringsafgift i 2027; Škoda tager forbehold for lovændringer. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z"
+    },
+    {
+      "offer_id": "skoda-epiq-55-selection-intro-edition-list",
+      "variant_id": "skoda-epiq-55-selection-intro-edition",
+      "kind": "list",
+      "price_dkk": 244995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris for levering i 2027, beregnet efter de i dag gældende regler for registreringsafgift i 2027; Škoda tager forbehold for lovændringer. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z"
+    },
+    {
+      "offer_id": "skoda-epiq-55-selection-plus-list",
+      "variant_id": "skoda-epiq-55-selection-plus",
+      "kind": "list",
+      "price_dkk": 254995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris for levering i 2027, beregnet efter de i dag gældende regler for registreringsafgift i 2027; Škoda tager forbehold for lovændringer. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z"
+    },
+    {
+      "offer_id": "skoda-epiq-55-sportline-list",
+      "variant_id": "skoda-epiq-55-sportline",
+      "kind": "list",
+      "price_dkk": 274995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris for levering i 2027, beregnet efter de i dag gældende regler for registreringsafgift i 2027; Škoda tager forbehold for lovændringer. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z"
+    },
+    {
+      "offer_id": "skoda-epiq-40-selection-list",
+      "variant_id": "skoda-epiq-40-selection",
+      "kind": "list",
+      "price_dkk": 219995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris for levering i 2027, beregnet efter de i dag gældende regler for registreringsafgift i 2027; Škoda tager forbehold for lovændringer. Levering ikke specificeret.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "skoda-epiq-35-essence",
+      "facet_id": "range_wltp_km",
+      "value": 325,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-35-essence",
+      "facet_id": "consumption_mixed",
+      "value": 13.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-35-essence",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-35-essence",
+      "facet_id": "dc_peak_kw",
+      "value": 50,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-35-essence",
+      "facet_id": "dc_10_80_min",
+      "value": 33,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-35-essence",
+      "facet_id": "usable_kwh",
+      "value": 37,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "gross_kwh": 38.5
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-35-essence",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-35-essence",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX og Top-Tether på bagsædets yderste pladser (standardudstyr)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-sportline",
+      "facet_id": "range_wltp_km",
+      "value": 318,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-sportline",
+      "facet_id": "consumption_mixed",
+      "value": 14.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-sportline",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-sportline",
+      "facet_id": "dc_peak_kw",
+      "value": 90,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-sportline",
+      "facet_id": "dc_10_80_min",
+      "value": 23,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-sportline",
+      "facet_id": "usable_kwh",
+      "value": 37,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "gross_kwh": 38.5
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-sportline",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-sportline",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX og Top-Tether på bagsædets yderste pladser (standardudstyr)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-intro-edition",
+      "facet_id": "range_wltp_km",
+      "value": 435,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-intro-edition",
+      "facet_id": "consumption_mixed",
+      "value": 13.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-intro-edition",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-intro-edition",
+      "facet_id": "dc_peak_kw",
+      "value": 105,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-intro-edition",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-intro-edition",
+      "facet_id": "usable_kwh",
+      "value": 51.7,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "gross_kwh": 55
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-intro-edition",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-intro-edition",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX og Top-Tether på bagsædets yderste pladser (standardudstyr)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-plus",
+      "facet_id": "range_wltp_km",
+      "value": 435,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-plus",
+      "facet_id": "consumption_mixed",
+      "value": 13.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-plus",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-plus",
+      "facet_id": "dc_peak_kw",
+      "value": 105,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-plus",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-plus",
+      "facet_id": "usable_kwh",
+      "value": 51.7,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "gross_kwh": 55
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-plus",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-plus",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX og Top-Tether på bagsædets yderste pladser (standardudstyr)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-sportline",
+      "facet_id": "range_wltp_km",
+      "value": 430,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-sportline",
+      "facet_id": "consumption_mixed",
+      "value": 14.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-sportline",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-sportline",
+      "facet_id": "dc_peak_kw",
+      "value": 105,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-sportline",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-sportline",
+      "facet_id": "usable_kwh",
+      "value": 51.7,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "gross_kwh": 55
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-sportline",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-sportline",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX og Top-Tether på bagsædets yderste pladser (standardudstyr)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-selection",
+      "facet_id": "range_wltp_km",
+      "value": 323,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-selection",
+      "facet_id": "consumption_mixed",
+      "value": 14.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-selection",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-selection",
+      "facet_id": "dc_peak_kw",
+      "value": 90,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-selection",
+      "facet_id": "dc_10_80_min",
+      "value": 23,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-selection",
+      "facet_id": "usable_kwh",
+      "value": 37,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "gross_kwh": 38.5
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-selection",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-selection",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX og Top-Tether på bagsædets yderste pladser (standardudstyr)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}

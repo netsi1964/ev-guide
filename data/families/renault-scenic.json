@@ -112,7 +112,7 @@
       "valid_from": "2026-11-11",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "renault-scenic-esprit-alpine-87kwh-606km-list",
@@ -125,7 +125,7 @@
       "valid_from": "2026-11-11",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "renault-scenic-iconic-87kwh-606km-list",
@@ -138,7 +138,7 @@
       "valid_from": "2026-11-11",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "renault-scenic-esprit-alpine-89kwh-630km-list",
@@ -151,7 +151,7 @@
       "valid_from": "2026-11-11",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "renault-scenic-iconic-89kwh-630km-list",
@@ -164,7 +164,7 @@
       "valid_from": "2026-11-11",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "renault-scenic-techno-87kwh-606km-list",
@@ -177,7 +177,7 @@
       "valid_from": "2026-11-11",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "renault-scenic-techno-89kwh-630km-list",
@@ -190,7 +190,7 @@
       "valid_from": "2026-11-11",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     }
   ],
   "observations": [
@@ -201,7 +201,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -217,7 +217,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -234,7 +234,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -247,7 +247,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -263,7 +263,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -280,7 +280,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -293,7 +293,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -309,7 +309,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -326,7 +326,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -339,7 +339,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -355,7 +355,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -372,7 +372,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -385,7 +385,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -401,7 +401,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -418,7 +418,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -431,7 +431,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -447,7 +447,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -464,7 +464,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -477,7 +477,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -493,7 +493,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -510,9 +510,688 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-scenic-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-67kwh-450km",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-67kwh-450km",
+      "facet_id": "trunk_l",
+      "value": 545,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-67kwh-450km",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1670,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-67kwh-450km",
+      "facet_id": "tow_braked_kg",
+      "value": 1100,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "uden/med bremser 750/1.100 kg"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-67kwh-450km",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-67kwh-450km",
+      "facet_id": "dc_peak_kw",
+      "value": 165,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-67kwh-450km",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-87kwh-606km",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-87kwh-606km",
+      "facet_id": "trunk_l",
+      "value": 545,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-87kwh-606km",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1670,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-87kwh-606km",
+      "facet_id": "tow_braked_kg",
+      "value": 1100,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "uden/med bremser 750/1.100 kg"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-87kwh-606km",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-87kwh-606km",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-87kwh-606km",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-87kwh-606km",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-87kwh-606km",
+      "facet_id": "trunk_l",
+      "value": 545,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-87kwh-606km",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1670,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-87kwh-606km",
+      "facet_id": "tow_braked_kg",
+      "value": 1100,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "uden/med bremser 750/1.100 kg"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-87kwh-606km",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-87kwh-606km",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-87kwh-606km",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-89kwh-630km",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-89kwh-630km",
+      "facet_id": "trunk_l",
+      "value": 545,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-89kwh-630km",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1670,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-89kwh-630km",
+      "facet_id": "tow_braked_kg",
+      "value": 1100,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "uden/med bremser 750/1.100 kg"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-89kwh-630km",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-89kwh-630km",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-89kwh-630km",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-89kwh-630km",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-89kwh-630km",
+      "facet_id": "trunk_l",
+      "value": 545,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-89kwh-630km",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1670,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-89kwh-630km",
+      "facet_id": "tow_braked_kg",
+      "value": 1100,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "uden/med bremser 750/1.100 kg"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-89kwh-630km",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-89kwh-630km",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-89kwh-630km",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-87kwh-606km",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-87kwh-606km",
+      "facet_id": "trunk_l",
+      "value": 545,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-87kwh-606km",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1670,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-87kwh-606km",
+      "facet_id": "tow_braked_kg",
+      "value": 1100,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "uden/med bremser 750/1.100 kg"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-87kwh-606km",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-87kwh-606km",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-87kwh-606km",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-89kwh-630km",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-89kwh-630km",
+      "facet_id": "trunk_l",
+      "value": 545,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-89kwh-630km",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1670,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-89kwh-630km",
+      "facet_id": "tow_braked_kg",
+      "value": 1100,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "uden/med bremser 750/1.100 kg"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-89kwh-630km",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-89kwh-630km",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-89kwh-630km",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-scenic-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
       "applicability": "exact",
       "missing_reason": null
     }

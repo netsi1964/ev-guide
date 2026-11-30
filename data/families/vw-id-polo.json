@@ -1,0 +1,1201 @@
+{
+  "family": "vw-id-polo",
+  "variants": [
+    {
+      "variant_id": "vw-id-polo-trend-116hk",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Polo",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Trend 116 hk",
+      "battery_key": "37kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "announced",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-polo-life-116hk",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Polo",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Life 116 hk",
+      "battery_key": "37kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "announced",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-polo-life-135hk",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Polo",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Life 135 hk",
+      "battery_key": "37kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "announced",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-polo-life-211hk",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Polo",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Life 211 hk",
+      "battery_key": "52kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "announced",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-polo-style-135hk",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Polo",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Style 135 hk",
+      "battery_key": "37kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "announced",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-polo-style-211hk",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Polo",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Style 211 hk",
+      "battery_key": "52kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "announced",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-polo-style-launch-edition-211hk",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Polo",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Style Launch Edition 211 hk",
+      "battery_key": "52kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "announced",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-polo-gti-226hk",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Polo",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "GTI 226 hk",
+      "battery_key": "52kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "announced",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "vw-id-polo-trend-116hk-list",
+      "variant_id": "vw-id-polo-trend-116hk",
+      "kind": "list",
+      "price_dkk": 189995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris pr. 2026-11-30. Forventet levering på 37kWh batteri i Q2 2027 og på 52kWh batteri i Q4 2027. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-polo-life-116hk-list",
+      "variant_id": "vw-id-polo-life-116hk",
+      "kind": "list",
+      "price_dkk": 199995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris pr. 2026-11-30. Forventet levering på 37kWh batteri i Q2 2027 og på 52kWh batteri i Q4 2027. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-polo-life-135hk-list",
+      "variant_id": "vw-id-polo-life-135hk",
+      "kind": "list",
+      "price_dkk": 204995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris pr. 2026-11-30. Forventet levering på 37kWh batteri i Q2 2027 og på 52kWh batteri i Q4 2027. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-polo-life-211hk-list",
+      "variant_id": "vw-id-polo-life-211hk",
+      "kind": "list",
+      "price_dkk": 229995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris pr. 2026-11-30. Forventet levering på 37kWh batteri i Q2 2027 og på 52kWh batteri i Q4 2027. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-polo-style-135hk-list",
+      "variant_id": "vw-id-polo-style-135hk",
+      "kind": "list",
+      "price_dkk": 224995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris pr. 2026-11-30. Forventet levering på 37kWh batteri i Q2 2027 og på 52kWh batteri i Q4 2027. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-polo-style-211hk-list",
+      "variant_id": "vw-id-polo-style-211hk",
+      "kind": "list",
+      "price_dkk": 249995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris pr. 2026-11-30. Forventet levering på 37kWh batteri i Q2 2027 og på 52kWh batteri i Q4 2027. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-polo-style-launch-edition-211hk-list",
+      "variant_id": "vw-id-polo-style-launch-edition-211hk",
+      "kind": "list",
+      "price_dkk": 269995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris pr. 2026-11-30. Forventet levering på 37kWh batteri i Q2 2027 og på 52kWh batteri i Q4 2027. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-polo-gti-226hk-list",
+      "variant_id": "vw-id-polo-gti-226hk",
+      "kind": "list",
+      "price_dkk": 279995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris pr. 2026-11-30. Forventet levering på 37kWh batteri i Q2 2027 og på 52kWh batteri i Q4 2027. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "vw-id-polo-trend-116hk",
+      "facet_id": "range_wltp_km",
+      "value": 323,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-trend-116hk",
+      "facet_id": "consumption_mixed",
+      "value": 13.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP-forbrug jf. importør; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-trend-116hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-trend-116hk",
+      "facet_id": "dc_peak_kw",
+      "value": 88,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-trend-116hk",
+      "facet_id": "dc_10_80_min",
+      "value": 23,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-trend-116hk",
+      "facet_id": "usable_kwh",
+      "value": 37,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "gross_kwh": 38.5
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-trend-116hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-trend-116hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-116hk",
+      "facet_id": "range_wltp_km",
+      "value": 323,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-116hk",
+      "facet_id": "consumption_mixed",
+      "value": 13.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP-forbrug jf. importør; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-116hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-116hk",
+      "facet_id": "dc_peak_kw",
+      "value": 88,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-116hk",
+      "facet_id": "dc_10_80_min",
+      "value": 23,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-116hk",
+      "facet_id": "usable_kwh",
+      "value": 37,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "gross_kwh": 38.5
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-116hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-116hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-135hk",
+      "facet_id": "range_wltp_km",
+      "value": 331,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-135hk",
+      "facet_id": "consumption_mixed",
+      "value": 13.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP-forbrug jf. importør; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-135hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-135hk",
+      "facet_id": "dc_peak_kw",
+      "value": 88,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-135hk",
+      "facet_id": "dc_10_80_min",
+      "value": 23,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-135hk",
+      "facet_id": "usable_kwh",
+      "value": 37,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "gross_kwh": 38.5
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-135hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-135hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-211hk",
+      "facet_id": "range_wltp_km",
+      "value": 454,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-211hk",
+      "facet_id": "consumption_mixed",
+      "value": 13.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP-forbrug jf. importør; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-211hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-211hk",
+      "facet_id": "dc_peak_kw",
+      "value": 105,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-211hk",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-211hk",
+      "facet_id": "usable_kwh",
+      "value": 52,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "gross_kwh": 56
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-211hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-life-211hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-135hk",
+      "facet_id": "range_wltp_km",
+      "value": 330,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-135hk",
+      "facet_id": "consumption_mixed",
+      "value": 13.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP-forbrug jf. importør; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-135hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-135hk",
+      "facet_id": "dc_peak_kw",
+      "value": 88,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-135hk",
+      "facet_id": "dc_10_80_min",
+      "value": 23,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-135hk",
+      "facet_id": "usable_kwh",
+      "value": 37,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "gross_kwh": 38.5
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-135hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-135hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-211hk",
+      "facet_id": "range_wltp_km",
+      "value": 452,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-211hk",
+      "facet_id": "consumption_mixed",
+      "value": 13.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP-forbrug jf. importør; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-211hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-211hk",
+      "facet_id": "dc_peak_kw",
+      "value": 105,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-211hk",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-211hk",
+      "facet_id": "usable_kwh",
+      "value": 52,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "gross_kwh": 56
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-211hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-211hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-launch-edition-211hk",
+      "facet_id": "range_wltp_km",
+      "value": 442,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-launch-edition-211hk",
+      "facet_id": "consumption_mixed",
+      "value": 13.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP-forbrug jf. importør; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-launch-edition-211hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-launch-edition-211hk",
+      "facet_id": "dc_peak_kw",
+      "value": 105,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-launch-edition-211hk",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-launch-edition-211hk",
+      "facet_id": "usable_kwh",
+      "value": 52,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "gross_kwh": 56
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-launch-edition-211hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-style-launch-edition-211hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-gti-226hk",
+      "facet_id": "range_wltp_km",
+      "value": 430,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-gti-226hk",
+      "facet_id": "consumption_mixed",
+      "value": 14.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP-forbrug jf. importør; regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-gti-226hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-gti-226hk",
+      "facet_id": "dc_peak_kw",
+      "value": 105,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-gti-226hk",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-gti-226hk",
+      "facet_id": "usable_kwh",
+      "value": 52,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "gross_kwh": 56
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-gti-226hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-polo-gti-226hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-polo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}

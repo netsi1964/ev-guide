@@ -140,7 +140,7 @@
       "valid_from": "2026-08-28",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "renault-r5-techno-40kwh-300km-lager-list",
@@ -153,7 +153,7 @@
       "valid_from": "2026-08-28",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "renault-r5-evolution-40kwh-310km-list",
@@ -166,7 +166,7 @@
       "valid_from": "2026-08-28",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "renault-r5-techno-40kwh-310km-list",
@@ -179,7 +179,7 @@
       "valid_from": "2026-08-28",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "renault-r5-techno-52kwh-400km-lager-list",
@@ -192,7 +192,7 @@
       "valid_from": "2026-08-28",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "renault-r5-iconic-52kwh-400km-lager-list",
@@ -205,7 +205,7 @@
       "valid_from": "2026-08-28",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "renault-r5-roland-garros-52kwh-400km-lager-list",
@@ -218,7 +218,7 @@
       "valid_from": "2026-08-28",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "renault-r5-techno-52kwh-410km-list",
@@ -231,7 +231,7 @@
       "valid_from": "2026-08-28",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "renault-r5-iconic-52kwh-410km-list",
@@ -244,7 +244,7 @@
       "valid_from": "2026-08-28",
       "valid_until": "2026-12-31",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     }
   ],
   "observations": [
@@ -255,7 +255,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -271,7 +271,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -288,7 +288,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -301,7 +301,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -317,7 +317,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -334,7 +334,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -347,7 +347,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -363,7 +363,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -380,7 +380,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -393,7 +393,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -409,7 +409,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -426,7 +426,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -439,7 +439,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -455,7 +455,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -472,7 +472,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -485,7 +485,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -501,7 +501,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -518,7 +518,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -531,7 +531,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -547,7 +547,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -564,7 +564,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -577,7 +577,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -593,7 +593,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -610,7 +610,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -623,7 +623,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -639,7 +639,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -656,9 +656,1017 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-renault-r5-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-300km-lager",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-300km-lager",
+      "facet_id": "kerb_weight_kg",
+      "value": 1412,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-300km-lager",
+      "facet_id": "trunk_l",
+      "value": 326,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-300km-lager",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1106,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-300km-lager",
+      "facet_id": "tow_braked_kg",
+      "value": 500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "500/500 kg (med og uden bremser ens)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-300km-lager",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-300km-lager",
+      "facet_id": "dc_peak_kw",
+      "value": 80,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-300km-lager",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-300km-lager",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-300km-lager",
+      "facet_id": "kerb_weight_kg",
+      "value": 1412,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-300km-lager",
+      "facet_id": "trunk_l",
+      "value": 326,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-300km-lager",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1106,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-300km-lager",
+      "facet_id": "tow_braked_kg",
+      "value": 500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "500/500 kg (med og uden bremser ens)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-300km-lager",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-300km-lager",
+      "facet_id": "dc_peak_kw",
+      "value": 80,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-300km-lager",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-310km",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-310km",
+      "facet_id": "kerb_weight_kg",
+      "value": 1412,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-310km",
+      "facet_id": "trunk_l",
+      "value": 326,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-310km",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1106,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-310km",
+      "facet_id": "tow_braked_kg",
+      "value": 500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "500/500 kg (med og uden bremser ens)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-310km",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-310km",
+      "facet_id": "dc_peak_kw",
+      "value": 80,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-310km",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-310km",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-310km",
+      "facet_id": "kerb_weight_kg",
+      "value": 1412,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-310km",
+      "facet_id": "trunk_l",
+      "value": 326,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-310km",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1106,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-310km",
+      "facet_id": "tow_braked_kg",
+      "value": 500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "500/500 kg (med og uden bremser ens)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-310km",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-310km",
+      "facet_id": "dc_peak_kw",
+      "value": 80,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-310km",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-400km-lager",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-400km-lager",
+      "facet_id": "kerb_weight_kg",
+      "value": 1469,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-400km-lager",
+      "facet_id": "trunk_l",
+      "value": 326,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-400km-lager",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1106,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-400km-lager",
+      "facet_id": "tow_braked_kg",
+      "value": 500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "500/500 kg (med og uden bremser ens)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-400km-lager",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-400km-lager",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-400km-lager",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-400km-lager",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-400km-lager",
+      "facet_id": "kerb_weight_kg",
+      "value": 1469,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-400km-lager",
+      "facet_id": "trunk_l",
+      "value": 326,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-400km-lager",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1106,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-400km-lager",
+      "facet_id": "tow_braked_kg",
+      "value": 500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "500/500 kg (med og uden bremser ens)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-400km-lager",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-400km-lager",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-400km-lager",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-roland-garros-52kwh-400km-lager",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-roland-garros-52kwh-400km-lager",
+      "facet_id": "kerb_weight_kg",
+      "value": 1469,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-roland-garros-52kwh-400km-lager",
+      "facet_id": "trunk_l",
+      "value": 326,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-roland-garros-52kwh-400km-lager",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1106,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-roland-garros-52kwh-400km-lager",
+      "facet_id": "tow_braked_kg",
+      "value": 500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "500/500 kg (med og uden bremser ens)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-roland-garros-52kwh-400km-lager",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-roland-garros-52kwh-400km-lager",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-roland-garros-52kwh-400km-lager",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-410km",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-410km",
+      "facet_id": "kerb_weight_kg",
+      "value": 1469,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-410km",
+      "facet_id": "trunk_l",
+      "value": 326,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-410km",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1106,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-410km",
+      "facet_id": "tow_braked_kg",
+      "value": 500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "500/500 kg (med og uden bremser ens)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-410km",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-410km",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-410km",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-410km",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-410km",
+      "facet_id": "kerb_weight_kg",
+      "value": 1469,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-410km",
+      "facet_id": "trunk_l",
+      "value": 326,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-410km",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1106,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-410km",
+      "facet_id": "tow_braked_kg",
+      "value": 500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "500/500 kg (med og uden bremser ens)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-410km",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-410km",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver ladetid 15-80 %"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-410km",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-renault-r5-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i udstyrslisten for alle udstyrsniveauer"
+      },
       "applicability": "exact",
       "missing_reason": null
     }

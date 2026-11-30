@@ -1,0 +1,3883 @@
+{
+  "family": "euroncap",
+  "note": "Euro NCAP-stjerner. Genereres af scripts/import-euroncap.ts – rediger ikke i hånden.",
+  "variants": [],
+  "offers": [],
+  "observations": [
+    {
+      "variant_id": "citroen-e-c5-aircross-you-73kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1195",
+        "applies_to": "all Citroen C5 Aircross"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1195",
+        "applies_to": "all Citroen C5 Aircross"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-basis-190hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-10-15",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1119",
+        "applies_to": "from VSSZZZK10TP000114",
+        "tested_variant": "Electric 170kW 59kWh - E-BOOST"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-plus-190hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-10-15",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1119",
+        "applies_to": "from VSSZZZK10TP000114",
+        "tested_variant": "Electric 170kW 59kWh - E-BOOST"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-endurance-231hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-10-15",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1119",
+        "applies_to": "from VSSZZZK10TP000114",
+        "tested_variant": "Electric 170kW 59kWh - E-BOOST"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-vz-326hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-10-15",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1119",
+        "applies_to": "from VSSZZZK10TP000114",
+        "tested_variant": "Electric 170kW 59kWh - E-BOOST"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-raval-endurance-211hk",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-09-02",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1242",
+        "applies_to": "all Cupra Raval",
+        "tested_variant": "Electric - Endurance",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-raval-vz-226hk",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-09-02",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1242",
+        "applies_to": "all Cupra Raval",
+        "tested_variant": "Electric - Endurance",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-190hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-11-13",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1099",
+        "applies_to": "VSSZZZKR0RA002463",
+        "tested_variant": "250kW electric  - Cupra Tavascan"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-286hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-11-13",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1099",
+        "applies_to": "VSSZZZKR0RA002463",
+        "tested_variant": "250kW electric  - Cupra Tavascan"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-4x4-340hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-11-13",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1099",
+        "applies_to": "VSSZZZKR0RA002463",
+        "tested_variant": "250kW electric  - Cupra Tavascan"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "dacia-spring-27-5kwh-80hk",
+      "facet_id": "euroncap_stars",
+      "value": 1,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2021-12-08",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0910",
+        "applies_to": "all Springs",
+        "tested_variant": "33 kW electric - Dacia Spring E2 Comfort Plus",
+        "note": "Testet før faceliftet i 2024; Euro NCAP har ikke testet den nuværende udgave"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-capri-style-rwd-sr",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-11-13",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1085",
+        "applies_to": "all Fod Capris"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-capri-premium-rwd-sr",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-11-13",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1085",
+        "applies_to": "all Fod Capris"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-capri-select-rwd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-11-13",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1085",
+        "applies_to": "all Fod Capris"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-capri-collection-rwd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-11-13",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1085",
+        "applies_to": "all Fod Capris"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-capri-premium-rwd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-11-13",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1085",
+        "applies_to": "all Fod Capris"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-capri-select-awd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-11-13",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1085",
+        "applies_to": "all Fod Capris"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-capri-collection-awd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-11-13",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1085",
+        "applies_to": "all Fod Capris"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-capri-premium-awd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-11-13",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1085",
+        "applies_to": "all Fod Capris"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-style-rwd-sr",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1084",
+        "applies_to": "all Ford Explorers",
+        "tested_variant": "electric - Explorer"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-sr",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1084",
+        "applies_to": "all Ford Explorers",
+        "tested_variant": "electric - Explorer"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-rwd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1084",
+        "applies_to": "all Ford Explorers",
+        "tested_variant": "electric - Explorer"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-rwd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1084",
+        "applies_to": "all Ford Explorers",
+        "tested_variant": "electric - Explorer"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-rwd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1084",
+        "applies_to": "all Ford Explorers",
+        "tested_variant": "electric - Explorer"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-select-awd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1084",
+        "applies_to": "all Ford Explorers",
+        "tested_variant": "electric - Explorer"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-collection-awd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1084",
+        "applies_to": "all Ford Explorers",
+        "tested_variant": "electric - Explorer"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-explorer-premium-awd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1084",
+        "applies_to": "all Ford Explorers",
+        "tested_variant": "electric - Explorer"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-mustang-mach-e-select-rwd-sr",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2021-10-27",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0884",
+        "applies_to": "all Mach-Es"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-mustang-mach-e-premium-rwd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2021-10-27",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0884",
+        "applies_to": "all Mach-Es"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-mustang-mach-e-premium-awd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2021-10-27",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0884",
+        "applies_to": "all Mach-Es"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-mustang-mach-e-gt-awd-ur",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2021-10-27",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0884",
+        "applies_to": "all Mach-Es"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-inster-essential-42kwh-97hk",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-07-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1200",
+        "applies_to": "all INSTERs",
+        "tested_variant": "electric 85.4kW  - Hyundai INSTER"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-inster-essential-49kwh-115hk",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-07-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1200",
+        "applies_to": "all INSTERs",
+        "tested_variant": "electric 85.4kW  - Hyundai INSTER"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-inster-advanced-49kwh-115hk",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-07-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1200",
+        "applies_to": "all INSTERs",
+        "tested_variant": "electric 85.4kW  - Hyundai INSTER"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-inster-cross-49kwh-115hk",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-07-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1200",
+        "applies_to": "all INSTERs",
+        "tested_variant": "electric 85.4kW  - Hyundai INSTER"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-inster-advanced-49kwh-115hk-5p",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-07-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1200",
+        "applies_to": "all INSTERs",
+        "tested_variant": "electric 85.4kW  - Hyundai INSTER"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-essential-63kwh-170hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2021-10-27",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0893",
+        "applies_to": "all IONIQ 5s",
+        "tested_variant": "160kW electric motor, Long range - Hyundai IONIQ 5"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-advanced-63kwh-170hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2021-10-27",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0893",
+        "applies_to": "all IONIQ 5s",
+        "tested_variant": "160kW electric motor, Long range - Hyundai IONIQ 5"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-essential-84kwh-229hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2021-10-27",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0893",
+        "applies_to": "all IONIQ 5s",
+        "tested_variant": "160kW electric motor, Long range - Hyundai IONIQ 5"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-advanced-84kwh-229hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2021-10-27",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0893",
+        "applies_to": "all IONIQ 5s",
+        "tested_variant": "160kW electric motor, Long range - Hyundai IONIQ 5"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-ultimate-84kwh-229hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2021-10-27",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0893",
+        "applies_to": "all IONIQ 5s",
+        "tested_variant": "160kW electric motor, Long range - Hyundai IONIQ 5"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-n-line-84kwh-229hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2021-10-27",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0893",
+        "applies_to": "all IONIQ 5s",
+        "tested_variant": "160kW electric motor, Long range - Hyundai IONIQ 5"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-ultimate-84kwh-325hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2021-10-27",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0893",
+        "applies_to": "all IONIQ 5s",
+        "tested_variant": "160kW electric motor, Long range - Hyundai IONIQ 5"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-n-line-84kwh-325hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2021-10-27",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0893",
+        "applies_to": "all IONIQ 5s",
+        "tested_variant": "160kW electric motor, Long range - Hyundai IONIQ 5"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-5-n-84kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2021-10-27",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0893",
+        "applies_to": "all IONIQ 5s",
+        "tested_variant": "160kW electric motor, Long range - Hyundai IONIQ 5",
+        "note": "Testet som almindelig IONIQ 5; N-versionen er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-6-essential-63kwh-170hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-11-16",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0952",
+        "applies_to": "all IONIQ 6's",
+        "tested_variant": "electric 77.4 kWh, 168 kW - Long Range, RWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-6-advanced-84kwh-229hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-11-16",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0952",
+        "applies_to": "all IONIQ 6's",
+        "tested_variant": "electric 77.4 kWh, 168 kW - Long Range, RWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-6-ultimate-84kwh-229hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-11-16",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0952",
+        "applies_to": "all IONIQ 6's",
+        "tested_variant": "electric 77.4 kWh, 168 kW - Long Range, RWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-6-n-line-84kwh-229hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-11-16",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0952",
+        "applies_to": "all IONIQ 6's",
+        "tested_variant": "electric 77.4 kWh, 168 kW - Long Range, RWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-6-ultimate-84kwh-325hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-11-16",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0952",
+        "applies_to": "all IONIQ 6's",
+        "tested_variant": "electric 77.4 kWh, 168 kW - Long Range, RWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-6-n-line-84kwh-325hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-11-16",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0952",
+        "applies_to": "all IONIQ 6's",
+        "tested_variant": "electric 77.4 kWh, 168 kW - Long Range, RWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev2-access-standard-range-42-2kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-10-12",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1265",
+        "applies_to": "ikke oplyst",
+        "tested_variant": "Electric - 61 kWh, 99.5 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev2-prestige-standard-range-42-2kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-10-12",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1265",
+        "applies_to": "ikke oplyst",
+        "tested_variant": "Electric - 61 kWh, 99.5 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev2-prestige-long-range-61kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-10-12",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1265",
+        "applies_to": "ikke oplyst",
+        "tested_variant": "Electric - 61 kWh, 99.5 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev2-upgrade-standard-range-42-2kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-10-12",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1265",
+        "applies_to": "ikke oplyst",
+        "tested_variant": "Electric - 61 kWh, 99.5 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev2-upgrade-long-range-61kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-10-12",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1265",
+        "applies_to": "ikke oplyst",
+        "tested_variant": "Electric - 61 kWh, 99.5 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev2-gt-line-long-range-61kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-10-12",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1265",
+        "applies_to": "ikke oplyst",
+        "tested_variant": "Electric - 61 kWh, 99.5 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev2-black-line-long-range-61kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-10-12",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1265",
+        "applies_to": "ikke oplyst",
+        "tested_variant": "Electric - 61 kWh, 99.5 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev3-access-standard-range-58-3kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1111",
+        "applies_to": "all EV3s",
+        "tested_variant": "150kW electric - Single motor, 58.3kWh",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev3-access-long-range-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1111",
+        "applies_to": "all EV3s",
+        "tested_variant": "150kW electric - Single motor, 58.3kWh",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev3-prestige-standard-range-58-3kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1111",
+        "applies_to": "all EV3s",
+        "tested_variant": "150kW electric - Single motor, 58.3kWh",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev3-prestige-long-range-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1111",
+        "applies_to": "all EV3s",
+        "tested_variant": "150kW electric - Single motor, 58.3kWh",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev3-upgrade-long-range-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1111",
+        "applies_to": "all EV3s",
+        "tested_variant": "150kW electric - Single motor, 58.3kWh",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev3-upgrade-long-range-performance-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1111",
+        "applies_to": "all EV3s",
+        "tested_variant": "150kW electric - Single motor, 58.3kWh",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev3-gt-line-long-range-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1111",
+        "applies_to": "all EV3s",
+        "tested_variant": "150kW electric - Single motor, 58.3kWh",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev3-gt-line-long-range-performance-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1111",
+        "applies_to": "all EV3s",
+        "tested_variant": "150kW electric - Single motor, 58.3kWh",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev4-access-standard-range-58-3kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1168",
+        "applies_to": "all Kia EV4s",
+        "tested_variant": "150 kW Electric - 58.3 kWh battery",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev4-access-long-range-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1168",
+        "applies_to": "all Kia EV4s",
+        "tested_variant": "150 kW Electric - 58.3 kWh battery",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev4-prestige-standard-range-58-3kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1168",
+        "applies_to": "all Kia EV4s",
+        "tested_variant": "150 kW Electric - 58.3 kWh battery",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev4-prestige-long-range-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1168",
+        "applies_to": "all Kia EV4s",
+        "tested_variant": "150 kW Electric - 58.3 kWh battery",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev4-upgrade-long-range-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1168",
+        "applies_to": "all Kia EV4s",
+        "tested_variant": "150 kW Electric - 58.3 kWh battery",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev4-upgrade-long-range-performance-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1168",
+        "applies_to": "all Kia EV4s",
+        "tested_variant": "150 kW Electric - 58.3 kWh battery",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev4-gt-line-long-range-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1168",
+        "applies_to": "all Kia EV4s",
+        "tested_variant": "150 kW Electric - 58.3 kWh battery",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev4-gt-line-long-range-performance-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1168",
+        "applies_to": "all Kia EV4s",
+        "tested_variant": "150 kW Electric - 58.3 kWh battery",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev4-gt-long-range-performance-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1168",
+        "applies_to": "all Kia EV4s",
+        "tested_variant": "150 kW Electric - 58.3 kWh battery",
+        "with_safety_pack": "5 stjerner med ekstra sikkerhedspakke"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-long-range-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1158",
+        "applies_to": "ikke oplyst",
+        "tested_variant": "Electric - 160 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-prestige-long-range-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1158",
+        "applies_to": "ikke oplyst",
+        "tested_variant": "Electric - 160 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-upgrade-long-range-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1158",
+        "applies_to": "ikke oplyst",
+        "tested_variant": "Electric - 160 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-upgrade-long-range-performance-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1158",
+        "applies_to": "ikke oplyst",
+        "tested_variant": "Electric - 160 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-gt-line-long-range-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1158",
+        "applies_to": "ikke oplyst",
+        "tested_variant": "Electric - 160 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-gt-line-long-range-performance-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1158",
+        "applies_to": "ikke oplyst",
+        "tested_variant": "Electric - 160 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-gt-long-range-performance-81-4kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1158",
+        "applies_to": "ikke oplyst",
+        "tested_variant": "Electric - 160 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev6-access-standard-range-63kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-05-25",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0938",
+        "applies_to": "all Kia EV6s",
+        "tested_variant": "electric 239 kW - Long Range, AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev6-access-long-range-84kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-05-25",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0938",
+        "applies_to": "all Kia EV6s",
+        "tested_variant": "electric 239 kW - Long Range, AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev6-prestige-standard-range-63kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-05-25",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0938",
+        "applies_to": "all Kia EV6s",
+        "tested_variant": "electric 239 kW - Long Range, AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev6-prestige-long-range-84kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-05-25",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0938",
+        "applies_to": "all Kia EV6s",
+        "tested_variant": "electric 239 kW - Long Range, AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev6-upgrade-long-range-84kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-05-25",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0938",
+        "applies_to": "all Kia EV6s",
+        "tested_variant": "electric 239 kW - Long Range, AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev6-upgrade-long-range-performance-84kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-05-25",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0938",
+        "applies_to": "all Kia EV6s",
+        "tested_variant": "electric 239 kW - Long Range, AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev6-gt-line-long-range-84kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-05-25",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0938",
+        "applies_to": "all Kia EV6s",
+        "tested_variant": "electric 239 kW - Long Range, AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev6-gt-line-long-range-performance-84kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-05-25",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0938",
+        "applies_to": "all Kia EV6s",
+        "tested_variant": "electric 239 kW - Long Range, AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev6-gt-long-range-performance-84kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-05-25",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0938",
+        "applies_to": "all Kia EV6s",
+        "tested_variant": "electric 239 kW - Long Range, AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev9-upgrade-standard-range-76-1kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1052",
+        "applies_to": "all EV9s",
+        "tested_variant": "electric 160kW+160kW - EV9 AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev9-upgrade-long-range-99-8kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1052",
+        "applies_to": "all EV9s",
+        "tested_variant": "electric 160kW+160kW - EV9 AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev9-upgrade-long-range-performance-99-8kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1052",
+        "applies_to": "all EV9s",
+        "tested_variant": "electric 160kW+160kW - EV9 AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev9-premium-long-range-99-8kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1052",
+        "applies_to": "all EV9s",
+        "tested_variant": "electric 160kW+160kW - EV9 AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev9-premium-long-range-performance-99-8kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1052",
+        "applies_to": "all EV9s",
+        "tested_variant": "electric 160kW+160kW - EV9 AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev9-gt-line-long-range-performance-99-8kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1052",
+        "applies_to": "all EV9s",
+        "tested_variant": "electric 160kW+160kW - EV9 AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev9-gt-long-range-performance-99-8kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1052",
+        "applies_to": "all EV9s",
+        "tested_variant": "electric 160kW+160kW - EV9 AWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-pv5-passenger-access-standard-range-51-5kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1159",
+        "applies_to": "all Kia PV5 Passenger",
+        "tested_variant": "Single Motor with Long Range Battery (71.2 kWh)"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-pv5-passenger-prestige-standard-range-51-5kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1159",
+        "applies_to": "all Kia PV5 Passenger",
+        "tested_variant": "Single Motor with Long Range Battery (71.2 kWh)"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-pv5-passenger-prestige-long-range-71-2kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1159",
+        "applies_to": "all Kia PV5 Passenger",
+        "tested_variant": "Single Motor with Long Range Battery (71.2 kWh)"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-pv5-passenger-upgrade-long-range-71-2kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1159",
+        "applies_to": "all Kia PV5 Passenger",
+        "tested_variant": "Single Motor with Long Range Battery (71.2 kWh)"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-09-02",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1237",
+        "applies_to": "all Leapmotor B05",
+        "tested_variant": "Electric - 67.1kWh Design"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-design",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-09-02",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1237",
+        "applies_to": "all Leapmotor B05",
+        "tested_variant": "Electric - 67.1kWh Design"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b10-life",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1217",
+        "applies_to": "all B10s",
+        "tested_variant": "Electric - 67.1kWh Design"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b10-design",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1217",
+        "applies_to": "all B10s",
+        "tested_variant": "Electric - 67.1kWh Design"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mg-mg4-ev-premium-long-range-64kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-12-07",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "1001",
+        "applies_to": "all MG 4 Electrics",
+        "tested_variant": "electric - MG 4 EV",
+        "note": "Testet i 2022; MG4 er siden opdateret (modelår 2026)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mg-mg4-ev-premium-extended-range-77kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-12-07",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "1001",
+        "applies_to": "all MG 4 Electrics",
+        "tested_variant": "electric - MG 4 EV",
+        "note": "Testet i 2022; MG4 er siden opdateret (modelår 2026)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mg-mg4-ev-xpower-performance-64kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-12-07",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "1001",
+        "applies_to": "all MG 4 Electrics",
+        "tested_variant": "electric - MG 4 EV",
+        "note": "Testet i 2022; MG4 er siden opdateret (modelår 2026)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mg-mg4-ev-urban-comfort-standard-range-42-8kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1156",
+        "applies_to": "all MG4 EV URBANs",
+        "tested_variant": "Electric - MG4 EV URBAN"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mg-mg4-ev-urban-comfort-long-range-53-9kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1156",
+        "applies_to": "all MG4 EV URBANs",
+        "tested_variant": "Electric - MG4 EV URBAN"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mg-mg4-ev-urban-premium-long-range-53-9kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1156",
+        "applies_to": "all MG4 EV URBANs",
+        "tested_variant": "Electric - MG4 EV URBAN"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mg-mgs5-ev-comfort-standard-range-49kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1109",
+        "applies_to": "all MGS5 Evs",
+        "tested_variant": "Electric - MG MGS5 EV"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mg-mgs5-ev-comfort-long-range-64kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1109",
+        "applies_to": "all MGS5 Evs",
+        "tested_variant": "Electric - MG MGS5 EV"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mg-mgs5-ev-luxury-long-range-64kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1109",
+        "applies_to": "all MGS5 Evs",
+        "tested_variant": "Electric - MG MGS5 EV"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mg-mgs6-ev-luxury-long-range-77kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-10-15",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1152",
+        "applies_to": "all MGS6 EVs",
+        "tested_variant": "Electric - MG MGS6 EV"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mg-mgs6-ev-luxury-performance-77kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-10-15",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1152",
+        "applies_to": "all MGS6 EVs",
+        "tested_variant": "Electric - MG MGS6 EV"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-11-16",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0928",
+        "applies_to": "all Ariyas",
+        "tested_variant": "160kW, 63kWh electric - Ariya 63 kWh"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-11-16",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0928",
+        "applies_to": "all Ariyas",
+        "tested_variant": "160kW, 63kWh electric - Ariya 63 kWh"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-leaf-engage-52kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-11-18",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1280",
+        "applies_to": "all Nissan Leafs",
+        "tested_variant": "Electric - 75kW Nissan Leaf"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-leaf-engage-plus-52kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-11-18",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1280",
+        "applies_to": "all Nissan Leafs",
+        "tested_variant": "Electric - 75kW Nissan Leaf"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-leaf-advance-52kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-11-18",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1280",
+        "applies_to": "all Nissan Leafs",
+        "tested_variant": "Electric - 75kW Nissan Leaf"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-leaf-evolve-52kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-11-18",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1280",
+        "applies_to": "all Nissan Leafs",
+        "tested_variant": "Electric - 75kW Nissan Leaf"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-leaf-engage-75kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-11-18",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1280",
+        "applies_to": "all Nissan Leafs",
+        "tested_variant": "Electric - 75kW Nissan Leaf"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-leaf-engage-plus-75kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-11-18",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1280",
+        "applies_to": "all Nissan Leafs",
+        "tested_variant": "Electric - 75kW Nissan Leaf"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-leaf-advance-75kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-11-18",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1280",
+        "applies_to": "all Nissan Leafs",
+        "tested_variant": "Electric - 75kW Nissan Leaf"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-leaf-evolve-75kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-11-18",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1280",
+        "applies_to": "all Nissan Leafs",
+        "tested_variant": "Electric - 75kW Nissan Leaf"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-engage-40kwh-lager",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1188",
+        "applies_to": "all Nissan Micras",
+        "tested_variant": "E-Tech EV52 150 HP - Comfort Range 150 HP"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-engage-40kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1188",
+        "applies_to": "all Nissan Micras",
+        "tested_variant": "E-Tech EV52 150 HP - Comfort Range 150 HP"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-advance-40kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1188",
+        "applies_to": "all Nissan Micras",
+        "tested_variant": "E-Tech EV52 150 HP - Comfort Range 150 HP"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-advance-52kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1188",
+        "applies_to": "all Nissan Micras",
+        "tested_variant": "E-Tech EV52 150 HP - Comfort Range 150 HP"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-evolve-52kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1188",
+        "applies_to": "all Nissan Micras",
+        "tested_variant": "E-Tech EV52 150 HP - Comfort Range 150 HP"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-40kwh-300km-lager",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1142",
+        "applies_to": "all Renault 4 E-Tech Electric"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-40kwh-300km",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1142",
+        "applies_to": "all Renault 4 E-Tech Electric"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-52kwh-400km-lager",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1142",
+        "applies_to": "all Renault 4 E-Tech Electric"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-techno-52kwh-400km-lager",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1142",
+        "applies_to": "all Renault 4 E-Tech Electric"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-iconic-52kwh-400km-lager",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1142",
+        "applies_to": "all Renault 4 E-Tech Electric"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-evolution-52kwh-400km",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1142",
+        "applies_to": "all Renault 4 E-Tech Electric"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-techno-52kwh-400km",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1142",
+        "applies_to": "all Renault 4 E-Tech Electric"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r4-iconic-52kwh-400km",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1142",
+        "applies_to": "all Renault 4 E-Tech Electric"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-300km-lager",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1080",
+        "applies_to": "all Renault 5 E-Tech electric",
+        "tested_variant": "E-Tech EV52 150 HP - Comfort Range 150 HP"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-300km-lager",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1080",
+        "applies_to": "all Renault 5 E-Tech electric",
+        "tested_variant": "E-Tech EV52 150 HP - Comfort Range 150 HP"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-evolution-40kwh-310km",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1080",
+        "applies_to": "all Renault 5 E-Tech electric",
+        "tested_variant": "E-Tech EV52 150 HP - Comfort Range 150 HP"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-40kwh-310km",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1080",
+        "applies_to": "all Renault 5 E-Tech electric",
+        "tested_variant": "E-Tech EV52 150 HP - Comfort Range 150 HP"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-400km-lager",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1080",
+        "applies_to": "all Renault 5 E-Tech electric",
+        "tested_variant": "E-Tech EV52 150 HP - Comfort Range 150 HP"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-400km-lager",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1080",
+        "applies_to": "all Renault 5 E-Tech electric",
+        "tested_variant": "E-Tech EV52 150 HP - Comfort Range 150 HP"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-roland-garros-52kwh-400km-lager",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1080",
+        "applies_to": "all Renault 5 E-Tech electric",
+        "tested_variant": "E-Tech EV52 150 HP - Comfort Range 150 HP"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-techno-52kwh-410km",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1080",
+        "applies_to": "all Renault 5 E-Tech electric",
+        "tested_variant": "E-Tech EV52 150 HP - Comfort Range 150 HP"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-r5-iconic-52kwh-410km",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1080",
+        "applies_to": "all Renault 5 E-Tech electric",
+        "tested_variant": "E-Tech EV52 150 HP - Comfort Range 150 HP"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-megane-techno-67kwh-480km",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-03-02",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0921",
+        "applies_to": "all Megane E-Techs"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-megane-esprit-alpine-67kwh-480km",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-03-02",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0921",
+        "applies_to": "all Megane E-Techs"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-67kwh-450km",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-05-29",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "1067",
+        "applies_to": "all Scenic E-Techs"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-87kwh-606km",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-05-29",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "1067",
+        "applies_to": "all Scenic E-Techs"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-87kwh-606km",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-05-29",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "1067",
+        "applies_to": "all Scenic E-Techs"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-esprit-alpine-89kwh-630km",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-05-29",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "1067",
+        "applies_to": "all Scenic E-Techs"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-iconic-89kwh-630km",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-05-29",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "1067",
+        "applies_to": "all Scenic E-Techs"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-87kwh-606km",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-05-29",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "1067",
+        "applies_to": "all Scenic E-Techs"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "renault-scenic-techno-89kwh-630km",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-05-29",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "1067",
+        "applies_to": "all Scenic E-Techs"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-60-essence",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128",
+        "applies_to": "all Škoda Elroqs",
+        "tested_variant": "Electric - 85"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-60-selection",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128",
+        "applies_to": "all Škoda Elroqs",
+        "tested_variant": "Electric - 85"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-60-sportline",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128",
+        "applies_to": "all Škoda Elroqs",
+        "tested_variant": "Electric - 85"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85-selection",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128",
+        "applies_to": "all Škoda Elroqs",
+        "tested_variant": "Electric - 85"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85x-selection",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128",
+        "applies_to": "all Škoda Elroqs",
+        "tested_variant": "Electric - 85"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85-sportline",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128",
+        "applies_to": "all Škoda Elroqs",
+        "tested_variant": "Electric - 85"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85x-sportline",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128",
+        "applies_to": "all Škoda Elroqs",
+        "tested_variant": "Electric - 85"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-rs",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128",
+        "applies_to": "all Škoda Elroqs",
+        "tested_variant": "Electric - 85"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-60-selection",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128pm",
+        "applies_to": "TMBLJ9NY6TF038914",
+        "tested_variant": "Electric - 60"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-60-sportline",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128pm",
+        "applies_to": "TMBLJ9NY6TF038914",
+        "tested_variant": "Electric - 60"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-85-selection",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128pm",
+        "applies_to": "TMBLJ9NY6TF038914",
+        "tested_variant": "Electric - 60"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-85x-selection",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128pm",
+        "applies_to": "TMBLJ9NY6TF038914",
+        "tested_variant": "Electric - 60"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-85-sportline",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128pm",
+        "applies_to": "TMBLJ9NY6TF038914",
+        "tested_variant": "Electric - 60"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-85x-sportline",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128pm",
+        "applies_to": "TMBLJ9NY6TF038914",
+        "tested_variant": "Electric - 60"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-rs",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128pm",
+        "applies_to": "TMBLJ9NY6TF038914",
+        "tested_variant": "Electric - 60"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-60-selection",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128pm",
+        "applies_to": "TMBLJ9NY6TF038914",
+        "tested_variant": "Electric - 60",
+        "note": "Testet som Enyaq; Coupé er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-60-sportline",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128pm",
+        "applies_to": "TMBLJ9NY6TF038914",
+        "tested_variant": "Electric - 60",
+        "note": "Testet som Enyaq; Coupé er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-85-selection",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128pm",
+        "applies_to": "TMBLJ9NY6TF038914",
+        "tested_variant": "Electric - 60",
+        "note": "Testet som Enyaq; Coupé er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-85x-selection",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128pm",
+        "applies_to": "TMBLJ9NY6TF038914",
+        "tested_variant": "Electric - 60",
+        "note": "Testet som Enyaq; Coupé er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-85-sportline",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128pm",
+        "applies_to": "TMBLJ9NY6TF038914",
+        "tested_variant": "Electric - 60",
+        "note": "Testet som Enyaq; Coupé er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-85x-sportline",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128pm",
+        "applies_to": "TMBLJ9NY6TF038914",
+        "tested_variant": "Electric - 60",
+        "note": "Testet som Enyaq; Coupé er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-rs",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1128pm",
+        "applies_to": "TMBLJ9NY6TF038914",
+        "tested_variant": "Electric - 60",
+        "note": "Testet som Enyaq; Coupé er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-60-selection",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-11-18",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1241",
+        "applies_to": "all Škoda Peaqs",
+        "tested_variant": "Electric - SELECTION 90"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-60-sportline",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-11-18",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1241",
+        "applies_to": "all Škoda Peaqs",
+        "tested_variant": "Electric - SELECTION 90"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-90-selection",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-11-18",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1241",
+        "applies_to": "all Škoda Peaqs",
+        "tested_variant": "Electric - SELECTION 90"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-90-sportline",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-11-18",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1241",
+        "applies_to": "all Škoda Peaqs",
+        "tested_variant": "Electric - SELECTION 90"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-90x-selection",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-11-18",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1241",
+        "applies_to": "all Škoda Peaqs",
+        "tested_variant": "Electric - SELECTION 90"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-90x-sportline",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2026-11-18",
+      "context": {
+        "rating_year": 2026,
+        "euroncap_id": "1241",
+        "applies_to": "all Škoda Peaqs",
+        "tested_variant": "Electric - SELECTION 90"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-123kw-2wd",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1163",
+        "applies_to": "JTMACDEB20J000119",
+        "tested_variant": "Touring Electric - 280kW AWD"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-165kw-2wd",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1163",
+        "applies_to": "JTMACDEB20J000119",
+        "tested_variant": "Touring Electric - 280kW AWD"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-tech-252kw-4wd",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1163",
+        "applies_to": "JTMACDEB20J000119",
+        "tested_variant": "Touring Electric - 280kW AWD"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-165kw-2wd",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1163",
+        "applies_to": "JTMACDEB20J000119",
+        "tested_variant": "Touring Electric - 280kW AWD"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-executive-252kw-4wd",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1163",
+        "applies_to": "JTMACDEB20J000119",
+        "tested_variant": "Touring Electric - 280kW AWD"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id3-neo-trend-170hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1101",
+        "applies_to": "WVWZZZE19TP000027",
+        "tested_variant": "RWD Electric - Pro"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id3-neo-life-170hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1101",
+        "applies_to": "WVWZZZE19TP000027",
+        "tested_variant": "RWD Electric - Pro"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id3-neo-life-190hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1101",
+        "applies_to": "WVWZZZE19TP000027",
+        "tested_variant": "RWD Electric - Pro"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id3-neo-life-231hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1101",
+        "applies_to": "WVWZZZE19TP000027",
+        "tested_variant": "RWD Electric - Pro"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id3-neo-style-170hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1101",
+        "applies_to": "WVWZZZE19TP000027",
+        "tested_variant": "RWD Electric - Pro"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id3-neo-style-190hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1101",
+        "applies_to": "WVWZZZE19TP000027",
+        "tested_variant": "RWD Electric - Pro"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id3-neo-style-231hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1101",
+        "applies_to": "WVWZZZE19TP000027",
+        "tested_variant": "RWD Electric - Pro"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id4-move-286hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-10-15",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1116",
+        "applies_to": "WVGZZZE2XSE037859, WVGZZZE26SP007245",
+        "tested_variant": "Electric - Pro"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id4-style-286hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2025-10-15",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1116",
+        "applies_to": "WVGZZZE2XSE037859, WVGZZZE26SP007245",
+        "tested_variant": "Electric - Pro"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id5-style-286hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2022-03-02",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0929",
+        "applies_to": "all VW ID.5s",
+        "tested_variant": "Electric - Pure Performance"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id7-pure-204hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1025",
+        "applies_to": "all ID.7s",
+        "tested_variant": "150 kW 77 kWh electric  - VW ID.7"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id7-life-204hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1025",
+        "applies_to": "all ID.7s",
+        "tested_variant": "150 kW 77 kWh electric  - VW ID.7"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id7-style-286hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1025",
+        "applies_to": "all ID.7s",
+        "tested_variant": "150 kW 77 kWh electric  - VW ID.7"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id7-style-s-286hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1025",
+        "applies_to": "all ID.7s",
+        "tested_variant": "150 kW 77 kWh electric  - VW ID.7"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id7-gtx-max-4motion-340hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1025",
+        "applies_to": "all ID.7s",
+        "tested_variant": "150 kW 77 kWh electric  - VW ID.7"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id7-tourer-pure-204hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1025",
+        "applies_to": "all ID.7s",
+        "tested_variant": "150 kW 77 kWh electric  - VW ID.7",
+        "note": "Testet som ID.7; Tourer er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id7-tourer-life-204hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1025",
+        "applies_to": "all ID.7s",
+        "tested_variant": "150 kW 77 kWh electric  - VW ID.7",
+        "note": "Testet som ID.7; Tourer er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id7-tourer-style-286hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1025",
+        "applies_to": "all ID.7s",
+        "tested_variant": "150 kW 77 kWh electric  - VW ID.7",
+        "note": "Testet som ID.7; Tourer er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id7-tourer-style-s-286hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1025",
+        "applies_to": "all ID.7s",
+        "tested_variant": "150 kW 77 kWh electric  - VW ID.7",
+        "note": "Testet som ID.7; Tourer er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id7-tourer-gtx-max-4motion-340hk",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1025",
+        "applies_to": "all ID.7s",
+        "tested_variant": "150 kW 77 kWh electric  - VW ID.7",
+        "note": "Testet som ID.7; Tourer er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g6-rwd-standard-range",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1086",
+        "applies_to": "all XPENG G6s",
+        "tested_variant": "Electric - RWD Long Range"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g6-rwd-long-range",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1086",
+        "applies_to": "all XPENG G6s",
+        "tested_variant": "Electric - RWD Long Range"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g6-awd-performance",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-11-30T16:12:40Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1086",
+        "applies_to": "all XPENG G6s",
+        "tested_variant": "Electric - RWD Long Range"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    }
+  ]
+}

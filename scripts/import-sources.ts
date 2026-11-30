@@ -50,34 +50,77 @@ function writeFamily(file: string, fam: any) {
   console.log(`${file}: opdateret (${fam.variants.length} varianter)`);
 }
 
-// ---------- Volkswagen ID.3 Neo ----------
+// ---------- Volkswagen ID-modeller (volkswagen.dk/app/da/prisliste/<model>/, samme kortformat som Cupra/Škoda) ----------
+const htmlText = (html: string) =>
+  decode(html.replace(/<script[^>]*>[\s\S]*?<\/script>|<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' '))
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
+    .replace(/&(aring|Aring|oslash|Oslash|aelig|AElig|eacute|Eacute|ouml|uuml|auml|shy|ndash|mdash);/g, (_, n) => ({ aring: 'å', Aring: 'Å', oslash: 'ø', Oslash: 'Ø', aelig: 'æ', AElig: 'Æ', eacute: 'é', Eacute: 'É', ouml: 'ö', uuml: 'ü', auml: 'ä', shy: '', ndash: '–', mdash: '—' } as Record<string, string>)[n])
+    .replace(/\s+/g, ' ');
 function vw() {
-  const url = 'https://www.volkswagen.dk/app/da/prisliste/id3-neo/';
-  const html = curl(url);
-  const text = decode(html.replace(/<script[^>]*>[\s\S]*?<\/script>|<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
-  const stamp = text.match(/Prisliste udskrevet pr\. (\d{2})-(\d{2})-(\d{4})/);
-  if (!stamp) throw new Error('VW: prislistedato ikke fundet');
-  const listDate = `${stamp[3]}-${stamp[2]}-${stamp[1]}`;
-  const re = /(ID\.3 Neo ([A-Za-z]+) (\d+) hk) (\d+) km Rækkevidde \d+ HK Ydelse (\d+) kW \/ (\d+) kW Ladeeffekt \(AC\/DC\) ([\d,]+) kWh\/100km Forbrug [^L]*?\/ (\d+) min Ladetid \(AC 0-100% \/ DC 10-80%\) (\d+) kWh \/ (\d+) kWh Batterikapacitet \(Netto\/Brutto\) (\d+) kr\. Halvårlig CO 2 -ejerafgift Vejledende pris ([\d.]+) kr/g;
-  const { observations: observations, add } = mk('src-vw-id3-neo-prisliste');
-  const variants: any[] = [], offers: any[] = [];
-  for (const m of text.matchAll(re)) {
-    const [, , trim, hk, range, ac, dc, cons, dcMin, net, gross, tax, price] = m;
-    const id = `vw-id3-neo-${slug(trim)}-${hk}hk`;
-    variants.push({ variant_id: id, market: 'DK', brand: 'Volkswagen', model: 'ID.3 Neo', generation: 'Neo', model_year: null, trim: `${trim} ${hk} hk`, battery_key: `${net}kwh-netto`, drivetrain: 'rwd', order_status: 'unknown', predecessor_id: null, status: 'active' });
-    offers.push({ offer_id: `${id}-list`, variant_id: id, kind: 'list', price_dkk: num(price), delivery_dkk: null, conditions: `Vejledende pris pr. ${listDate}. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.`, option_ids: [], valid_from: null, valid_until: null, source_id: 'src-vw-id3-neo-prisliste', checked_at: now });
-    const tc = { listed_on: listDate };
-    add(id, 'range_wltp_km', Number(range), { context: { method: 'WLTP' } });
-    add(id, 'consumption_mixed', num(cons), { context: { method: 'WLTP', note: 'WLTP-forbrug jf. importør; regnes som målt ved stik' } });
-    add(id, 'ac_kw', Number(ac), { context: tc });
-    add(id, 'dc_peak_kw', Number(dc), { context: tc });
-    add(id, 'dc_10_80_min', Number(dcMin), { context: { soc: '10-80%', temperature_c: 23, charger: 'tilsvarende ladeeffekt', ...tc } });
-    add(id, 'usable_kwh', Number(net), { context: { gross_kwh: Number(gross) } });
-    add(id, 'tax_half_year_dkk', num(tax), { context: tc });
+  // [url-nøgle, modelnavn på siden, filnøgle]; ID.3 Neo beholder sine oprindelige id'er
+  const models: [string, string, string][] = [
+    ['id3-neo', 'ID.3 Neo', 'id3-neo'], ['id4', 'ID.4', 'id4'], ['id5', 'ID.5', 'id5'], ['id7', 'ID.7', 'id7'],
+    ['id7-tourer', 'ID.7 Tourer', 'id7-tourer'], ['id-polo', 'ID. Polo', 'id-polo'], ['id-cross', 'ID. Cross', 'id-cross'],
+  ];
+  const esc = (x: string) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const problems: string[] = [];
+  let firstDate = '';
+  for (const [key, model, fileKey] of models) {
+    try {
+      const url = `https://www.volkswagen.dk/app/da/prisliste/${key}/`;
+      const text = htmlText(curl(url));
+      const stamp = text.match(/Prisliste udskrevet pr\. (\d{2})-(\d{2})-(\d{4})/);
+      if (!stamp) throw new Error('prislistedato ikke fundet');
+      const listDate = `${stamp[3]}-${stamp[2]}-${stamp[1]}`;
+      firstDate ||= listDate;
+      const deliveryYear = text.match(/priser er gældende ved (?:ud)?levering i (\d{4})/)?.[1];
+      const expected = text.match(/Forventet levering[^.]*\d{4}/)?.[0]?.trim();
+      const re = new RegExp(`(${esc(model)} ([A-Za-zÆØÅæøå0-9+\\- ]{1,30}?) (\\d+) hk(?: \\* ?(4MOTION))?) (\\d+) km Rækkevidde \\d+ HK Ydelse ([\\d,]+) kW \\/ (\\d+) kW Ladeeffekt \\(AC\\/DC\\) ([\\d,]+) kWh\\/100km Forbrug .*? \\/ (\\d+) min Ladetid \\(AC 0-100% \\/ DC 10-80%\\) ([\\d,]+) kWh \\/ ([\\d,]+) kWh Batterikapacitet \\(Netto\\/Brutto\\) (\\d+) kr\\. Halvårlig CO 2 -ejerafgift Vejledende pris ([\\d.]+) kr`, 'g');
+      const sid = `src-vw-${fileKey}-prisliste`;
+      const { observations, add } = mk(sid);
+      const variants: any[] = [], offers: any[] = [];
+      // ISOFIX fra standardudstyr (VW: «holdere til fastgørelse af 2 børnesæder på bagsædet samt passagersæde foran»)
+      let isofix: number | null = null;
+      try {
+        const std = htmlText(curl(`${url}standardudstyr/`));
+        const m = std.match(/Isofix-forberedelse \(holdere til fastgørelse af (\d) børnesæder på bagsædet( samt passagersæde foran)?\)/i);
+        if (m) isofix = Number(m[1]) + (m[2] ? 1 : 0);
+      } catch {}
+      const total = (text.match(/Vejledende pris [\d.]+ kr/g) ?? []).length;
+      for (const m of text.matchAll(re)) {
+        const [, , trimRaw, hk, fourMotion, range, ac, dc, cons, dcMin, net, gross, tax, price] = m;
+        const trim = `${trimRaw.trim()}${fourMotion ? ' 4MOTION' : ''}`;
+        const id = key === 'id3-neo' ? `vw-id3-neo-${slug(trim)}-${hk}hk` : `vw-${fileKey}-${slug(trim)}-${hk}hk`;
+        if (variants.some((v) => v.variant_id === id)) continue;
+        const drive = key === 'id3-neo' ? 'rwd' : /4MOTION|GTX/i.test(trim) ? 'awd' : 'unknown';
+        variants.push({ variant_id: id, market: 'DK', brand: 'Volkswagen', model, generation: key === 'id3-neo' ? 'Neo' : 'Nuværende', model_year: null, trim: `${trim} ${hk} hk`, battery_key: `${num(net)}kwh-netto`, drivetrain: drive, order_status: expected ? 'announced' : 'unknown', predecessor_id: null, status: 'active' });
+        offers.push({
+          offer_id: `${id}-list`, variant_id: id, kind: 'list', price_dkk: num(price), delivery_dkk: null,
+          conditions: `Vejledende pris pr. ${listDate}${deliveryYear ? `, gældende ved levering i ${deliveryYear}` : ''}${expected ? `. ${expected}` : ''}. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.`,
+          option_ids: [], valid_from: null, valid_until: deliveryYear === '2026' ? '2026-12-31' : null, source_id: sid, checked_at: now,
+        });
+        const tc = { listed_on: listDate };
+        add(id, 'range_wltp_km', Number(range), { context: { method: 'WLTP' } });
+        add(id, 'consumption_mixed', num(cons), { context: { method: 'WLTP', note: 'WLTP-forbrug jf. importør; regnes som målt ved stik' } });
+        add(id, 'ac_kw', num(ac), { context: tc });
+        add(id, 'dc_peak_kw', Number(dc), { context: tc });
+        add(id, 'dc_10_80_min', Number(dcMin), { context: { soc: '10-80%', ...tc } });
+        add(id, 'usable_kwh', num(net), { context: { gross_kwh: num(gross) } });
+        add(id, 'tax_half_year_dkk', num(tax), { context: tc });
+        if (isofix) add(id, 'isofix_count', isofix, { context: { note: 'Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager' } });
+      }
+      if (variants.length < total) problems.push(`${model}: ${total - variants.length} af ${total} priskort kunne ikke læses`);
+      if (!variants.length) throw new Error('ingen varianter parset – siden kan være ændret');
+      writeFamily(`vw-${fileKey}.json`, { family: `vw-${fileKey}`, variants, offers, observations });
+      extraSources.push({ source_id: sid, url, publisher: 'Volkswagen Danmark (Skandinavisk Motor Co.)', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ${model}, udskrevet pr. ${listDate}${deliveryYear ? ` (priser ved levering i ${deliveryYear})` : ''}: pris, rækkevidde, forbrug, ladeeffekter, ladetid, netto/brutto-batteri, ejerafgift; ISOFIX fra standardudstyr.` });
+    } catch (e) {
+      problems.push(`${model}: ${(e as Error).message}`);
+    }
   }
-  if (variants.length < 3) throw new Error(`VW: kun ${variants.length} varianter parset – siden kan være ændret`);
-  writeFamily('vw-id3-neo.json', { family: 'vw-id3-neo', variants, offers, observations });
-  return listDate;
+  problems.forEach((p) => console.warn(`  ! Volkswagen ${p}`));
+  if (!firstDate) throw new Error('VW: ingen prislister kunne læses');
+  return firstDate;
 }
 
 // ---------- Toyota bZ4X ----------
@@ -264,7 +307,7 @@ function renault() {
     const rows = specRows.map((l) => {
       const t = l.map((w) => w.t);
       const kmIdx = t.indexOf('km.');
-      return { y: l[0].y, kwh: t[0].replace(',', '.'), hk: t[1], cons: t.find((x) => /^\d+[.,]\d+(-\d+[.,]\d+)?$/.test(x))!, range: t[kmIdx - 1], tax: Number(t[kmIdx + 1]) };
+      return { y: l[0].y, kwh: t[0].replace(',', '.'), hk: t[1], cons: t.slice(3).find((x) => /^\d+[.,]\d+(-\d+[.,]\d+)?$/.test(x))! /* efter kWh, hk og CO2; kWh kan selv være decimaltal (27,5) */, range: t[kmIdx - 1], tax: Number(t[kmIdx + 1]) };
     });
     const { observations, add } = mk(sid);
     const variants: any[] = [], offers: any[] = [];
@@ -284,11 +327,118 @@ function renault() {
       add(id, 'tax_half_year_dkk', row.tax);
     }
     if (!variants.length) throw new Error(`Renault ${m.model}: ingen varianter parset`);
+    const tech = renaultTech(file);
+    if (tech) {
+      for (const v of variants) {
+        const r = rows.find((x) => v.battery_key === `${x.kwh}kwh` && v.trim.includes(`${x.hk} hk`));
+        const col = r ? tech.column(r.kwh, r.hk) : -1;
+        if (col < 0) continue;
+        for (const [facet, value, context] of tech.values(col)) add(v.variant_id, facet, value, { context: context ?? {} });
+      }
+    } else console.warn(`Renault ${m.model}: tekniske specifikationer ikke fundet – kun prisdata`);
     writeFamily(`renault-${m.key}.json`, { family: `renault-${m.key}`, variants, offers, observations });
-    renaultSources.push({ source_id: sid, url, publisher: 'Renault Danmark (RN Nordic)', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ${m.model}, gældende ${valid_from} til ${valid_until}: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau.` });
+    renaultSources.push({ source_id: sid, url, publisher: 'Renault Danmark (RN Nordic)', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ${m.model}, gældende ${valid_from} til ${valid_until}: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau; tekniske specifikationer (sæder, vægt, anhængervægt, bagagerum, AC/DC-ladeeffekt) og ISOFIX fra udstyrslisten.` });
   }
 }
 const renaultSources: any[] = [];
+
+/**
+ * «Tekniske specifikationer» i Renaults prisliste: én kolonne pr. motor/batteri. Kolonnerne findes ud fra
+ * tegnpositionen af værdierne i «Batteri»-rækken (pdftotext -layout); andre rækkers værdier tildeles nærmeste kolonne.
+ * Usikre værdier (intervaller i vægt, uklar rækkefølge af anhængervægt) udelades hellere end gættes.
+ */
+function renaultTech(file: string) {
+  const pages = execFileSync('pdftotext', ['-layout', file, '-'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }).split('\f');
+  const start = pages.findIndex((p) => /TEKNISKE SPECIFIKATIONER/.test(p));
+  if (start < 0) return null;
+  // Afsnittet kan fortsætte på næste side med andre kolonnepositioner (fx Scenic).
+  const firstPageLines = pages[start].split('\n').length;
+  const lines = pages.slice(start).join('\n').split('\n');
+  const allText = pages.join('\n');
+  const tokens = (line: string) => [...line.matchAll(/\S+(?: \S+)*/g)].map((m) => ({ t: m[0], c: m.index! + m[0].length / 2, s: m.index! }));
+  const find = (re: RegExp) => lines.findIndex((l) => re.test(l));
+  const bi = find(/^\s*Batteri\s{2,}.*kWh/);
+  const mi = find(/^\s*Motor\s{2,}.*hk/);
+  if (bi < 0 || mi < 0) return null;
+  const cols = tokens(lines[bi]).slice(1).map((x) => ({ c: x.c, s: x.s, kwh: x.t.replace(/\s*kWh/, '') }));
+  const hks = tokens(lines[mi]).slice(1).map((x) => x.t.replace(/\s*hk/, ''));
+  if (!cols.length || hks.length !== cols.length) return null;
+  const labelEnd = Math.min(...cols.map((c) => c.s)) - 2;
+  const nearest = (c: number) => cols.reduce((b, x, i) => (Math.abs(x.c - c) < Math.abs(cols[b].c - c) ? i : b), 0);
+  /** Værdier pr. kolonne for første linje, hvis etiket matcher. */
+  const row = (re: RegExp): (string | undefined)[] => {
+    const i = find(re);
+    const out: (string | undefined)[] = cols.map(() => undefined);
+    if (i < 0) return out;
+    const vals = tokens(lines[i]).slice(1);
+    if (vals.length === cols.length) vals.forEach((v, j) => (out[j] = v.t)); // samme antal som kolonner: i rækkefølge
+    else if (i < firstPageLines) for (const tk of vals) out[nearest(tk.c)] = tk.t; // ellers efter position (kun på kolonnesiden)
+    return out;
+  };
+  const intOf = (s: string | undefined) => (s && /^\d{1,2}\.?\d{3}$|^\d{1,4}$/.test(s) ? Number(s.replace('.', '')) : null);
+  const seats = row(/^\s*Antal siddepladser/);
+  const kerb = row(/^\s*Køreklar vægt/);
+  const trunk = row(/^\s*Bagagerumsvolumen \(L\)/);
+  const trunkDown = row(/^\s*Bagagerumsvolumen, foldede/);
+  const towLine = lines[find(/^\s*Maksvægt anhænger/)] ?? '';
+  const tow = row(/^\s*Maksvægt anhænger/);
+  // AC: «til NN kW» i linjerne fra «Indbyggede ladere» til «Hurtiglader»
+  const ai = find(/Indbyggede ladere/), hi = find(/^\s*Hurtiglader/);
+  const ac: (number | undefined)[] = cols.map(() => undefined);
+  if (ai >= 0 && hi > ai) {
+    for (let i = ai - 1; i < hi; i++) {
+      for (const tk of tokens(lines[i] ?? '')) {
+        const m = tk.t.match(/til (\d+) kW/);
+        if (m) {
+          if (cols.length === 1) ac[0] = Number(m[1]);
+          else if (tk.c > labelEnd) ac[nearest(tk.c)] = Number(m[1]);
+        }
+      }
+    }
+  }
+  // DC: værdier «NNN kW» på linjen efter «Hurtiglader»; ellers ét tal i selve etiketten ved én kolonne
+  const dc: (number | undefined)[] = cols.map(() => undefined);
+  let dcSoc: string | undefined;
+  if (hi >= 0) {
+    dcSoc = lines[hi].match(/\((\d+)\s*-\s*(\d+)\s*%\)/)?.slice(1, 3).join('-');
+    for (const tk of tokens(lines[hi + 1] ?? '')) {
+      const m = tk.t.match(/^(\d{2,3}) kW$/);
+      if (m && tk.c > labelEnd) dc[nearest(tk.c)] = Number(m[1]);
+    }
+    const inLabel = [...lines[hi].matchAll(/(\d{2,3}) kW/g)].map((m) => Number(m[1]));
+    if (cols.length === 1 && dc[0] === undefined && inLabel.length === 1) dc[0] = inLabel[0];
+  }
+  const isofix = allText.split('\n').find((l) => /ISOFIX ved (to|tre) siddepladser/.test(l));
+  const isofixAll = isofix && !/\s-\s|\s-$/.test(isofix.replace(/.*siddepladser/, ' '));
+  const isofixN = isofix ? (/ved tre/.test(isofix) ? 3 : 2) : null;
+  return {
+    column(kwh: string, hk: string) {
+      return cols.findIndex((c, i) => c.kwh.replace(',', '.') === kwh.replace(',', '.') && hks[i] === hk);
+    },
+    values(i: number): [string, number, Record<string, string>?][] {
+      const out: [string, number, Record<string, string>?][] = [];
+      const s = intOf(seats[i]);
+      if (s) out.push(['seats', s]);
+      const k = intOf(kerb[i]);
+      if (k) out.push(['kerb_weight_kg', k, { note: 'Køreklar vægt' }]);
+      const tr = trunk[i];
+      if (tr && /^\d+(-\d+)?$/.test(tr)) out.push(['trunk_l', Number(tr.split('-')[0]), tr.includes('-') ? { range_note: `${tr} l (afhænger af bagsædets position); laveste værdi vist` } : {}]);
+      const td = intOf(trunkDown[i]);
+      if (td) out.push(['trunk_seats_down_l', td]);
+      const tw = tow[i];
+      if (tw !== undefined) {
+        const parts = tw.split('/').map((x) => intOf(x));
+        if (parts.length === 2 && parts.every((x) => x !== null) && /uden\/med/.test(towLine)) out.push(['tow_braked_kg', parts[1]!, { note: `uden/med bremser ${tw} kg` }]);
+        else if (parts.length === 2 && parts[0] === parts[1] && parts[0] !== null) out.push(['tow_braked_kg', parts[0]!, { note: `${tw} kg (med og uden bremser ens)` }]);
+        else if (parts.length === 1 && parts[0] === 0) out.push(['tow_braked_kg', 0, { note: 'Anhængertræk ikke tilladt' }]);
+      }
+      if (ac[i]) out.push(['ac_kw', ac[i]!]);
+      if (dc[i]) out.push(['dc_peak_kw', dc[i]!, dcSoc ? { note: `Prislisten angiver ladetid ${dcSoc} %` } : {}]);
+      if (isofixAll && isofixN) out.push(['isofix_count', isofixN, { note: 'ISOFIX i udstyrslisten for alle udstyrsniveauer' }]);
+      return out;
+    },
+  };
+}
 
 // ---------- Ford (katalog.ford.dk prislister) ----------
 const extraSources: any[] = [];
@@ -466,9 +616,160 @@ function nissan() {
       observations.push(...t.observations);
       extraSources.push({ source_id: tsid, url: techUrl, publisher: 'Nissan Danmark', kind: 'importer_spec', reuse_status: 'link_only', verified_on: today, scope: 'Micra tekniske data, mål og specifikationer 2025: dimensioner, venderadius, bagagerum, træk, ladeeffekt.' });
     }
+    if (key !== 'micra') {
+      // Prislistens eget «Specifikationer»-afsnit (Micra har separat teknisk datablad ovenfor)
+      const tech = nissanTech(text, model);
+      for (const v of variants) {
+        for (const [facet, value, context] of tech.get(v.battery_key.replace('kwh', '')) ?? []) add(v.variant_id, facet, value, { context });
+      }
+    }
     writeFamily(`nissan-${key}.json`, { family: `nissan-${key}`, variants, offers, observations });
-    extraSources.push({ source_id: sid, url, publisher: 'Nissan Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ${model} dateret ${listDate}: pris inkl. levering, WLTP-rækkevidde, ejerafgift pr. variant.` });
+    extraSources.push({ source_id: sid, url, publisher: 'Nissan Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ${model} dateret ${listDate}: pris inkl. levering, WLTP-rækkevidde, ejerafgift pr. variant${key === 'micra' ? '' : '; specifikationsafsnit med forbrug, mål, bagagerum, frihøjde, vendediameter, vægt, anhængervægt og udstyr (AC-lader, ISOFIX)'}.` });
   }
+}
+
+/**
+ * «Specifikationer» i Nissans prislister (pdftotext -layout): én kolonne pr. batteri ud fra «Motor»-rækken.
+ * En enkelt værdi midt mellem kolonnerne gælder begge; ellers tildeles nærmeste kolonne.
+ * Selvmodsigende værdier (fx køreklar vægt over totalvægt) udelades.
+ */
+function nissanTech(text: string, model: string): Map<string, [string, number, Record<string, string>][]> {
+  const out = new Map<string, [string, number, Record<string, string>][]>();
+  const lines = text.split('\n');
+  const start = lines.findIndex((l) => /^\s*Specifikationer\s*$|^\s*SPECIFIKATIONER\s*$/.test(l));
+  if (start < 0) { console.warn(`Nissan ${model}: specifikationsafsnit ikke fundet`); return out; }
+  const sec = lines.slice(start);
+  const tokens = (line: string) => [...line.matchAll(/\S+(?: \S+)*/g)].map((m) => ({ t: m[0], c: m.index! + m[0].length / 2 }));
+  const head = sec.find((l) => /^\s*Motor\s{2,}.*\d+ kWh/.test(l));
+  if (!head) { console.warn(`Nissan ${model}: kolonner ikke fundet`); return out; }
+  const cols = tokens(head).slice(1).map((x) => ({ c: x.c, kwh: x.t.match(/(\d+) kWh/)![1] }));
+  for (const c of cols) out.set(c.kwh, []);
+  const near = (c: number) => cols.reduce((b, x, i) => (Math.abs(x.c - c) < Math.abs(cols[b].c - c) ? i : b), 0);
+  const values = (re: RegExp): (string | undefined)[] => {
+    const line = sec.find((l) => re.test(l));
+    const res: (string | undefined)[] = cols.map(() => undefined);
+    if (!line) return res;
+    const vals = tokens(line).slice(1);
+    if (vals.length === cols.length) vals.forEach((v, i) => (res[i] = v.t));
+    else if (vals.length === 1) {
+      const i = near(vals[0].c);
+      if (cols.length === 1 || Math.abs(cols[i].c - vals[0].c) > 6) res.fill(vals[0].t); // fælles værdi
+      else res[i] = vals[0].t;
+    }
+    return res;
+  };
+  const n = (s: string | undefined) => (s && /^\d[\d ]*(,\d+)?$/.test(s) ? Number(s.replace(/ /g, '').replace(',', '.')) : null);
+  const push = (i: number, facet: string, v: number | null, ctx: Record<string, string> = {}) => { if (v !== null && Number.isFinite(v)) out.get(cols[i].kwh)!.push([facet, v, ctx]); };
+  const simple: [RegExp, string, Record<string, string>?][] = [
+    [/^\s*Antal (sæder|siddepladser)\s/, 'seats'],
+    [/^\s*Længde, mm/, 'length_mm'],
+    [/^\s*Bredde m\. Sidespejle, mm/, 'width_mirrors_mm'],
+    [/^\s*Højde, mm/, 'height_mm'],
+    [/^\s*Akselafstand, mm/, 'wheelbase_mm'],
+    [/^\s*Bagagerumsvolumen \(VDA\), L/, 'trunk_l', { method: 'VDA' }],
+    [/^\s*Frigang over jord, uden last, mm/, 'ground_clearance_mm', { note: 'Uden last' }],
+    [/^\s*Min\. vendediameter.*\(mellem kantsten\), m/, 'turning_circle_m', { note: 'Mellem kantsten, med 19" fælge' }],
+    [/^\s*Maks\. anhængervægt med bremser, kg/, 'tow_braked_kg'],
+  ];
+  for (const [re, facet, ctx] of simple) values(re).forEach((v, i) => push(i, facet, n(v), ctx));
+  // forbrug: interval «137 - 145» → højeste værdi, Wh/km → kWh/100 km
+  values(/^\s*El-forbrug \(WLTP\), Wh\/km/).forEach((v, i) => {
+    const parts = (v ?? '').split('-').map((x) => n(x.trim())).filter((x): x is number => x !== null);
+    if (parts.length) push(i, 'consumption_mixed', Math.max(...parts) / 10, { method: 'WLTP', note: 'Regnes som målt ved stik', ...(parts.length > 1 ? { range_note: `${v} Wh/km; højeste værdi vist` } : {}) });
+  });
+  const kerb = values(/^\s*Køreklar vægt, kg/), total = values(/^\s*Bilens totalvægt, kg/);
+  kerb.forEach((v, i) => {
+    const k = n(v), t = n(total[i]);
+    if (k !== null && t !== null && k >= t) console.warn(`Nissan ${model} ${cols[i].kwh} kWh: køreklar vægt ${k} ≥ totalvægt ${t} – udeladt`);
+    else push(i, 'kerb_weight_kg', k);
+  });
+  // DC: etiketten «Maks effekt for DC opladning …» kan være brudt over flere linjer; værdien står på en af dem
+  const di = sec.findIndex((l) => /Maks effekt for DC/.test(l));
+  if (di >= 0) {
+    for (const l of sec.slice(di - 1, di + 2)) {
+      const vals = tokens(l).filter((x) => /^\d{2,3}$/.test(x.t));
+      if (vals.length === cols.length) vals.forEach((x, i) => push(i, 'dc_peak_kw', Number(x.t), { note: 'Via CCS' }));
+      else if (vals.length === 1) cols.forEach((_, i) => push(i, 'dc_peak_kw', Number(vals[0].t), { note: 'Via CCS' }));
+      if (vals.length) break;
+    }
+  }
+  // Udstyr markeret ● for alle udstyrsniveauer
+  const allMarked = (l: string) => /●/.test(l) && !/\s-(\s|$)/.test(l.replace(/^[^●-]*/, ' '));
+  const ac = lines.find((l) => /^\s*(\d+) kW On-board oplader\s/.test(l));
+  if (ac && allMarked(ac)) cols.forEach((_, i) => push(i, 'ac_kw', Number(ac.match(/(\d+) kW/)![1])));
+  const iso = lines.find((l) => /^\s*(\d) ISOFIX beslag/.test(l));
+  if (iso && allMarked(iso)) cols.forEach((_, i) => push(i, 'isofix_count', Number(iso.match(/(\d) ISOFIX/)![1]), { note: iso.trim().replace(/\s+[●-].*$/, '') }));
+  return out;
+}
+
+/**
+ * Hyundais «Tekniske specifikationer»-side er flad tekst. Kolonner = «<kWh> [RWD|4WD] <hk> hk <Nm> Nm».
+ * Tal i en blok kan stå række- eller kolonnevis; rækkefølgen afgøres ud fra entydige plausibilitetstjek,
+ * og en blok udelades, hvis den ikke kan afgøres.
+ */
+function hyundaiTech(page: string, isofix2: boolean) {
+  type Val = [string, number, Record<string, string>, boolean?];
+  const cols = [...page.matchAll(/(\d+(?:[.,]\d+)?) kWh (?:(RWD|4WD|AWD|2WD) )?(?:Perf\. )?(\d+) hk \d+ Nm/g)].map((m) => ({
+    kwh: m[1].replace(',', '.'), hk: m[3], drive: m[2] === 'RWD' ? 'rwd' : m[2] === '4WD' || m[2] === 'AWD' ? 'awd' : m[2] === '2WD' ? null : null,
+  }));
+  // Ioniq 9: «110,3 4WD Perf. 428 hk» mangler «kWh»
+  for (const m of page.matchAll(/(\d+(?:[.,]\d+)?) (RWD|4WD) Perf\. (\d+) hk \d+ Nm/g)) cols.push({ kwh: m[1].replace(',', '.'), hk: m[3], drive: m[2] === 'RWD' ? 'rwd' : 'awd' });
+  const n = cols.length;
+  const out: Val[][] = cols.map(() => []);
+  let problem: string | null = null;
+  if (!n) return { cols, values: () => [] as Val[], problem: 'tekniske kolonner ikke fundet' };
+  const nums = (s: string) => [...s.matchAll(/\d{1,2}\.\d{3}|\d{2,4}/g)].map((m) => num(m[0]));
+  const between = (a: string, b: string) => { const i = page.indexOf(a), j = page.indexOf(b, i + 1); return i >= 0 && j > i ? page.slice(i + a.length, j) : ''; };
+  // AC
+  const ac = page.match(/OBC-kapacitet(?: op til)? (\d+) kW/);
+  if (ac) out.forEach((o) => o.push(['ac_kw', Number(ac[1]), {}]));
+  // DC 10–80 % ved 350 kW: kun hvis alle «min.»-værdier er ens (rækkefølge er uden betydning)
+  const dcBlock = between('350 kW DC 10-80%', 'Hastighed');
+  const mins = [...(dcBlock || between('Ladetider', 'Hastighed')).matchAll(/(?:Ca\.|Ned til) (\d+) min\./g)].map((m) => Number(m[1]));
+  const lastMins = mins.slice(-n);
+  if (lastMins.length === n && lastMins.every((x) => x === lastMins[0])) out.forEach((o) => o.push(['dc_10_80_min', lastMins[0], { soc: '10-80%', note: 'Ca.-værdi på 350 kW-lader under optimale forhold' }]));
+  // Trækvægt: n værdier med bremser + n uden; række- eller kolonnevis
+  const tow = nums(between('Uden bremser (kg)', 'Totalvægt'));
+  if (tow.length === 2 * n) {
+    const row = { b: tow.slice(0, n), u: tow.slice(n) };
+    const col = { b: tow.filter((_, i) => i % 2 === 0), u: tow.filter((_, i) => i % 2 === 1) };
+    const ok = (x: { b: number[]; u: number[] }) => x.u.every((u, i) => u <= 750 && x.b[i] >= u);
+    const cands = [row, col].filter(ok);
+    const pick = cands.length === 1 || (cands.length === 2 && cands[0].b.join() === cands[1].b.join()) ? cands[0] : null;
+    if (pick) pick.b.forEach((b, i) => out[i].push(['tow_braked_kg', b, {}]));
+    else problem = 'trækvægt kunne ikke tildeles kolonner entydigt';
+  }
+  // Vægt: pr. kolonne lettest/tungest/tilladt totalvægt (+ evt. tagvægt)
+  const w = nums(between('Tilladt totalvægt (kg)', 'Dimensioner').replace('Tilladt tagvægt', ''));
+  const per = w.length / n;
+  if (Number.isInteger(per) && per >= 3) {
+    const groups = cols.map((_, i) => w.slice(i * per, i * per + per));
+    if (groups.every((g) => g[0] <= g[1] && g[1] < g[2])) groups.forEach((g, i) => out[i].push(['kerb_weight_kg', g[0], { note: `Lettest ${g[0]} / tungest ${g[1]} kg inkl. 75 kg fører` }]));
+    else problem = 'vægt kunne ikke tildeles kolonner entydigt';
+  }
+  // Dimensioner (én fælles tuple; evt. N Line-længde) og bagagerum
+  const dim = page.match(/(\d\.\d{3})(?:-(\d\.\d{3}))?(?: \((?:(\d\.\d{3}) )?N Line\))?\/(\d\.\d{3})\/(\d\.\d{3})\/(\d\.\d{3})/);
+  if (dim) {
+    const [, len, lenHi, lenN, wid, hei, wb] = dim;
+    out.forEach((o) => {
+      if (!lenHi) {
+        o.push(['length_mm', num(len), {}, lenN ? false : undefined]);
+        if (lenN) o.push(['length_mm', num(lenN), { note: 'N Line' }, true]);
+      }
+      o.push(['width_mm', num(wid), { note: 'Bredde; spejlstatus ikke angivet i kilden' }]);
+      o.push(['height_mm', num(hei), {}]);
+      o.push(['wheelbase_mm', num(wb), {}]);
+    });
+  }
+  const trunk = page.match(/\/\d\.\d{3} (\d{3})(?:[-\/](\d\.\d{3}|\d{3,4}))? /);
+  if (trunk) {
+    out.forEach((o) => {
+      o.push(['trunk_l', Number(trunk[1]), {}]);
+      if (trunk[2]) o.push(['trunk_seats_down_l', num(trunk[2]), {}]);
+    });
+  }
+  if (isofix2) out.forEach((o) => o.push(['isofix_count', 2, { note: 'ISOFIX-beslag på 2. sæderække, 2 yderste pladser (udstyrsliste)' }]));
+  return { cols, values: (i: number) => out[i], problem };
 }
 
 // ---------- Hyundai (katalog.hyundai.dk «Priser, udstyr og specifikationer») ----------
@@ -541,6 +842,24 @@ function hyundai() {
           }
         } else problems.push(`${model}: dimensioner springet over (${tuples.length} mål / ${cols.length} kolonner)`);
       }
+      const t2 = pages.find((p) => /Tekniske specifikationer/.test(p) && /Trækvægt|Ladetider/.test(p));
+      if (t2) {
+        const isofix = pages.some((p) => /ISOFIX-beslag[^·]*2 yderste pladser/.test(p));
+        const res = hyundaiTech(t2, isofix);
+        if (res.problem) problems.push(`${model}: ${res.problem}`);
+        for (const v of variants) {
+          const hk = v.trim.match(/(\d+) hk/)?.[1];
+          const nline = /N Line/.test(v.trim);
+          const col = res.cols.findIndex((c) => c.kwh === v.battery_key.replace('kwh', '') && c.hk === hk);
+          if (col < 0) continue;
+          if (res.cols[col].drive && v.drivetrain === 'unknown') v.drivetrain = res.cols[col].drive;
+          const have = new Set(observations.filter((o) => o.variant_id === v.variant_id).map((o) => o.facet_id));
+          for (const [facet, value, ctx, onlyNLine] of res.values(col)) {
+            if (have.has(facet) || (onlyNLine !== undefined && onlyNLine !== nline)) continue;
+            add(v.variant_id, facet, value, { context: ctx });
+          }
+        }
+      }
       writeFamily(`hyundai-${slugName.replace(/-(my)?20\d\d$/, '')}.json`, { family: `hyundai-${slugName}`, variants, offers, observations });
       extraSources.push({ source_id: sid, url, publisher: 'Hyundai Danmark (Nic. Christiansen Gruppen)', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Priser, udstyr og specifikationer ${model} (revideret ${revised ?? '?'}): pris inkl. levering, rækkevidde, forbrug, ejerafgift, mål.` });
     } catch (e) {
@@ -551,7 +870,210 @@ function hyundai() {
 }
 
 // ---------- Kørsel: hver importør er uafhængig; fejl i én stopper ikke de andre ----------
-const importers: Record<string, () => unknown> = { vw, toyota, xpeng, leapmotor, renault, ford, cupra, nissan, hyundai };
+// ---------- MG og Kia (samme prissystem: <api>/dokumenter/<model>-priser.pdf og -specifikationer.pdf) ----------
+type PdfModel = [slug: string, model: string];
+/**
+ * Prislisten har ét «Modelprogram» med en række pr. udstyrsniveau × drivlinje. Databladet har kolonner, hvis
+ * overskrift er udstyrsniveau(er) (fx «Upgrade & Premium») over drivlinje; kolonner knyttes til varianter ud fra
+ * overskriften – ikke rækkefølgen – da én kolonne kan dække flere udstyrsniveauer.
+ */
+function priceSpecPdfBrand(brand: string, idPrefix: string, api: string, publisher: string, models: PdfModel[]) {
+  const problems: string[] = [];
+  const pdf = (url: string, name: string) => {
+    const file = join(tmpdir(), `${idPrefix}-${name}.pdf`);
+    execFileSync('curl', ['-sfL', '-m', '60', '-A', UA, '-o', file, url]);
+    return execFileSync('pdftotext', ['-layout', file, '-'], { encoding: 'utf8' });
+  };
+  const cleanTrim = (t: string) => t.replace(/\s+m\.\s+\d\s+sæder/i, '').trim();
+  const cleanPt = (t: string) => t.replace(/\s*\((FWD|RWD|AWD)\)/, '').trim();
+  for (const [slugName, model] of models) {
+    try {
+      const priceUrl = `${api}/dokumenter/${slugName}-priser.pdf`;
+      const specUrl = `${api}/dokumenter/${slugName}-specifikationer.pdf`;
+      const text = pdf(priceUrl, `${slugName}-priser`);
+      const stamp = text.match(/Prisliste udskrevet pr\. (\d{2})-(\d{2})-(\d{4})/);
+      if (!stamp) throw new Error('prislistedato ikke fundet');
+      const listDate = `${stamp[3]}-${stamp[2]}-${stamp[1]}`;
+      const deliveryYear = text.match(/gældende ved levering i (\d{4})/)?.[1];
+      const deliveryFee = text.match(/leveringsomkostninger, som udgør ([\d.]+) kr/)?.[1];
+      const modelYear = text.match(/gældende for modelår (\d{4})/)?.[1];
+      const block = text.slice(text.indexOf('Modelprogram'), text.indexOf('Priser og specifikationer'));
+      const rows: any[] = [];
+      let trimName = '';
+      for (const line of block.split('\n')) {
+        const m = line.match(/^\s*(\S.*?)\s{2,}(\d+) hk\s+([\d.,]+) kWh\s+(\d+) km\s+(\d+) Wh\/km\s+([\d.,]+) kW \/ .+?\s{2,}(\d+) kW \/ (\d+) min\s+(\d+) kr\.\s+([\d.]+) kr\./);
+        if (m) rows.push({ trim: trimName, pt: m[1], hk: m[2], kwh: m[3].replace(',', '.'), range: +m[4], whkm: +m[5], ac: Number(m[6].replace(',', '.')), dc: +m[7], dcMin: +m[8], tax: +m[9], price: num(m[10]) });
+        else if (line.trim() && line.trim().length < 50 && !/\d+ hk|kr\.|Udstyrsvariant|Modelprogram|Normalopladning|Hurtigopladning|\(AC|\(DC|CO2|Ydelse/.test(line)) trimName = line.trim();
+      }
+      if (!rows.length) throw new Error('ingen varianter i modelprogrammet');
+      const acSoc = block.match(/\(AC (\d+-\d+)%\)/)?.[1];
+      const sid = `src-${idPrefix}-${slug(model)}-prisliste`;
+      const tsid = `src-${idPrefix}-${slug(model)}-specifikationer`;
+      const { observations, add } = mk(sid);
+      const variants: any[] = [], offers: any[] = [];
+      const rowVariant = new Map<any, string>();
+      for (const r of rows) {
+        const id = `${idPrefix}-${slug(model)}-${slug(cleanTrim(r.trim))}-${slug(cleanPt(r.pt))}-${slug(r.kwh)}kwh`;
+        rowVariant.set(r, id);
+        if (variants.some((v) => v.variant_id === id)) continue;
+        const drive = r.pt.match(/\((FWD|RWD|AWD)\)/)?.[1]?.toLowerCase() ?? (/AWD/.test(r.trim) ? 'awd' : 'unknown');
+        const seats = r.trim.match(/m\.\s+(\d)\s+sæder/i)?.[1];
+        variants.push({
+          variant_id: id, market: 'DK', brand, model, generation: 'Nuværende', model_year: modelYear ? Number(modelYear) : null,
+          trim: `${cleanTrim(r.trim)} ${cleanPt(r.pt)} ${r.kwh} kWh ${r.hk} hk`.replace(/\s+/g, ' ').trim(), battery_key: `${r.kwh}kwh`,
+          drivetrain: drive, order_status: 'unknown', predecessor_id: null, status: 'active',
+        });
+        offers.push({
+          offer_id: `${id}-list`, variant_id: id, kind: 'list', price_dkk: r.price, delivery_dkk: 0,
+          conditions: `Vejledende pris inkl. leveringsomkostninger${deliveryFee ? ` (${deliveryFee} kr.)` : ''}, gældende ved levering i ${deliveryYear ?? 'ukendt år'}; modelår ${modelYear ?? 'ikke oplyst'}. Prisliste udskrevet ${listDate}. Ekskl. metallak.`,
+          option_ids: [], valid_from: null, valid_until: deliveryYear ? `${deliveryYear}-12-31` : null, source_id: sid, checked_at: now,
+        });
+        add(id, 'range_wltp_km', r.range, { context: { method: 'WLTP' } });
+        add(id, 'consumption_mixed', r.whkm / 10, { context: { method: 'WLTP', note: 'Wh/km omregnet; regnes som målt ved stik' } });
+        add(id, 'tax_half_year_dkk', r.tax);
+        add(id, 'ac_kw', r.ac, { context: acSoc ? { note: `Ladetid oplyst for ${acSoc} %` } : {} });
+        add(id, 'dc_peak_kw', r.dc);
+        add(id, 'dc_10_80_min', r.dcMin, { context: { soc: '10-80%' } });
+        if (seats) add(id, 'seats', Number(seats), { context: { source_text: r.trim } });
+      }
+      try {
+        const spec = pdf(specUrl, `${slugName}-spec`);
+        const lines = spec.split('\n');
+        const split = (l: string) => l.trim().split(/\s{2,}/);
+        // overskrift: første to ikke-tomme linjer efter titlen (udstyrsniveauer over drivlinjer)
+        const ti = lines.findIndex((l) => /Tekniske specifikationer/.test(l));
+        const head = lines.slice(ti + 1).filter((l) => l.trim()).slice(0, 2).map(split);
+        if (head.length < 2 || head[0].length !== head[1].length) throw new Error('kolonneoverskrift kunne ikke læses');
+        const cols = head[0].map((t, i) => ({ trims: t.split(/\s*(?:,|&)\s*/).map(cleanTrim), pt: cleanPt(head[1][i]) }));
+        // entydigt match på udstyrsniveau + drivlinje; ellers rækkefølge, når antal og udstyrsniveauer passer
+        const colOf = (r: any) => {
+          const hits = cols.map((c, i) => (c.trims.includes(cleanTrim(r.trim)) && c.pt === cleanPt(r.pt) ? i : -1)).filter((i) => i >= 0);
+          if (hits.length === 1) return hits[0];
+          const ri = rows.indexOf(r);
+          return cols.length === rows.length && cols[ri].trims.includes(cleanTrim(r.trim)) ? ri : -1;
+        };
+        const t = mk(tsid);
+        const rowVals = (re: RegExp) => {
+          const line = lines.find((l) => re.test(l));
+          if (!line) return null;
+          const vals = split(line).slice(1);
+          return vals.length === cols.length ? vals : null;
+        };
+        const pos = (s: string) => { const v = num(s); return v > 0 ? v : null; };
+        const specs: [RegExp, string, (s: string) => any, Record<string, string>?][] = [
+          [/^\s*Køreklar vægt\s/, 'kerb_weight_kg', pos],
+          [/^\s*Påhængsvægt med bremser\s/, 'tow_braked_kg', (s) => num(s)],
+          [/^\s*Længde\s/, 'length_mm', pos],
+          [/^\s*Bredde\s/, 'width_mm', pos, { note: 'Bredde; spejlstatus ikke angivet i kilden' }],
+          [/^\s*Højde\s/, 'height_mm', pos],
+          [/^\s*Frihøjde\s/, 'ground_clearance_mm', pos],
+          [/^\s*Akselafstand\s/, 'wheelbase_mm', pos],
+          [/^\s*Batteritype\s/, 'battery_chemistry', (s) => s.match(/\((LFP|NCM|NMC)\)/)?.[1]?.replace('NCM', 'NMC') ?? null],
+          [/^\s*(Antal sæder|Siddepladser|Antal siddepladser)\s/, 'seats', (s) => pos(s)],
+        ];
+        const parsed: [string, (string | null)[] | null, (s: string) => any, Record<string, string>?][] = specs.map(([re, f, p, c]) => [f, rowVals(re), p, c]);
+        const trunk = rowVals(/^\s*Bagagerumskapacitet\s/);
+        const drive = rowVals(/^\s*Drivaksel\s/);
+        let unmapped = 0;
+        for (const r of rows) {
+          const id = rowVariant.get(r)!;
+          const ci = colOf(r);
+          if (ci < 0) { unmapped++; continue; }
+          const v = variants.find((x) => x.variant_id === id);
+          if (v && v.drivetrain === 'unknown' && drive?.[ci] && /^(FWD|RWD|AWD)$/.test(drive[ci]!)) v.drivetrain = drive[ci]!.toLowerCase();
+          if (t.observations.some((o) => o.variant_id === id)) continue; // samme variant fra flere rækker
+          for (const [facet, vals, parse, ctx] of parsed) {
+            if (!vals) continue;
+            if (facet === 'seats' && observations.some((o) => o.variant_id === id && o.facet_id === 'seats')) continue;
+            const val = parse(vals[ci]!);
+            if (val !== null && val !== undefined && !Number.isNaN(val)) t.add(id, facet, val, { context: ctx ?? {} });
+          }
+          const tr = trunk?.[ci]?.match(/^(\d+)(?:\s*\+\s*(\d+))?((?:\s*\/\s*\d+)*)\s*L/);
+          if (tr) {
+            const more = tr[3] ? tr[3].split('/').map((x) => x.trim()).filter(Boolean).map(Number) : [];
+            const note = tr[2] || more.length > 1 ? { note: `Kilden: «${trunk![ci]}»${tr[2] ? ` – ${tr[2]} l ekstra rum ikke medregnet` : ''}${more.length > 1 ? ' – laveste konfiguration vist' : ''}` } : {};
+            t.add(id, 'trunk_l', +tr[1], { context: note });
+            if (more.length) t.add(id, 'trunk_seats_down_l', more[more.length - 1]);
+          }
+        }
+        if (unmapped) problems.push(`${model}: ${unmapped} variant(er) kunne ikke knyttes til en kolonne i databladet`);
+        observations.push(...t.observations);
+        extraSources.push({ source_id: tsid, url: specUrl, publisher, kind: 'importer_spec', reuse_status: 'link_only', verified_on: today, scope: `Tekniske specifikationer ${model}: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant.` });
+      } catch (e) {
+        problems.push(`${model}: datablad – ${(e as Error).message}`);
+      }
+      writeFamily(`${idPrefix}-${slug(model)}.json`, { family: `${idPrefix}-${slug(model)}`, variants, offers, observations });
+      extraSources.push({ source_id: sid, url: priceUrl, publisher, kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ${model} (udskrevet ${listDate}, modelår ${modelYear ?? '?'}): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant.` });
+    } catch (e) {
+      problems.push(`${model}: ${(e as Error).message}`);
+    }
+  }
+  problems.forEach((p) => console.warn(`  ! ${brand} ${p}`));
+}
+
+function mg() {
+  priceSpecPdfBrand('MG', 'mg', 'https://api.mgmotors.dk', 'MG Motor Danmark', [
+    ['mg4-ev-urban', 'MG4 EV Urban'], ['ny-mg4-ev', 'MG4 EV'], ['mgs5-ev', 'MGS5 EV'], ['mgs6-ev', 'MGS6 EV'],
+    ['mg-im5', 'IM5'], ['mg-im6', 'IM6'], ['mg-cyberster', 'Cyberster'],
+  ]);
+}
+
+function kia() {
+  priceSpecPdfBrand('Kia', 'kia', 'https://api.kiaonline.dk', 'Kia Import Danmark', [
+    ['ev2', 'EV2'], ['ev3', 'EV3'], ['ev4', 'EV4'], ['ev5', 'EV5'], ['ev6', 'EV6'], ['ev9', 'EV9'], ['pv5-passenger', 'PV5 Passenger'],
+  ]);
+}
+
+// ---------- Škoda (ww4.skoda.dk/prislister/<model>/, samme kortformat som Cupra) ----------
+function skoda() {
+  const models: [string, string][] = [['epiq', 'Epiq'], ['elroq', 'Elroq'], ['enyaq', 'Enyaq'], ['enyaq-coupe', 'Enyaq Coupé'], ['peaq', 'Peaq']];
+  const problems: string[] = [];
+  for (const [key, model] of models) {
+    try {
+      const url = `https://ww4.skoda.dk/prislister/${key}/`;
+      const html = curl(url);
+      const text = decode(html.replace(/<script[^>]*>[\s\S]*?<\/script>|<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' '))
+        .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+        .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
+        .replace(/\s+/g, ' ');
+      const year = text.match(/vejledende udsalgspriser for (\d{4})/)?.[1];
+      const re = /\. ([^.]{1,40}?) (?:Book prøvetur )?(?:Vis komplet prisliste )?(?:Levering i \d{4} )?(?:Škoda )?(Epiq|Elroq|Enyaq Coupé|Enyaq|Peaq)( 4x4)? (\d+) hk (\d+) km Rækkevidde \d+ HK Ydelse ([\d,]+) kW \/ (\d+) kW Ladeeffekt \(AC\/DC\) ([\d,]+) kWh\/100km Forbrug .*? \/ (\d+) min Ladetid \(AC 0-100% \/ DC 10-80%\) ([\d,]+) kWh \/ ([\d,]+) kWh Batterikapacitet \(Netto\/Brutto\) (\d+) kr\. Halvårlig CO 2 -ejerafgift Vejledende pris ([\d.]+) kr/g;
+      const sid = `src-skoda-${key}-prisliste`;
+      const { observations, add } = mk(sid);
+      const variants: any[] = [], offers: any[] = [];
+      const cards = [...text.matchAll(re)];
+      const total = (text.match(/Vejledende pris [\d.]+ kr/g) ?? []).length;
+      // ISOFIX fra standardudstyr: bagsædets 2 yderste pladser er sikre; forsædet nævnes, men ikke nødvendigvis for alle udstyrsniveauer
+      const isofixRear = /ISOFIX og Top-Tether på bagsædets yderste pladser/.test(text);
+      const isofixFront = /ISOFIX på passagersæde foran/.test(text);
+      for (const m of cards) {
+        const [, rawName, , awd, hk, range, ac, dc, cons, dcMin, net, gross, tax, price] = m;
+        const name = rawName.replace(/\s*Vis komplet prisliste\s*/, ' ').trim();
+        const id = `skoda-${key}-${slug(name)}`;
+        if (variants.some((v) => v.variant_id === id)) continue;
+        variants.push({ variant_id: id, market: 'DK', brand: 'Škoda', model, generation: 'Nuværende', model_year: year ? Number(year) : null, trim: `${name}${awd ? ' 4x4' : ''} ${hk} hk`, battery_key: `${num(net)}kwh-netto`, drivetrain: awd ? 'awd' : 'unknown', order_status: 'unknown', predecessor_id: null, status: 'active' });
+        offers.push({ offer_id: `${id}-list`, variant_id: id, kind: 'list', price_dkk: num(price), delivery_dkk: null, conditions: `Vejledende udsalgspris${year ? ` for levering i ${year}, beregnet efter de i dag gældende regler for registreringsafgift i ${year}; Škoda tager forbehold for lovændringer` : ''}. Levering ikke specificeret.`, option_ids: [], valid_from: null, valid_until: null, source_id: sid, checked_at: now });
+        add(id, 'range_wltp_km', Number(range), { context: { method: 'WLTP' } });
+        add(id, 'consumption_mixed', num(cons), { context: { method: 'WLTP', note: 'Regnes som målt ved stik' } });
+        add(id, 'ac_kw', num(ac));
+        add(id, 'dc_peak_kw', Number(dc));
+        add(id, 'dc_10_80_min', Number(dcMin), { context: { soc: '10-80%' } });
+        add(id, 'usable_kwh', num(net), { context: { gross_kwh: num(gross) } });
+        add(id, 'tax_half_year_dkk', num(tax));
+        if (isofixRear) add(id, 'isofix_count', 2, { context: { note: `ISOFIX og Top-Tether på bagsædets yderste pladser (standardudstyr)${isofixFront ? '; ISOFIX på passagersæde foran nævnes også, men ikke entydigt for alle udstyrsniveauer' : ''}` } });
+      }
+      if (variants.length < total) problems.push(`${model}: ${total - variants.length} af ${total} priskort kunne ikke læses`);
+      if (!variants.length) throw new Error('ingen varianter parset');
+      writeFamily(`skoda-${key}.json`, { family: `skoda-${key}`, variants, offers, observations });
+      extraSources.push({ source_id: sid, url, publisher: 'Škoda Danmark (Skandinavisk Motor Co.)', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste Škoda ${model}${year ? ` (priser for levering i ${year})` : ''}: pris, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 %, netto/brutto-batteri og ejerafgift pr. variant.` });
+    } catch (e) {
+      problems.push(`${model}: ${(e as Error).message}`);
+    }
+  }
+  problems.forEach((p) => console.warn(`  ! Škoda ${p}`));
+}
+
+const importers: Record<string, () => unknown> = { vw, toyota, xpeng, leapmotor, renault, ford, cupra, nissan, hyundai, mg, kia, skoda };
 const only = process.argv.find((a) => a.startsWith('--only='))?.slice(7).split(',').filter(Boolean) ?? Object.keys(importers);
 const failures: string[] = [];
 const ran = new Set<string>();
@@ -574,12 +1096,12 @@ for (const name of only) {
 // Kilder: opdatér kun poster for importører der kørte; bevar øvrige
 const srcPath = join(root, 'data/sources.json');
 const fresh: any[] = [];
-if (ran.has('vw')) fresh.push({ source_id: 'src-vw-id3-neo-prisliste', url: 'https://www.volkswagen.dk/app/da/prisliste/id3-neo/', publisher: 'Volkswagen Danmark (Skandinavisk Motor Co.)', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: `Prisliste ID.3 Neo, udskrevet pr. ${vwListDate}: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift.` });
+if (ran.has('vw')) fresh.push(...extraSources.filter((x) => x.source_id.startsWith('src-vw-')));
 if (ran.has('xpeng')) fresh.push({ source_id: 'src-xpeng-g6-prisliste', url: 'https://s-cdn.xpeng.com/commoncms/prod/2025-12-05/4567c77317fb4f9bb6ded77c08ab7be2.pdf', publisher: 'Xpeng Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: 'Prisliste-PDF for G6 (publiceret 2025-12-05): frapriser, WLTP, ladeeffekt, trækvægt, længde, højde, forbrug, ejerafgift. Nyere prisliste kan findes.' });
 if (ran.has('leapmotor')) for (const m of ['b03x', 'b05', 'b10']) fresh.push({ source_id: `src-leapmotor-${m}`, url: `https://leapmotor.dk/modeller/${m}/`, publisher: 'Leapmotor Danmark (Wismo Group)', kind: 'importer_spec', reuse_status: 'link_only', verified_on: today, scope: `Modelside ${m.toUpperCase()}: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau.` });
 if (ran.has('toyota')) fresh.push({ source_id: 'src-toyota-bz4x-priser', url: 'https://www.toyota.dk/nye-biler/bz4x/priser', publisher: 'Toyota Danmark', kind: 'importer_price_list', reuse_status: 'link_only', verified_on: today, scope: 'bZ4X priser og WLTP-data pr. udstyrsniveau og motor; trækkrog som tilvalg.' });
 if (ran.has('renault')) fresh.push(...renaultSources);
-for (const k of ['ford', 'cupra', 'nissan', 'hyundai']) if (ran.has(k)) fresh.push(...extraSources.filter((x) => x.source_id.startsWith(`src-${k}-`)));
+for (const k of ['ford', 'cupra', 'nissan', 'hyundai', 'mg', 'kia', 'skoda']) if (ran.has(k)) fresh.push(...extraSources.filter((x) => x.source_id.startsWith(`src-${k}-`)));
 const prev: any[] = existsSync(srcPath) ? JSON.parse(readFileSync(srcPath, 'utf8')) : [];
 const byId = new Map(prev.map((x) => [x.source_id, x]));
 for (const f of fresh) {

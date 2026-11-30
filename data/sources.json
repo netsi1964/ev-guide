@@ -1,12 +1,39 @@
 [
   {
-    "source_id": "src-dacia-spring-modelside",
-    "url": "https://www.dacia.dk/biler/spring",
-    "publisher": "Dacia Danmark",
+    "source_id": "src-citroen-e-berlingo-modelside",
+    "url": "https://www.citroen.dk/modeller/e-berlingo.html",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S)",
     "kind": "importer_spec",
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
-    "scope": "Modelside Dacia Spring: «fra»-pris, WLTP-rækkevidde, forbrug, ejerafgift, ladetid 15–80 %, antal sæder, bagagerum, længde og venderadius. Ingen prislistedato; udstyrsniveau ikke oplyst."
+    "scope": "Modelside Citroën ë-Berlingo (personbil): fremhævede varianter med kontantpris, WLTP-rækkevidde, forbrug, ejerafgift og DC-ladeeffekt. Ingen prislistedato."
+  },
+  {
+    "source_id": "src-citroen-e-c3-aircross-modelside",
+    "url": "https://www.citroen.dk/modeller/e-c3-aircross.html",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside Citroën ë-C3 Aircross: udstyrsniveauer med kontantpris, kampagne (gyldig til 2026-12-31), WLTP-rækkevidde, forbrug, ejerafgift, ladeeffekt; FAQ med længde, højde og bagagerum. Ingen prislistedato."
+  },
+  {
+    "source_id": "src-citroen-e-c3-modelside",
+    "url": "https://www.citroen.dk/modeller/e-C3.html",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside Citroën ë-C3: fremhævede varianter med kontantpris, WLTP-rækkevidde, forbrug, ejerafgift, ladeeffekt; FAQ med længde, frihøjde, bagagerum og antal pladser. Ingen prislistedato."
+  },
+  {
+    "source_id": "src-citroen-e-c5-aircross-modelside",
+    "url": "https://www.citroen.dk/modeller/e-c5-aircross.html",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside Citroën ë-C5 Aircross: fremhævede varianter med kontantpris, effekt, batteri, WLTP-rækkevidde, forbrug, ejerafgift, ladeeffekt; FAQ med mål, bagagerum og anhængervægt. Ingen prislistedato."
   },
   {
     "source_id": "src-cupra-born-prisliste",
@@ -36,6 +63,33 @@
     "scope": "Prisliste Cupra tavascan: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift."
   },
   {
+    "source_id": "src-dacia-spring-modelside",
+    "url": "https://www.dacia.dk/biler/spring",
+    "publisher": "Dacia Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside Dacia Spring: «fra»-pris, WLTP-rækkevidde, forbrug, ejerafgift, ladetid 15–80 %, antal sæder, bagagerum, længde og venderadius. Ingen prislistedato; udstyrsniveau ikke oplyst."
+  },
+  {
+    "source_id": "src-euroncap",
+    "url": "https://www.euroncap.com/assessments/",
+    "publisher": "Euro NCAP",
+    "kind": "independent_test",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Samlet stjernerating (Car Safety) pr. model med testår, testet variant og hvilke biler vurderingen gælder for. Vurderinger udløber efter 6 år. Stjerner fra forskellige protokolår kan ikke sammenlignes direkte."
+  },
+  {
+    "source_id": "src-fiat-grande-panda-modelside",
+    "url": "https://www.fiat.dk/modeller/grande-panda-electric",
+    "publisher": "Fiat Danmark (Wismo Automotive A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Modelside Fiat Grande Panda (elektrisk): La Prima 113 hk med kontantpris («gælder så længe lager haves»), WLTP-rækkevidde, forbrug, ejerafgift, AC/DC-ladeeffekt; tekniske specifikationer med længde, bredde, højde, bagagerum og antal pladser. Ingen prislistedato."
+  },
+  {
     "source_id": "src-ford-capri-prisliste",
     "url": "https://katalog.ford.dk/prislister/personbiler/capri/",
     "publisher": "Ford Danmark",
@@ -61,6 +115,24 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Prisliste Mustang Mach-E d. 2026-08-18: pris inkl. levering, rækkevidde, trækvægt, ejerafgift, batteri (netto), ladeeffekt og -tid."
+  },
+  {
+    "source_id": "src-honda-e-ny1-konfigurator",
+    "url": "https://www.honda.dk/cars/new/e-ny1-electric-suv/configurator.html",
+    "publisher": "Honda Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Konfigurator Honda e:Ny1: vejledende udsalgspris pr. udstyrsniveau (Elegance, Advance), farvetillæg og grøn ejerafgift pr. år. Ingen prislistedato; levering ikke oplyst."
+  },
+  {
+    "source_id": "src-honda-e-ny1-specifikationer",
+    "url": "https://www.honda.dk/cars/new/e-ny1-electric-suv/specifications.html",
+    "publisher": "Honda Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Specifikationsside Honda e:Ny1 (Elegance, Advance): «fra»-pris, WLTP-rækkevidde, forbrug, batteri (brutto/ikke angivet), DC/AC-ladeeffekt, ladetid 10–80 %, mål, frihøjde, venderadius, bagagerum (VDA), vægt og sæder."
   },
   {
     "source_id": "src-hyundai-inster-specifikationer",
@@ -90,15 +162,6 @@
     "scope": "Priser, udstyr og specifikationer Ioniq 5 (revideret 2026-11-09): pris inkl. levering, rækkevidde, forbrug, ejerafgift, mål."
   },
   {
-    "source_id": "src-hyundai-ioniq-6-2026-specifikationer",
-    "url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/ioniq-6-2026/",
-    "publisher": "Hyundai Danmark (Nic. Christiansen Gruppen)",
-    "kind": "importer_price_list",
-    "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Priser, udstyr og specifikationer Ioniq 6 (revideret ?): pris inkl. levering, rækkevidde, forbrug, ejerafgift, mål."
-  },
-  {
     "source_id": "src-hyundai-ioniq-5-n-modelside",
     "url": "https://www.hyundai.dk/modeller/ioniq-5-n",
     "publisher": "Hyundai Danmark",
@@ -108,6 +171,15 @@
     "scope": "Modelside Ioniq 5 N: vejl. udsalgspris (billånseksempel), rækkevidde, forbrug, motor, batteri, ladeeffekt, ladetid 10–80 % og mål. Ingen prislistedato."
   },
   {
+    "source_id": "src-hyundai-ioniq-6-2026-specifikationer",
+    "url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/ioniq-6-2026/",
+    "publisher": "Hyundai Danmark (Nic. Christiansen Gruppen)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Priser, udstyr og specifikationer Ioniq 6 (revideret ?): pris inkl. levering, rækkevidde, forbrug, ejerafgift, mål."
+  },
+  {
     "source_id": "src-hyundai-staria-electric-modelside",
     "url": "https://www.hyundai.dk/modeller/staria-electric",
     "publisher": "Hyundai Danmark",
@@ -115,6 +187,132 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Modelside Staria Electric: startpris for Shuttle, forventet WLTP-rækkevidde, forbrug, batteri/motor, AC-lader, ladetid 10–80 % (ca.), sæder, bagagerum og anhængervægt. Ingen prislistedato; kun Shuttle har pris."
+  },
+  {
+    "source_id": "src-kia-ev2-prisliste",
+    "url": "https://api.kiaonline.dk/dokumenter/ev2-priser.pdf",
+    "publisher": "Kia Import Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste EV2 (udskrevet 2026-11-30, modelår 2027): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-ev2-specifikationer",
+    "url": "https://api.kiaonline.dk/dokumenter/ev2-specifikationer.pdf",
+    "publisher": "Kia Import Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Tekniske specifikationer EV2: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-ev3-prisliste",
+    "url": "https://api.kiaonline.dk/dokumenter/ev3-priser.pdf",
+    "publisher": "Kia Import Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste EV3 (udskrevet 2026-11-30, modelår 2027): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-ev3-specifikationer",
+    "url": "https://api.kiaonline.dk/dokumenter/ev3-specifikationer.pdf",
+    "publisher": "Kia Import Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Tekniske specifikationer EV3: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-ev4-prisliste",
+    "url": "https://api.kiaonline.dk/dokumenter/ev4-priser.pdf",
+    "publisher": "Kia Import Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste EV4 (udskrevet 2026-11-30, modelår 2027): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-ev4-specifikationer",
+    "url": "https://api.kiaonline.dk/dokumenter/ev4-specifikationer.pdf",
+    "publisher": "Kia Import Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Tekniske specifikationer EV4: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-ev5-prisliste",
+    "url": "https://api.kiaonline.dk/dokumenter/ev5-priser.pdf",
+    "publisher": "Kia Import Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste EV5 (udskrevet 2026-11-30, modelår 2027): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-ev5-specifikationer",
+    "url": "https://api.kiaonline.dk/dokumenter/ev5-specifikationer.pdf",
+    "publisher": "Kia Import Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Tekniske specifikationer EV5: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-ev6-prisliste",
+    "url": "https://api.kiaonline.dk/dokumenter/ev6-priser.pdf",
+    "publisher": "Kia Import Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste EV6 (udskrevet 2026-11-30, modelår 2027): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-ev6-specifikationer",
+    "url": "https://api.kiaonline.dk/dokumenter/ev6-specifikationer.pdf",
+    "publisher": "Kia Import Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Tekniske specifikationer EV6: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-ev9-prisliste",
+    "url": "https://api.kiaonline.dk/dokumenter/ev9-priser.pdf",
+    "publisher": "Kia Import Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste EV9 (udskrevet 2026-11-30, modelår 2026): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-ev9-specifikationer",
+    "url": "https://api.kiaonline.dk/dokumenter/ev9-specifikationer.pdf",
+    "publisher": "Kia Import Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Tekniske specifikationer EV9: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-pv5-passenger-prisliste",
+    "url": "https://api.kiaonline.dk/dokumenter/pv5-passenger-priser.pdf",
+    "publisher": "Kia Import Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste PV5 Passenger (udskrevet 2026-11-30, modelår 2027): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-pv5-passenger-specifikationer",
+    "url": "https://api.kiaonline.dk/dokumenter/pv5-passenger-specifikationer.pdf",
+    "publisher": "Kia Import Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Tekniske specifikationer PV5 Passenger: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
   },
   {
     "source_id": "src-leapmotor-b03x",
@@ -144,13 +342,139 @@
     "scope": "Modelside B10: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
   },
   {
+    "source_id": "src-mg-cyberster-prisliste",
+    "url": "https://api.mgmotors.dk/dokumenter/mg-cyberster-priser.pdf",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste Cyberster (udskrevet 2026-11-30, modelår 2024): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-cyberster-specifikationer",
+    "url": "https://api.mgmotors.dk/dokumenter/mg-cyberster-specifikationer.pdf",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Tekniske specifikationer Cyberster: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-im5-prisliste",
+    "url": "https://api.mgmotors.dk/dokumenter/mg-im5-priser.pdf",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste IM5 (udskrevet 2026-11-30, modelår 2027): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-im5-specifikationer",
+    "url": "https://api.mgmotors.dk/dokumenter/mg-im5-specifikationer.pdf",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Tekniske specifikationer IM5: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-im6-prisliste",
+    "url": "https://api.mgmotors.dk/dokumenter/mg-im6-priser.pdf",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste IM6 (udskrevet 2026-11-30, modelår 2027): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-im6-specifikationer",
+    "url": "https://api.mgmotors.dk/dokumenter/mg-im6-specifikationer.pdf",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Tekniske specifikationer IM6: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-mg4-ev-prisliste",
+    "url": "https://api.mgmotors.dk/dokumenter/ny-mg4-ev-priser.pdf",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste MG4 EV (udskrevet 2026-11-30, modelår 2026): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-mg4-ev-specifikationer",
+    "url": "https://api.mgmotors.dk/dokumenter/ny-mg4-ev-specifikationer.pdf",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Tekniske specifikationer MG4 EV: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-mg4-ev-urban-prisliste",
+    "url": "https://api.mgmotors.dk/dokumenter/mg4-ev-urban-priser.pdf",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste MG4 EV Urban (udskrevet 2026-11-30, modelår 2026): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-mg4-ev-urban-specifikationer",
+    "url": "https://api.mgmotors.dk/dokumenter/mg4-ev-urban-specifikationer.pdf",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Tekniske specifikationer MG4 EV Urban: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-mgs5-ev-prisliste",
+    "url": "https://api.mgmotors.dk/dokumenter/mgs5-ev-priser.pdf",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste MGS5 EV (udskrevet 2026-11-30, modelår 2025): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-mgs5-ev-specifikationer",
+    "url": "https://api.mgmotors.dk/dokumenter/mgs5-ev-specifikationer.pdf",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Tekniske specifikationer MGS5 EV: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-mgs6-ev-prisliste",
+    "url": "https://api.mgmotors.dk/dokumenter/mgs6-ev-priser.pdf",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste MGS6 EV (udskrevet 2026-11-30, modelår 2025): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-mgs6-ev-specifikationer",
+    "url": "https://api.mgmotors.dk/dokumenter/mgs6-ev-specifikationer.pdf",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Tekniske specifikationer MGS6 EV: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
     "source_id": "src-nissan-ariya-prisliste",
     "url": "https://www-europe.nissan-cdn.net/content/dam/Nissan/dk/brochures/cpls/ARIYA_Prisliste.pdf",
     "publisher": "Nissan Danmark",
     "kind": "importer_price_list",
     "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Prisliste Ariya dateret 2026-01-01: pris inkl. levering, WLTP-rækkevidde, ejerafgift pr. variant."
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste Ariya dateret 2026-01-01: pris inkl. levering, WLTP-rækkevidde, ejerafgift pr. variant; specifikationsafsnit med forbrug, mål, bagagerum, frihøjde, vendediameter, vægt, anhængervægt og udstyr (AC-lader, ISOFIX)."
   },
   {
     "source_id": "src-nissan-leaf-prisliste",
@@ -158,8 +482,8 @@
     "publisher": "Nissan Danmark",
     "kind": "importer_price_list",
     "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Prisliste Leaf dateret 2026-03-19: pris inkl. levering, WLTP-rækkevidde, ejerafgift pr. variant."
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste Leaf dateret 2026-03-19: pris inkl. levering, WLTP-rækkevidde, ejerafgift pr. variant; specifikationsafsnit med forbrug, mål, bagagerum, frihøjde, vendediameter, vægt, anhængervægt og udstyr (AC-lader, ISOFIX)."
   },
   {
     "source_id": "src-nissan-micra-prisliste",
@@ -185,8 +509,8 @@
     "publisher": "Renault Danmark (RN Nordic)",
     "kind": "importer_price_list",
     "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Prisliste Megane E-Tech, gældende 2026-11-11 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste Megane E-Tech, gældende 2026-11-11 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau; tekniske specifikationer (sæder, vægt, anhængervægt, bagagerum, AC/DC-ladeeffekt) og ISOFIX fra udstyrslisten."
   },
   {
     "source_id": "src-renault-r4-prisliste",
@@ -194,8 +518,8 @@
     "publisher": "Renault Danmark (RN Nordic)",
     "kind": "importer_price_list",
     "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Prisliste 4 E-Tech, gældende 2026-08-28 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste 4 E-Tech, gældende 2026-08-28 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau; tekniske specifikationer (sæder, vægt, anhængervægt, bagagerum, AC/DC-ladeeffekt) og ISOFIX fra udstyrslisten."
   },
   {
     "source_id": "src-renault-r5-prisliste",
@@ -203,8 +527,8 @@
     "publisher": "Renault Danmark (RN Nordic)",
     "kind": "importer_price_list",
     "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Prisliste 5 E-Tech, gældende 2026-08-28 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste 5 E-Tech, gældende 2026-08-28 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau; tekniske specifikationer (sæder, vægt, anhængervægt, bagagerum, AC/DC-ladeeffekt) og ISOFIX fra udstyrslisten."
   },
   {
     "source_id": "src-renault-scenic-prisliste",
@@ -212,8 +536,8 @@
     "publisher": "Renault Danmark (RN Nordic)",
     "kind": "importer_price_list",
     "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Prisliste Scenic E-Tech, gældende 2026-11-11 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste Scenic E-Tech, gældende 2026-11-11 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau; tekniske specifikationer (sæder, vægt, anhængervægt, bagagerum, AC/DC-ladeeffekt) og ISOFIX fra udstyrslisten."
   },
   {
     "source_id": "src-renault-twingo-prisliste",
@@ -221,8 +545,53 @@
     "publisher": "Renault Danmark (RN Nordic)",
     "kind": "importer_price_list",
     "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Prisliste Twingo E-Tech, gældende 2026-08-28 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste Twingo E-Tech, gældende 2026-08-28 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau; tekniske specifikationer (sæder, vægt, anhængervægt, bagagerum, AC/DC-ladeeffekt) og ISOFIX fra udstyrslisten."
+  },
+  {
+    "source_id": "src-skoda-elroq-prisliste",
+    "url": "https://ww4.skoda.dk/prislister/elroq/",
+    "publisher": "Škoda Danmark (Skandinavisk Motor Co.)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste Škoda Elroq (priser for levering i 2027): pris, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 %, netto/brutto-batteri og ejerafgift pr. variant."
+  },
+  {
+    "source_id": "src-skoda-enyaq-coupe-prisliste",
+    "url": "https://ww4.skoda.dk/prislister/enyaq-coupe/",
+    "publisher": "Škoda Danmark (Skandinavisk Motor Co.)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste Škoda Enyaq Coupé (priser for levering i 2027): pris, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 %, netto/brutto-batteri og ejerafgift pr. variant."
+  },
+  {
+    "source_id": "src-skoda-enyaq-prisliste",
+    "url": "https://ww4.skoda.dk/prislister/enyaq/",
+    "publisher": "Škoda Danmark (Skandinavisk Motor Co.)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste Škoda Enyaq (priser for levering i 2027): pris, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 %, netto/brutto-batteri og ejerafgift pr. variant."
+  },
+  {
+    "source_id": "src-skoda-epiq-prisliste",
+    "url": "https://ww4.skoda.dk/prislister/epiq/",
+    "publisher": "Škoda Danmark (Skandinavisk Motor Co.)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste Škoda Epiq (priser for levering i 2027): pris, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 %, netto/brutto-batteri og ejerafgift pr. variant."
+  },
+  {
+    "source_id": "src-skoda-peaq-prisliste",
+    "url": "https://ww4.skoda.dk/prislister/peaq/",
+    "publisher": "Škoda Danmark (Skandinavisk Motor Co.)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste Škoda Peaq (priser for levering i 2027): pris, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 %, netto/brutto-batteri og ejerafgift pr. variant."
   },
   {
     "source_id": "src-toyota-bz4x-priser",
@@ -234,85 +603,67 @@
     "scope": "bZ4X priser og WLTP-data pr. udstyrsniveau og motor; trækkrog som tilvalg."
   },
   {
+    "source_id": "src-vw-id-cross-prisliste",
+    "url": "https://www.volkswagen.dk/app/da/prisliste/id-cross/",
+    "publisher": "Volkswagen Danmark (Skandinavisk Motor Co.)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste ID. Cross, udskrevet pr. 2026-11-30: pris, rækkevidde, forbrug, ladeeffekter, ladetid, netto/brutto-batteri, ejerafgift; ISOFIX fra standardudstyr."
+  },
+  {
+    "source_id": "src-vw-id-polo-prisliste",
+    "url": "https://www.volkswagen.dk/app/da/prisliste/id-polo/",
+    "publisher": "Volkswagen Danmark (Skandinavisk Motor Co.)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste ID. Polo, udskrevet pr. 2026-11-30: pris, rækkevidde, forbrug, ladeeffekter, ladetid, netto/brutto-batteri, ejerafgift; ISOFIX fra standardudstyr."
+  },
+  {
     "source_id": "src-vw-id3-neo-prisliste",
     "url": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/",
     "publisher": "Volkswagen Danmark (Skandinavisk Motor Co.)",
     "kind": "importer_price_list",
     "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Prisliste ID.3 Neo, udskrevet pr. 2026-11-29: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift."
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste ID.3 Neo, udskrevet pr. 2026-11-30: pris, rækkevidde, forbrug, ladeeffekter, ladetid, netto/brutto-batteri, ejerafgift; ISOFIX fra standardudstyr."
   },
   {
-    "source_id": "src-xpeng-g6-prisliste",
-    "url": "https://s-cdn.xpeng.com/commoncms/prod/2025-12-05/4567c77317fb4f9bb6ded77c08ab7be2.pdf",
-    "publisher": "Xpeng Danmark",
+    "source_id": "src-vw-id4-prisliste",
+    "url": "https://www.volkswagen.dk/app/da/prisliste/id4/",
+    "publisher": "Volkswagen Danmark (Skandinavisk Motor Co.)",
     "kind": "importer_price_list",
     "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Prisliste-PDF for G6 (publiceret 2025-12-05): frapriser, WLTP, ladeeffekt, trækvægt, længde, højde, forbrug, ejerafgift. Nyere prisliste kan findes."
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste ID.4, udskrevet pr. 2026-11-30: pris, rækkevidde, forbrug, ladeeffekter, ladetid, netto/brutto-batteri, ejerafgift; ISOFIX fra standardudstyr."
   },
   {
-    "source_id": "src-citroen-e-c3-modelside",
-    "url": "https://www.citroen.dk/modeller/e-C3.html",
-    "publisher": "Citroën Danmark (Wismo Automotive A/S)",
-    "kind": "importer_spec",
+    "source_id": "src-vw-id5-prisliste",
+    "url": "https://www.volkswagen.dk/app/da/prisliste/id5/",
+    "publisher": "Volkswagen Danmark (Skandinavisk Motor Co.)",
+    "kind": "importer_price_list",
     "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Modelside Citroën ë-C3: fremhævede varianter med kontantpris, WLTP-rækkevidde, forbrug, ejerafgift, ladeeffekt; FAQ med længde, frihøjde, bagagerum og antal pladser. Ingen prislistedato."
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste ID.5, udskrevet pr. 2026-11-30: pris, rækkevidde, forbrug, ladeeffekter, ladetid, netto/brutto-batteri, ejerafgift; ISOFIX fra standardudstyr."
   },
   {
-    "source_id": "src-citroen-e-c3-aircross-modelside",
-    "url": "https://www.citroen.dk/modeller/e-c3-aircross.html",
-    "publisher": "Citroën Danmark (Wismo Automotive A/S)",
-    "kind": "importer_spec",
+    "source_id": "src-vw-id7-prisliste",
+    "url": "https://www.volkswagen.dk/app/da/prisliste/id7/",
+    "publisher": "Volkswagen Danmark (Skandinavisk Motor Co.)",
+    "kind": "importer_price_list",
     "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Modelside Citroën ë-C3 Aircross: udstyrsniveauer med kontantpris, kampagne (gyldig til 2026-12-31), WLTP-rækkevidde, forbrug, ejerafgift, ladeeffekt; FAQ med længde, højde og bagagerum. Ingen prislistedato."
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste ID.7, udskrevet pr. 2026-11-30 (priser ved levering i 2027): pris, rækkevidde, forbrug, ladeeffekter, ladetid, netto/brutto-batteri, ejerafgift; ISOFIX fra standardudstyr."
   },
   {
-    "source_id": "src-citroen-e-c5-aircross-modelside",
-    "url": "https://www.citroen.dk/modeller/e-c5-aircross.html",
-    "publisher": "Citroën Danmark (Wismo Automotive A/S)",
-    "kind": "importer_spec",
+    "source_id": "src-vw-id7-tourer-prisliste",
+    "url": "https://www.volkswagen.dk/app/da/prisliste/id7-tourer/",
+    "publisher": "Volkswagen Danmark (Skandinavisk Motor Co.)",
+    "kind": "importer_price_list",
     "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Modelside Citroën ë-C5 Aircross: fremhævede varianter med kontantpris, effekt, batteri, WLTP-rækkevidde, forbrug, ejerafgift, ladeeffekt; FAQ med mål, bagagerum og anhængervægt. Ingen prislistedato."
-  },
-  {
-    "source_id": "src-citroen-e-berlingo-modelside",
-    "url": "https://www.citroen.dk/modeller/e-berlingo.html",
-    "publisher": "Citroën Danmark (Wismo Automotive A/S)",
-    "kind": "importer_spec",
-    "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Modelside Citroën ë-Berlingo (personbil): fremhævede varianter med kontantpris, WLTP-rækkevidde, forbrug, ejerafgift og DC-ladeeffekt. Ingen prislistedato."
-  },
-  {
-    "source_id": "src-fiat-grande-panda-modelside",
-    "url": "https://www.fiat.dk/modeller/grande-panda-electric",
-    "publisher": "Fiat Danmark (Wismo Automotive A/S)",
-    "kind": "importer_spec",
-    "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Modelside Fiat Grande Panda (elektrisk): La Prima 113 hk med kontantpris («gælder så længe lager haves»), WLTP-rækkevidde, forbrug, ejerafgift, AC/DC-ladeeffekt; tekniske specifikationer med længde, bredde, højde, bagagerum og antal pladser. Ingen prislistedato."
-  },
-  {
-    "source_id": "src-honda-e-ny1-specifikationer",
-    "url": "https://www.honda.dk/cars/new/e-ny1-electric-suv/specifications.html",
-    "publisher": "Honda Danmark",
-    "kind": "importer_spec",
-    "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Specifikationsside Honda e:Ny1 (Elegance, Advance): «fra»-pris, WLTP-rækkevidde, forbrug, batteri (brutto/ikke angivet), DC/AC-ladeeffekt, ladetid 10–80 %, mål, frihøjde, venderadius, bagagerum (VDA), vægt og sæder."
-  },
-  {
-    "source_id": "src-honda-e-ny1-konfigurator",
-    "url": "https://www.honda.dk/cars/new/e-ny1-electric-suv/configurator.html",
-    "publisher": "Honda Danmark",
-    "kind": "importer_spec",
-    "reuse_status": "link_only",
-    "verified_on": "2026-11-29",
-    "scope": "Konfigurator Honda e:Ny1: vejledende udsalgspris pr. udstyrsniveau (Elegance, Advance), farvetillæg og grøn ejerafgift pr. år. Ingen prislistedato; levering ikke oplyst."
+    "verified_on": "2026-11-30",
+    "scope": "Prisliste ID.7 Tourer, udskrevet pr. 2026-11-30 (priser ved levering i 2027): pris, rækkevidde, forbrug, ladeeffekter, ladetid, netto/brutto-batteri, ejerafgift; ISOFIX fra standardudstyr."
   },
   {
     "source_id": "src-wikimedia-commons",
@@ -322,5 +673,14 @@
     "reuse_status": "licensed",
     "verified_on": "2026-11-30",
     "scope": "Modelfotos under fri licens (CC BY, CC BY-SA, CC0 eller public domain). Fotograf, licens og filside angives pr. billede under Fotokreditering. Fotos er på modelniveau og mærkes illustrative."
+  },
+  {
+    "source_id": "src-xpeng-g6-prisliste",
+    "url": "https://s-cdn.xpeng.com/commoncms/prod/2025-12-05/4567c77317fb4f9bb6ded77c08ab7be2.pdf",
+    "publisher": "Xpeng Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-11-29",
+    "scope": "Prisliste-PDF for G6 (publiceret 2025-12-05): frapriser, WLTP, ladeeffekt, trækvægt, længde, højde, forbrug, ejerafgift. Nyere prisliste kan findes."
   }
 ]

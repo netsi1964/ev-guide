@@ -112,7 +112,7 @@
       "valid_from": "2026-11-18",
       "valid_until": null,
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "hyundai-ioniq-3-trend-42-2kwh-147hk-list",
@@ -125,7 +125,7 @@
       "valid_from": "2026-11-18",
       "valid_until": null,
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "hyundai-ioniq-3-select-61kwh-135hk-list",
@@ -138,7 +138,7 @@
       "valid_from": "2026-11-18",
       "valid_until": null,
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "hyundai-ioniq-3-trend-61kwh-135hk-list",
@@ -151,7 +151,7 @@
       "valid_from": "2026-11-18",
       "valid_until": null,
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "hyundai-ioniq-3-prime-61kwh-135hk-list",
@@ -164,7 +164,7 @@
       "valid_from": "2026-11-18",
       "valid_until": null,
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "hyundai-ioniq-3-n-line-61kwh-135hk-list",
@@ -177,7 +177,7 @@
       "valid_from": "2026-11-18",
       "valid_until": null,
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "hyundai-ioniq-3-n-line-evo-61kwh-135hk-list",
@@ -190,7 +190,7 @@
       "valid_from": "2026-11-18",
       "valid_until": null,
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     }
   ],
   "observations": [
@@ -201,7 +201,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -217,7 +217,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -233,7 +233,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -246,7 +246,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -262,7 +262,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -278,7 +278,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -291,7 +291,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -307,7 +307,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -323,7 +323,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -336,7 +336,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -352,7 +352,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -368,7 +368,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -381,7 +381,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -397,7 +397,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -413,7 +413,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -426,7 +426,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -442,7 +442,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -458,7 +458,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -471,7 +471,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -487,7 +487,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -503,7 +503,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -516,7 +516,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "source_text": "Længde/bredde/højde/akselafstand"
@@ -531,7 +531,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "note": "Bredde; spejlstatus ikke angivet i kilden"
@@ -546,7 +546,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -559,7 +559,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -572,7 +572,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "source_text": "Længde/bredde/højde/akselafstand"
@@ -587,7 +587,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "note": "Bredde; spejlstatus ikke angivet i kilden"
@@ -602,7 +602,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -615,7 +615,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -628,7 +628,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "source_text": "Længde/bredde/højde/akselafstand"
@@ -643,7 +643,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "note": "Bredde; spejlstatus ikke angivet i kilden"
@@ -658,7 +658,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -671,7 +671,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -684,7 +684,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "source_text": "Længde/bredde/højde/akselafstand"
@@ -699,7 +699,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "note": "Bredde; spejlstatus ikke angivet i kilden"
@@ -714,7 +714,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -727,7 +727,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -740,7 +740,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "source_text": "Længde/bredde/højde/akselafstand"
@@ -755,7 +755,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "note": "Bredde; spejlstatus ikke angivet i kilden"
@@ -770,7 +770,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -783,7 +783,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -796,7 +796,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "source_text": "Længde/bredde/højde/akselafstand"
@@ -811,7 +811,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "note": "Bredde; spejlstatus ikke angivet i kilden"
@@ -826,7 +826,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -839,7 +839,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -852,7 +852,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "source_text": "Længde/bredde/højde/akselafstand"
@@ -867,7 +867,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "note": "Bredde; spejlstatus ikke angivet i kilden"
@@ -882,7 +882,7 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -895,9 +895,499 @@
       "unit": "mm",
       "evidence_kind": "factory",
       "source_id": "src-hyundai-ioniq-3-specifikationer",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-select-42-2kwh-147hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-select-42-2kwh-147hk",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "note": "Ca.-værdi på 350 kW-lader under optimale forhold"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-select-42-2kwh-147hk",
+      "facet_id": "trunk_l",
+      "value": 441,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-select-42-2kwh-147hk",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1213,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-select-42-2kwh-147hk",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX-beslag på 2. sæderække, 2 yderste pladser (udstyrsliste)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-trend-42-2kwh-147hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-trend-42-2kwh-147hk",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "note": "Ca.-værdi på 350 kW-lader under optimale forhold"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-trend-42-2kwh-147hk",
+      "facet_id": "trunk_l",
+      "value": 441,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-trend-42-2kwh-147hk",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1213,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-trend-42-2kwh-147hk",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX-beslag på 2. sæderække, 2 yderste pladser (udstyrsliste)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-select-61kwh-135hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-select-61kwh-135hk",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "note": "Ca.-værdi på 350 kW-lader under optimale forhold"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-select-61kwh-135hk",
+      "facet_id": "trunk_l",
+      "value": 441,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-select-61kwh-135hk",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1213,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-select-61kwh-135hk",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX-beslag på 2. sæderække, 2 yderste pladser (udstyrsliste)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-trend-61kwh-135hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-trend-61kwh-135hk",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "note": "Ca.-værdi på 350 kW-lader under optimale forhold"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-trend-61kwh-135hk",
+      "facet_id": "trunk_l",
+      "value": 441,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-trend-61kwh-135hk",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1213,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-trend-61kwh-135hk",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX-beslag på 2. sæderække, 2 yderste pladser (udstyrsliste)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-prime-61kwh-135hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-prime-61kwh-135hk",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "note": "Ca.-værdi på 350 kW-lader under optimale forhold"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-prime-61kwh-135hk",
+      "facet_id": "trunk_l",
+      "value": 441,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-prime-61kwh-135hk",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1213,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-prime-61kwh-135hk",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX-beslag på 2. sæderække, 2 yderste pladser (udstyrsliste)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-n-line-61kwh-135hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-n-line-61kwh-135hk",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "note": "Ca.-værdi på 350 kW-lader under optimale forhold"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-n-line-61kwh-135hk",
+      "facet_id": "trunk_l",
+      "value": 441,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-n-line-61kwh-135hk",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1213,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-n-line-61kwh-135hk",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX-beslag på 2. sæderække, 2 yderste pladser (udstyrsliste)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-n-line-evo-61kwh-135hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-n-line-evo-61kwh-135hk",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "soc": "10-80%",
+        "note": "Ca.-værdi på 350 kW-lader under optimale forhold"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-n-line-evo-61kwh-135hk",
+      "facet_id": "trunk_l",
+      "value": 441,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-n-line-evo-61kwh-135hk",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1213,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-3-n-line-evo-61kwh-135hk",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-3-specifikationer",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX-beslag på 2. sæderække, 2 yderste pladser (udstyrsliste)"
+      },
       "applicability": "exact",
       "missing_reason": null
     }

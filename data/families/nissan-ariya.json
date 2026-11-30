@@ -42,7 +42,7 @@
       "valid_from": "2026-01-01",
       "valid_until": null,
       "source_id": "src-nissan-ariya-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "nissan-ariya-advance-87kwh-list",
@@ -55,7 +55,7 @@
       "valid_from": "2026-01-01",
       "valid_until": null,
       "source_id": "src-nissan-ariya-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     }
   ],
   "observations": [
@@ -66,7 +66,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-nissan-ariya-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP"
@@ -81,7 +81,7 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-nissan-ariya-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",
@@ -94,7 +94,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-nissan-ariya-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP"
@@ -109,7 +109,342 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-nissan-ariya-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "length_mm",
+      "value": 4595,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 2172,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "height_mm",
+      "value": 1660,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2775,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "trunk_l",
+      "value": 468,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "VDA"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "ground_clearance_mm",
+      "value": 185,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Uden last"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "turning_circle_m",
+      "value": 10.8,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Mellem kantsten, med 19\" fælge"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 750,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "consumption_mixed",
+      "value": 17.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 130,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Via CCS"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "length_mm",
+      "value": 4595,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 2172,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "height_mm",
+      "value": 1660,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2775,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "trunk_l",
+      "value": 468,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "VDA"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "ground_clearance_mm",
+      "value": 180,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Uden last"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "turning_circle_m",
+      "value": 10.8,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Mellem kantsten, med 19\" fælge"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 750,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "consumption_mixed",
+      "value": 18.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Regnes som målt ved stik",
+        "range_note": "181 - 184 Wh/km; højeste værdi vist"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 130,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Via CCS"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {},
       "applicability": "exact",

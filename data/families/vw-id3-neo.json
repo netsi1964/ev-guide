@@ -107,12 +107,12 @@
       "kind": "list",
       "price_dkk": 249895,
       "delivery_dkk": null,
-      "conditions": "Vejledende pris pr. 2026-11-29. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "conditions": "Vejledende pris pr. 2026-11-30. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
       "option_ids": [],
       "valid_from": null,
       "valid_until": null,
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "vw-id3-neo-life-170hk-list",
@@ -120,12 +120,12 @@
       "kind": "list",
       "price_dkk": 264895,
       "delivery_dkk": null,
-      "conditions": "Vejledende pris pr. 2026-11-29. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "conditions": "Vejledende pris pr. 2026-11-30. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
       "option_ids": [],
       "valid_from": null,
       "valid_until": null,
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "vw-id3-neo-life-190hk-list",
@@ -133,12 +133,12 @@
       "kind": "list",
       "price_dkk": 284895,
       "delivery_dkk": null,
-      "conditions": "Vejledende pris pr. 2026-11-29. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "conditions": "Vejledende pris pr. 2026-11-30. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
       "option_ids": [],
       "valid_from": null,
       "valid_until": null,
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "vw-id3-neo-life-231hk-list",
@@ -146,12 +146,12 @@
       "kind": "list",
       "price_dkk": 314895,
       "delivery_dkk": null,
-      "conditions": "Vejledende pris pr. 2026-11-29. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "conditions": "Vejledende pris pr. 2026-11-30. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
       "option_ids": [],
       "valid_from": null,
       "valid_until": null,
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "vw-id3-neo-style-170hk-list",
@@ -159,12 +159,12 @@
       "kind": "list",
       "price_dkk": 289895,
       "delivery_dkk": null,
-      "conditions": "Vejledende pris pr. 2026-11-29. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "conditions": "Vejledende pris pr. 2026-11-30. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
       "option_ids": [],
       "valid_from": null,
       "valid_until": null,
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "vw-id3-neo-style-190hk-list",
@@ -172,12 +172,12 @@
       "kind": "list",
       "price_dkk": 309895,
       "delivery_dkk": null,
-      "conditions": "Vejledende pris pr. 2026-11-29. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "conditions": "Vejledende pris pr. 2026-11-30. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
       "option_ids": [],
       "valid_from": null,
       "valid_until": null,
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     },
     {
       "offer_id": "vw-id3-neo-style-231hk-list",
@@ -185,12 +185,12 @@
       "kind": "list",
       "price_dkk": 334895,
       "delivery_dkk": null,
-      "conditions": "Vejledende pris pr. 2026-11-29. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
+      "conditions": "Vejledende pris pr. 2026-11-30. Forhandleren fastsætter egne priser; levering er ikke specificeret på prislisten.",
       "option_ids": [],
       "valid_from": null,
       "valid_until": null,
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z"
+      "checked_at": "2026-11-30T12:00:00Z"
     }
   ],
   "observations": [
@@ -201,7 +201,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP"
@@ -216,7 +216,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -232,10 +232,10 @@
       "unit": "kW",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -247,10 +247,10 @@
       "unit": "kW",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -262,13 +262,11 @@
       "unit": "min",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "soc": "10-80%",
-        "temperature_c": 23,
-        "charger": "tilsvarende ladeeffekt",
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -280,7 +278,7 @@
       "unit": "kWh",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "gross_kwh": 52
@@ -295,10 +293,25 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id3-neo-trend-170hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id3-neo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -310,7 +323,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP"
@@ -325,7 +338,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -341,10 +354,10 @@
       "unit": "kW",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -356,10 +369,10 @@
       "unit": "kW",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -371,13 +384,11 @@
       "unit": "min",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "soc": "10-80%",
-        "temperature_c": 23,
-        "charger": "tilsvarende ladeeffekt",
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -389,7 +400,7 @@
       "unit": "kWh",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "gross_kwh": 52
@@ -404,10 +415,25 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id3-neo-life-170hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id3-neo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -419,7 +445,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP"
@@ -434,7 +460,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -450,10 +476,10 @@
       "unit": "kW",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -465,10 +491,10 @@
       "unit": "kW",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -480,13 +506,11 @@
       "unit": "min",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "soc": "10-80%",
-        "temperature_c": 23,
-        "charger": "tilsvarende ladeeffekt",
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -498,7 +522,7 @@
       "unit": "kWh",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "gross_kwh": 61
@@ -513,10 +537,25 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id3-neo-life-190hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id3-neo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -528,7 +567,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP"
@@ -543,7 +582,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -559,10 +598,10 @@
       "unit": "kW",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -574,10 +613,10 @@
       "unit": "kW",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -589,13 +628,11 @@
       "unit": "min",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "soc": "10-80%",
-        "temperature_c": 23,
-        "charger": "tilsvarende ladeeffekt",
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -607,7 +644,7 @@
       "unit": "kWh",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "gross_kwh": 84
@@ -622,10 +659,25 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id3-neo-life-231hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id3-neo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -637,7 +689,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP"
@@ -652,7 +704,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -668,10 +720,10 @@
       "unit": "kW",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -683,10 +735,10 @@
       "unit": "kW",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -698,13 +750,11 @@
       "unit": "min",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "soc": "10-80%",
-        "temperature_c": 23,
-        "charger": "tilsvarende ladeeffekt",
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -716,7 +766,7 @@
       "unit": "kWh",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "gross_kwh": 52
@@ -731,10 +781,25 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id3-neo-style-170hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id3-neo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -746,7 +811,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP"
@@ -761,7 +826,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -777,10 +842,10 @@
       "unit": "kW",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -792,10 +857,10 @@
       "unit": "kW",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -807,13 +872,11 @@
       "unit": "min",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "soc": "10-80%",
-        "temperature_c": 23,
-        "charger": "tilsvarende ladeeffekt",
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -825,7 +888,7 @@
       "unit": "kWh",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "gross_kwh": 61
@@ -840,10 +903,25 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id3-neo-style-190hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id3-neo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -855,7 +933,7 @@
       "unit": "km",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP"
@@ -870,7 +948,7 @@
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "method": "WLTP",
@@ -886,10 +964,10 @@
       "unit": "kW",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -901,10 +979,10 @@
       "unit": "kW",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -916,13 +994,11 @@
       "unit": "min",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "soc": "10-80%",
-        "temperature_c": 23,
-        "charger": "tilsvarende ladeeffekt",
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
       },
       "applicability": "exact",
       "missing_reason": null
@@ -934,7 +1010,7 @@
       "unit": "kWh",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
         "gross_kwh": 84
@@ -949,10 +1025,25 @@
       "unit": "kr.",
       "evidence_kind": "factory",
       "source_id": "src-vw-id3-neo-prisliste",
-      "checked_at": "2026-11-29T12:00:00Z",
+      "checked_at": "2026-11-30T12:00:00Z",
       "tested_at": null,
       "context": {
-        "listed_on": "2026-11-29"
+        "listed_on": "2026-11-30"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id3-neo-style-231hk",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id3-neo-prisliste",
+      "checked_at": "2026-11-30T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Isofix-forberedelse i standardudstyr: 2 pladser bag + forsædepassager"
       },
       "applicability": "exact",
       "missing_reason": null

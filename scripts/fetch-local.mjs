@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Henter prisliste- og specifikationsdata på din egen computer og opdaterer data/families.
-//   node scripts/fetch-local.mjs                       → kør alle importører (VW, Toyota, Xpeng, Leapmotor, Renault, Ford, Cupra, Nissan)
+//   node scripts/fetch-local.mjs                       → kør alle importører (VW, Toyota, Xpeng, Leapmotor, Renault, Ford, Cupra, Nissan, Hyundai, MG, Kia, Škoda) + Euro NCAP
 //   node scripts/fetch-local.mjs --only=ford,nissan     → kun udvalgte importører
 //   node scripts/fetch-local.mjs --no-snapshots         → spring browser-delen over
 //   node scripts/fetch-local.mjs --brand=kia,skoda      → begræns browser-delen til udvalgte mærker
@@ -31,6 +31,9 @@ let failed = false;
 console.log('\n== Importører ==');
 const only = flag('only');
 if (run('npx', ['tsx', 'scripts/import-sources.ts', ...(only ? [only] : [])]).status !== 0) failed = true;
+
+console.log('\n== Euro NCAP ==');
+if (run('npx', ['tsx', 'scripts/import-euroncap.ts']).status !== 0) failed = true;
 
 console.log('\n== Validering ==');
 if (run('npm', ['run', '--silent', 'validate']).status !== 0) failed = true;

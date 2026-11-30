@@ -1,6 +1,6 @@
 {
   "brands_reviewed": [
-    "Volkswagen (kun ID.3 Neo)",
+    "Volkswagen (ID.3 Neo, ID.4, ID.5, ID.7, ID.7 Tourer, ID. Polo, ID. Cross – volkswagen.dk/app/da/prisliste; ID. Buzz-prisliste ikke fundet)",
     "Toyota (kun bZ4X)",
     "Xpeng (kun G6)",
     "Leapmotor (B03X, B05, B10)",
@@ -15,14 +15,18 @@
     "Citroën (ë-C3, ë-C3 Aircross, ë-C5 Aircross, ë-Berlingo; ë-SpaceTourer uden varianter, se mangler)",
     "Dacia (kun Spring – øvrige modeller er benzin/hybrid/varebil)",
     "Fiat (kun Grande Panda La Prima – E-Doblò, E-Scudo og E-Ducato er varebiler)",
-    "Honda (kun e:Ny1 – CR-V er plugin-hybrid; HR-V, Civic, Jazz og Prelude er hybrider)"
+    "Honda (kun e:Ny1 – CR-V er plugin-hybrid; HR-V, Civic, Jazz og Prelude er hybrider)",
+    "Kia (EV2, EV3, EV4, EV5, EV6, EV9, PV5 Passenger – prisliste- og specifikations-PDF'er fra api.kiaonline.dk)",
+    "Škoda (Epiq, Elroq, Enyaq, Enyaq Coupé, Peaq – ww4.skoda.dk/prislister; priser for levering i 2027)",
+    "MG (MG4 EV Urban, MG4 EV, MGS5 EV, MGS6 EV, IM5, IM6, Cyberster – prisliste- og specifikations-PDF'er fra api.mgmotors.dk)",
+    "Tesla (gennemgået 2026-11-30 – tesla.com afviser automatisk adgang, ingen varianter tilføjet, se mangler)"
   ],
-  "brands_missing_note": "Pilot: seksten mærker er gennemgået (136 varianter; Audi, BMW og BYD gav ingen varianter) ud fra importørernes egne priser og WLTP-data. Resten af det danske marked, herunder de fleste kinesiske mærker, mangler stadig.",
-  "source_date": "2026-11-29",
+  "brands_missing_note": "Pilot: tyve mærker er gennemgået (266 varianter; Audi, BMW, BYD og Tesla gav ingen varianter) ud fra importørernes egne priser og tekniske data. Euro NCAP-stjerner er koblet på fra euroncap.com. Resten af det danske marked, herunder de fleste kinesiske mærker, mangler stadig.",
+  "source_date": "2026-11-30",
   "gaps": [
-    "Mærker uden data: Seat, Peugeot, Kia, Tesla, Skoda, BYD, MG, Polestar, Nio, Zeekr, Omoda/Jaecoo, Hongqi, Exlantix, Denza, JAC, Maxus, Navor, Dongfeng, Farizon, Aiways, BMW, Mercedes, Volvo m.fl.",
-    "Kia, Skoda, BYD, MG, Seat, Polestar og Hyundai-modelsider er JavaScript-renderede; kør «npm run fetch:snapshots» lokalt for at gemme gengivet indhold, så parsere kan skrives",
-    "Peugeot og Tesla blokerer automatisk adgang fra serveren (HTTP 403) – prøv lokalt via browser-snapshot (virkede for Citroën og Fiat)",
+    "Mærker uden data: Seat, Peugeot, Tesla, BYD, Polestar, Nio, Zeekr, Omoda/Jaecoo, Hongqi, Exlantix, Denza, JAC, Maxus, Navor, Dongfeng, Farizon, Aiways, BMW, Mercedes, Volvo m.fl.",
+    "BYD, Seat og Polestar-modelsider er JavaScript-renderede; kør «npm run fetch:snapshots» lokalt for at gemme gengivet indhold, så parsere kan skrives. (Kia og MG har PDF-prislister på api.kiaonline.dk/api.mgmotors.dk, Škoda HTML-prislister på ww4.skoda.dk – de hentes nu af importøren.)",
+    "Peugeot og Tesla blokerer automatisk adgang (HTTP 403). Tesla afviste også en lokal browser 2026-11-30 («Access Denied»). Gem prissiden/konfiguratoren manuelt som PDF i snapshots/tesla/, så kan data udtrækkes derfra. Peugeot (og dermed formentlig Opel på samme Stellantis-platform) er ikke forsøgt hentet uden om blokeringen; gem prislisterne fra peugeot.dk/information/priser-specifikationer/ manuelt som PDF i snapshots/peugeot/.",
     "Fiat Grande Panda: kun La Prima 44 kWh 113 hk fra modelsiden; prisen «gælder så længe lager haves», og kontantprislisten (fiat.dk/tools/priser-specifikationer/grande-panda-prisliste-kontant) er ikke hentet, så evt. øvrige udstyrsniveauer, levering og prislistedato mangler. Drivlinje, akselafstand, vægt og netto-batteri er ikke oplyst. Ladetid er oplyst som 20–80 %, ikke 10–80 %; højde kun som interval 1.573–1.615 mm. Grizzly/Grizzly Fastback og Multiplina har ingen dansk introduktion eller pris",
     "Citroën: kun «fremhævede varianter» fra modelsiderne – prislisterne (PDF'er linket fra citroen.dk/information/prislister.html) er ikke hentet, så øvrige udstyrsniveauer mangler (ë-C3 You!/Outdoor, ë-C3 Aircross Plus 54 kWh/Outdoor, ë-C5 Aircross øvrige, ë-Berlingo fra 269.990 kr. og XL/7 pladser). Ingen prislistedato; flere priser «gælder så længe lager haves». Drivlinje ikke oplyst",
     "Citroën ë-SpaceTourer er ikke med: modelsiden har kun «fra 464.990» og modstridende rækkevidde (250 vs. 350 km) uden batteri/udstyrsniveau",
@@ -34,17 +38,21 @@
     "Hyundai Ioniq 5 N: kun én variant fra modelsiden (vejl. udsalgspris 539.995 kr., ingen prislistedato, levering ikke oplyst); akselafstand kun oplyst som «3 m». Ioniq 6 N er ikke hentet som snapshot",
     "Hyundai Staria Electric: kun Shuttle (9 pers.) har pris (startpris 429.995 kr.); Luxury (7 pers.) og VIP mangler pris. Rækkevidde/forbrug er kun oplyst for modellen; bagagerum «op til 1.303 l» (Shuttle) og 435 l (Luxury) er udeladt, da målebetingelsen er uklar. Staria Cargo er varebil og er ikke med. Bayon er benzin",
     "Ford Puma Gen-E (personbil) mangler: prislisten kunne ikke findes; katalog.ford.dk har kun en varebilsudgave",
-    "Mål (længde, bredde, højde, akselafstand, venderadius) findes kun for Nissan Micra, Hyundai Inster/Ioniq 3, Xpeng G6 (længde/højde) og delvist Citroën ë-C3/ë-C3 Aircross/ë-C5 Aircross; øvrige modeller mangler målsiden i de hentede kilder",
+    "Mål mangler stadig for Renault (målskitsen i prislisten er et billede), Ford, Cupra, VW ID.3 Neo, Toyota bZ4X, Leapmotor, Škoda, Citroën ë-Berlingo, Hyundai Ioniq 6 (kun længdeinterval) og Staria. Bagagerum mangler for bl.a. Ford, Cupra, Škoda, Toyota, VW og Xpeng.",
     "Cupra Terramar er en plugin-hybrid og er ikke med",
     "Audi (A2 e-tron, Q4 e-tron, Q4 Sportback e-tron, Q6 e-tron, SQ6 e-tron, Q6 Sportback e-tron): modelsiderne på audi.dk har kun «fra»-priser og intervaller for hele modellen – ingen prisliste med udstyrsniveau/batteri pr. variant. «Pris- og udstyrsliste» og konfiguratoren skal hentes (fx som PDF) før varianter kan oprettes. Prislisterne ligger på ww4.audi.dk/priser/<model>/ (a2-e-tron, q4-e-tron, q4-sportback-e-tron, q6-e-tron, q6-sportback-e-tron) og bør tilføjes som start-URL'er for audi i scripts/snapshot-browser.mjs; målskitser findes kun som linkede PDF'er (abmessungen.pdf), som ikke er hentet. De gemte JSON-svar indeholder kun oversættelsestekster og forbrugsintervaller for hele modellen",
     "Audi A6 Sportback/Avant e-tron, S6 og e-tron GT-familien er ikke hentet som snapshots; SQ6 e-tron kan pt. ikke bestilles ifølge audi.dk",
     "BMW: snapshot af https://www.bmw.dk/da/all-models/bmw-i.html blev gemt som tom side (0 tegn), og der er ingen model- eller prislistesider i snapshots/bmw/. Kør browser-snapshot igen (fx med --headed) og hent modelsider/prislister før varianter kan oprettes",
     "Nissan-prislister er dateret 2026-01-01 til 2026-03-19; Xpeng G6 2025-12-05 – aktualitet i dag er ikke bekræftet",
     "Renault, Nissan: lagerbilspriser og almindelige priser er adskilte varianter (id med «-lager»); drivlinje er ikke oplyst for Renault, Hyundai og Cupra",
-    "Ford Mustang Mach-E og Nissan: forbrug og ladedata mangler i prislisterne",
+    "Ford Mustang Mach-E: forbrug og ladedata mangler i prislisten. Nissan Leaf: DC-ladeeffekt står ikke i prislisten (modelsiden nævner 150 kW). Nissan Ariya: prislisten bytter om på køreklar vægt (2.400/2.530 kg) og totalvægt (1.980/2.121 kg) – vægten er udeladt.",
     "Leapmotor B10 oplyser forskellige ladeeffekter på samme side – afklares redaktionelt",
-    "Mangler for de fleste modeller: ISOFIX, benplads, Euro NCAP og vinterrækkevidde",
-    "Ingen uafhængige tests er koblet til varianter endnu (variantmatch skal afklares)",
-    "Ingen billeder – rettigheder er uafklarede"
+    "Mangler for alle modeller: benplads bagi og vinterrækkevidde/-forbrug (kræver uafhængige tests). ISOFIX er registreret for Renault, Nissan Leaf, Hyundai Ioniq 3/5/6, Volkswagen (3 pladser) og Škoda (2 pladser bag; Peaq mangler); Kia, MG og Cupra nævner ISOFIX uden antal.",
+    "Euro NCAP-stjerner er koblet på 202 varianter (scripts/import-euroncap.ts). Stjernerne gælder modellen; kun hvor Euro NCAP skriver «gælder alle …», kan de bekræfte et krav. Ingen Euro NCAP-vurdering af nuværende generation: Citroën ë-C3, ë-C3 Aircross, ë-Berlingo, Fiat Grande Panda, Honda e:Ny1, Hyundai Ioniq 3, Staria, Leapmotor B03X, MG IM5, IM6, Cyberster, Renault Twingo og Škoda Epiq. Øvrige uafhængige tests (rækkevidde, vinter) er ikke koblet på endnu.",
+    "Fotos mangler for de nye mærker Kia, Škoda og MG – tilføj Commons-filnavne i scripts/commons-images.json og kør importen.",
+    "Škoda: ww4.skoda.dk viser kun vejledende priser for levering i 2027 (beregnet efter 2027-reglerne for registreringsafgift, med forbehold for lovændring); leveringsomkostninger er ikke oplyst. Drivlinje er kun angivet for 4x4-varianter; Peaq 90x er sandsynligvis firehjulstrukket, men det står ikke i kilden.",
+    "MG Cyberster: prislisten angiver priser «ved levering i 2025» og vises derfor som udløbet. MG IM5 og IM6 har identiske vægte i MG's datablade – kontrollér mod registreringsattest.",
+    "Hyundai Ioniq 3: vægten kunne ikke knyttes entydigt til udstyrsvarianterne og er udeladt.",
+    "Volkswagen: ID. Polo og ID. Cross er markeret «annonceret» (forventet levering Q2–Q4 2027); ID.7 Tourer-priser gælder levering i 2027. Drivlinje er kun angivet for 4MOTION/GTX; mål og bagagerum står ikke i VW's prislister."
   ]
 }
