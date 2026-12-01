@@ -234,6 +234,60 @@
     "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for BYD Tang (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
   },
   {
+    "source_id": "src-bilmo-citroen-e-berlingo",
+    "url": "https://bilmo.dk/citroen/e-berlingo/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Citroën ë-Berlingo – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-citroen-e-c3-aircross",
+    "url": "https://bilmo.dk/citroen/e-c3-aircross/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Citroën ë-C3 Aircross – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-citroen-e-c5-aircross",
+    "url": "https://bilmo.dk/citroen/e-c5-aircross/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Citroën ë-C5 Aircross – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-cupra-born",
+    "url": "https://bilmo.dk/cupra/born/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Cupra Born – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-cupra-raval",
+    "url": "https://bilmo.dk/cupra/raval/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Cupra Raval – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-cupra-tavascan",
+    "url": "https://bilmo.dk/cupra/tavascan/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Cupra Tavascan – antal sæder."
+  },
+  {
     "source_id": "src-bilmo-ds-n8",
     "url": "https://bilmo.dk/ds/no-8/",
     "publisher": "bilmo.dk",
@@ -241,6 +295,33 @@
     "reuse_status": "link_only",
     "verified_on": "2026-12-01",
     "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for DS N°8 (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-ford-capri",
+    "url": "https://bilmo.dk/ford/capri/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Ford Capri – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-ford-explorer",
+    "url": "https://bilmo.dk/ford/explorer-ev/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Ford Explorer – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-ford-mustang-mach-e",
+    "url": "https://bilmo.dk/ford/mustang-mach-e/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Ford Mustang Mach-E – antal sæder."
   },
   {
     "source_id": "src-bilmo-ford-puma-gen-e",
@@ -268,6 +349,33 @@
     "reuse_status": "link_only",
     "verified_on": "2026-12-01",
     "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Hongqi EHS7 (modelår 2024); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-hyundai-ioniq-3",
+    "url": "https://bilmo.dk/hyundai/ioniq-3/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Hyundai Ioniq 3 – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-hyundai-ioniq-5",
+    "url": "https://bilmo.dk/hyundai/ioniq-5/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Hyundai Ioniq 5 – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-hyundai-ioniq-6",
+    "url": "https://bilmo.dk/hyundai/ioniq-6/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Hyundai Ioniq 6 – antal sæder."
   },
   {
     "source_id": "src-bilmo-hyundai-ioniq-9",
@@ -313,6 +421,87 @@
     "reuse_status": "link_only",
     "verified_on": "2026-12-01",
     "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Jeep Compass (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-kia-ev3",
+    "url": "https://bilmo.dk/kia/ev3/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Kia EV3 – antal sæder og ISOFIX."
+  },
+  {
+    "source_id": "src-bilmo-kia-ev4",
+    "url": "https://bilmo.dk/kia/ev4/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Kia EV4 – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-kia-ev5",
+    "url": "https://bilmo.dk/kia/ev5/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Kia EV5 – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-kia-ev6",
+    "url": "https://bilmo.dk/kia/ev6/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Kia EV6 – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-kia-ev9",
+    "url": "https://bilmo.dk/kia/ev9/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Kia EV9 – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-kia-pv5-passenger",
+    "url": "https://bilmo.dk/kia/pv5/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Kia PV5 Passenger – antal sæder og ISOFIX."
+  },
+  {
+    "source_id": "src-bilmo-leapmotor-b03x",
+    "url": "https://bilmo.dk/leapmotor/b03x/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Leapmotor B03X – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-leapmotor-b05",
+    "url": "https://bilmo.dk/leapmotor/b05/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Leapmotor B05 – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-leapmotor-b10",
+    "url": "https://bilmo.dk/leapmotor/b10/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Leapmotor B10 – antal sæder."
   },
   {
     "source_id": "src-bilmo-lexus-es",
@@ -475,6 +664,69 @@
     "reuse_status": "link_only",
     "verified_on": "2026-12-01",
     "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mercedes-Benz GLC (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mg-cyberster",
+    "url": "https://bilmo.dk/mg/cyberster/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for MG Cyberster – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-mg-im5",
+    "url": "https://bilmo.dk/mg/im5/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for MG IM5 – antal sæder og ISOFIX."
+  },
+  {
+    "source_id": "src-bilmo-mg-im6",
+    "url": "https://bilmo.dk/mg/im6/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for MG IM6 – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-mg-mg4-ev",
+    "url": "https://bilmo.dk/mg/4/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for MG MG4 EV – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-mg-mg4-ev-urban",
+    "url": "https://bilmo.dk/mg/mg4-ev-urban/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for MG MG4 EV Urban – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-mg-mgs5-ev",
+    "url": "https://bilmo.dk/mg/s5/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for MG MGS5 EV – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-mg-mgs6-ev",
+    "url": "https://bilmo.dk/mg/s6/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for MG MGS6 EV – antal sæder."
   },
   {
     "source_id": "src-bilmo-mini-aceman",
@@ -675,6 +927,51 @@
     "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Porsche Taycan (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
   },
   {
+    "source_id": "src-bilmo-skoda-elroq",
+    "url": "https://bilmo.dk/skoda/elroq/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Škoda Elroq – antal sæder og ISOFIX."
+  },
+  {
+    "source_id": "src-bilmo-skoda-enyaq",
+    "url": "https://bilmo.dk/skoda/enyaq/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Škoda Enyaq – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-skoda-enyaq-coupe",
+    "url": "https://bilmo.dk/skoda/enyaq-coupe/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Škoda Enyaq Coupé – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-skoda-epiq",
+    "url": "https://bilmo.dk/skoda/epiq/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Škoda Epiq – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-skoda-peaq",
+    "url": "https://bilmo.dk/skoda/peaq/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Škoda Peaq – antal sæder."
+  },
+  {
     "source_id": "src-bilmo-tesla-model-3",
     "url": "https://bilmo.dk/tesla/model-3/",
     "publisher": "bilmo.dk",
@@ -682,6 +979,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-12-01",
     "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Tesla Model 3 (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-toyota-bz4x",
+    "url": "https://bilmo.dk/toyota/bz4x/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Toyota bZ4X – antal sæder."
   },
   {
     "source_id": "src-bilmo-toyota-bz4x-touring",
@@ -720,6 +1026,15 @@
     "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Toyota Urban Cruiser (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
   },
   {
+    "source_id": "src-bilmo-volvo-ec40",
+    "url": "https://bilmo.dk/volvo/ec40/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Volvo EC40 – antal sæder."
+  },
+  {
     "source_id": "src-bilmo-volvo-es90",
     "url": "https://bilmo.dk/volvo/es90/",
     "publisher": "bilmo.dk",
@@ -727,6 +1042,96 @@
     "reuse_status": "link_only",
     "verified_on": "2026-12-01",
     "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Volvo ES90 (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-volvo-ex40",
+    "url": "https://bilmo.dk/volvo/ex40/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Volvo EX40 – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-volvo-ex60",
+    "url": "https://bilmo.dk/volvo/ex60/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Volvo EX60 – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-volvo-ex90",
+    "url": "https://bilmo.dk/volvo/ex90/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Volvo EX90 – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-vw-id-cross",
+    "url": "https://bilmo.dk/volkswagen/id-cross/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Volkswagen ID. Cross – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-vw-id-polo",
+    "url": "https://bilmo.dk/volkswagen/id-polo/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Volkswagen ID. Polo – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-vw-id3-neo",
+    "url": "https://bilmo.dk/volkswagen/id-3-neo/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Volkswagen ID.3 Neo – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-vw-id5",
+    "url": "https://bilmo.dk/volkswagen/id-5/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Volkswagen ID.5 – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-vw-id7",
+    "url": "https://bilmo.dk/volkswagen/id-7/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Volkswagen ID.7 – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-vw-id7-tourer",
+    "url": "https://bilmo.dk/volkswagen/id-7-tourer/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Volkswagen ID.7 Tourer – antal sæder."
+  },
+  {
+    "source_id": "src-bilmo-xpeng-g6",
+    "url": "https://bilmo.dk/xpeng/g6/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): modelside for Xpeng G6 – antal sæder."
   },
   {
     "source_id": "src-bilmo-xpeng-g9",

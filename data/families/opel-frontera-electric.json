@@ -436,6 +436,84 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-edition",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-frontera-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-elegance",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-frontera-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-enjoy",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-frontera-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-54-kwh-elegance-extended-range",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-frontera-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-gs",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-frontera-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-54-kwh-gs",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-frontera-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

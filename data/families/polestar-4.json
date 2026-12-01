@@ -463,6 +463,71 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-single-motor",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-polestar-4",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-dual-motor",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-polestar-4",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-single-motor-nordic-edition",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-polestar-4",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-dual-motor-nordic-edition",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-polestar-4",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-dual-motor-nordic-edition-performance",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-polestar-4",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

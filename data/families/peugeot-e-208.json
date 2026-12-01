@@ -531,6 +531,84 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-vision-50-kwh-136-hk",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-208",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-prestige-54-kwh-156-hk",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-208",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-allure-54-kwh-156-hk",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-208",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-gt-pack-54-kwh-156-hk",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-208",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-gt-54-kwh-156-hk",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-208",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-gti-54-kwh-281-hk",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-208",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

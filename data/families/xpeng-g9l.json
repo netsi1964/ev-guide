@@ -314,6 +314,49 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9l-long-range-ultra-rwd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9l",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Varianten «6 sæder» har 6"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9l-performance-ultra-awd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9l",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Varianten «6 sæder» har 6"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9l-performance-ultra-awd-6-saeder",
+      "facet_id": "seats",
+      "value": 6,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9l",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }

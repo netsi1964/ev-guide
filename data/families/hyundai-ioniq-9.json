@@ -874,6 +874,178 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-advanced",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hyundai-ioniq-9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "6 sæder kun i Calligraphy-varianterne «6 sæder»"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-advanced",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hyundai-ioniq-9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "6 sæder kun i Calligraphy-varianterne «6 sæder»"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-ultimate",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hyundai-ioniq-9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "6 sæder kun i Calligraphy-varianterne «6 sæder»"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-ultimate",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hyundai-ioniq-9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "6 sæder kun i Calligraphy-varianterne «6 sæder»"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-calligraphy",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hyundai-ioniq-9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "6 sæder kun i Calligraphy-varianterne «6 sæder»"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-calligraphy-black-ink",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hyundai-ioniq-9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "6 sæder kun i Calligraphy-varianterne «6 sæder»"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-performance-calligraphy",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hyundai-ioniq-9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "6 sæder kun i Calligraphy-varianterne «6 sæder»"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-performance-calligraphy-black-ink",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hyundai-ioniq-9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "6 sæder kun i Calligraphy-varianterne «6 sæder»"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-calligraphy-6-saeder",
+      "facet_id": "seats",
+      "value": 6,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hyundai-ioniq-9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-calligraphy-black-ink-6-saeder",
+      "facet_id": "seats",
+      "value": 6,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hyundai-ioniq-9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-performance-calligraphy-6-saeder",
+      "facet_id": "seats",
+      "value": 6,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hyundai-ioniq-9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-performance-calligraphy-black-ink-6-saeder",
+      "facet_id": "seats",
+      "value": 6,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hyundai-ioniq-9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }

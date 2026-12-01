@@ -59,13 +59,147 @@
     }
   ],
   "observations": [
-    { "variant_id": "citroen-e-berlingo-plus-54kwh", "facet_id": "range_wltp_km", "value": 343, "unit": "km", "evidence_kind": "factory", "source_id": "src-citroen-e-berlingo-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "method": "WLTP" }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-berlingo-plus-54kwh", "facet_id": "consumption_mixed", "value": 18.0, "unit": "kWh/100 km", "evidence_kind": "factory", "source_id": "src-citroen-e-berlingo-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "method": "WLTP" }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-berlingo-plus-54kwh", "facet_id": "tax_half_year_dkk", "value": 460, "unit": "kr.", "evidence_kind": "factory", "source_id": "src-citroen-e-berlingo-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": {}, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-berlingo-plus-54kwh", "facet_id": "dc_peak_kw", "value": 100, "unit": "kW", "evidence_kind": "factory", "source_id": "src-citroen-e-berlingo-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "note": "V/max-effekt 100 kW 0–80 % ned til 30 min." }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-berlingo-prestige-54kwh", "facet_id": "range_wltp_km", "value": 341, "unit": "km", "evidence_kind": "factory", "source_id": "src-citroen-e-berlingo-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "method": "WLTP" }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-berlingo-prestige-54kwh", "facet_id": "consumption_mixed", "value": 18.0, "unit": "kWh/100 km", "evidence_kind": "factory", "source_id": "src-citroen-e-berlingo-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "method": "WLTP" }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-berlingo-prestige-54kwh", "facet_id": "tax_half_year_dkk", "value": 460, "unit": "kr.", "evidence_kind": "factory", "source_id": "src-citroen-e-berlingo-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": {}, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-berlingo-prestige-54kwh", "facet_id": "dc_peak_kw", "value": 100, "unit": "kW", "evidence_kind": "factory", "source_id": "src-citroen-e-berlingo-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "note": "V/max-effekt 100 kW 0–80 % ned til 30 min." }, "applicability": "exact", "missing_reason": null }
+    {
+      "variant_id": "citroen-e-berlingo-plus-54kwh",
+      "facet_id": "range_wltp_km",
+      "value": 343,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-berlingo-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-berlingo-plus-54kwh",
+      "facet_id": "consumption_mixed",
+      "value": 18.0,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-berlingo-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-berlingo-plus-54kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-berlingo-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-berlingo-plus-54kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-berlingo-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "V/max-effekt 100 kW 0–80 % ned til 30 min."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-berlingo-prestige-54kwh",
+      "facet_id": "range_wltp_km",
+      "value": 341,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-berlingo-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-berlingo-prestige-54kwh",
+      "facet_id": "consumption_mixed",
+      "value": 18.0,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-berlingo-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-berlingo-prestige-54kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-berlingo-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-berlingo-prestige-54kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-berlingo-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "V/max-effekt 100 kW 0–80 % ned til 30 min."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-berlingo-plus-54kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-citroen-e-berlingo",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-berlingo-prestige-54kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-citroen-e-berlingo",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
   ]
 }

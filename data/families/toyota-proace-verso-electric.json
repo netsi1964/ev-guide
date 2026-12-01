@@ -194,6 +194,32 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-proace-verso-electric-long-75-kwh-136-hk-combi",
+      "facet_id": "seats",
+      "value": 9,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-toyota-proace-verso-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-proace-verso-electric-long-75-kwh-136-hk-shuttle",
+      "facet_id": "seats",
+      "value": 9,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-toyota-proace-verso-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

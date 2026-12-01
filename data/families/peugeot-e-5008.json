@@ -382,6 +382,58 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-allure-73-kwh",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-5008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-gt-limited-73-kwh",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-5008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-vision-73-kwh",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-5008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-gt-pack-73-kwh",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-5008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

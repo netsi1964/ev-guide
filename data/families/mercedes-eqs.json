@@ -152,6 +152,19 @@
       "context": {},
       "applicability": "exact",
       "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqs-450",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-eqs",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

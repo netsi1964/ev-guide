@@ -301,6 +301,45 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-30-kwh-active",
+      "facet_id": "seats",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-byd-dolphin-surf",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "seats",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-byd-dolphin-surf",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "seats",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-byd-dolphin-surf",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

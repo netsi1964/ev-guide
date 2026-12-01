@@ -59,29 +59,399 @@
     }
   ],
   "observations": [
-    { "variant_id": "citroen-e-c5-aircross-you-73kwh", "facet_id": "range_wltp_km", "value": 520, "unit": "km", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "method": "WLTP" }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-you-73kwh", "facet_id": "consumption_mixed", "value": 17.0, "unit": "kWh/100 km", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "method": "WLTP" }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-you-73kwh", "facet_id": "tax_half_year_dkk", "value": 460, "unit": "kr.", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": {}, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-you-73kwh", "facet_id": "dc_peak_kw", "value": 160, "unit": "kW", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "note": "Ladetid DC maks. 160 kW, 20–80 % ned til 30 min." }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-you-73kwh", "facet_id": "ac_kw", "value": 11, "unit": "kW", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "note": "Ladetid AC maks. 11 kW, 20–80 % ned til 4 t. 30 min." }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-you-73kwh", "facet_id": "length_mm", "value": 4650, "unit": "mm", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«4,65 m lang»", "note": "Angivet i meter med to decimaler" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-you-73kwh", "facet_id": "wheelbase_mm", "value": 2780, "unit": "mm", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«en akselafstand på hele 2,78 m»", "note": "Angivet i meter med to decimaler" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-you-73kwh", "facet_id": "height_mm", "value": 1690, "unit": "mm", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«en højde på 1,69 m»", "note": "Angivet i meter med to decimaler" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-you-73kwh", "facet_id": "width_mirrors_mm", "value": 2100, "unit": "mm", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«en bredde på 2,10 m (inkl. sidespejle)»", "note": "Angivet i meter med to decimaler" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-you-73kwh", "facet_id": "trunk_l", "value": 651, "unit": "l", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«651 liter (565 dm³ VDA) uanset motorvariant»", "note": "Kilden angiver også 565 dm³ efter VDA-metoden" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-you-73kwh", "facet_id": "trunk_seats_down_l", "value": 1668, "unit": "l", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«det anvendelige lasterum nå op på i alt 1.668 liter»", "note": "Afhænger af gulvkonfigurationen" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-you-73kwh", "facet_id": "tow_braked_kg", "value": 1250, "unit": "kg", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«anhængervægt for ë-C5 Aircross er 1.250 kg med bremser og 750 kg uden bremser»" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh", "facet_id": "range_wltp_km", "value": 513, "unit": "km", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "method": "WLTP" }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh", "facet_id": "consumption_mixed", "value": 17.3, "unit": "kWh/100 km", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "method": "WLTP" }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh", "facet_id": "tax_half_year_dkk", "value": 460, "unit": "kr.", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": {}, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh", "facet_id": "dc_peak_kw", "value": 160, "unit": "kW", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "note": "Ladetid DC maks. 160 kW, 20–80 % ned til 30 min." }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh", "facet_id": "ac_kw", "value": 11, "unit": "kW", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "note": "Ladetid AC maks. 11 kW, 20–80 % ned til 4 t. 30 min." }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh", "facet_id": "length_mm", "value": 4650, "unit": "mm", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«4,65 m lang»", "note": "Angivet i meter med to decimaler" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh", "facet_id": "wheelbase_mm", "value": 2780, "unit": "mm", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«en akselafstand på hele 2,78 m»", "note": "Angivet i meter med to decimaler" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh", "facet_id": "height_mm", "value": 1690, "unit": "mm", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«en højde på 1,69 m»", "note": "Angivet i meter med to decimaler" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh", "facet_id": "width_mirrors_mm", "value": 2100, "unit": "mm", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«en bredde på 2,10 m (inkl. sidespejle)»", "note": "Angivet i meter med to decimaler" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh", "facet_id": "trunk_l", "value": 651, "unit": "l", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«651 liter (565 dm³ VDA) uanset motorvariant»", "note": "Kilden angiver også 565 dm³ efter VDA-metoden" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh", "facet_id": "trunk_seats_down_l", "value": 1668, "unit": "l", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«det anvendelige lasterum nå op på i alt 1.668 liter»", "note": "Afhænger af gulvkonfigurationen" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh", "facet_id": "tow_braked_kg", "value": 1250, "unit": "kg", "evidence_kind": "factory", "source_id": "src-citroen-e-c5-aircross-modelside", "checked_at": "2026-11-29T19:55:00Z", "tested_at": null, "context": { "source_text": "«anhængervægt for ë-C5 Aircross er 1.250 kg med bremser og 750 kg uden bremser»" }, "applicability": "model_level", "missing_reason": null }
+    {
+      "variant_id": "citroen-e-c5-aircross-you-73kwh",
+      "facet_id": "range_wltp_km",
+      "value": 520,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-you-73kwh",
+      "facet_id": "consumption_mixed",
+      "value": 17.0,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-you-73kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-you-73kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 160,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ladetid DC maks. 160 kW, 20–80 % ned til 30 min."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-you-73kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ladetid AC maks. 11 kW, 20–80 % ned til 4 t. 30 min."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-you-73kwh",
+      "facet_id": "length_mm",
+      "value": 4650,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«4,65 m lang»",
+        "note": "Angivet i meter med to decimaler"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-you-73kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2780,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«en akselafstand på hele 2,78 m»",
+        "note": "Angivet i meter med to decimaler"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-you-73kwh",
+      "facet_id": "height_mm",
+      "value": 1690,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«en højde på 1,69 m»",
+        "note": "Angivet i meter med to decimaler"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-you-73kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 2100,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«en bredde på 2,10 m (inkl. sidespejle)»",
+        "note": "Angivet i meter med to decimaler"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-you-73kwh",
+      "facet_id": "trunk_l",
+      "value": 651,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«651 liter (565 dm³ VDA) uanset motorvariant»",
+        "note": "Kilden angiver også 565 dm³ efter VDA-metoden"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-you-73kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1668,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«det anvendelige lasterum nå op på i alt 1.668 liter»",
+        "note": "Afhænger af gulvkonfigurationen"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-you-73kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1250,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«anhængervægt for ë-C5 Aircross er 1.250 kg med bremser og 750 kg uden bremser»"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh",
+      "facet_id": "range_wltp_km",
+      "value": 513,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh",
+      "facet_id": "consumption_mixed",
+      "value": 17.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 160,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ladetid DC maks. 160 kW, 20–80 % ned til 30 min."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ladetid AC maks. 11 kW, 20–80 % ned til 4 t. 30 min."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh",
+      "facet_id": "length_mm",
+      "value": 4650,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«4,65 m lang»",
+        "note": "Angivet i meter med to decimaler"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2780,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«en akselafstand på hele 2,78 m»",
+        "note": "Angivet i meter med to decimaler"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh",
+      "facet_id": "height_mm",
+      "value": 1690,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«en højde på 1,69 m»",
+        "note": "Angivet i meter med to decimaler"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 2100,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«en bredde på 2,10 m (inkl. sidespejle)»",
+        "note": "Angivet i meter med to decimaler"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh",
+      "facet_id": "trunk_l",
+      "value": 651,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«651 liter (565 dm³ VDA) uanset motorvariant»",
+        "note": "Kilden angiver også 565 dm³ efter VDA-metoden"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1668,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«det anvendelige lasterum nå op på i alt 1.668 liter»",
+        "note": "Afhænger af gulvkonfigurationen"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1250,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-e-c5-aircross-modelside",
+      "checked_at": "2026-11-29T19:55:00Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«anhængervægt for ë-C5 Aircross er 1.250 kg med bremser og 750 kg uden bremser»"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-you-73kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-citroen-e-c5-aircross",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c5-aircross-vtr-sport-73kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-citroen-e-c5-aircross",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
   ]
 }

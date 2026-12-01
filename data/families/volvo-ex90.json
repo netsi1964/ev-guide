@@ -89,6 +89,21 @@
       },
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-single-motor",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-volvo-ex90",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Også 6-personers udgaver"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

@@ -126,6 +126,19 @@
       "context": {},
       "applicability": "exact",
       "missing_reason": null
+    },
+    {
+      "variant_id": "opel-zafira-electric-shuttle-75-kwh-136",
+      "facet_id": "seats",
+      "value": 9,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-zafira-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }
