@@ -54,7 +54,7 @@ const facets = new Map<string, any>(readJson('data/facets.json').map((f: any) =>
 const EVIDENCE = new Set(['factory', 'independent', 'estimate']);
 const APPLIES = new Set(['exact', 'equivalent', 'model_level', 'unknown']);
 const MISSING = new Set(['not_published', 'not_tested', 'not_applicable', 'source_unavailable']);
-const SOURCE_KINDS = new Set(['importer_price_list', 'importer_spec', 'independent_test', 'authority', 'editorial']);
+const SOURCE_KINDS = new Set(['importer_price_list', 'importer_spec', 'independent_test', 'authority', 'editorial', 'aggregator']);
 const NOTE = ' Indsamlet af en sprogmodel med websøgning; ikke efterprøvet.';
 
 // Samme familie kan forekomme flere gange (fx et svar sat ind to gange) – den sidste vinder.

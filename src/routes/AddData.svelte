@@ -109,7 +109,7 @@
   <h2>Sådan kommer data med i kataloget</h2>
   <ol class="grid max-w-[70ch] list-decimal gap-2 pl-5 text-base">
     <li>Vælg et mærke, kopiér prompten, og sæt den ind i en sprogmodel med websøgning. Ét mærke pr. samtale giver de bedste svar.</li>
-    <li>Svaret består af JSON (varianter, priser, målinger og kilder) og en kort dansk rapport om, hvad der ikke kunne findes.</li>
+    <li>Svaret består af JSON (varianter, priser, målinger og kilder) og en kort dansk rapport om, hvad der ikke kunne findes. Finder sprogmodellen ikke importørens egen pris, må den bruge en prisportal, et bilmedie eller en forhandler – den slags priser vises med mærket «Uofficiel pris».</li>
     <li>Åbn et par af kildelinkene, og kontrollér, at priserne og tallene faktisk står der. Sprogmodeller kan tage fejl.</li>
     <li>Giv svaret til den, der vedligeholder kataloget. Det lægges ind med <code>scripts/import-llm-data.ts</code>, valideres og bygges, før det vises her – og varianter uden en dansk pris kommer ikke med.</li>
   </ol>

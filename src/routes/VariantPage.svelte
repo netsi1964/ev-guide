@@ -11,6 +11,7 @@
   import Notice from '../components/Notice.svelte';
   import CompareToggle from '../components/CompareToggle.svelte';
   import CarImage from '../components/CarImage.svelte';
+  import PriceSource from '../components/PriceSource.svelte';
 
   let { id }: { id: string } = $props();
   const v = $derived(idx.variant(id));
@@ -46,6 +47,9 @@
             <Badge variant={v.order_status === 'orderable' ? 'success' : v.order_status === 'announced' ? 'info' : 'unknown'}>{orderStatus[v.order_status]}</Badge>
           </div>
           {#if active}<p class="mt-1 mb-4 text-sm text-muted-foreground">{active.delivery_known ? 'inkl. levering' : 'leveringsomkostning ukendt'} · kontrolleret {active.offer.checked_at.slice(0, 10)}</p>{/if}
+          {#if active && !active.official}
+            <p class="mt-0 mb-4 flex flex-wrap items-center gap-2 text-sm"><PriceSource publisher={active.publisher} /> <span class="text-muted-foreground">Importørens egen pris er ikke fundet. Prisen er fra en anden kilde og kan afvige – kontrollér den hos forhandleren.</span></p>
+          {/if}
           <div class="overflow-x-auto border-t">
             <table class="w-full text-sm">
               <thead><tr class="text-left"><th class="py-2 pr-3 font-semibold">Type</th><th class="py-2 pr-3 font-semibold">Pris</th><th class="py-2 pr-3 font-semibold">Gyldighed</th><th class="py-2 font-semibold">Status</th></tr></thead>
@@ -58,7 +62,10 @@
                     <td class="py-2 pr-3 font-mono text-xs whitespace-nowrap">{o.valid_from ?? '—'} → {o.valid_until ?? '—'}</td>
                     <td class="py-2">{#if expired}<span class="font-semibold text-warning">⌛ {o.kind === 'list' ? 'Prisliste udløbet' : 'Udløbet'}</span>{:else}<span class="font-semibold text-success">✓ Gældende</span>{/if}</td>
                   </tr>
-                  {#if o.conditions}<tr><td colspan="4" class="pb-2 text-xs text-muted-foreground">{o.conditions}</td></tr>{/if}
+                  {@const src = sources.get(o.source_id)}
+                  <tr><td colspan="4" class="pb-2 text-xs text-muted-foreground">
+                    {#if o.conditions}{o.conditions}{' '}{/if}Kilde: <a href={src?.url} rel="noopener noreferrer">{src?.publisher ?? o.source_id}</a>{#if !idx.officialOffer(o)}{' '}<strong class="text-warning-foreground">(ikke importøren)</strong>{/if}
+                  </td></tr>
                 {/each}
               </tbody>
             </table>

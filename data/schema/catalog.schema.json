@@ -111,7 +111,7 @@
           "source_id": { "$ref": "#/definitions/id" },
           "url": { "type": "string", "pattern": "^https://" },
           "publisher": { "type": "string", "minLength": 1 },
-          "kind": { "enum": ["importer_price_list", "importer_spec", "independent_test", "authority", "editorial", "demo"] },
+          "kind": { "enum": ["importer_price_list", "importer_spec", "independent_test", "authority", "editorial", "aggregator", "demo"] },
           "reuse_status": { "enum": ["link_only", "licensed", "own_measurement", "demo"] },
           "verified_on": { "$ref": "#/definitions/date" },
           "scope": { "type": "string" }

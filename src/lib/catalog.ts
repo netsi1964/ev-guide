@@ -1,4 +1,4 @@
-import type { Catalog, Criterion, Facet, ImageRecord, Observation, Offer, Variant } from './types';
+import type { Catalog, Criterion, Facet, ImageRecord, Observation, Offer, Source, Variant } from './types';
 import { activeOffer } from './economics';
 
 export const EVIDENCE_LABEL: Record<Observation['evidence_kind'], string> = {
@@ -18,16 +18,21 @@ export interface Resolved {
   obs: Observation;
 }
 
+/** Kildetyper, hvis priser regnes som officielle. */
+export const OFFICIAL_PRICE_SOURCES = new Set(['importer_price_list', 'importer_spec', 'authority', 'demo']);
+
 export class CatalogIndex {
   byVariant = new Map<string, Variant>();
   obsByKey = new Map<string, Observation[]>();
   offersByVariant = new Map<string, Offer[]>();
   facetById = new Map<string, Facet>();
   imagesByKey = new Map<string, ImageRecord[]>();
+  sourceById = new Map<string, Source>();
 
   constructor(public catalog: Catalog) {
     for (const v of catalog.variants) this.byVariant.set(v.variant_id, v);
     for (const f of catalog.facets) this.facetById.set(f.facet_id, f);
+    for (const s of catalog.sources) this.sourceById.set(s.source_id, s);
     for (const o of catalog.observations) {
       const k = `${o.variant_id}|${o.facet_id}`;
       const arr = this.obsByKey.get(k) ?? [];
@@ -83,15 +88,28 @@ export class CatalogIndex {
     return { value: list[0].value as number | string | boolean, obs: list[0] };
   }
 
-  offer(variantId: string, today: string, financed = false): Offer | null {
-    return activeOffer(this.offersByVariant.get(variantId) ?? [], today, { financed });
+  /** Er prisen fra importøren/producenten (eller en myndighed) – ikke fra en prisportal, et medie eller en fanside? */
+  officialOffer(o: Offer): boolean {
+    return OFFICIAL_PRICE_SOURCES.has(this.sourceById.get(o.source_id)?.kind ?? '');
   }
 
-  /** Kontantpris inkl. levering, hvis kendt. */
-  price(variantId: string, today: string, financed = false): { price: number; offer: Offer; delivery_known: boolean } | null {
+  /** Gældende tilbud. Importørens egne priser går forud; andre kilders priser bruges kun, når importørens mangler. */
+  offer(variantId: string, today: string, financed = false): Offer | null {
+    const all = this.offersByVariant.get(variantId) ?? [];
+    return activeOffer(all.filter((o) => this.officialOffer(o)), today, { financed }) ?? activeOffer(all, today, { financed });
+  }
+
+  /** Kontantpris inkl. levering, hvis kendt. `official` er falsk, når prisen er fra en anden kilde end importøren. */
+  price(variantId: string, today: string, financed = false): { price: number; offer: Offer; delivery_known: boolean; official: boolean; publisher: string } | null {
     const o = this.offer(variantId, today, financed);
     if (!o) return null;
-    return { price: o.price_dkk + (o.delivery_dkk ?? 0), offer: o, delivery_known: o.delivery_dkk != null };
+    return {
+      price: o.price_dkk + (o.delivery_dkk ?? 0),
+      offer: o,
+      delivery_known: o.delivery_dkk != null,
+      official: this.officialOffer(o),
+      publisher: this.sourceById.get(o.source_id)?.publisher ?? o.source_id,
+    };
   }
 
   evaluate(variantId: string, c: Criterion, today: string): { verdict: Verdict; value?: number | string | boolean } {

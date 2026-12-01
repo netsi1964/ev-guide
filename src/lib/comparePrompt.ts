@@ -35,6 +35,7 @@ export function comparePayload(idx: CatalogIndex, ids: string[], p: Profile, tod
           o.kind === 'list' ? 'list price' : o.kind === 'campaign' ? 'campaign' : 'campaign, requires financing',
           o.valid_until ? (o.valid_until < today ? `expired ${o.valid_until} (not confirmed)` : `valid until ${o.valid_until}`) : null,
           price!.delivery_known ? null : 'delivery cost unknown',
+          price!.official ? null : `unofficial price from ${price!.publisher}, not from the importer`,
           o.conditions,
         ].filter(Boolean).join('; ')
       : 'no current price';

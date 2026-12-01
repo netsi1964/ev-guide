@@ -7,6 +7,7 @@
   import DisclaimerText from '../components/DisclaimerText.svelte';
   import Evidence from '../components/Evidence.svelte';
   import Unknown from '../components/Unknown.svelte';
+  import PriceSource from '../components/PriceSource.svelte';
   let confirmed = $state(false);
 </script>
 
@@ -65,6 +66,7 @@
   <dt><Evidence kind="independent" /></dt><dd class="m-0">Fra en test med angivne betingelser.</dd>
   <dt><Evidence kind="estimate" /></dt><dd class="m-0">Beregnet eller overført; forskelle angives.</dd>
   <dt><Evidence kind="demo" /></dt><dd class="m-0">Fiktive eksempeldata til prototypen.</dd>
+  <dt><PriceSource publisher="kilde" /></dt><dd class="m-0">En pris, der ikke kommer fra importøren, men fx fra en prisportal, et bilmedie eller en fanside. Bruges kun, når importørens egen pris mangler.</dd>
   <dt><Unknown /></dt><dd class="m-0">Ingen dokumenteret værdi. Ukendt bekræfter aldrig et krav.</dd>
 </dl>
 

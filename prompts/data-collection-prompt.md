@@ -15,7 +15,7 @@ Today's date is {TODAY}. Market: Denmark (DK) only. Danish prices in DKK only.
 - New, fully electric (BEV) passenger cars (M1) that are orderable, announced with a Danish price, or sold out in Denmark now.
 - Not in scope: plug-in hybrids, hybrids, petrol/diesel, vans (N1, such as Cargo or Van versions), used cars, and models without Danish introduction.
 - One **variant** = one combination of trim + battery + motor/drivetrain that has its own Danish price. Example: "Long Range 77 kWh 286 hk AWD GT-Line".
-- **Only create a variant when you found its own Danish price.** The catalog cannot show a variant without a price, so variants without one are dropped on import together with all their data. Mention them in `notes` instead, with the values you found. A "fra"/"from" price belongs only to the variant the source names; if the source does not say which variant it is, say so in `conditions`.
+- **Only create a variant when you found its own Danish price** – from the importer, or else from a secondary source (see "Prices from other sources"). The catalog cannot show a variant without a price, so variants without one are dropped on import together with all their data. Mention them in `notes` instead, with the values you found. A "fra"/"from" price belongs only to the variant the source names; if the source does not say which variant it is, say so in `conditions`.
 - Look for the full Danish price list (often a PDF) before settling for a "fra" price. If you cannot open it, give its URL in `notes`.
 
 ## Models to collect for {BRAND}
@@ -42,10 +42,20 @@ Only relevant if they concern {BRAND}:
 
 1. **The Danish importer's official price list** (often a PDF: "prisliste", "priser og specifikationer", "pris- og udstyrsliste"). This is the best source for price, trim and technical data per variant.
 2. The importer's Danish model page or configurator.
-3. **Independent tests** of winter range, highway consumption and charging time measured by the tester, such as the Norwegian NAF El Prix, ADAC Ecotest, FDM (Denmark) and Bilbasen/Bil Magasinet tests. Use them only for the facets that require independent measurement, and only if the test states which variant and battery it covers.
-4. Euro NCAP (euroncap.com) for safety stars.
+3. **Only for prices the importer does not publish** (or that cannot be opened): a secondary source – see "Prices from other sources" below.
+4. **Independent tests** of winter range, highway consumption and charging time measured by the tester, such as the Norwegian NAF El Prix, ADAC Ecotest, FDM (Denmark) and Bilbasen/Bil Magasinet tests. Use them only for the facets that require independent measurement, and only if the test states which variant and battery it covers.
+5. Euro NCAP (euroncap.com) for safety stars.
 
-Do not use: forums, dealer ads, leasing offers, other countries' price lists for Danish prices, AI-generated summaries, or aggregator sites that do not cite the underlying source.
+Do not use: forums, dealer stock ads, leasing offers, other countries' price lists for Danish prices, or AI-generated summaries.
+
+### Prices from other sources
+
+The catalog shows these prices with a visible "Uofficiel pris" label and the publisher's name, so they are allowed – but only as a fallback:
+- Use one only when you could not find or open the importer's own price for that variant. Never replace an importer price with one.
+- Allowed: Danish price portals and car-price databases (e.g. elbiil.dk, bilmo.dk), Danish car magazines, and Danish brand fan sites that list the recommended retail price per variant. An authorized dealer's own page counts too if it states the recommended retail price (not a stock car or a discounted price).
+- The page must name the exact variant (motor, battery, trim) and the price. Prefer a page that is dated or says when it was checked.
+- Set the source's `kind` to `"aggregator"`, and write in `conditions` (in Danish) where the price is from and its date if stated, e.g. "Vejledende pris ifølge elbiil.dk (opdateret november 2026), ikke fra importøren."
+- Technical data from such pages: only if the importer's own pages do not state it, and then with `evidence_kind: "factory"` only if the page clearly reproduces the manufacturer's figure.
 
 ## Hard rules
 
@@ -178,7 +188,7 @@ The values `0` and the Volvo names above only illustrate the format. Never copy 
 - `tested_at`: the test date (YYYY-MM-DD) for independent tests; otherwise `null`.
 - `applicability`: `"exact"` | `"equivalent"` (only with documented technical equivalence, explained in `context.note`) | `"model_level"` | `"unknown"`.
 - `missing_reason` (only when `value` is `null`): `"not_published"` | `"not_tested"` | `"not_applicable"` | `"source_unavailable"`.
-- `sources[].kind`: `"importer_price_list"` | `"importer_spec"` | `"independent_test"` | `"authority"`. `reuse_status`: always `"link_only"`.
+- `sources[].kind`: `"importer_price_list"` | `"importer_spec"` | `"independent_test"` | `"authority"` | `"aggregator"` (any price or data not from the importer, manufacturer or a test). `reuse_status`: always `"link_only"`.
 - Dates: `checked_at` in ISO 8601 UTC; `verified_on`, `valid_from`, `valid_until` and `tested_at` as YYYY-MM-DD.
 
 ## Report after the JSON (in Danish, short)

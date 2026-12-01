@@ -5,6 +5,7 @@
   import { Button } from '$lib/components/ui/button';
   import CarImage from './CarImage.svelte';
   import CompareToggle from './CompareToggle.svelte';
+  import PriceSource from './PriceSource.svelte';
 
   let { id, note = '' }: { id: string; note?: string } = $props();
   const v = $derived(idx.variant(id)!);
@@ -28,6 +29,7 @@
       {:else if price && price.offer.kind !== 'list'}
         <Badge variant="info">Kampagne til {price.offer.valid_until}</Badge>
       {/if}
+      {#if price && !price.official}<PriceSource publisher={price.publisher} />{/if}
       {#if price && !price.delivery_known}<span class="text-sm text-muted-foreground">(levering ukendt)</span>{/if}
     </p>
     <dl class="m-0 grid grid-cols-3 gap-2 border-t pt-3">

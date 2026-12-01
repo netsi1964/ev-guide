@@ -678,7 +678,7 @@
     "source_id": "src-teslahub-modely",
     "url": "https://teslahub.dk/modeller/model-y/",
     "publisher": "Teslahub.dk",
-    "kind": "editorial",
+    "kind": "aggregator",
     "reuse_status": "link_only",
     "verified_on": "2026-12-01",
     "scope": "Dansk uafhængig Tesla-side (ikke Tesla): priser og WLTP for Model Y, opdateret november 2026; bekræfter priserne fra TeslaTips.dk. Sekundær kilde; ikke efterprøvet her."
@@ -687,7 +687,7 @@
     "source_id": "src-teslatips-modely-2026",
     "url": "https://teslatips.dk/model-y/",
     "publisher": "TeslaTips.dk",
-    "kind": "editorial",
+    "kind": "aggregator",
     "reuse_status": "link_only",
     "verified_on": "2026-12-01",
     "scope": "Dansk uafhængig Tesla-side (ikke Tesla): priser, WLTP-rækkevidde, anhængervægt og sæder for Model Y, oplyst som aflæst i Teslas danske konfigurator 9. oktober 2026. Sekundær kilde, brugt fordi tesla.com afviser automatisk adgang. Indsamlet af en anden LLM; ikke efterprøvet her."

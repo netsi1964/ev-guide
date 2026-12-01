@@ -1,4 +1,5 @@
 <script lang="ts">
+  import PriceSource from '../components/PriceSource.svelte';
   import { router } from '../lib/router.svelte';
   import { app, catalog, idx, today } from '../lib/state.svelte';
   import { dkk, formatValue, variantName } from '../lib/catalog';
@@ -146,7 +147,10 @@
           {@const differs = new Set(vals).size > 1}
           <tr class={cn('border-t', differs && 'bg-diff text-diff-foreground')}>
             <th scope="row" class={cn('sticky left-0 z-10 px-4 py-3 text-left font-semibold', differs ? 'bg-diff' : 'bg-card')}>{label}</th>
-            {#each vals as val}<td class="px-4 py-3 tabular-nums">{#if val}{val}{:else}<Unknown />{/if}</td>{/each}
+            {#each vals as val, i}
+              {@const p = label === 'Pris' ? idx.price(ids[i], today) : null}
+              <td class="px-4 py-3 tabular-nums">{#if val}<div class="flex flex-wrap items-center gap-2">{val}{#if p && !p.official}<PriceSource publisher={p.publisher} />{/if}</div>{:else}<Unknown />{/if}</td>
+            {/each}
           </tr>
         {/each}
         {#each groups as g}

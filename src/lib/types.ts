@@ -72,7 +72,7 @@ export interface Source {
   source_id: string;
   url: string;
   publisher: string;
-  kind: 'importer_price_list' | 'importer_spec' | 'independent_test' | 'authority' | 'editorial' | 'demo';
+  kind: 'importer_price_list' | 'importer_spec' | 'independent_test' | 'authority' | 'editorial' | 'aggregator' | 'demo';
   reuse_status: 'link_only' | 'licensed' | 'own_measurement' | 'demo';
   verified_on: string;
   scope: string;
