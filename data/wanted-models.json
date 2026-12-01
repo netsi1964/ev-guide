@@ -1,92 +1,455 @@
 {
   "note": "Kandidater til kataloget: elbiler, der menes at blive solgt i Danmark, men som ikke er bekræftet. Siden /data viser dem, der endnu ikke findes i kataloget (mærke + model sammenlignes uden mellemrum og tegn). Prioritet 1 = stort dansk salg, 2 = øvrige.",
   "models": [
-    { "brand": "Tesla", "model": "Model 3", "priority": 1 },
-    { "brand": "Tesla", "model": "Model Y", "priority": 1 },
-    { "brand": "Volvo", "model": "EX30", "priority": 1 },
-    { "brand": "Volvo", "model": "EX40", "priority": 1 },
-    { "brand": "Volvo", "model": "EC40", "priority": 1 },
-    { "brand": "Volvo", "model": "EX90", "priority": 1 },
-    { "brand": "Volvo", "model": "ES90", "priority": 1 },
-    { "brand": "BYD", "model": "Dolphin Surf", "priority": 1 },
-    { "brand": "BYD", "model": "Dolphin", "priority": 1 },
-    { "brand": "BYD", "model": "Atto 2", "priority": 1 },
-    { "brand": "BYD", "model": "Atto 3", "priority": 1 },
-    { "brand": "BYD", "model": "Seal", "priority": 1 },
-    { "brand": "BYD", "model": "Seal U", "priority": 1 },
-    { "brand": "BYD", "model": "Sealion 7", "priority": 1 },
-    { "brand": "Polestar", "model": "2", "priority": 1 },
-    { "brand": "Polestar", "model": "3", "priority": 1 },
-    { "brand": "Polestar", "model": "4", "priority": 1 },
-    { "brand": "Polestar", "model": "5", "priority": 1 },
-    { "brand": "BMW", "model": "iX1", "priority": 1 },
-    { "brand": "BMW", "model": "iX2", "priority": 1 },
-    { "brand": "BMW", "model": "i4", "priority": 1 },
-    { "brand": "BMW", "model": "i5", "priority": 1 },
-    { "brand": "BMW", "model": "iX3", "priority": 1 },
-    { "brand": "BMW", "model": "iX", "priority": 1 },
-    { "brand": "BMW", "model": "i7", "priority": 1 },
-    { "brand": "Mercedes-Benz", "model": "CLA", "priority": 1 },
-    { "brand": "Mercedes-Benz", "model": "EQA", "priority": 1 },
-    { "brand": "Mercedes-Benz", "model": "EQB", "priority": 1 },
-    { "brand": "Mercedes-Benz", "model": "GLC med EQ-teknologi", "priority": 1 },
-    { "brand": "Mercedes-Benz", "model": "EQE", "priority": 1 },
-    { "brand": "Mercedes-Benz", "model": "EQE SUV", "priority": 1 },
-    { "brand": "Mercedes-Benz", "model": "EQS", "priority": 1 },
-    { "brand": "Mercedes-Benz", "model": "EQS SUV", "priority": 1 },
-    { "brand": "Audi", "model": "A2 e-tron", "priority": 1 },
-    { "brand": "Audi", "model": "Q4 e-tron", "priority": 1 },
-    { "brand": "Audi", "model": "Q4 Sportback e-tron", "priority": 1 },
-    { "brand": "Audi", "model": "Q6 e-tron", "priority": 1 },
-    { "brand": "Audi", "model": "Q6 Sportback e-tron", "priority": 1 },
-    { "brand": "Audi", "model": "A6 e-tron", "priority": 1 },
-    { "brand": "Audi", "model": "e-tron GT", "priority": 1 },
-    { "brand": "Peugeot", "model": "e-208", "priority": 1 },
-    { "brand": "Peugeot", "model": "e-2008", "priority": 1 },
-    { "brand": "Peugeot", "model": "e-308", "priority": 1 },
-    { "brand": "Peugeot", "model": "e-3008", "priority": 1 },
-    { "brand": "Peugeot", "model": "e-5008", "priority": 1 },
-    { "brand": "Opel", "model": "Corsa Electric", "priority": 1 },
-    { "brand": "Opel", "model": "Frontera Electric", "priority": 1 },
-    { "brand": "Opel", "model": "Mokka Electric", "priority": 1 },
-    { "brand": "Opel", "model": "Astra Electric", "priority": 1 },
-    { "brand": "Opel", "model": "Grandland Electric", "priority": 1 },
-    { "brand": "Hyundai", "model": "Ioniq 9", "priority": 1 },
-    { "brand": "Hyundai", "model": "Kona Electric", "priority": 1 },
-    { "brand": "Volkswagen", "model": "ID. Buzz", "priority": 2 },
-    { "brand": "Ford", "model": "Puma Gen-E", "priority": 2 },
-    { "brand": "Toyota", "model": "C-HR+", "priority": 2 },
-    { "brand": "Toyota", "model": "Urban Cruiser", "priority": 2 },
-    { "brand": "Xpeng", "model": "G9", "priority": 2 },
-    { "brand": "Xpeng", "model": "P7", "priority": 2 },
-    { "brand": "Xpeng", "model": "X9", "priority": 2 },
-    { "brand": "Mini", "model": "Cooper E", "priority": 2 },
-    { "brand": "Mini", "model": "Aceman", "priority": 2 },
-    { "brand": "Mini", "model": "Countryman E", "priority": 2 },
-    { "brand": "Smart", "model": "#1", "priority": 2 },
-    { "brand": "Smart", "model": "#3", "priority": 2 },
-    { "brand": "Smart", "model": "#5", "priority": 2 },
-    { "brand": "Zeekr", "model": "001", "priority": 2 },
-    { "brand": "Zeekr", "model": "7X", "priority": 2 },
-    { "brand": "Zeekr", "model": "X", "priority": 2 },
-    { "brand": "Nio", "model": "ET5", "priority": 2 },
-    { "brand": "Nio", "model": "EL6", "priority": 2 },
-    { "brand": "Lynk & Co", "model": "02", "priority": 2 },
-    { "brand": "Omoda", "model": "E5", "priority": 2 },
-    { "brand": "Jaecoo", "model": "E5", "priority": 2 },
-    { "brand": "Hongqi", "model": "EH7", "priority": 2 },
-    { "brand": "Hongqi", "model": "EHS7", "priority": 2 },
-    { "brand": "Lexus", "model": "RZ", "priority": 2 },
-    { "brand": "Mazda", "model": "6e", "priority": 2 },
-    { "brand": "Suzuki", "model": "e Vitara", "priority": 2 },
-    { "brand": "Subaru", "model": "Solterra", "priority": 2 },
-    { "brand": "Jeep", "model": "Avenger", "priority": 2 },
-    { "brand": "Alfa Romeo", "model": "Junior Elettrica", "priority": 2 },
-    { "brand": "DS", "model": "N°8", "priority": 2 },
-    { "brand": "Lancia", "model": "Ypsilon", "priority": 2 },
-    { "brand": "Porsche", "model": "Taycan", "priority": 2 },
-    { "brand": "Porsche", "model": "Macan Electric", "priority": 2 },
-    { "brand": "Lotus", "model": "Eletre", "priority": 2 },
-    { "brand": "Lotus", "model": "Emeya", "priority": 2 }
+    {
+      "brand": "Tesla",
+      "model": "Model 3",
+      "priority": 1
+    },
+    {
+      "brand": "Tesla",
+      "model": "Model Y",
+      "priority": 1
+    },
+    {
+      "brand": "Volvo",
+      "model": "EX30",
+      "priority": 1
+    },
+    {
+      "brand": "Volvo",
+      "model": "EX40",
+      "priority": 1
+    },
+    {
+      "brand": "Volvo",
+      "model": "EC40",
+      "priority": 1
+    },
+    {
+      "brand": "Volvo",
+      "model": "EX90",
+      "priority": 1
+    },
+    {
+      "brand": "Volvo",
+      "model": "ES90",
+      "priority": 1
+    },
+    {
+      "brand": "BYD",
+      "model": "Dolphin Surf",
+      "priority": 1
+    },
+    {
+      "brand": "BYD",
+      "model": "Dolphin",
+      "priority": 1
+    },
+    {
+      "brand": "BYD",
+      "model": "Atto 2",
+      "priority": 1
+    },
+    {
+      "brand": "BYD",
+      "model": "Atto 3",
+      "priority": 1
+    },
+    {
+      "brand": "BYD",
+      "model": "Seal",
+      "priority": 1
+    },
+    {
+      "brand": "BYD",
+      "model": "Seal U",
+      "priority": 1
+    },
+    {
+      "brand": "BYD",
+      "model": "Sealion 7",
+      "priority": 1
+    },
+    {
+      "brand": "Polestar",
+      "model": "2",
+      "priority": 1
+    },
+    {
+      "brand": "Polestar",
+      "model": "3",
+      "priority": 1
+    },
+    {
+      "brand": "Polestar",
+      "model": "4",
+      "priority": 1
+    },
+    {
+      "brand": "Polestar",
+      "model": "5",
+      "priority": 1
+    },
+    {
+      "brand": "BMW",
+      "model": "iX1",
+      "priority": 1
+    },
+    {
+      "brand": "BMW",
+      "model": "iX2",
+      "priority": 1
+    },
+    {
+      "brand": "BMW",
+      "model": "i4",
+      "priority": 1
+    },
+    {
+      "brand": "BMW",
+      "model": "i5",
+      "priority": 1
+    },
+    {
+      "brand": "BMW",
+      "model": "iX3",
+      "priority": 1
+    },
+    {
+      "brand": "BMW",
+      "model": "iX",
+      "priority": 1
+    },
+    {
+      "brand": "BMW",
+      "model": "i7",
+      "priority": 1
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "CLA",
+      "priority": 1
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "EQA",
+      "priority": 1
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "EQB",
+      "priority": 1
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLC med EQ-teknologi",
+      "priority": 1
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "EQE",
+      "priority": 1
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "EQE SUV",
+      "priority": 1
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "EQS",
+      "priority": 1
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "EQS SUV",
+      "priority": 1
+    },
+    {
+      "brand": "Audi",
+      "model": "A2 e-tron",
+      "priority": 1
+    },
+    {
+      "brand": "Audi",
+      "model": "Q4 e-tron",
+      "priority": 1
+    },
+    {
+      "brand": "Audi",
+      "model": "Q4 Sportback e-tron",
+      "priority": 1
+    },
+    {
+      "brand": "Audi",
+      "model": "Q6 e-tron",
+      "priority": 1
+    },
+    {
+      "brand": "Audi",
+      "model": "Q6 Sportback e-tron",
+      "priority": 1
+    },
+    {
+      "brand": "Audi",
+      "model": "A6 e-tron",
+      "priority": 1
+    },
+    {
+      "brand": "Audi",
+      "model": "e-tron GT",
+      "priority": 1
+    },
+    {
+      "brand": "Peugeot",
+      "model": "e-208",
+      "priority": 1
+    },
+    {
+      "brand": "Peugeot",
+      "model": "e-2008",
+      "priority": 1
+    },
+    {
+      "brand": "Peugeot",
+      "model": "e-308",
+      "priority": 1
+    },
+    {
+      "brand": "Peugeot",
+      "model": "e-3008",
+      "priority": 1
+    },
+    {
+      "brand": "Peugeot",
+      "model": "e-5008",
+      "priority": 1
+    },
+    {
+      "brand": "Opel",
+      "model": "Corsa Electric",
+      "priority": 1
+    },
+    {
+      "brand": "Opel",
+      "model": "Frontera Electric",
+      "priority": 1
+    },
+    {
+      "brand": "Opel",
+      "model": "Mokka Electric",
+      "priority": 1
+    },
+    {
+      "brand": "Opel",
+      "model": "Astra Electric",
+      "priority": 1
+    },
+    {
+      "brand": "Opel",
+      "model": "Grandland Electric",
+      "priority": 1
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Ioniq 9",
+      "priority": 1
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Kona Electric",
+      "priority": 1
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "ID. Buzz",
+      "priority": 2
+    },
+    {
+      "brand": "Ford",
+      "model": "Puma Gen-E",
+      "priority": 2
+    },
+    {
+      "brand": "Toyota",
+      "model": "C-HR+",
+      "priority": 2
+    },
+    {
+      "brand": "Toyota",
+      "model": "Urban Cruiser",
+      "priority": 2
+    },
+    {
+      "brand": "Xpeng",
+      "model": "G9",
+      "priority": 2
+    },
+    {
+      "brand": "Xpeng",
+      "model": "P7",
+      "priority": 2
+    },
+    {
+      "brand": "Xpeng",
+      "model": "X9",
+      "priority": 2
+    },
+    {
+      "brand": "Mini",
+      "model": "Cooper E",
+      "priority": 2
+    },
+    {
+      "brand": "Mini",
+      "model": "Aceman",
+      "priority": 2
+    },
+    {
+      "brand": "Mini",
+      "model": "Countryman E",
+      "priority": 2
+    },
+    {
+      "brand": "Smart",
+      "model": "#1",
+      "priority": 2
+    },
+    {
+      "brand": "Smart",
+      "model": "#3",
+      "priority": 2
+    },
+    {
+      "brand": "Smart",
+      "model": "#5",
+      "priority": 2
+    },
+    {
+      "brand": "Zeekr",
+      "model": "001",
+      "priority": 2
+    },
+    {
+      "brand": "Zeekr",
+      "model": "7X",
+      "priority": 2
+    },
+    {
+      "brand": "Zeekr",
+      "model": "X",
+      "priority": 2
+    },
+    {
+      "brand": "Nio",
+      "model": "ET5",
+      "priority": 2
+    },
+    {
+      "brand": "Nio",
+      "model": "EL6",
+      "priority": 2
+    },
+    {
+      "brand": "Lynk & Co",
+      "model": "02",
+      "priority": 2
+    },
+    {
+      "brand": "Omoda",
+      "model": "E5",
+      "priority": 2
+    },
+    {
+      "brand": "Jaecoo",
+      "model": "E5",
+      "priority": 2
+    },
+    {
+      "brand": "Hongqi",
+      "model": "EH7",
+      "priority": 2
+    },
+    {
+      "brand": "Hongqi",
+      "model": "EHS7",
+      "priority": 2
+    },
+    {
+      "brand": "Lexus",
+      "model": "RZ",
+      "priority": 2
+    },
+    {
+      "brand": "Mazda",
+      "model": "6e",
+      "priority": 2
+    },
+    {
+      "brand": "Suzuki",
+      "model": "e Vitara",
+      "priority": 2
+    },
+    {
+      "brand": "Subaru",
+      "model": "Solterra",
+      "priority": 2
+    },
+    {
+      "brand": "Jeep",
+      "model": "Avenger",
+      "priority": 2
+    },
+    {
+      "brand": "Alfa Romeo",
+      "model": "Junior Elettrica",
+      "priority": 2
+    },
+    {
+      "brand": "DS",
+      "model": "N°8",
+      "priority": 2
+    },
+    {
+      "brand": "Lancia",
+      "model": "Ypsilon",
+      "priority": 2
+    },
+    {
+      "brand": "Porsche",
+      "model": "Taycan",
+      "priority": 2
+    },
+    {
+      "brand": "Porsche",
+      "model": "Macan Electric",
+      "priority": 2
+    },
+    {
+      "brand": "Lotus",
+      "model": "Eletre",
+      "priority": 2
+    },
+    {
+      "brand": "Lotus",
+      "model": "Emeya",
+      "priority": 2
+    },
+    {
+      "brand": "BMW",
+      "model": "i3",
+      "priority": 1
+    },
+    {
+      "brand": "BMW",
+      "model": "iX4",
+      "priority": 2
+    },
+    {
+      "brand": "Volvo",
+      "model": "EX60",
+      "priority": 1
+    }
   ]
 }

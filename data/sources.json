@@ -1,5 +1,23 @@
 [
   {
+    "source_id": "src-bmw-find-all",
+    "url": "https://find.bmw.dk/all",
+    "publisher": "BMW Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "BMW Danmarks modeloversigt over elbiler med «fra»-pris 544.900 kr. for i5 Sedan. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-bmw-i5-spec",
+    "url": "https://www.bmw.dk/da/alle-modeller/bmw-i/i5/bmw-i5-tekniske-data.html",
+    "publisher": "BMW Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Tekniske data for BMW i5 Sedan (G60): batteri 81,2 kWh, bagagerum 490 l, akselafstand 2.995 mm, egenvægt 2.195 kg, trækvægt 1.500 kg. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-citroen-e-berlingo-modelside",
     "url": "https://www.citroen.dk/modeller/e-berlingo.html",
     "publisher": "Citroën Danmark (Wismo Automotive A/S)",

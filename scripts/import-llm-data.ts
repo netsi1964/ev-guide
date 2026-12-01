@@ -7,6 +7,8 @@
 // - Ukendte facetter, enum-værdier og Euro NCAP-stjerner fjernes (stjernerne hentes af scripts/import-euroncap.ts).
 // - battery_key "unknown" bliver "ukendt"; enheden for ja/nej-facetter bliver null.
 // - Kilder, der ikke bruges, springes over; nye kilder får en note om, at de er indsamlet af en sprogmodel.
+// - Id'er med ugyldige tegn (fx «81.2kwh») gøres gyldige; mærket skal passe til familiens navn, ellers advares der.
+// - Familier uden varianter skrives ikke; deres noter står i rapporten.
 // Findes familien allerede, springes den over, medmindre --replace er givet. Kør `npm run validate` bagefter.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -63,7 +65,22 @@ const sources = readJson('data/sources.json') as any[];
 const haveSource = new Set(sources.map((s) => s.source_id));
 const report: string[] = [];
 
+const slug = (id: string) => String(id).toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '');
+const brandKey = (b: string) => b.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+
 for (const fam of families.values()) {
+  fam.family = slug(fam.family);
+  for (const v of fam.variants ?? []) {
+    v.variant_id = slug(v.variant_id);
+    if (!brandKey(v.brand ?? '').startsWith(fam.family.split('-')[0])) report.push(`${fam.family}: mærket «${v.brand}» på ${v.variant_id} passer ikke til familien – ret det`);
+  }
+  for (const o of fam.offers ?? []) { o.offer_id = slug(o.offer_id); o.variant_id = slug(o.variant_id); }
+  for (const o of fam.observations ?? []) o.variant_id = slug(o.variant_id);
+  if (!(fam.variants ?? []).length) {
+    report.push(`${fam.family}: ingen varianter – ikke skrevet`);
+    for (const n of fam.notes ?? []) report.push(`  note: ${n}`);
+    continue;
+  }
   const path = `data/families/${fam.family}.json`;
   if (existsSync(join(root, path)) && !replace) {
     report.push(`${fam.family}: findes allerede – sprunget over (brug --replace)`);

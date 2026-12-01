@@ -64,6 +64,7 @@ const MODELS: Record<string, [string, string, number, string?]> = {
   'skoda-enyaq': ['Škoda', 'Enyaq', 2025],
   'skoda-enyaq-coupe': ['Škoda', 'Enyaq', 2025, 'Testet som Enyaq; Coupé er ikke testet særskilt'],
   'skoda-peaq': ['Škoda', 'Peaq', 2026],
+  'bmw-i5': ['BMW', '5 Series', 2023, 'Testet som 5-serie; i5 er den elektriske udgave'],
   'tesla-model-3': ['Tesla', 'Model 3', 2025],
   'tesla-model-y': ['Tesla', 'Model Y', 2025],
   'toyota-bz4x': ['Toyota', 'bZ4X', 2025],

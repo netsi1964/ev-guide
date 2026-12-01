@@ -1,0 +1,104 @@
+{
+  "family": "bmw-i5",
+  "variants": [
+    {
+      "variant_id": "bmw-i5-edrive40-81-2kwh",
+      "market": "DK",
+      "brand": "BMW",
+      "model": "i5",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "eDrive40 Sedan 81,2 kWh 340 hk",
+      "battery_key": "81.2kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "bmw-i5-sedan-fra-list",
+      "variant_id": "bmw-i5-edrive40-81-2kwh",
+      "kind": "list",
+      "price_dkk": 544900,
+      "delivery_dkk": null,
+      "conditions": "«Fra»-pris for i5 Sedan på BMW Danmarks modeloversigt (find.bmw.dk/all); kilden angiver ikke, hvilken motor og hvilket udstyrsniveau prisen gælder – knyttet til eDrive40 (340 hk) af sprogmodellen, der indsamlede data. Levering ikke oplyst.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bmw-find-all",
+      "checked_at": "2026-12-01T08:26:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "bmw-i5-edrive40-81-2kwh",
+      "facet_id": "range_wltp_km",
+      "value": 625,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-i5-spec",
+      "checked_at": "2026-12-01T08:26:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Op til 625 km (interval 523–625 km afhængigt af udstyr og dæk)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "bmw-i5-edrive40-81-2kwh",
+      "facet_id": "trunk_l",
+      "value": 490,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-i5-spec",
+      "checked_at": "2026-12-01T08:26:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "bmw-i5-edrive40-81-2kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2995,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-i5-spec",
+      "checked_at": "2026-12-01T08:26:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "bmw-i5-edrive40-81-2kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2195,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-i5-spec",
+      "checked_at": "2026-12-01T08:26:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "bmw-i5-edrive40-81-2kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-i5-spec",
+      "checked_at": "2026-12-01T08:26:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}
