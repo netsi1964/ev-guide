@@ -1,0 +1,296 @@
+{
+  "family": "tesla-model-3",
+  "variants": [
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "market": "DK",
+      "brand": "Tesla",
+      "model": "Model 3",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Baghjulstræk",
+      "battery_key": "ukendt",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "tesla-model-3-rwd-list",
+      "variant_id": "tesla-model-3-rwd",
+      "kind": "list",
+      "price_dkk": 265310,
+      "delivery_dkk": 4680,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift fra Teslas danske konfigurator; levering/ordregebyr 4.680 kr. oplyst separat (i alt 269.990 kr.). Ingen prislistedato.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-tesla-dk-model3-design",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "range_wltp_km",
+      "value": 572,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Med 18\" standardfælge."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "consumption_mixed",
+      "value": 12.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "dc_peak_kw",
+      "value": 175,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Maks. Supercharger-effekt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "kerb_weight_kg",
+      "value": 1772,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Egenvægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "ground_clearance_mm",
+      "value": 138,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Modelside"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3-design",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Konfigurator (tilvalg)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3-manual",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Instruktionsbog"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3-manual-child",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Instruktionsbog",
+        "note": "Yderste bagsæder; midterste bagsæde har ikke ISOFIX."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "rear_legroom_mm",
+      "value": 877,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3-manual",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Instruktionsbog"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "trunk_l",
+      "value": 594,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3-manual",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Instruktionsbog",
+        "note": "Bagagerum bag 2. sæderække. Dertil 88 l forreste bagagerum (frunk), som ikke er medregnet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "tow_braked_kg",
+      "value": 1000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3-manual-tow",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Instruktionsbog"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "length_mm",
+      "value": 4720,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3-manual",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Instruktionsbog",
+        "note": "Angivet for Baghjulstræk/Long Range; Performance kan afvige."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "width_mm",
+      "value": 1850,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3-manual",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Instruktionsbog (uden spejle)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "width_mirrors_mm",
+      "value": 2089,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3-manual",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Instruktionsbog (udfoldede spejle; 1.933 mm sammenfoldet)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "height_mm",
+      "value": 1440,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Modelside"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "wheelbase_mm",
+      "value": 2875,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3-manual",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Instruktionsbog"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "turning_circle_m",
+      "value": 11.7,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-dk-model3-manual-sub",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Instruktionsbog",
+        "note": "Kaldt «venderadius» i kilden, men 11,7 m kantsten til kantsten er en vendediameter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

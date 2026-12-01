@@ -21,6 +21,7 @@
   import VariantPage from './routes/VariantPage.svelte';
   import Compare from './routes/Compare.svelte';
   import About from './routes/About.svelte';
+  import AddData from './routes/AddData.svelte';
 
   const links = [
     ['/find', 'Find min bil'],
@@ -28,6 +29,7 @@
     ['/inspiration', 'Inspiration'],
     ['/compare', 'Sammenlign'],
     ['/about', 'Dækning og kilder'],
+    ['/data', 'Tilføj data'],
   ];
   const variantId = $derived(router.path.startsWith('/variant/') ? decodeURIComponent(router.path.slice(9)) : null);
   const short = (s: string) => (s.length > 28 ? s.slice(0, 26).trimEnd() + '…' : s);
@@ -42,10 +44,10 @@
 
 <div class="flex min-h-dvh flex-col">
   <header class="sticky top-0 z-40 border-b bg-card">
-    <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-6 px-4 lg:px-8">
+    <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 lg:px-8">
       <a href="/" class="inline-flex min-h-11 items-center gap-2 pr-2 text-foreground no-underline">
         <span class="flex size-9 items-center justify-center rounded-sm bg-primary text-primary-foreground"><Zap class="size-5" aria-hidden="true" /></span>
-        <span class="text-xl font-semibold">Elbil-guiden</span>
+        <span class="text-xl font-semibold whitespace-nowrap">Elbil-guiden</span>
       </a>
       <nav aria-label="Hovedmenu" class="hidden items-center gap-1 lg:flex">
         {#each links as [href, label]}
@@ -53,16 +55,16 @@
             {href}
             aria-current={router.path === href ? 'page' : undefined}
             class={cn(
-              'inline-flex min-h-11 items-center rounded-md px-4 text-sm font-semibold text-foreground no-underline hover:bg-surface-low',
+              'inline-flex min-h-11 items-center rounded-md px-3 text-sm font-semibold whitespace-nowrap text-foreground no-underline hover:bg-surface-low xl:px-4',
               router.path === href && 'bg-surface-low text-primary'
             )}>{label}</a
           >
         {/each}
       </nav>
       <div class="flex items-center gap-2">
-        <Button variant="outline" class="max-lg:size-11 max-lg:px-0" onclick={() => theme.toggle()} aria-label={theme.current === 'dark' ? 'Lyst tema' : 'Mørkt tema'}>
+        <Button variant="outline" class="max-xl:size-11 max-xl:px-0" onclick={() => theme.toggle()} aria-label={theme.current === 'dark' ? 'Lyst tema' : 'Mørkt tema'}>
           {#if theme.current === 'dark'}<Sun aria-hidden="true" />{:else}<Moon aria-hidden="true" />{/if}
-          <span class="max-lg:hidden">{theme.current === 'dark' ? 'Lyst tema' : 'Mørkt tema'}</span>
+          <span class="max-xl:hidden">{theme.current === 'dark' ? 'Lyst tema' : 'Mørkt tema'}</span>
         </Button>
         <Menu>
           <MenuTrigger class={cn(buttonVariants({ variant: 'outline' }), 'gap-2 px-3 lg:hidden')}>
@@ -90,6 +92,7 @@
     {:else if variantId}<VariantPage id={variantId} />
     {:else if router.path === '/compare'}<Compare />
     {:else if router.path === '/about'}<About />
+    {:else if router.path === '/data'}<AddData />
     {:else}
       <h1>Siden findes ikke</h1>
       <p>Adressen findes ikke i Elbil-guiden.</p>

@@ -19,7 +19,7 @@
     "Kia (EV2, EV3, EV4, EV5, EV6, EV9, PV5 Passenger – prisliste- og specifikations-PDF'er fra api.kiaonline.dk)",
     "Škoda (Epiq, Elroq, Enyaq, Enyaq Coupé, Peaq – ww4.skoda.dk/prislister; priser for levering i 2027)",
     "MG (MG4 EV Urban, MG4 EV, MGS5 EV, MGS6 EV, IM5, IM6, Cyberster – prisliste- og specifikations-PDF'er fra api.mgmotors.dk)",
-    "Tesla (gennemgået 2026-11-30 – tesla.com afviser automatisk adgang, ingen varianter tilføjet, se mangler)"
+    "Tesla (Model 3 Baghjulstræk 2026-12-01 via ekstern LLM-indsamling; Model Y og øvrige Model 3-varianter mangler, se mangler)"
   ],
   "brands_missing_note": "Pilot: tyve mærker er gennemgået (266 varianter; Audi, BMW, BYD og Tesla gav ingen varianter) ud fra importørernes egne priser og tekniske data. Euro NCAP-stjerner er koblet på fra euroncap.com. Resten af det danske marked, herunder de fleste kinesiske mærker, mangler stadig.",
   "source_date": "2026-11-30",
@@ -53,6 +53,7 @@
     "Škoda: ww4.skoda.dk viser kun vejledende priser for levering i 2027 (beregnet efter 2027-reglerne for registreringsafgift, med forbehold for lovændring); leveringsomkostninger er ikke oplyst. Drivlinje er kun angivet for 4x4-varianter; Peaq 90x er sandsynligvis firehjulstrukket, men det står ikke i kilden.",
     "MG Cyberster: prislisten angiver priser «ved levering i 2025» og vises derfor som udløbet. MG IM5 og IM6 har identiske vægte i MG's datablade – kontrollér mod registreringsattest.",
     "Hyundai Ioniq 3: vægten kunne ikke knyttes entydigt til udstyrsvarianterne og er udeladt.",
-    "Volkswagen: ID. Polo og ID. Cross er markeret «annonceret» (forventet levering Q2–Q4 2027); ID.7 Tourer-priser gælder levering i 2027. Drivlinje er kun angivet for 4MOTION/GTX; mål og bagagerum står ikke i VW's prislister."
+    "Volkswagen: ID. Polo og ID. Cross er markeret «annonceret» (forventet levering Q2–Q4 2027); ID.7 Tourer-priser gælder levering i 2027. Drivlinje er kun angivet for 4MOTION/GTX; mål og bagagerum står ikke i VW's prislister.",
+    "Tesla Model 3: kun Baghjulstræk er med (pris 265.310 kr. + 4.680 kr. levering). Data blev hentet 2026-12-01 af en anden LLM med websøgning ud fra tesla.com og den danske instruktionsbog og er ikke efterprøvet her, fordi tesla.com afviser automatisk adgang. Premium Baghjulstræk (750 km WLTP, 13,6 kWh/100 km, 250 kW), Premium Firehjulstræk (660 km, 14,3 kWh/100 km, 250 kW) og Performance (460 hk) mangler en pris aflæst i Teslas konfigurator – sekundære guides nævner 339.990/359.990/469.990 kr. Tesla oplyser hverken batterikapacitet, batterikemi eller 10–80 %-ladetid. Model Y afventer et komplet datasæt."
   ]
 }

@@ -3,7 +3,7 @@
 // - Artifact-build: ruten holdes i hukommelsen, fordi en Artifact kun deler et simpelt #navn med adresselinjen.
 //   Hovedsiderne spejles som #find, #explore osv., så de kan bogmærkes; varianter og filtre gør ikke.
 const MEMORY = import.meta.env.MODE === 'artifact';
-const TOP = ['find', 'explore', 'inspiration', 'compare', 'about'];
+const TOP = ['find', 'explore', 'inspiration', 'compare', 'about', 'data'];
 
 function fromHash(): string {
   const h = location.hash.slice(1);

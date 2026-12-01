@@ -594,6 +594,60 @@
     "scope": "Prisliste Škoda Peaq (priser for levering i 2027): pris, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 %, netto/brutto-batteri og ejerafgift pr. variant."
   },
   {
+    "source_id": "src-tesla-dk-model3",
+    "url": "https://www.tesla.com/da_dk/model3",
+    "publisher": "Tesla Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk modelside for Tesla Model 3: WLTP-rækkevidde, forbrug, ladeeffekt, egenvægt, højde og frihøjde pr. variant. Ingen batterikapacitet. Hentet via en anden LLM med websøgning; ikke efterprøvet her (tesla.com afviser automatisk adgang)."
+  },
+  {
+    "source_id": "src-tesla-dk-model3-design",
+    "url": "https://www.tesla.com/da_DK/model3/design",
+    "publisher": "Tesla Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk konfigurator for Tesla Model 3: pris for Baghjulstræk og leveringsgebyr. Øvrige varianters priser kunne ikke aflæses. Ikke efterprøvet her."
+  },
+  {
+    "source_id": "src-tesla-dk-model3-manual",
+    "url": "https://www.tesla.com/ownersmanual/model3/da_dk/GUID-56562137-FC31-4110-A13C-9A9FC6657BF0.html",
+    "publisher": "Tesla Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk instruktionsbog for Model 3 (2024+): mål, benplads og bagagerum. Ikke efterprøvet her."
+  },
+  {
+    "source_id": "src-tesla-dk-model3-manual-child",
+    "url": "https://www.tesla.com/ownersmanual/model3/da_dk/GUID-BD88652C-E641-4889-B7DF-6A4E32727388.html",
+    "publisher": "Tesla Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk instruktionsbog for Model 3 (2024+): ISOFIX-placeringer. Ikke efterprøvet her."
+  },
+  {
+    "source_id": "src-tesla-dk-model3-manual-sub",
+    "url": "https://www.tesla.com/ownersmanual/model3/da_dk/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+    "publisher": "Tesla Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk instruktionsbog for Model 3 (2024+): vendediameter. Ikke efterprøvet her."
+  },
+  {
+    "source_id": "src-tesla-dk-model3-manual-tow",
+    "url": "https://www.tesla.com/ownersmanual/model3/da_dk/GUID-BD9A38D5-4410-45A3-8337-BDF7342750F3.html",
+    "publisher": "Tesla Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk instruktionsbog for Model 3 (2024+): anhængervægt. Ikke efterprøvet her."
+  },
+  {
     "source_id": "src-toyota-bz4x-priser",
     "url": "https://www.toyota.dk/nye-biler/bz4x/priser",
     "publisher": "Toyota Danmark",
