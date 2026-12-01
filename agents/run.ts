@@ -183,6 +183,14 @@ async function main() {
     console.log(`\nModeller uden foto (${noImg.length}): ${noImg.map((m) => `${m.brand} ${m.model}`).join(', ')}`);
     return;
   }
+  // Opsætning tjekkes før start, så en manglende nøgle ikke tæller som et mislykket forsøg på et mærke.
+  const missing = [
+    !config.apiKey && 'OPENROUTER_API_KEY',
+    !args['no-data'] && !config.models.collector && 'AGENT_MODEL_COLLECTOR',
+    args.images && !config.models.vision && 'AGENT_MODEL_VISION',
+  ].filter(Boolean);
+  if (missing.length) throw new Error(`Mangler i agents/.env: ${missing.join(', ')} (se agents/.env.example).`);
+  if (!config.models.verifier) console.warn('Bemærk: AGENT_MODEL_VERIFIER er ikke sat – værdier, der ikke kan bekræftes mekanisk, fjernes.');
   if (!args.force && git('status', '--porcelain', 'data', 'scripts/commons-images.json', 'public/images')) {
     throw new Error('data/, scripts/commons-images.json eller public/images har ucommittede ændringer. Commit dem først (eller brug --force).');
   }
