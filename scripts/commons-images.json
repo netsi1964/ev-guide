@@ -1,18 +1,108 @@
 {
+  "alfa-romeo-junior-elettrica": {
+    "file": "2024 Alfa Romeo Junior 1.jpg",
+    "alt_da": "Alfa Romeo Junior Elettrica set forfra",
+    "family": "alfa-romeo-junior-elettrica"
+  },
+  "audi-a2-e-tron": {
+    "file": "Auto 2026, Zurich (20261104-P1099110).jpg",
+    "alt_da": "Audi A2 e-tron set forfra",
+    "family": "audi-a2-e-tron"
+  },
+  "audi-a6-avant-e-tron": {
+    "file": "Audi A6 Avant e-tron DSC 9285.jpg",
+    "alt_da": "Audi A6 Avant e-tron set forfra",
+    "family": "audi-a6-avant-e-tron"
+  },
+  "audi-a6-sportback-e-tron": {
+    "file": "Audi A6 e-tron DSC 2835.jpg",
+    "alt_da": "Audi A6 Sportback e-tron set forfra",
+    "family": "audi-a6-sportback-e-tron"
+  },
+  "audi-e-tron-gt": {
+    "file": "Audi e-tron GT IMG 5689.jpg",
+    "alt_da": "Audi e-tron GT set forfra",
+    "family": "audi-e-tron-gt"
+  },
+  "audi-q4-e-tron": {
+    "file": "Audi Q4 e-tron IAA 2021 1X7A0227.jpg",
+    "alt_da": "Audi Q4 e-tron set forfra",
+    "family": "audi-q4-e-tron"
+  },
+  "bmw-i5": {
+    "file": "BMW G60 520i 1X7A2443.jpg",
+    "alt_da": "BMW i5 set forfra",
+    "family": "bmw-i5"
+  },
+  "bmw-i7": {
+    "file": "BMW 7 SERIES (G70) China (resized).jpg",
+    "alt_da": "BMW i7 set forfra",
+    "family": "bmw-i7"
+  },
+  "bmw-ix": {
+    "file": "BMW iX IAA 2021 1X7A0204.jpg",
+    "alt_da": "BMW iX set forfra",
+    "family": "bmw-ix"
+  },
+  "bmw-ix1": {
+    "file": "2022 BMW X1 sDrive18d M Sport MHEV Automatic 2.0.jpg",
+    "alt_da": "BMW iX1 set forfra",
+    "family": "bmw-ix1"
+  },
+  "byd-atto-2": {
+    "file": "BYD Yuan Up 001 (cropped).jpg",
+    "alt_da": "BYD Atto 2 set forfra",
+    "family": "byd-atto-2"
+  },
+  "byd-atto-3": {
+    "file": "BYD Atto 3 1X7A6495.jpg",
+    "alt_da": "BYD Atto 3 set forfra",
+    "family": "byd-atto-3"
+  },
+  "byd-dolphin": {
+    "file": "2021 BYD Dolphin EV (front).jpg",
+    "alt_da": "BYD Dolphin set forfra",
+    "family": "byd-dolphin"
+  },
+  "byd-dolphin-surf": {
+    "file": "2023 BYD Seagull (front).jpg",
+    "alt_da": "BYD Dolphin Surf set forfra",
+    "family": "byd-dolphin-surf"
+  },
+  "byd-seal": {
+    "file": "2022 BYD Seal.jpg",
+    "alt_da": "BYD Seal set forfra",
+    "family": "byd-seal"
+  },
+  "byd-seal-u": {
+    "file": "BYD Song Plus IMG005.jpg",
+    "alt_da": "BYD Seal U set forfra",
+    "family": "byd-seal-u"
+  },
+  "byd-sealion-7": {
+    "file": "BYD Sealion 7 Performance AWD Shark Grey.jpg",
+    "alt_da": "BYD Sealion 7 set forfra",
+    "family": "byd-sealion-7"
+  },
+  "byd-tang": {
+    "file": "BYD Tang DM-p IMG002.jpg",
+    "alt_da": "BYD Tang set forfra",
+    "family": "byd-tang"
+  },
   "citroen-e-berlingo": {
     "file": "Citroën ë-Berlingo Automesse Ludwigsburg 2024 IMG 1657.jpg",
     "alt_da": "Citroën ë-Berlingo set skråt forfra",
     "family": "citroen-e-berlingo"
   },
-  "citroen-e-c3-aircross": {
-    "file": "Citroën C3 Aircross (2024) DSC 0591.jpg",
-    "alt_da": "Citroën ë-C3 Aircross set skråt forfra",
-    "family": "citroen-e-c3-aircross"
-  },
   "citroen-e-c3": {
     "file": "Citroen ë-C3 IMG 4539.jpg",
     "alt_da": "Citroën ë-C3 set skråt forfra",
     "family": "citroen-e-c3"
+  },
+  "citroen-e-c3-aircross": {
+    "file": "Citroën C3 Aircross (2024) DSC 0591.jpg",
+    "alt_da": "Citroën ë-C3 Aircross set skråt forfra",
+    "family": "citroen-e-c3-aircross"
   },
   "citroen-e-c5-aircross": {
     "file": "Citroën ë-C5 Aircross Auto Zuerich 2025 DSC 2991.jpg",
@@ -39,6 +129,11 @@
     "alt_da": "Dacia Spring set skråt forfra",
     "family": "dacia-spring"
   },
+  "ds-n-8": {
+    "file": "DS No 8 Classic-Gala 2025 DSC 0771 (retouched).jpg",
+    "alt_da": "DS N°8 set forfra",
+    "family": "ds-n8"
+  },
   "fiat-grande-panda": {
     "file": "Fiat Grande Panda E DSC 0734.jpg",
     "alt_da": "Fiat Grande Panda set skråt forfra",
@@ -59,10 +154,25 @@
     "alt_da": "Ford Mustang Mach-E set skråt forfra",
     "family": "ford-mustang-mach-e"
   },
+  "ford-puma-gen-e": {
+    "file": "2024 Ford Puma ST-Line EcoBoost - 999cc 1.0 (125PS) Petrol - Cactus Grey - 08-2024, Front.jpg",
+    "alt_da": "Ford Puma Gen-E set forfra",
+    "family": "ford-puma-gen-e"
+  },
   "honda-e-ny1": {
     "file": "Honda e-Ny1 IMG 1874.jpg",
     "alt_da": "Honda e:Ny1 set skråt forfra",
     "family": "honda-e-ny1"
+  },
+  "hongqi-eh7": {
+    "file": "2024 Hongqi EH7 4.jpg",
+    "alt_da": "Hongqi EH7 set forfra",
+    "family": "hongqi-eh7"
+  },
+  "hongqi-ehs7": {
+    "file": "Hongqi EHS7 – Front (Alt).png",
+    "alt_da": "Hongqi EHS7 set forfra",
+    "family": "hongqi-ehs7"
   },
   "hyundai-inster": {
     "file": "Hyundai Inster DSC 7945.jpg",
@@ -74,25 +184,80 @@
     "alt_da": "Hyundai Ioniq 3 set skråt forfra",
     "family": "hyundai-ioniq-3"
   },
-  "hyundai-ioniq-5-n": {
-    "file": "Hyundai Ioniq 5 N IMG 0053.jpg",
-    "alt_da": "Hyundai Ioniq 5 N set skråt forfra",
-    "family": "hyundai-ioniq-5-n"
-  },
   "hyundai-ioniq-5": {
     "file": "Hyundai Ioniq 5 1X7A0847.jpg",
     "alt_da": "Hyundai Ioniq 5 set skråt forfra",
     "family": "hyundai-ioniq-5"
+  },
+  "hyundai-ioniq-5-n": {
+    "file": "Hyundai Ioniq 5 N IMG 0053.jpg",
+    "alt_da": "Hyundai Ioniq 5 N set skråt forfra",
+    "family": "hyundai-ioniq-5-n"
   },
   "hyundai-ioniq-6": {
     "file": "Hyundai Ioniq 6 1X7A7258.jpg",
     "alt_da": "Hyundai Ioniq 6 set skråt forfra",
     "family": "hyundai-ioniq-6"
   },
+  "hyundai-ioniq-9": {
+    "file": "Hyundai ioniq 9 1.jpg",
+    "alt_da": "Hyundai Ioniq 9 set forfra",
+    "family": "hyundai-ioniq-9"
+  },
+  "hyundai-kona-electric": {
+    "file": "Hyundai Kona SX2 1.6 Premium HEV Atlas White.jpg",
+    "alt_da": "Hyundai Kona Electric set forfra",
+    "family": "hyundai-kona-electric"
+  },
   "hyundai-staria-electric": {
     "file": "Hyundai Staria 1X7A0321.jpg",
     "alt_da": "Hyundai Staria Electric set skråt forfra",
     "family": "hyundai-staria-electric"
+  },
+  "jaecoo-j5": {
+    "file": "2025 Jaecoo 5 EV Max (Thailand) front view.png",
+    "alt_da": "Jaecoo J5 set forfra",
+    "family": "jaecoo-j5"
+  },
+  "jeep-avenger": {
+    "file": "2023 Jeep Avenger First Edition Auto.jpg",
+    "alt_da": "Jeep Avenger set forfra",
+    "family": "jeep-avenger"
+  },
+  "kia-ev2": {
+    "file": "Kia EV2 GT-Line IMG 7787.jpg",
+    "alt_da": "Kia EV2 set forfra",
+    "family": "kia-ev2"
+  },
+  "kia-ev3": {
+    "file": "Kia EV3 GT-Line Automesse Ludwigsburg 2024 IMG 1674.jpg",
+    "alt_da": "Kia EV3 set forfra",
+    "family": "kia-ev3"
+  },
+  "kia-ev4": {
+    "file": "2026 Kia EV4 - 01.jpg",
+    "alt_da": "Kia EV4 set forfra",
+    "family": "kia-ev4"
+  },
+  "kia-ev5": {
+    "file": "Kia EV5 003.jpg",
+    "alt_da": "Kia EV5 set forfra",
+    "family": "kia-ev5"
+  },
+  "kia-ev6": {
+    "file": "Kia EV6 Automesse Ludwigsburg 2022 1X7A5931.jpg",
+    "alt_da": "Kia EV6 set forfra",
+    "family": "kia-ev6"
+  },
+  "kia-ev9": {
+    "file": "Kia EV9 1X7A2472.jpg",
+    "alt_da": "Kia EV9 set forfra",
+    "family": "kia-ev9"
+  },
+  "kia-pv5-passenger": {
+    "file": "Kia PV5 Passenger IAA 2025 DSC 2428.jpg",
+    "alt_da": "Kia PV5 Passenger set forfra",
+    "family": "kia-pv5-passenger"
   },
   "leapmotor-b03x": {
     "file": "Leapmotor B03X Leonberg 2026 IMG 8625.jpg",
@@ -109,6 +274,106 @@
     "alt_da": "Leapmotor B10 set skråt forfra",
     "family": "leapmotor-b10"
   },
+  "lexus-rz": {
+    "file": "Lexus RZ 450e XEBM15 DIRECT-4 Sonic Chrome.jpg",
+    "alt_da": "Lexus RZ set forfra",
+    "family": "lexus-rz"
+  },
+  "lexus-tz": {
+    "file": "LEXUS TZ China.jpg",
+    "alt_da": "Lexus TZ set forfra",
+    "family": "lexus-tz"
+  },
+  "lotus-eletre": {
+    "file": "Lotus Eletre IAA 2023 1X7A0668.jpg",
+    "alt_da": "Lotus Eletre set forfra",
+    "family": "lotus-eletre"
+  },
+  "lotus-emeya": {
+    "file": "2024 Lotus Emeya 5.jpg",
+    "alt_da": "Lotus Emeya set forfra",
+    "family": "lotus-emeya"
+  },
+  "mercedes-benz-cla-shooting-brake": {
+    "file": "Mercedes-Benz CLA Shooting Break, GIMS 2019, Le Grand-Saconnex (GIMS0593).jpg",
+    "alt_da": "Mercedes-Benz CLA Shooting Brake set forfra",
+    "family": "mercedes-cla-shooting-brake"
+  },
+  "mercedes-benz-eqa": {
+    "file": "Mercedes-Benz H243 IMG 5876.jpg",
+    "alt_da": "Mercedes-Benz EQA set forfra",
+    "family": "mercedes-eqa"
+  },
+  "mercedes-benz-eqe": {
+    "file": "Mercedes-Benz V295 350+ Classic-Days 2022 DSC 0160.jpg",
+    "alt_da": "Mercedes-Benz EQE set forfra",
+    "family": "mercedes-eqe"
+  },
+  "mercedes-benz-eqe-suv": {
+    "file": "Mercedes-Benz X294 IMG 8682.jpg",
+    "alt_da": "Mercedes-Benz EQE SUV set forfra",
+    "family": "mercedes-eqe-suv"
+  },
+  "mercedes-benz-eqs": {
+    "file": "2022 Mercedes EQS 450+ Exclusive Luxury (30192).jpg",
+    "alt_da": "Mercedes-Benz EQS set forfra",
+    "family": "mercedes-eqs"
+  },
+  "mercedes-benz-eqs-suv": {
+    "file": "Mercedes-Benz X296 1X7A6215.jpg",
+    "alt_da": "Mercedes-Benz EQS SUV set forfra",
+    "family": "mercedes-eqs-suv"
+  },
+  "mg-cyberster": {
+    "file": "MG Cyberster Auto Zuerich 2024 DSC 6356.jpg",
+    "alt_da": "MG Cyberster set forfra",
+    "family": "mg-cyberster"
+  },
+  "mg-im5": {
+    "file": "IM L6 GIMS 2024 1X7A2395.jpg",
+    "alt_da": "MG IM5 set forfra",
+    "family": "mg-im5"
+  },
+  "mg-im6": {
+    "file": "IM LS6 GIMS 2024 1X7A2054.jpg",
+    "alt_da": "MG IM6 set forfra",
+    "family": "mg-im6"
+  },
+  "mg-mg4-ev": {
+    "file": "MG4 Electric in Radolfzell (2025).jpg",
+    "alt_da": "MG MG4 EV set forfra",
+    "family": "mg-mg4-ev"
+  },
+  "mg-mgs5-ev": {
+    "file": "MGS5 EV Automesse Ludwigsburg 2025 DSC 2557.jpg",
+    "alt_da": "MG MGS5 EV set forfra",
+    "family": "mg-mgs5-ev"
+  },
+  "mini-aceman": {
+    "file": "Mini Aceman S 001.jpg",
+    "alt_da": "Mini Aceman set forfra",
+    "family": "mini-aceman"
+  },
+  "mini-countryman": {
+    "file": "2024 Mini Countryman.jpg",
+    "alt_da": "Mini Countryman set forfra",
+    "family": "mini-countryman"
+  },
+  "nio-el6": {
+    "file": "2019 NIO ES6 (front).jpg",
+    "alt_da": "Nio EL6 set forfra",
+    "family": "nio-el6"
+  },
+  "nio-et5": {
+    "file": "NIO ET5 IMG 8291.jpg",
+    "alt_da": "Nio ET5 set forfra",
+    "family": "nio-et5"
+  },
+  "nio-et5-touring": {
+    "file": "(CHN-Guangdong) Showcar Nio ET5T No-plate 2024-05-25.jpg",
+    "alt_da": "Nio ET5 Touring set forfra",
+    "family": "nio-et5-touring"
+  },
   "nissan-ariya": {
     "file": "Nissan Ariya 1X7A1793.jpg",
     "alt_da": "Nissan Ariya set skråt forfra",
@@ -124,10 +389,70 @@
     "alt_da": "Nissan Micra set skråt forfra",
     "family": "nissan-micra"
   },
-  "renault-megane-e-tech": {
-    "file": "Renault Megane E-Tech 1X7A6019.jpg",
-    "alt_da": "Renault Megane E-Tech set skråt forfra",
-    "family": "renault-megane"
+  "omoda-5-ev": {
+    "file": "2024 Omoda E5.jpg",
+    "alt_da": "Omoda 5 EV set forfra",
+    "family": "omoda-5-ev"
+  },
+  "opel-frontera-electric": {
+    "file": "Opel Frontera C Electric Auto Zuerich 2024 DSC 6135.jpg",
+    "alt_da": "Opel Frontera Electric set forfra",
+    "family": "opel-frontera-electric"
+  },
+  "opel-grandland-electric": {
+    "file": "2024 Vauxhall Grandland GS EV - 73kWh (213PS) Electric - Impact Copper - 02-2025, Front.jpg",
+    "alt_da": "Opel Grandland Electric set forfra",
+    "family": "opel-grandland-electric"
+  },
+  "peugeot-e-2008": {
+    "file": "Peugeot e-2008 Facelift Autofrühling Ulm IMG 9300.jpg",
+    "alt_da": "Peugeot e-2008 set forfra",
+    "family": "peugeot-e-2008"
+  },
+  "peugeot-e-208": {
+    "file": "Peugeot e-208 facelift Auto Zuerich 2023 1X7A1204.jpg",
+    "alt_da": "Peugeot e-208 set forfra",
+    "family": "peugeot-e-208"
+  },
+  "peugeot-e-5008": {
+    "file": "Peugeot e-5008 Automesse Ludwigsburg 2025 DSC 2647.jpg",
+    "alt_da": "Peugeot e-5008 set forfra",
+    "family": "peugeot-e-5008"
+  },
+  "polestar-2": {
+    "file": "Polestar 2 Genf 2019 1Y7A6000.jpg",
+    "alt_da": "Polestar 2 set forfra",
+    "family": "polestar-2"
+  },
+  "polestar-3": {
+    "file": "Polestar 3 Auto Zuerich 2023 1X7A1307.jpg",
+    "alt_da": "Polestar 3 set forfra",
+    "family": "polestar-3"
+  },
+  "polestar-4": {
+    "file": "2024 Polestar 4 3.jpg",
+    "alt_da": "Polestar 4 set forfra",
+    "family": "polestar-4"
+  },
+  "polestar-5": {
+    "file": "Polestar 5, Media Stage, Auto 2025, Zurich (20251029-P1074047).jpg",
+    "alt_da": "Polestar 5 set forfra",
+    "family": "polestar-5"
+  },
+  "porsche-cayenne-electric": {
+    "file": "Porsche Cayenne, IAA 2017 (1Y7A2256).jpg",
+    "alt_da": "Porsche Cayenne Electric set forfra",
+    "family": "porsche-cayenne-electric"
+  },
+  "porsche-macan-electric": {
+    "file": "Porsche Macan 4 IMG 2153.jpg",
+    "alt_da": "Porsche Macan Electric set forfra",
+    "family": "porsche-macan-electric"
+  },
+  "porsche-taycan": {
+    "file": "Porsche Taycan 4S IMG 3526.jpg",
+    "alt_da": "Porsche Taycan set forfra",
+    "family": "porsche-taycan"
   },
   "renault-4-e-tech": {
     "file": "Renault 4 E-Tech Electric DSC 2688.jpg",
@@ -139,6 +464,11 @@
     "alt_da": "Renault 5 E-Tech set skråt forfra",
     "family": "renault-r5"
   },
+  "renault-megane-e-tech": {
+    "file": "Renault Megane E-Tech 1X7A6019.jpg",
+    "alt_da": "Renault Megane E-Tech set skråt forfra",
+    "family": "renault-megane"
+  },
   "renault-scenic-e-tech": {
     "file": "Renault Scénic E-Tech IMG 9977.jpg",
     "alt_da": "Renault Scenic E-Tech set skråt forfra",
@@ -149,19 +479,164 @@
     "alt_da": "Renault Twingo E-Tech set skråt forfra",
     "family": "renault-twingo"
   },
+  "skoda-elroq": {
+    "file": "Škoda Elroq Auto Zuerich 2024 DSC 6550.jpg",
+    "alt_da": "Škoda Elroq set forfra",
+    "family": "skoda-elroq"
+  },
+  "skoda-enyaq": {
+    "file": "Škoda Enyaq IMG 1190 (cropped).jpg",
+    "alt_da": "Škoda Enyaq set forfra",
+    "family": "skoda-enyaq"
+  },
+  "skoda-enyaq-coupe": {
+    "file": "Škoda Enyaq Coupé RS 1X7A0851.jpg",
+    "alt_da": "Škoda Enyaq Coupé set forfra",
+    "family": "skoda-enyaq-coupe"
+  },
+  "skoda-epiq": {
+    "file": "Škoda Epiq Showcar IAA 2025 DSC 1378.jpg",
+    "alt_da": "Škoda Epiq set forfra",
+    "family": "skoda-epiq"
+  },
+  "skoda-peaq": {
+    "file": "Skoda Peaq, Auto 2026, Zurich (20261104-P1099091).jpg",
+    "alt_da": "Škoda Peaq set forfra",
+    "family": "skoda-peaq"
+  },
+  "tesla-model-3": {
+    "file": "Tesla Model 3 (2023) Autofrühling Ulm IMG 9282.jpg",
+    "alt_da": "Tesla Model 3 set forfra",
+    "family": "tesla-model-3"
+  },
+  "tesla-model-y": {
+    "file": "Tesla Model Y 1X7A6211.jpg",
+    "alt_da": "Tesla Model Y set forfra",
+    "family": "tesla-model-y"
+  },
   "toyota-bz4x": {
     "file": "2026 Toyota bZ4X IMG 8455.jpg",
     "alt_da": "Toyota bZ4X set skråt forfra",
     "family": "toyota-bz4x"
+  },
+  "toyota-c-hr": {
+    "file": "Toyota C-HR Hybrid (AX20) DSC 7239.jpg",
+    "alt_da": "Toyota C-HR+ set forfra",
+    "family": "toyota-c-hr"
+  },
+  "toyota-proace-verso-electric": {
+    "file": "2017 Toyota ProAce Verso Shuttle Li Diesel 2.0.jpg",
+    "alt_da": "Toyota Proace Verso Electric set forfra",
+    "family": "toyota-proace-verso-electric"
+  },
+  "toyota-urban-cruiser": {
+    "file": "Toyota Urban Cruiser PC2AS GLX Splendid Silver.jpg",
+    "alt_da": "Toyota Urban Cruiser set forfra",
+    "family": "toyota-urban-cruiser"
   },
   "volkswagen-id-3-neo": {
     "file": "Volkswagen ID.3 (2023) IMG 7972.jpg",
     "alt_da": "Volkswagen ID.3 Neo set skråt forfra",
     "family": "vw-id3-neo"
   },
+  "volkswagen-id-4": {
+    "file": "2020 Volkswagen ID.4 Pro (Netherlands) front view.jpg",
+    "alt_da": "Volkswagen ID.4 set forfra",
+    "family": "vw-id4"
+  },
+  "volkswagen-id-5": {
+    "file": "Volkswagen ID.5 Leonberg 2022 1X7A0459.jpg",
+    "alt_da": "Volkswagen ID.5 set forfra",
+    "family": "vw-id5"
+  },
+  "volkswagen-id-7": {
+    "file": "Volkswagen ID.7 IAA 2023 1X7A0375.jpg",
+    "alt_da": "Volkswagen ID.7 set forfra",
+    "family": "vw-id7"
+  },
+  "volkswagen-id-7-tourer": {
+    "file": "Volkswagen ID.7 Tourer IMG 0386.jpg",
+    "alt_da": "Volkswagen ID.7 Tourer set forfra",
+    "family": "vw-id7-tourer"
+  },
+  "volkswagen-id-polo": {
+    "file": "VW ID. Polo, Auto 2026, Zurich (20261104-P1099104).jpg",
+    "alt_da": "Volkswagen ID. Polo set forfra",
+    "family": "vw-id-polo"
+  },
+  "volvo-ec40": {
+    "file": "Volvo C40 Leonberg 2022 1X7A0524.jpg",
+    "alt_da": "Volvo EC40 set forfra",
+    "family": "volvo-ec40"
+  },
+  "volvo-es90": {
+    "file": "Volvo ES90 IAA 2025 DSC 1357.jpg",
+    "alt_da": "Volvo ES90 set forfra",
+    "family": "volvo-es90"
+  },
+  "volvo-ex30": {
+    "file": "Volvo EX30 IMG 8923.jpg",
+    "alt_da": "Volvo EX30 set forfra",
+    "family": "volvo-ex30"
+  },
+  "volvo-ex40": {
+    "file": "Volvo XC40 Recharge Facelift IMG 8127.jpg",
+    "alt_da": "Volvo EX40 set forfra",
+    "family": "volvo-ex40"
+  },
+  "volvo-ex60": {
+    "file": "Volvo EX60 IMG 8339.jpg",
+    "alt_da": "Volvo EX60 set forfra",
+    "family": "volvo-ex60"
+  },
+  "volvo-ex90": {
+    "file": "Volvo EX90 Auto Zuerich 2024 DSC 6147.jpg",
+    "alt_da": "Volvo EX90 set forfra",
+    "family": "volvo-ex90"
+  },
   "xpeng-g6": {
     "file": "XPeng G6 (2025) IAA 2025 DSC 1803.jpg",
     "alt_da": "Xpeng G6 set skråt forfra",
     "family": "xpeng-g6"
+  },
+  "xpeng-g9": {
+    "file": "XPeng G9 Performance IMG 9722.jpg",
+    "alt_da": "Xpeng G9 set forfra",
+    "family": "xpeng-g9"
+  },
+  "xpeng-g9l": {
+    "file": "XPeng G9L 001.jpg",
+    "alt_da": "Xpeng G9L set forfra",
+    "family": "xpeng-g9l"
+  },
+  "xpeng-l03": {
+    "file": "XPeng Mona L03 001.jpg",
+    "alt_da": "Xpeng L03 set forfra",
+    "family": "xpeng-l03"
+  },
+  "xpeng-p7": {
+    "file": "2020 XPeng P7 (front).jpg",
+    "alt_da": "Xpeng P7+ set forfra",
+    "family": "xpeng-p7"
+  },
+  "zeekr-001": {
+    "file": "2022 Zeekr 001 (front).jpg",
+    "alt_da": "Zeekr 001 set forfra",
+    "family": "zeekr-001"
+  },
+  "zeekr-7gt": {
+    "file": "Zeekr 007 006 (cropped).jpg",
+    "alt_da": "Zeekr 7GT set forfra",
+    "family": "zeekr-7gt"
+  },
+  "zeekr-7x": {
+    "file": "Zeekr 7X 005 (cropped).jpg",
+    "alt_da": "Zeekr 7X set forfra",
+    "family": "zeekr-7x"
+  },
+  "zeekr-x": {
+    "file": "2023 Zeekr X (front).jpg",
+    "alt_da": "Zeekr X set forfra",
+    "family": "zeekr-x"
   }
 }
