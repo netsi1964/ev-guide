@@ -97,7 +97,7 @@
         {:else}Prompten er udfyldt med dagens dato, de modeller fra {brand}, der mangler, og dem kataloget allerede har.{/if}
       </p>
       <div class="relative">
-        <textarea bind:this={textarea} readonly aria-label="Prompt til dataindsamling for {brand}" class="h-80 w-full rounded-md border border-input bg-surface-low p-3 pr-14 font-mono text-xs" value={prompt}></textarea>
+        <textarea bind:this={textarea} readonly aria-label="Prompt til dataindsamling for {brand}" class="h-80 w-full rounded-md border border-input bg-surface-low p-3 pr-16 font-mono text-xs sm:pr-32" value={prompt}></textarea>
         <Button variant="outline" size="sm" class="absolute top-2 right-4 bg-card max-sm:size-11 max-sm:px-0" onclick={copy} aria-label="Kopiér prompten">
           {#if copied === 'copied'}<Check aria-hidden="true" />{:else}<Copy aria-hidden="true" />{/if}
           <span class="max-sm:hidden">{copied === 'copied' ? 'Kopieret' : 'Kopiér'}</span>

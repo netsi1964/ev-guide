@@ -9,6 +9,7 @@
   import { Checkbox } from '$lib/components/ui/checkbox';
   import { Label } from '$lib/components/ui/label';
   import Explain from './Explain.svelte';
+  import CopyTextarea from './CopyTextarea.svelte';
 
   /** Åbner ChatGPT med en færdig prompt om de valgte varianter. Profilen sendes kun med, hvis brugeren vælger det. */
   let { ids }: { ids: string[] } = $props();
@@ -74,6 +75,6 @@
   {/if}
 
   <Explain label="Se prompten, der sendes" small open={outcome === 'copy_failed'}>
-    <textarea readonly aria-label="Prompt til ChatGPT" class="h-64 w-full rounded-md border border-input bg-card p-3 font-mono text-xs" value={prompt}></textarea>
+    <CopyTextarea label="Prompt til ChatGPT" value={prompt} />
   </Explain>
 </section>
