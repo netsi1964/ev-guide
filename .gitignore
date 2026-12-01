@@ -5,3 +5,9 @@ src/generated
 snapshots
 snapshots.tgz
 dist-artifact
+
+# Agenter (lokalt)
+agents/.env
+agents/out
+agents/state.json
+agents/inbox

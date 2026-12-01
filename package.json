@@ -14,7 +14,8 @@
     "fetch": "node scripts/fetch-local.mjs",
     "fetch:snapshots": "node scripts/snapshot-browser.mjs",
     "extract": "node scripts/extract-local.mjs",
-    "build:artifact": "node scripts/build-artifact.mjs"
+    "build:artifact": "node scripts/build-artifact.mjs",
+    "agents": "tsx agents/run.ts"
   },
   "devDependencies": {
     "@internationalized/date": "^3.12.4",
@@ -28,6 +29,7 @@
     "ajv": "^8.20.0",
     "clsx": "^2.1.1",
     "jsdom": "^26.1.0",
+    "openai": "^7.66.0",
     "playwright": "^1.65.1",
     "svelte": "^5.59.2",
     "svelte-check": "^4.7.8",

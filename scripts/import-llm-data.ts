@@ -1,5 +1,5 @@
 // Lægger svar fra indsamlingsprompten (prompts/data-collection-prompt.md) ind i data/families/ og data/sources.json.
-//   npx tsx scripts/import-llm-data.ts svar.json [--replace]
+//   npx tsx scripts/import-llm-data.ts svar.json [--replace | --merge]
 //
 // Svaret må være et JSON-array af familier, ét familieobjekt eller flere objekter sat efter hinanden.
 // Scriptet retter de fejl, sprogmodellerne typisk laver, og skriver en rapport over alt, der blev fjernet:
@@ -9,42 +9,20 @@
 // - Kilder, der ikke bruges, springes over; nye kilder får en note om, at de er indsamlet af en sprogmodel.
 // - Id'er med ugyldige tegn (fx «81.2kwh») gøres gyldige; mærket skal passe til familiens navn, ellers advares der.
 // - Familier uden varianter skrives ikke; deres noter står i rapporten.
-// Findes familien allerede, springes den over, medmindre --replace er givet. Kør `npm run validate` bagefter.
+// Findes familien allerede, springes den over. --replace overskriver den; --merge tilføjer kun nyt (varianter,
+// tilbud og observationer, der ikke findes i forvejen) og rører aldrig det eksisterende. Kør `npm run validate` bagefter.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { parseFamilies } from './lib/parse-families';
 
 const root = join(import.meta.dirname, '..');
 const args = process.argv.slice(2);
 const file = args.find((a) => !a.startsWith('--'));
 const replace = args.includes('--replace');
+const merge = args.includes('--merge');
 if (!file) {
-  console.error('Brug: npx tsx scripts/import-llm-data.ts svar.json [--replace]');
+  console.error('Brug: npx tsx scripts/import-llm-data.ts svar.json [--replace | --merge]');
   process.exit(1);
-}
-
-/** JSON-array, ét objekt, {families: [...]} eller flere objekter i træk (som når svar kopieres sammen). */
-export function parseFamilies(text: string): any[] {
-  const t = text.replace(/```(json)?/g, '').trim();
-  try {
-    const v = JSON.parse(t);
-    return Array.isArray(v) ? v : Array.isArray(v.families) ? v.families : [v];
-  } catch {
-    const out: any[] = [];
-    let depth = 0, start = -1, inStr = false, esc = false;
-    for (let i = 0; i < t.length; i++) {
-      const ch = t[i];
-      if (inStr) {
-        if (esc) esc = false;
-        else if (ch === '\\') esc = true;
-        else if (ch === '"') inStr = false;
-        continue;
-      }
-      if (ch === '"') inStr = true;
-      else if (ch === '{') { if (depth++ === 0) start = i; }
-      else if (ch === '}' && --depth === 0) out.push(JSON.parse(t.slice(start, i + 1)));
-    }
-    return out.flatMap((v) => (Array.isArray(v.families) ? v.families : [v]));
-  }
 }
 
 const readJson = (p: string) => JSON.parse(readFileSync(join(root, p), 'utf8'));
@@ -82,7 +60,8 @@ for (const fam of families.values()) {
     continue;
   }
   const path = `data/families/${fam.family}.json`;
-  if (existsSync(join(root, path)) && !replace) {
+  const existing = existsSync(join(root, path)) ? readJson(path) : null;
+  if (existing && !replace && !merge) {
     report.push(`${fam.family}: findes allerede – sprunget over (brug --replace)`);
     continue;
   }
@@ -127,6 +106,19 @@ for (const fam of families.values()) {
   }
   for (const id of used) if (!haveSource.has(id)) report.push(`${fam.family}: kilden ${id} mangler i svaret`);
 
+  if (existing && merge) {
+    // Kun nyt: varianter og tilbud med nye id'er; observationer for facetter, varianten ikke har i forvejen.
+    const haveV = new Set(existing.variants.map((v: any) => v.variant_id));
+    const haveO = new Set(existing.offers.map((o: any) => o.offer_id));
+    const haveObs = new Set(existing.observations.map((o: any) => `${o.variant_id}|${o.facet_id}`));
+    const newV = variants.filter((v: any) => !haveV.has(v.variant_id));
+    const newO = offers.filter((o: any) => !haveO.has(o.offer_id) && !(haveV.has(o.variant_id) && existing.offers.some((x: any) => x.variant_id === o.variant_id)));
+    const newObs = observations.filter((o: any) => !haveObs.has(`${o.variant_id}|${o.facet_id}`));
+    writeJson(path, { ...existing, variants: [...existing.variants, ...newV], offers: [...existing.offers, ...newO], observations: [...existing.observations, ...newObs] });
+    report.push(`${fam.family}: flettet – ${newV.length} nye varianter, ${newO.length} nye priser, ${newObs.length} nye observationer`);
+    for (const n of fam.notes ?? []) report.push(`  note: ${n}`);
+    continue;
+  }
   writeJson(path, { family: fam.family, variants, offers, observations });
   report.push(`${fam.family}: ${variants.length} varianter, ${offers.length} priser, ${observations.length} observationer skrevet`);
   for (const n of fam.notes ?? []) report.push(`  note: ${n}`);
