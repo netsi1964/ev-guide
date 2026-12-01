@@ -1,0 +1,335 @@
+{
+  "family": "zeekr-001",
+  "variants": [
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "market": "DK",
+      "brand": "Zeekr",
+      "model": "001",
+      "generation": "Nuværende",
+      "model_year": 2025,
+      "trim": "Long Range RWD 98,4 kWh 272 hk",
+      "battery_key": "98.4kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "zeekr-001-performance-awd",
+      "market": "DK",
+      "brand": "Zeekr",
+      "model": "001",
+      "generation": "Nuværende",
+      "model_year": 2025,
+      "trim": "Performance AWD 98,4 kWh 544 hk",
+      "battery_key": "98.4kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "zeekr-001-privilege-awd",
+      "market": "DK",
+      "brand": "Zeekr",
+      "model": "001",
+      "generation": "Nuværende",
+      "model_year": 2025,
+      "trim": "Privilege AWD 98,4 kWh 544 hk",
+      "battery_key": "98.4kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "zeekr-001-sport-edition-awd",
+      "market": "DK",
+      "brand": "Zeekr",
+      "model": "001",
+      "generation": "Nuværende",
+      "model_year": 2025,
+      "trim": "Sport Edition AWD 98,4 kWh 544 hk",
+      "battery_key": "98.4kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "zeekr-001-long-range-rwd-bilmo",
+      "variant_id": "zeekr-001-long-range-rwd",
+      "kind": "list",
+      "price_dkk": 454900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2025); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "zeekr-001-performance-awd-bilmo",
+      "variant_id": "zeekr-001-performance-awd",
+      "kind": "list",
+      "price_dkk": 519900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2025); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "zeekr-001-privilege-awd-bilmo",
+      "variant_id": "zeekr-001-privilege-awd",
+      "kind": "list",
+      "price_dkk": 584900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2025); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "zeekr-001-sport-edition-awd-bilmo",
+      "variant_id": "zeekr-001-sport-edition-awd",
+      "kind": "list",
+      "price_dkk": 599900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2025); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "range_wltp_km",
+      "value": 620,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "usable_kwh",
+      "value": 98.4,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "trunk_l",
+      "value": 539,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "consumption_mixed",
+      "value": 17.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-performance-awd",
+      "facet_id": "range_wltp_km",
+      "value": 594,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-performance-awd",
+      "facet_id": "usable_kwh",
+      "value": 98.4,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-performance-awd",
+      "facet_id": "trunk_l",
+      "value": 539,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-privilege-awd",
+      "facet_id": "range_wltp_km",
+      "value": 585,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-privilege-awd",
+      "facet_id": "usable_kwh",
+      "value": 98.4,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-privilege-awd",
+      "facet_id": "trunk_l",
+      "value": 539,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-sport-edition-awd",
+      "facet_id": "range_wltp_km",
+      "value": 585,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-sport-edition-awd",
+      "facet_id": "usable_kwh",
+      "value": 98.4,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-sport-edition-awd",
+      "facet_id": "trunk_l",
+      "value": 539,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-001",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

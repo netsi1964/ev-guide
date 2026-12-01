@@ -1,0 +1,225 @@
+{
+  "family": "peugeot-e-3008",
+  "variants": [
+    {
+      "variant_id": "peugeot-e-3008-gt-210",
+      "market": "DK",
+      "brand": "Peugeot",
+      "model": "e-3008",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "GT 210 73 kWh 214 hk",
+      "battery_key": "73kwh-netto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "peugeot-e-3008-gt-pack-210",
+      "market": "DK",
+      "brand": "Peugeot",
+      "model": "e-3008",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "GT Pack 210 73 kWh 214 hk",
+      "battery_key": "73kwh-netto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "peugeot-e-3008-gt-210-bilmo",
+      "variant_id": "peugeot-e-3008-gt-210",
+      "kind": "list",
+      "price_dkk": 304990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-peugeot-e-3008",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "peugeot-e-3008-gt-pack-210-bilmo",
+      "variant_id": "peugeot-e-3008-gt-pack-210",
+      "kind": "list",
+      "price_dkk": 314990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-peugeot-e-3008",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "peugeot-e-3008-gt-210",
+      "facet_id": "range_wltp_km",
+      "value": 519,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-3008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-3008-gt-210",
+      "facet_id": "usable_kwh",
+      "value": 73,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-3008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-3008-gt-210",
+      "facet_id": "trunk_l",
+      "value": 520,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-3008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-3008-gt-210",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1480,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-3008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-3008-gt-210",
+      "facet_id": "consumption_mixed",
+      "value": 17.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-3008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-3008-gt-210",
+      "facet_id": "dc_peak_kw",
+      "value": 160,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-3008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-3008-gt-210",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-3008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-3008-gt-210",
+      "facet_id": "tow_braked_kg",
+      "value": 1250,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-3008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-3008-gt-pack-210",
+      "facet_id": "range_wltp_km",
+      "value": 519,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-3008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-3008-gt-pack-210",
+      "facet_id": "usable_kwh",
+      "value": 73,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-3008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-3008-gt-pack-210",
+      "facet_id": "trunk_l",
+      "value": 520,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-3008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-3008-gt-pack-210",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1480,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-peugeot-e-3008",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

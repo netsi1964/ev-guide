@@ -1,0 +1,238 @@
+{
+  "family": "mercedes-eqe-suv",
+  "variants": [
+    {
+      "variant_id": "mercedes-eqe-suv-350-4matic-amg-edition",
+      "market": "DK",
+      "brand": "Mercedes-Benz",
+      "model": "EQE SUV",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "350 4MATIC AMG Edition 90 kWh 320 hk",
+      "battery_key": "90kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-amg-53-4matic",
+      "market": "DK",
+      "brand": "Mercedes-Benz",
+      "model": "EQE SUV",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "AMG 53 4MATIC 90,6 kWh 625 hk",
+      "battery_key": "90.6kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "mercedes-eqe-suv-350-4matic-amg-edition-bilmo",
+      "variant_id": "mercedes-eqe-suv-350-4matic-amg-edition",
+      "kind": "list",
+      "price_dkk": 690146,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "mercedes-eqe-suv-amg-53-4matic-bilmo",
+      "variant_id": "mercedes-eqe-suv-amg-53-4matic",
+      "kind": "list",
+      "price_dkk": 1463208,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "mercedes-eqe-suv-350-4matic-amg-edition",
+      "facet_id": "range_wltp_km",
+      "value": 559,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-350-4matic-amg-edition",
+      "facet_id": "usable_kwh",
+      "value": 90,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-350-4matic-amg-edition",
+      "facet_id": "trunk_l",
+      "value": 520,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-350-4matic-amg-edition",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1675,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-350-4matic-amg-edition",
+      "facet_id": "consumption_mixed",
+      "value": 18.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-350-4matic-amg-edition",
+      "facet_id": "dc_peak_kw",
+      "value": 170,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-350-4matic-amg-edition",
+      "facet_id": "dc_10_80_min",
+      "value": 32,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-350-4matic-amg-edition",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-350-4matic-amg-edition",
+      "facet_id": "tow_braked_kg",
+      "value": 1825,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-amg-53-4matic",
+      "facet_id": "range_wltp_km",
+      "value": 453,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-amg-53-4matic",
+      "facet_id": "usable_kwh",
+      "value": 90.6,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-amg-53-4matic",
+      "facet_id": "trunk_l",
+      "value": 520,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-amg-53-4matic",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1675,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-eqe-suv",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

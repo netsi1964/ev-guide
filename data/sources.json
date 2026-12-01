@@ -1,5 +1,86 @@
 [
   {
+    "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
+    "url": "https://bilmo.dk/alfa-romeo/junior/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Alfa Romeo Junior Elettrica (modelår 2024); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-audi-a2-e-tron",
+    "url": "https://bilmo.dk/audi/a2-e-tron/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Audi A2 e-tron (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-audi-a6-avant-e-tron",
+    "url": "https://bilmo.dk/audi/a6-avant/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Audi A6 Avant e-tron (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+    "url": "https://bilmo.dk/audi/a6-sportback/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Audi A6 Sportback e-tron (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-audi-e-tron-gt",
+    "url": "https://bilmo.dk/audi/e-tron-gt/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Audi e-tron GT (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-audi-q4-e-tron",
+    "url": "https://bilmo.dk/audi/q4-e-tron/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Audi Q4 e-tron (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-audi-q4-sportback-e-tron",
+    "url": "https://bilmo.dk/audi/q4-sportback/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Audi Q4 Sportback e-tron (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-audi-q6-e-tron",
+    "url": "https://bilmo.dk/audi/q6-e-tron/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Audi Q6 e-tron (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-audi-q6-sportback-e-tron",
+    "url": "https://bilmo.dk/audi/q6-sportback/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Audi Q6 Sportback e-tron (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
     "source_id": "src-bilmo-bmw-i3",
     "url": "https://bilmo.dk/bmw/i3/",
     "publisher": "bilmo.dk",
@@ -79,6 +160,645 @@
     "reuse_status": "link_only",
     "verified_on": "2026-12-01",
     "scope": "Dansk prisportal (ikke BMW): «Pris fra, inkl. levering», WLTP-rækkevidde, effekt og netto-batteri pr. variant for BMW iX4 (modelår 2027); forbrug, ladning og bagagerum kun for den fremhævede variant. Ingen prisdato på siden."
+  },
+  {
+    "source_id": "src-bilmo-byd-atto-2",
+    "url": "https://bilmo.dk/byd/atto-2/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for BYD Atto 2 (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-byd-atto-3",
+    "url": "https://bilmo.dk/byd/atto-3/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for BYD Atto 3 (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-byd-dolphin",
+    "url": "https://bilmo.dk/byd/dolphin/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for BYD Dolphin (modelår 2024); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-byd-dolphin-surf",
+    "url": "https://bilmo.dk/byd/dolphin-surf/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for BYD Dolphin Surf (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-byd-seal",
+    "url": "https://bilmo.dk/byd/seal/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for BYD Seal (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-byd-seal-u",
+    "url": "https://bilmo.dk/byd/seal-u/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for BYD Seal U (modelår 2024); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-byd-sealion-7",
+    "url": "https://bilmo.dk/byd/sealion-7/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for BYD Sealion 7 (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-byd-tang",
+    "url": "https://bilmo.dk/byd/tang/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for BYD Tang (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-ds-n8",
+    "url": "https://bilmo.dk/ds/no-8/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for DS N°8 (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-ford-puma-gen-e",
+    "url": "https://bilmo.dk/ford/puma/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Ford Puma Gen-E (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-hongqi-eh7",
+    "url": "https://bilmo.dk/hongqi/eh7/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Hongqi EH7 (modelår 2024); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-hongqi-ehs7",
+    "url": "https://bilmo.dk/hongqi/ehs7/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Hongqi EHS7 (modelår 2024); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-hyundai-ioniq-9",
+    "url": "https://bilmo.dk/hyundai/ioniq-9/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Hyundai Ioniq 9 (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-hyundai-kona-electric",
+    "url": "https://bilmo.dk/hyundai/kona/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Hyundai Kona Electric (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-jaecoo-j5",
+    "url": "https://bilmo.dk/jaecoo/j5/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Jaecoo J5 (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-jeep-avenger",
+    "url": "https://bilmo.dk/jeep/avenger/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Jeep Avenger (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-jeep-compass",
+    "url": "https://bilmo.dk/jeep/compass/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Jeep Compass (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-lexus-es",
+    "url": "https://bilmo.dk/lexus/es/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Lexus ES (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-lexus-rz",
+    "url": "https://bilmo.dk/lexus/rz/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Lexus RZ (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-lexus-tz",
+    "url": "https://bilmo.dk/lexus/tz/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Lexus TZ (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-lotus-eletre",
+    "url": "https://bilmo.dk/lotus/eletre/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Lotus Eletre (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-lotus-emeya",
+    "url": "https://bilmo.dk/lotus/emeya/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Lotus Emeya (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mercedes-amg-gt-4-dors",
+    "url": "https://bilmo.dk/mercedes-benz/amg-gt/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mercedes-Benz AMG GT 4-dørs (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mercedes-amg-gt-suv",
+    "url": "https://bilmo.dk/mercedes-benz/amg-gt-suv/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mercedes-Benz AMG GT SUV (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mercedes-c-klasse",
+    "url": "https://bilmo.dk/mercedes-benz/c-klasse/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mercedes-Benz C-Klasse (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mercedes-cla",
+    "url": "https://bilmo.dk/mercedes-benz/cla/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mercedes-Benz CLA (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mercedes-cla-shooting-brake",
+    "url": "https://bilmo.dk/mercedes-benz/cla-shooting-brake/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mercedes-Benz CLA Shooting Brake (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mercedes-eqa",
+    "url": "https://bilmo.dk/mercedes-benz/eqa/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mercedes-Benz EQA (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mercedes-eqe",
+    "url": "https://bilmo.dk/mercedes-benz/eqe-sedan/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mercedes-Benz EQE (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mercedes-eqe-suv",
+    "url": "https://bilmo.dk/mercedes-benz/eqe-suv/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mercedes-Benz EQE SUV (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mercedes-eqs",
+    "url": "https://bilmo.dk/mercedes-benz/eqs-sedan/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mercedes-Benz EQS (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mercedes-eqs-suv",
+    "url": "https://bilmo.dk/mercedes-benz/eqs-suv/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mercedes-Benz EQS SUV (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mercedes-gla",
+    "url": "https://bilmo.dk/mercedes/gla/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mercedes-Benz GLA (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mercedes-glb",
+    "url": "https://bilmo.dk/mercedes-benz/glb/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mercedes-Benz GLB (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mercedes-glc",
+    "url": "https://bilmo.dk/mercedes-benz/glc/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mercedes-Benz GLC (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mini-aceman",
+    "url": "https://bilmo.dk/mini/aceman/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mini Aceman (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mini-cooper",
+    "url": "https://bilmo.dk/mini/cooper/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mini Cooper (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-mini-countryman",
+    "url": "https://bilmo.dk/mini/countryman/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Mini Countryman (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-nio-el6",
+    "url": "https://bilmo.dk/nio/el6/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Nio EL6 (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-nio-et5",
+    "url": "https://bilmo.dk/nio/et5/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Nio ET5 (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-nio-et5-touring",
+    "url": "https://bilmo.dk/nio/et5-touring/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Nio ET5 Touring (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-omoda-5-ev",
+    "url": "https://bilmo.dk/omoda/5-ev/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Omoda 5 EV (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-opel-frontera-electric",
+    "url": "https://bilmo.dk/opel/frontera/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Opel Frontera Electric (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-opel-grandland-electric",
+    "url": "https://bilmo.dk/opel/grandland/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Opel Grandland Electric (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-opel-zafira-electric",
+    "url": "https://bilmo.dk/opel/zafira/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Opel Zafira Electric (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-peugeot-e-2008",
+    "url": "https://bilmo.dk/peugeot/2008/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Peugeot e-2008 (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-peugeot-e-208",
+    "url": "https://bilmo.dk/peugeot/208/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Peugeot e-208 (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-peugeot-e-3008",
+    "url": "https://bilmo.dk/peugeot/e-3008/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Peugeot e-3008 (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-peugeot-e-5008",
+    "url": "https://bilmo.dk/peugeot/e-5008/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Peugeot e-5008 (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-polestar-2",
+    "url": "https://bilmo.dk/polestar/2/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Polestar 2 (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-polestar-3",
+    "url": "https://bilmo.dk/polestar/3/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Polestar 3 (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-polestar-4",
+    "url": "https://bilmo.dk/polestar/4/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Polestar 4 (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-polestar-5",
+    "url": "https://bilmo.dk/polestar/5/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Polestar 5 (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+    "url": "https://bilmo.dk/porsche/cayenne-coupe/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Porsche Cayenne Coupé Electric (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-porsche-cayenne-electric",
+    "url": "https://bilmo.dk/porsche/cayenne/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Porsche Cayenne Electric (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-porsche-macan-electric",
+    "url": "https://bilmo.dk/porsche/macan/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Porsche Macan Electric (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-porsche-taycan",
+    "url": "https://bilmo.dk/porsche/taycan/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Porsche Taycan (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-tesla-model-3",
+    "url": "https://bilmo.dk/tesla/model-3/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Tesla Model 3 (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-toyota-bz4x-touring",
+    "url": "https://bilmo.dk/toyota/bz4x-touring/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Toyota bZ4X Touring (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-toyota-c-hr",
+    "url": "https://bilmo.dk/toyota/c-hr/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Toyota C-HR+ (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-toyota-proace-verso-electric",
+    "url": "https://bilmo.dk/toyota/proace-verso/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Toyota Proace Verso Electric (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-toyota-urban-cruiser",
+    "url": "https://bilmo.dk/toyota/urban-cruiser/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Toyota Urban Cruiser (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-volvo-es90",
+    "url": "https://bilmo.dk/volvo/es90/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Volvo ES90 (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-xpeng-g9",
+    "url": "https://bilmo.dk/xpeng/g9/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Xpeng G9 (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-xpeng-g9l",
+    "url": "https://bilmo.dk/xpeng/g9l/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Xpeng G9L (modelår 2027); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-xpeng-l03",
+    "url": "https://bilmo.dk/xpeng/l03/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Xpeng L03 (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-xpeng-p7",
+    "url": "https://bilmo.dk/xpeng/p7/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Xpeng P7+ (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-zeekr-001",
+    "url": "https://bilmo.dk/zeekr/001/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Zeekr 001 (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-zeekr-7gt",
+    "url": "https://bilmo.dk/zeekr/7gt/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Zeekr 7GT (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-zeekr-7x",
+    "url": "https://bilmo.dk/zeekr/7x/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Zeekr 7X (modelår 2025); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
+  },
+  {
+    "source_id": "src-bilmo-zeekr-x",
+    "url": "https://bilmo.dk/zeekr/x/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for Zeekr X (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
   },
   {
     "source_id": "src-bmw-find-all",

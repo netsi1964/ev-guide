@@ -1,0 +1,306 @@
+{
+  "family": "mercedes-glb",
+  "variants": [
+    {
+      "variant_id": "mercedes-glb-200",
+      "market": "DK",
+      "brand": "Mercedes-Benz",
+      "model": "GLB",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "200 58 kWh 224 hk",
+      "battery_key": "58kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mercedes-glb-250",
+      "market": "DK",
+      "brand": "Mercedes-Benz",
+      "model": "GLB",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "250+ 85 kWh 272 hk",
+      "battery_key": "85kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mercedes-glb-350-4matic",
+      "market": "DK",
+      "brand": "Mercedes-Benz",
+      "model": "GLB",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "350 4MATIC 85 kWh 354 hk",
+      "battery_key": "85kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "mercedes-glb-200-bilmo",
+      "variant_id": "mercedes-glb-200",
+      "kind": "list",
+      "price_dkk": 403853,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "mercedes-glb-250-bilmo",
+      "variant_id": "mercedes-glb-250",
+      "kind": "list",
+      "price_dkk": 424117,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "mercedes-glb-350-4matic-bilmo",
+      "variant_id": "mercedes-glb-350-4matic",
+      "kind": "list",
+      "price_dkk": 467014,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "mercedes-glb-200",
+      "facet_id": "range_wltp_km",
+      "value": 430,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-200",
+      "facet_id": "usable_kwh",
+      "value": 58,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-200",
+      "facet_id": "trunk_l",
+      "value": 540,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-200",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1715,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-200",
+      "facet_id": "consumption_mixed",
+      "value": 15.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-200",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-200",
+      "facet_id": "dc_10_80_min",
+      "value": 20,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-200",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-250",
+      "facet_id": "range_wltp_km",
+      "value": 632,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-250",
+      "facet_id": "usable_kwh",
+      "value": 85,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-250",
+      "facet_id": "trunk_l",
+      "value": 540,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-250",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1715,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-350-4matic",
+      "facet_id": "range_wltp_km",
+      "value": 616,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-350-4matic",
+      "facet_id": "usable_kwh",
+      "value": 85,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-350-4matic",
+      "facet_id": "trunk_l",
+      "value": 540,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glb-350-4matic",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1715,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glb",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

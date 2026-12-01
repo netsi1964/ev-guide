@@ -1,0 +1,403 @@
+{
+  "family": "lexus-rz",
+  "variants": [
+    {
+      "variant_id": "lexus-rz-350e-executive",
+      "market": "DK",
+      "brand": "Lexus",
+      "model": "RZ",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "350e Executive 77 kWh 224 hk",
+      "battery_key": "77kwh-brutto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "lexus-rz-350e-luxury",
+      "market": "DK",
+      "brand": "Lexus",
+      "model": "RZ",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "350e Luxury 77 kWh 224 hk",
+      "battery_key": "77kwh-brutto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "lexus-rz-500e-executive",
+      "market": "DK",
+      "brand": "Lexus",
+      "model": "RZ",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "500e Executive 77 kWh 381 hk",
+      "battery_key": "77kwh-brutto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "lexus-rz-500e-luxury",
+      "market": "DK",
+      "brand": "Lexus",
+      "model": "RZ",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "500e Luxury 77 kWh 381 hk",
+      "battery_key": "77kwh-brutto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "lexus-rz-550e-f-sport",
+      "market": "DK",
+      "brand": "Lexus",
+      "model": "RZ",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "550e F Sport 77 kWh 408 hk",
+      "battery_key": "77kwh-brutto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "lexus-rz-350e-executive-bilmo",
+      "variant_id": "lexus-rz-350e-executive",
+      "kind": "list",
+      "price_dkk": 399500,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "lexus-rz-350e-luxury-bilmo",
+      "variant_id": "lexus-rz-350e-luxury",
+      "kind": "list",
+      "price_dkk": 439500,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "lexus-rz-500e-executive-bilmo",
+      "variant_id": "lexus-rz-500e-executive",
+      "kind": "list",
+      "price_dkk": 439500,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "lexus-rz-500e-luxury-bilmo",
+      "variant_id": "lexus-rz-500e-luxury",
+      "kind": "list",
+      "price_dkk": 499500,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "lexus-rz-550e-f-sport-bilmo",
+      "variant_id": "lexus-rz-550e-f-sport",
+      "kind": "list",
+      "price_dkk": 599500,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "lexus-rz-350e-executive",
+      "facet_id": "range_wltp_km",
+      "value": 559,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-executive",
+      "facet_id": "trunk_l",
+      "value": 586,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-executive",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1515,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-executive",
+      "facet_id": "consumption_mixed",
+      "value": 14.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-executive",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-executive",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-executive",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-luxury",
+      "facet_id": "range_wltp_km",
+      "value": 508,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-luxury",
+      "facet_id": "trunk_l",
+      "value": 586,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-luxury",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1515,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-500e-executive",
+      "facet_id": "range_wltp_km",
+      "value": 493,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-500e-executive",
+      "facet_id": "trunk_l",
+      "value": 586,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-500e-executive",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1515,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-500e-luxury",
+      "facet_id": "range_wltp_km",
+      "value": 457,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-500e-luxury",
+      "facet_id": "trunk_l",
+      "value": 586,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-500e-luxury",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1515,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-550e-f-sport",
+      "facet_id": "range_wltp_km",
+      "value": 462,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-550e-f-sport",
+      "facet_id": "trunk_l",
+      "value": 586,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-550e-f-sport",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1515,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-lexus-rz",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

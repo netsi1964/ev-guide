@@ -5,13 +5,404 @@
   "offers": [],
   "observations": [
     {
+      "variant_id": "audi-a6-avant-e-tron-83-kwh-s-line-plus",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-03-05",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1105",
+        "applies_to": "all A6 e-trons",
+        "note": "Testet som A6 e-tron; Avant er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-avant-e-tron-100-kwh-s-line-plus-performance",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-03-05",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1105",
+        "applies_to": "all A6 e-trons",
+        "note": "Testet som A6 e-tron; Avant er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-avant-e-tron-100-kwh-s-line-plus-quattro",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-03-05",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1105",
+        "applies_to": "all A6 e-trons",
+        "note": "Testet som A6 e-tron; Avant er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-avant-e-tron-s6-100-kwh-quattro",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-03-05",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1105",
+        "applies_to": "all A6 e-trons",
+        "note": "Testet som A6 e-tron; Avant er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-83-kwh-s-line-plus",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-03-05",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1105",
+        "applies_to": "all A6 e-trons"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-100-kwh-s-line-plus-performance",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-03-05",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1105",
+        "applies_to": "all A6 e-trons"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-100-kwh-s-line-plus-quattro",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-03-05",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1105",
+        "applies_to": "all A6 e-trons"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-s6-100-kwh-quattro",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-03-05",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1105",
+        "applies_to": "all A6 e-trons"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-q4-e-tron-63-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1182",
+        "applies_to": "all Q4 e-trons",
+        "tested_variant": "Battery Electric - Q4 e-tron 45"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-q4-e-tron-82-kwh-performance",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1182",
+        "applies_to": "all Q4 e-trons",
+        "tested_variant": "Battery Electric - Q4 e-tron 45"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-q4-e-tron-82-kwh-performance-quattro",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1182",
+        "applies_to": "all Q4 e-trons",
+        "tested_variant": "Battery Electric - Q4 e-tron 45"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-q4-sportback-e-tron-63-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1182",
+        "applies_to": "all Q4 e-trons",
+        "tested_variant": "Battery Electric - Q4 e-tron 45",
+        "note": "Testet som Q4 e-tron; Sportback er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-q4-sportback-e-tron-82-kwh-performance",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1182",
+        "applies_to": "all Q4 e-trons",
+        "tested_variant": "Battery Electric - Q4 e-tron 45",
+        "note": "Testet som Q4 e-tron; Sportback er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-q4-sportback-e-tron-82-kwh-performance-quattro",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1182",
+        "applies_to": "all Q4 e-trons",
+        "tested_variant": "Battery Electric - Q4 e-tron 45",
+        "note": "Testet som Q4 e-tron; Sportback er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-q6-e-tron-83-kwh-s-line-plus",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1056",
+        "applies_to": "all Q6 e-trons"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-q6-e-tron-100-kwh-performance-s-line-plus",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1056",
+        "applies_to": "all Q6 e-trons"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-q6-e-tron-100-kwh-quattro-s-line-plus",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1056",
+        "applies_to": "all Q6 e-trons"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-q6-e-tron-sq6-100-kwh-quattro",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1056",
+        "applies_to": "all Q6 e-trons"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-q6-sportback-e-tron-83-kwh-s-line-plus",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1056",
+        "applies_to": "all Q6 e-trons",
+        "note": "Testet som Q6 e-tron; Sportback er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-q6-sportback-e-tron-100-kwh-performance-s-line-plus",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1056",
+        "applies_to": "all Q6 e-trons",
+        "note": "Testet som Q6 e-tron; Sportback er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-q6-sportback-e-tron-100-kwh-quattro-s-line-plus",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1056",
+        "applies_to": "all Q6 e-trons",
+        "note": "Testet som Q6 e-tron; Sportback er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-q6-sportback-e-tron-sq6-100-kwh-quattro",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1056",
+        "applies_to": "all Q6 e-trons",
+        "note": "Testet som Q6 e-tron; Sportback er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
       "variant_id": "bmw-i5-edrive40-81-2kwh",
       "facet_id": "euroncap_stars",
       "value": 5,
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -30,7 +421,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -49,7 +440,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -68,7 +459,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -87,7 +478,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -106,7 +497,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -125,7 +516,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -144,7 +535,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -163,7 +554,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -182,7 +573,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -201,7 +592,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -220,7 +611,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -239,7 +630,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -258,7 +649,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -277,7 +668,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -296,7 +687,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -315,7 +706,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-12-08",
       "context": {
         "rating_year": 2021,
@@ -333,7 +724,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-12-08",
       "context": {
         "rating_year": 2021,
@@ -351,7 +742,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-12-08",
       "context": {
         "rating_year": 2021,
@@ -369,7 +760,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-12-08",
       "context": {
         "rating_year": 2021,
@@ -387,7 +778,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-12-08",
       "context": {
         "rating_year": 2021,
@@ -405,7 +796,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-12-08",
       "context": {
         "rating_year": 2021,
@@ -423,7 +814,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-12-08",
       "context": {
         "rating_year": 2021,
@@ -441,7 +832,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-10-12",
       "context": {
         "rating_year": 2022,
@@ -460,7 +851,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-10-12",
       "context": {
         "rating_year": 2022,
@@ -479,7 +870,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-10-12",
       "context": {
         "rating_year": 2022,
@@ -498,7 +889,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-10-12",
       "context": {
         "rating_year": 2022,
@@ -517,7 +908,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-10-12",
       "context": {
         "rating_year": 2022,
@@ -536,7 +927,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-10-12",
       "context": {
         "rating_year": 2022,
@@ -555,7 +946,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -573,7 +964,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -591,7 +982,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -609,7 +1000,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -627,7 +1018,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -645,7 +1036,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -663,7 +1054,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -681,7 +1072,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -699,7 +1090,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -717,7 +1108,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -735,7 +1126,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -753,7 +1144,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -771,7 +1162,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -789,7 +1180,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -807,7 +1198,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-07-08",
       "context": {
         "rating_year": 2026,
@@ -819,13 +1210,281 @@
       "missing_reason": null
     },
     {
+      "variant_id": "byd-atto-3-evo-75-kwh-design",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2022-10-12",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0992",
+        "applies_to": "all ATTO 3's"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-atto-3-evo-75-kwh-excellence",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2022-10-12",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0992",
+        "applies_to": "all ATTO 3's"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-60-kwh-comfort",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-10-25",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1040",
+        "applies_to": "all DOLPHINs",
+        "tested_variant": "Electric - Design"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-60-kwh-design",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-10-25",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1040",
+        "applies_to": "all DOLPHINs",
+        "tested_variant": "Electric - Design"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-30-kwh-active",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1209",
+        "applies_to": "all DOLPHIN SURFs",
+        "tested_variant": "BEV - Comfort"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1209",
+        "applies_to": "all DOLPHIN SURFs",
+        "tested_variant": "BEV - Comfort"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1209",
+        "applies_to": "all DOLPHIN SURFs",
+        "tested_variant": "BEV - Comfort"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-design",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-10-25",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1044",
+        "applies_to": "all BYD SEALs",
+        "tested_variant": "Electric - Design"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-excellence",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-10-25",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1044",
+        "applies_to": "all BYD SEALs",
+        "tested_variant": "Electric - Design"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1046",
+        "applies_to": "all SEAL-U",
+        "tested_variant": "Electric - Design"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1046",
+        "applies_to": "all SEAL-U",
+        "tested_variant": "Electric - Design"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-comfort",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-04-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1117",
+        "applies_to": "all SEALION 7s",
+        "tested_variant": "electric - Comfort"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-design",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-04-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1117",
+        "applies_to": "all SEALION 7s",
+        "tested_variant": "electric - Comfort"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-91-kwh-excellence",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-04-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1117",
+        "applies_to": "all SEALION 7s",
+        "tested_variant": "electric - Comfort"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-tang-109-kwh-flagship-4wd",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1049",
+        "applies_to": "all TANGs",
+        "tested_variant": "Electric - BYD TANG"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
       "variant_id": "citroen-e-c5-aircross-you-73kwh",
       "facet_id": "euroncap_stars",
       "value": 4,
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-09-08",
       "context": {
         "rating_year": 2025,
@@ -842,7 +1501,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-09-08",
       "context": {
         "rating_year": 2025,
@@ -859,7 +1518,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-10-15",
       "context": {
         "rating_year": 2025,
@@ -877,7 +1536,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-10-15",
       "context": {
         "rating_year": 2025,
@@ -895,7 +1554,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-10-15",
       "context": {
         "rating_year": 2025,
@@ -913,7 +1572,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-10-15",
       "context": {
         "rating_year": 2025,
@@ -931,7 +1590,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-09-02",
       "context": {
         "rating_year": 2026,
@@ -950,7 +1609,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-09-02",
       "context": {
         "rating_year": 2026,
@@ -969,7 +1628,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-11-13",
       "context": {
         "rating_year": 2024,
@@ -987,7 +1646,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-11-13",
       "context": {
         "rating_year": 2024,
@@ -1005,7 +1664,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-11-13",
       "context": {
         "rating_year": 2024,
@@ -1023,7 +1682,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-12-08",
       "context": {
         "rating_year": 2021,
@@ -1036,13 +1695,103 @@
       "missing_reason": null
     },
     {
+      "variant_id": "ds-n8-74-kwh-230-pallas",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-10-15",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1213",
+        "applies_to": "all DS N°8",
+        "tested_variant": "Electric - Long Range 97kWh 230 FWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-pallas",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-10-15",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1213",
+        "applies_to": "all DS N°8",
+        "tested_variant": "Electric - Long Range 97kWh 230 FWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-etoile",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-10-15",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1213",
+        "applies_to": "all DS N°8",
+        "tested_variant": "Electric - Long Range 97kWh 230 FWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-etoile",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-10-15",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1213",
+        "applies_to": "all DS N°8",
+        "tested_variant": "Electric - Long Range 97kWh 230 FWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-350-etoile-awd",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-10-15",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1213",
+        "applies_to": "all DS N°8",
+        "tested_variant": "Electric - Long Range 97kWh 230 FWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
       "variant_id": "ford-capri-style-rwd-sr",
       "facet_id": "euroncap_stars",
       "value": 5,
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-11-13",
       "context": {
         "rating_year": 2024,
@@ -1059,7 +1808,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-11-13",
       "context": {
         "rating_year": 2024,
@@ -1076,7 +1825,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-11-13",
       "context": {
         "rating_year": 2024,
@@ -1093,7 +1842,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-11-13",
       "context": {
         "rating_year": 2024,
@@ -1110,7 +1859,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-11-13",
       "context": {
         "rating_year": 2024,
@@ -1127,7 +1876,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-11-13",
       "context": {
         "rating_year": 2024,
@@ -1144,7 +1893,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-11-13",
       "context": {
         "rating_year": 2024,
@@ -1161,7 +1910,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-11-13",
       "context": {
         "rating_year": 2024,
@@ -1178,7 +1927,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-09-11",
       "context": {
         "rating_year": 2024,
@@ -1196,7 +1945,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-09-11",
       "context": {
         "rating_year": 2024,
@@ -1214,7 +1963,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-09-11",
       "context": {
         "rating_year": 2024,
@@ -1232,7 +1981,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-09-11",
       "context": {
         "rating_year": 2024,
@@ -1250,7 +1999,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-09-11",
       "context": {
         "rating_year": 2024,
@@ -1268,7 +2017,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-09-11",
       "context": {
         "rating_year": 2024,
@@ -1286,7 +2035,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-09-11",
       "context": {
         "rating_year": 2024,
@@ -1304,7 +2053,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-09-11",
       "context": {
         "rating_year": 2024,
@@ -1322,7 +2071,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-10-27",
       "context": {
         "rating_year": 2021,
@@ -1339,7 +2088,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-10-27",
       "context": {
         "rating_year": 2021,
@@ -1356,7 +2105,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-10-27",
       "context": {
         "rating_year": 2021,
@@ -1373,12 +2122,48 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-10-27",
       "context": {
         "rating_year": 2021,
         "euroncap_id": "0884",
         "applies_to": "all Mach-Es"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hongqi-ehs7-2wd-exclusive-ltd",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1219",
+        "applies_to": "all EHS7s",
+        "tested_variant": "Electric 111kWh - Long-Range"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hongqi-ehs7-4wd-performance-ltd",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-11-19",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1219",
+        "applies_to": "all EHS7s",
+        "tested_variant": "Electric 111kWh - Long-Range"
       },
       "applicability": "equivalent",
       "missing_reason": null
@@ -1390,7 +2175,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-07-09",
       "context": {
         "rating_year": 2025,
@@ -1408,7 +2193,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-07-09",
       "context": {
         "rating_year": 2025,
@@ -1426,7 +2211,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-07-09",
       "context": {
         "rating_year": 2025,
@@ -1444,7 +2229,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-07-09",
       "context": {
         "rating_year": 2025,
@@ -1462,7 +2247,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-07-09",
       "context": {
         "rating_year": 2025,
@@ -1480,7 +2265,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-10-27",
       "context": {
         "rating_year": 2021,
@@ -1498,7 +2283,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-10-27",
       "context": {
         "rating_year": 2021,
@@ -1516,7 +2301,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-10-27",
       "context": {
         "rating_year": 2021,
@@ -1534,7 +2319,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-10-27",
       "context": {
         "rating_year": 2021,
@@ -1552,7 +2337,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-10-27",
       "context": {
         "rating_year": 2021,
@@ -1570,7 +2355,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-10-27",
       "context": {
         "rating_year": 2021,
@@ -1588,7 +2373,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-10-27",
       "context": {
         "rating_year": 2021,
@@ -1606,7 +2391,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-10-27",
       "context": {
         "rating_year": 2021,
@@ -1624,7 +2409,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2021-10-27",
       "context": {
         "rating_year": 2021,
@@ -1643,7 +2428,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-11-16",
       "context": {
         "rating_year": 2022,
@@ -1661,7 +2446,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-11-16",
       "context": {
         "rating_year": 2022,
@@ -1679,7 +2464,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-11-16",
       "context": {
         "rating_year": 2022,
@@ -1697,7 +2482,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-11-16",
       "context": {
         "rating_year": 2022,
@@ -1715,7 +2500,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-11-16",
       "context": {
         "rating_year": 2022,
@@ -1733,7 +2518,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-11-16",
       "context": {
         "rating_year": 2022,
@@ -1745,13 +2530,425 @@
       "missing_reason": null
     },
     {
+      "variant_id": "hyundai-ioniq-9-110-kwh-advanced",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1157",
+        "applies_to": "all IONIQ 9",
+        "tested_variant": "electric 70kW+160kW - IONIQ 9"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-advanced",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1157",
+        "applies_to": "all IONIQ 9",
+        "tested_variant": "electric 70kW+160kW - IONIQ 9"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-ultimate",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1157",
+        "applies_to": "all IONIQ 9",
+        "tested_variant": "electric 70kW+160kW - IONIQ 9"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-ultimate",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1157",
+        "applies_to": "all IONIQ 9",
+        "tested_variant": "electric 70kW+160kW - IONIQ 9"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-calligraphy",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1157",
+        "applies_to": "all IONIQ 9",
+        "tested_variant": "electric 70kW+160kW - IONIQ 9"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-calligraphy-black-ink",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1157",
+        "applies_to": "all IONIQ 9",
+        "tested_variant": "electric 70kW+160kW - IONIQ 9"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-performance-calligraphy",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1157",
+        "applies_to": "all IONIQ 9",
+        "tested_variant": "electric 70kW+160kW - IONIQ 9"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-performance-calligraphy-black-ink",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1157",
+        "applies_to": "all IONIQ 9",
+        "tested_variant": "electric 70kW+160kW - IONIQ 9"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-calligraphy-6-saeder",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1157",
+        "applies_to": "all IONIQ 9",
+        "tested_variant": "electric 70kW+160kW - IONIQ 9"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-calligraphy-black-ink-6-saeder",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1157",
+        "applies_to": "all IONIQ 9",
+        "tested_variant": "electric 70kW+160kW - IONIQ 9"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-performance-calligraphy-6-saeder",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1157",
+        "applies_to": "all IONIQ 9",
+        "tested_variant": "electric 70kW+160kW - IONIQ 9"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-9-110-kwh-4wd-performance-calligraphy-black-ink-6-saeder",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1157",
+        "applies_to": "all IONIQ 9",
+        "tested_variant": "electric 70kW+160kW - IONIQ 9"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-kona-electric-48-4-kwh-156-hk-essential",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1051",
+        "applies_to": "all KONAs",
+        "tested_variant": "Electric - KONA Electric, standard range"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-kona-electric-48-4-kwh-156-hk-advanced",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1051",
+        "applies_to": "all KONAs",
+        "tested_variant": "Electric - KONA Electric, standard range"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-kona-electric-65-4-kwh-217-hk-essential",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1051",
+        "applies_to": "all KONAs",
+        "tested_variant": "Electric - KONA Electric, standard range"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-kona-electric-48-4-kwh-156-hk-ultimate",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1051",
+        "applies_to": "all KONAs",
+        "tested_variant": "Electric - KONA Electric, standard range"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-kona-electric-65-4-kwh-217-hk-advanced",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1051",
+        "applies_to": "all KONAs",
+        "tested_variant": "Electric - KONA Electric, standard range"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-kona-electric-65-4-kwh-217-hk-ultimate",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1051",
+        "applies_to": "all KONAs",
+        "tested_variant": "Electric - KONA Electric, standard range"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-kona-electric-65-4-kwh-217-hk-n-line",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1051",
+        "applies_to": "all KONAs",
+        "tested_variant": "Electric - KONA Electric, standard range"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-avenger-54-kwh-longitude",
+      "facet_id": "euroncap_stars",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1063",
+        "applies_to": "all Jeep Avenger EVs from VIN ZACNJAC57RJK86260"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-avenger-54-kwh-summit",
+      "facet_id": "euroncap_stars",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-09-11",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1063",
+        "applies_to": "all Jeep Avenger EVs from VIN ZACNJAC57RJK86260"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-compass-74-kwh-altitude",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1218",
+        "applies_to": "all Jeep Compass",
+        "tested_variant": "Electric - ELECTRIC 74kWh 210 FWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-compass-74-kwh-summit",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1218",
+        "applies_to": "all Jeep Compass",
+        "tested_variant": "Electric - ELECTRIC 74kWh 210 FWD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
       "variant_id": "kia-ev2-access-standard-range-42-2kwh",
       "facet_id": "euroncap_stars",
       "value": 5,
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-10-12",
       "context": {
         "rating_year": 2026,
@@ -1769,7 +2966,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-10-12",
       "context": {
         "rating_year": 2026,
@@ -1787,7 +2984,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-10-12",
       "context": {
         "rating_year": 2026,
@@ -1805,7 +3002,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-10-12",
       "context": {
         "rating_year": 2026,
@@ -1823,7 +3020,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-10-12",
       "context": {
         "rating_year": 2026,
@@ -1841,7 +3038,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-10-12",
       "context": {
         "rating_year": 2026,
@@ -1859,7 +3056,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-10-12",
       "context": {
         "rating_year": 2026,
@@ -1877,7 +3074,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2025,
@@ -1896,7 +3093,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2025,
@@ -1915,7 +3112,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2025,
@@ -1934,7 +3131,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2025,
@@ -1953,7 +3150,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2025,
@@ -1972,7 +3169,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2025,
@@ -1991,7 +3188,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2025,
@@ -2010,7 +3207,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2025,
@@ -2029,7 +3226,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2048,7 +3245,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2067,7 +3264,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2086,7 +3283,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2105,7 +3302,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2124,7 +3321,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2143,7 +3340,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2162,7 +3359,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2181,7 +3378,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2200,7 +3397,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -2218,7 +3415,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -2236,7 +3433,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -2254,7 +3451,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -2272,7 +3469,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -2290,7 +3487,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -2308,7 +3505,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -2326,7 +3523,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-05-25",
       "context": {
         "rating_year": 2022,
@@ -2344,7 +3541,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-05-25",
       "context": {
         "rating_year": 2022,
@@ -2362,7 +3559,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-05-25",
       "context": {
         "rating_year": 2022,
@@ -2380,7 +3577,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-05-25",
       "context": {
         "rating_year": 2022,
@@ -2398,7 +3595,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-05-25",
       "context": {
         "rating_year": 2022,
@@ -2416,7 +3613,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-05-25",
       "context": {
         "rating_year": 2022,
@@ -2434,7 +3631,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-05-25",
       "context": {
         "rating_year": 2022,
@@ -2452,7 +3649,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-05-25",
       "context": {
         "rating_year": 2022,
@@ -2470,7 +3667,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-05-25",
       "context": {
         "rating_year": 2022,
@@ -2488,7 +3685,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -2506,7 +3703,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -2524,7 +3721,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -2542,7 +3739,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -2560,7 +3757,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -2578,7 +3775,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -2596,7 +3793,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -2614,7 +3811,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2632,7 +3829,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2650,7 +3847,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2668,7 +3865,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2686,7 +3883,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-09-02",
       "context": {
         "rating_year": 2026,
@@ -2704,7 +3901,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-09-02",
       "context": {
         "rating_year": 2026,
@@ -2722,7 +3919,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -2740,7 +3937,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -2752,13 +3949,302 @@
       "missing_reason": null
     },
     {
+      "variant_id": "lexus-rz-350e-executive",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-09-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1043",
+        "applies_to": "all RZs",
+        "tested_variant": "71kWh battery electric - RZ 450e"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-luxury",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-09-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1043",
+        "applies_to": "all RZs",
+        "tested_variant": "71kWh battery electric - RZ 450e"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-500e-executive",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-09-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1043",
+        "applies_to": "all RZs",
+        "tested_variant": "71kWh battery electric - RZ 450e"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-500e-luxury",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-09-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1043",
+        "applies_to": "all RZs",
+        "tested_variant": "71kWh battery electric - RZ 450e"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-550e-f-sport",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-09-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1043",
+        "applies_to": "all RZs",
+        "tested_variant": "71kWh battery electric - RZ 450e"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-cla-200-advance-edition",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1108",
+        "applies_to": "W1KFJ******021948",
+        "tested_variant": "Electric - CLA 250+"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-cla-250-advance-edition",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1108",
+        "applies_to": "W1KFJ******021948",
+        "tested_variant": "Electric - CLA 250+"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-cla-350-advance-edition",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1108",
+        "applies_to": "W1KFJ******021948",
+        "tested_variant": "Electric - CLA 250+"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-cla-shooting-brake-200-advance-edition",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1108",
+        "applies_to": "W1KFJ******021948",
+        "tested_variant": "Electric - CLA 250+",
+        "note": "Testet som CLA; Shooting Brake er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-cla-shooting-brake-250-advance-edition",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1108",
+        "applies_to": "W1KFJ******021948",
+        "tested_variant": "Electric - CLA 250+",
+        "note": "Testet som CLA; Shooting Brake er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-cla-shooting-brake-350-advance-edition",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-12-10",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1108",
+        "applies_to": "W1KFJ******021948",
+        "tested_variant": "Electric - CLA 250+",
+        "note": "Testet som CLA; Shooting Brake er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-350-amg-edition",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2022-10-12",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0936",
+        "applies_to": "all EQE's",
+        "tested_variant": "Electric - EQE 350+"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-amg-53-4matic",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2022-10-12",
+      "context": {
+        "rating_year": 2022,
+        "euroncap_id": "0936",
+        "applies_to": "all EQE's",
+        "tested_variant": "Electric - EQE 350+"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-350-4matic-amg-edition",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1045",
+        "applies_to": "W1NGM**B*PA028254"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqe-suv-amg-53-4matic",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1045",
+        "applies_to": "W1NGM**B*PA028254"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqs-450",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2021-12-08",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0889",
+        "applies_to": "all EQS",
+        "tested_variant": "electric motor - EQS 450+"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
       "variant_id": "mg-mg4-ev-premium-long-range-64kwh",
       "facet_id": "euroncap_stars",
       "value": 5,
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-12-07",
       "context": {
         "rating_year": 2022,
@@ -2777,7 +4263,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-12-07",
       "context": {
         "rating_year": 2022,
@@ -2796,7 +4282,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-12-07",
       "context": {
         "rating_year": 2022,
@@ -2815,7 +4301,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2833,7 +4319,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2851,7 +4337,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-12-10",
       "context": {
         "rating_year": 2025,
@@ -2869,7 +4355,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2025,
@@ -2887,7 +4373,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2025,
@@ -2905,7 +4391,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2025,
@@ -2923,7 +4409,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-10-15",
       "context": {
         "rating_year": 2025,
@@ -2941,7 +4427,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-10-15",
       "context": {
         "rating_year": 2025,
@@ -2953,13 +4439,264 @@
       "missing_reason": null
     },
     {
+      "variant_id": "mini-aceman-e-essential",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1127",
+        "applies_to": "all MINI Acemans",
+        "tested_variant": "BEV 160kW - MINI Aceman SE"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-se-essential",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1127",
+        "applies_to": "all MINI Acemans",
+        "tested_variant": "BEV 160kW - MINI Aceman SE"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-john-cooper-works-e",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1127",
+        "applies_to": "all MINI Acemans",
+        "tested_variant": "BEV 160kW - MINI Aceman SE"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-essential",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-03-05",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1066",
+        "applies_to": "all Cooper E"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-se-essential",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-03-05",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1066",
+        "applies_to": "all Cooper E"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-john-cooper-works-e",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-03-05",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1066",
+        "applies_to": "all Cooper E"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-essential",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1069",
+        "applies_to": "all MINI Countrymans",
+        "tested_variant": "electric - Countryman SE ALL4"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-se-essential-all4",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1069",
+        "applies_to": "all MINI Countrymans",
+        "tested_variant": "electric - Countryman SE ALL4"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-el6-75-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-04-10",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1054",
+        "applies_to": "all EL6s",
+        "tested_variant": "75 kWh electric  - NIO EL6"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-el6-100-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-04-10",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1054",
+        "applies_to": "all EL6s",
+        "tested_variant": "75 kWh electric  - NIO EL6"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-75-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-07-12",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1024",
+        "applies_to": "all NIO ET5's including 'Touring'",
+        "tested_variant": "75 kWh electric  - NIO ET5"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-100-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-07-12",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1024",
+        "applies_to": "all NIO ET5's including 'Touring'",
+        "tested_variant": "75 kWh electric  - NIO ET5"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-touring-75-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-07-12",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1024",
+        "applies_to": "all NIO ET5's including 'Touring'",
+        "tested_variant": "75 kWh electric  - NIO ET5",
+        "note": "Testet som ET5; Touring er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-touring-100-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-07-12",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1024",
+        "applies_to": "all NIO ET5's including 'Touring'",
+        "tested_variant": "75 kWh electric  - NIO ET5",
+        "note": "Testet som ET5; Touring er ikke testet særskilt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
       "variant_id": "nissan-ariya-engage-plus-63kwh",
       "facet_id": "euroncap_stars",
       "value": 5,
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-11-16",
       "context": {
         "rating_year": 2022,
@@ -2977,7 +4714,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-11-16",
       "context": {
         "rating_year": 2022,
@@ -2995,7 +4732,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-11-18",
       "context": {
         "rating_year": 2026,
@@ -3013,7 +4750,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-11-18",
       "context": {
         "rating_year": 2026,
@@ -3031,7 +4768,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-11-18",
       "context": {
         "rating_year": 2026,
@@ -3049,7 +4786,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-11-18",
       "context": {
         "rating_year": 2026,
@@ -3067,7 +4804,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-11-18",
       "context": {
         "rating_year": 2026,
@@ -3085,7 +4822,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-11-18",
       "context": {
         "rating_year": 2026,
@@ -3103,7 +4840,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-11-18",
       "context": {
         "rating_year": 2026,
@@ -3121,7 +4858,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-11-18",
       "context": {
         "rating_year": 2026,
@@ -3139,7 +4876,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2024,
@@ -3157,7 +4894,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2024,
@@ -3175,7 +4912,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2024,
@@ -3193,7 +4930,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2024,
@@ -3211,7 +4948,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2024,
@@ -3223,13 +4960,553 @@
       "missing_reason": null
     },
     {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1196",
+        "applies_to": "all Opel/Vauxhall Grandlands",
+        "tested_variant": "Plug-in Hybrid 195 e-DSC7 - Opel/Vauxhall Grandland"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-enjoy",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1196",
+        "applies_to": "all Opel/Vauxhall Grandlands",
+        "tested_variant": "Plug-in Hybrid 195 e-DSC7 - Opel/Vauxhall Grandland"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-gs",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1196",
+        "applies_to": "all Opel/Vauxhall Grandlands",
+        "tested_variant": "Plug-in Hybrid 195 e-DSC7 - Opel/Vauxhall Grandland"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-3008-gt-210",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1141",
+        "applies_to": "all Peugeot 3008s",
+        "tested_variant": "Electric 73 kWh 210  - Peugeot 3008"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-3008-gt-pack-210",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1141",
+        "applies_to": "all Peugeot 3008s",
+        "tested_variant": "Electric 73 kWh 210  - Peugeot 3008"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-allure-73-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1191",
+        "applies_to": "all Peugeot 5008s",
+        "tested_variant": "Hybrid 145 e-DSC6 - Peugeot 5008"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-gt-limited-73-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1191",
+        "applies_to": "all Peugeot 5008s",
+        "tested_variant": "Hybrid 145 e-DSC6 - Peugeot 5008"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-vision-73-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1191",
+        "applies_to": "all Peugeot 5008s",
+        "tested_variant": "Hybrid 145 e-DSC6 - Peugeot 5008"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-gt-pack-73-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1191",
+        "applies_to": "all Peugeot 5008s",
+        "tested_variant": "Hybrid 145 e-DSC6 - Peugeot 5008"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-single-motor",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2021-03-03",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0855",
+        "applies_to": "all Polestar 2",
+        "tested_variant": "Long range dual electric motor - Polestar 2"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-single-motor-prime-edition",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2021-03-03",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0855",
+        "applies_to": "all Polestar 2",
+        "tested_variant": "Long range dual electric motor - Polestar 2"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2021-03-03",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0855",
+        "applies_to": "all Polestar 2",
+        "tested_variant": "Long range dual electric motor - Polestar 2"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor-prime-edition",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2021-03-03",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0855",
+        "applies_to": "all Polestar 2",
+        "tested_variant": "Long range dual electric motor - Polestar 2"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor-prime-edition-performance",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2021-03-03",
+      "context": {
+        "rating_year": 2021,
+        "euroncap_id": "0855",
+        "applies_to": "all Polestar 2",
+        "tested_variant": "Long range dual electric motor - Polestar 2"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-long-range-single-motor-plus-pilot",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-04-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1118",
+        "applies_to": "all Polestar 3s",
+        "tested_variant": "E400V30 - Long Range Dual Motor"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-long-range-dual-motor-plus-pilot",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-04-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1118",
+        "applies_to": "all Polestar 3s",
+        "tested_variant": "E400V30 - Long Range Dual Motor"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-long-range-single-motor-nordic-edition",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-04-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1118",
+        "applies_to": "all Polestar 3s",
+        "tested_variant": "E400V30 - Long Range Dual Motor"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-long-range-dual-motor-nordic-edition",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-04-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1118",
+        "applies_to": "all Polestar 3s",
+        "tested_variant": "E400V30 - Long Range Dual Motor"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-long-range-dual-motor-plus-pilot-performance",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-04-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1118",
+        "applies_to": "all Polestar 3s",
+        "tested_variant": "E400V30 - Long Range Dual Motor"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-long-range-dual-motor-nordic-edition-performance",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-04-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1118",
+        "applies_to": "all Polestar 3s",
+        "tested_variant": "E400V30 - Long Range Dual Motor"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-single-motor",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-07-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1145",
+        "applies_to": "all Polestar 4",
+        "tested_variant": "Electric - Long Range Single Motor"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-dual-motor",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-07-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1145",
+        "applies_to": "all Polestar 4",
+        "tested_variant": "Electric - Long Range Single Motor"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-single-motor-nordic-edition",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-07-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1145",
+        "applies_to": "all Polestar 4",
+        "tested_variant": "Electric - Long Range Single Motor"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-dual-motor-nordic-edition",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-07-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1145",
+        "applies_to": "all Polestar 4",
+        "tested_variant": "Electric - Long Range Single Motor"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-dual-motor-nordic-edition-performance",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-07-09",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1145",
+        "applies_to": "all Polestar 4",
+        "tested_variant": "Electric - Long Range Single Motor"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1018",
+        "applies_to": "all Porsche Macans",
+        "tested_variant": "Electric - Macan 4 electric"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan-4",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1018",
+        "applies_to": "all Porsche Macans",
+        "tested_variant": "Electric - Macan 4 electric"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan-4s",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1018",
+        "applies_to": "all Porsche Macans",
+        "tested_variant": "Electric - Macan 4 electric"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan-gts",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1018",
+        "applies_to": "all Porsche Macans",
+        "tested_variant": "Electric - Macan 4 electric"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan-turbo",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2024-12-04",
+      "context": {
+        "rating_year": 2024,
+        "euroncap_id": "1018",
+        "applies_to": "all Porsche Macans",
+        "tested_variant": "Electric - Macan 4 electric"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
       "variant_id": "renault-r4-evolution-40kwh-300km-lager",
       "facet_id": "euroncap_stars",
       "value": 4,
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2024,
@@ -3246,7 +5523,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2024,
@@ -3263,7 +5540,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2024,
@@ -3280,7 +5557,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2024,
@@ -3297,7 +5574,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2024,
@@ -3314,7 +5591,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2024,
@@ -3331,7 +5608,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2024,
@@ -3348,7 +5625,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2024,
@@ -3365,7 +5642,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -3383,7 +5660,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -3401,7 +5678,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -3419,7 +5696,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -3437,7 +5714,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -3455,7 +5732,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -3473,7 +5750,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -3491,7 +5768,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -3509,7 +5786,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -3527,7 +5804,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-03-02",
       "context": {
         "rating_year": 2022,
@@ -3544,7 +5821,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-03-02",
       "context": {
         "rating_year": 2022,
@@ -3561,7 +5838,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-05-29",
       "context": {
         "rating_year": 2022,
@@ -3578,7 +5855,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-05-29",
       "context": {
         "rating_year": 2022,
@@ -3595,7 +5872,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-05-29",
       "context": {
         "rating_year": 2022,
@@ -3612,7 +5889,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-05-29",
       "context": {
         "rating_year": 2022,
@@ -3629,7 +5906,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-05-29",
       "context": {
         "rating_year": 2022,
@@ -3646,7 +5923,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-05-29",
       "context": {
         "rating_year": 2022,
@@ -3663,7 +5940,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-05-29",
       "context": {
         "rating_year": 2022,
@@ -3680,7 +5957,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3698,7 +5975,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3716,7 +5993,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3734,7 +6011,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3752,7 +6029,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3770,7 +6047,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3788,7 +6065,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3806,7 +6083,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3824,7 +6101,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3842,7 +6119,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3860,7 +6137,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3878,7 +6155,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3896,7 +6173,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3914,7 +6191,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3932,7 +6209,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3950,7 +6227,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3969,7 +6246,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -3988,7 +6265,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4007,7 +6284,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4026,7 +6303,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4045,7 +6322,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4064,7 +6341,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4083,7 +6360,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-11-18",
       "context": {
         "rating_year": 2026,
@@ -4101,7 +6378,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-11-18",
       "context": {
         "rating_year": 2026,
@@ -4119,7 +6396,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-11-18",
       "context": {
         "rating_year": 2026,
@@ -4137,7 +6414,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-11-18",
       "context": {
         "rating_year": 2026,
@@ -4155,7 +6432,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-11-18",
       "context": {
         "rating_year": 2026,
@@ -4173,7 +6450,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2026-11-18",
       "context": {
         "rating_year": 2026,
@@ -4191,7 +6468,61 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1110",
+        "applies_to": "all Model 3's",
+        "tested_variant": "Premium Rear Wheel Drive Electric - Rear-Wheel Drive"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-premium-long-range-baghjulstraek",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1110",
+        "applies_to": "all Model 3's",
+        "tested_variant": "Premium Rear Wheel Drive Electric - Rear-Wheel Drive"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-premium-long-range-firehjulstraek",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-05-21",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1110",
+        "applies_to": "all Model 3's",
+        "tested_variant": "Premium Rear Wheel Drive Electric - Rear-Wheel Drive"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-performance-firehjulstraek",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-05-21",
       "context": {
         "rating_year": 2025,
@@ -4209,7 +6540,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4227,7 +6558,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4245,7 +6576,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4263,7 +6594,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4281,7 +6612,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4299,7 +6630,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4317,7 +6648,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4335,7 +6666,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4353,7 +6684,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4365,13 +6696,103 @@
       "missing_reason": null
     },
     {
+      "variant_id": "toyota-urban-cruiser-active-49-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1207",
+        "applies_to": "all Toyota Urban Cruisers",
+        "tested_variant": "BEV 49 kWh - 49 kWh 2WD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-urban-cruiser-active-61-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1207",
+        "applies_to": "all Toyota Urban Cruisers",
+        "tested_variant": "BEV 49 kWh - 49 kWh 2WD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-urban-cruiser-active-61-kwh-awd",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1207",
+        "applies_to": "all Toyota Urban Cruisers",
+        "tested_variant": "BEV 49 kWh - 49 kWh 2WD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-urban-cruiser-executive-61-kwh",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1207",
+        "applies_to": "all Toyota Urban Cruisers",
+        "tested_variant": "BEV 49 kWh - 49 kWh 2WD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-urban-cruiser-executive-61-kwh-awd",
+      "facet_id": "euroncap_stars",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2025-09-08",
+      "context": {
+        "rating_year": 2025,
+        "euroncap_id": "1207",
+        "applies_to": "all Toyota Urban Cruisers",
+        "tested_variant": "BEV 49 kWh - 49 kWh 2WD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
       "variant_id": "vw-id3-neo-trend-170hk",
       "facet_id": "euroncap_stars",
       "value": 5,
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4389,7 +6810,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4407,7 +6828,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4425,7 +6846,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4443,7 +6864,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4461,7 +6882,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4479,7 +6900,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4497,7 +6918,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-10-15",
       "context": {
         "rating_year": 2025,
@@ -4515,7 +6936,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-10-15",
       "context": {
         "rating_year": 2025,
@@ -4533,7 +6954,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2022-03-02",
       "context": {
         "rating_year": 2021,
@@ -4551,7 +6972,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -4569,7 +6990,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -4587,7 +7008,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -4605,7 +7026,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -4623,7 +7044,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -4641,7 +7062,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -4660,7 +7081,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -4679,7 +7100,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -4698,7 +7119,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -4717,7 +7138,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2023-12-06",
       "context": {
         "rating_year": 2023,
@@ -4736,7 +7157,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -4754,7 +7175,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -4772,7 +7193,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -4790,7 +7211,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -4808,7 +7229,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -4826,7 +7247,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -4844,7 +7265,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -4862,7 +7283,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -4880,7 +7301,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-12-04",
       "context": {
         "rating_year": 2024,
@@ -4898,7 +7319,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2025-11-19",
       "context": {
         "rating_year": 2025,
@@ -4916,7 +7337,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-09-11",
       "context": {
         "rating_year": 2024,
@@ -4934,7 +7355,7 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-09-11",
       "context": {
         "rating_year": 2024,
@@ -4952,13 +7373,67 @@
       "unit": "stk.",
       "evidence_kind": "independent",
       "source_id": "src-euroncap",
-      "checked_at": "2026-12-01T08:02:14Z",
+      "checked_at": "2026-12-01T08:16:48Z",
       "tested_at": "2024-09-11",
       "context": {
         "rating_year": 2024,
         "euroncap_id": "1086",
         "applies_to": "all XPENG G6s",
         "tested_variant": "Electric - RWD Long Range"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-79-kwh-standard-range-rwd",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1048",
+        "applies_to": "all G9s",
+        "tested_variant": "Electric - RWD Standard Range"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-93-kwh-long-range-rwd",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1048",
+        "applies_to": "all G9s",
+        "tested_variant": "Electric - RWD Standard Range"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-93-kwh-performance-awd",
+      "facet_id": "euroncap_stars",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "independent",
+      "source_id": "src-euroncap",
+      "checked_at": "2026-12-01T08:16:48Z",
+      "tested_at": "2023-12-06",
+      "context": {
+        "rating_year": 2023,
+        "euroncap_id": "1048",
+        "applies_to": "all G9s",
+        "tested_variant": "Electric - RWD Standard Range"
       },
       "applicability": "equivalent",
       "missing_reason": null

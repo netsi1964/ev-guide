@@ -1,0 +1,306 @@
+{
+  "family": "opel-grandland-electric",
+  "variants": [
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "market": "DK",
+      "brand": "Opel",
+      "model": "Grandland Electric",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "73 kWh 210 Edition 213 hk",
+      "battery_key": "73kwh-netto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-enjoy",
+      "market": "DK",
+      "brand": "Opel",
+      "model": "Grandland Electric",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "73 kWh 210 Enjoy 213 hk",
+      "battery_key": "73kwh-netto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-gs",
+      "market": "DK",
+      "brand": "Opel",
+      "model": "Grandland Electric",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "73 kWh 210 GS 213 hk",
+      "battery_key": "73kwh-netto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "opel-grandland-electric-73-kwh-210-edition-bilmo",
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "kind": "list",
+      "price_dkk": 259990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "opel-grandland-electric-73-kwh-210-enjoy-bilmo",
+      "variant_id": "opel-grandland-electric-73-kwh-210-enjoy",
+      "kind": "list",
+      "price_dkk": 279990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "opel-grandland-electric-73-kwh-210-gs-bilmo",
+      "variant_id": "opel-grandland-electric-73-kwh-210-gs",
+      "kind": "list",
+      "price_dkk": 319990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "range_wltp_km",
+      "value": 523,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "usable_kwh",
+      "value": 73,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "trunk_l",
+      "value": 550,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1645,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "consumption_mixed",
+      "value": 16.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "dc_peak_kw",
+      "value": 160,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "tow_braked_kg",
+      "value": 1200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-enjoy",
+      "facet_id": "range_wltp_km",
+      "value": 523,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-enjoy",
+      "facet_id": "usable_kwh",
+      "value": 73,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-enjoy",
+      "facet_id": "trunk_l",
+      "value": 550,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-enjoy",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1645,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-gs",
+      "facet_id": "range_wltp_km",
+      "value": 513,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-gs",
+      "facet_id": "usable_kwh",
+      "value": 73,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-gs",
+      "facet_id": "trunk_l",
+      "value": 550,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-gs",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1645,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-opel-grandland-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

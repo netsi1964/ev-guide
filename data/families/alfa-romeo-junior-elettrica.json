@@ -1,0 +1,212 @@
+{
+  "family": "alfa-romeo-junior-elettrica",
+  "variants": [
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "market": "DK",
+      "brand": "Alfa Romeo",
+      "model": "Junior Elettrica",
+      "generation": "Nuværende",
+      "model_year": 2024,
+      "trim": "54 kWh Core 156 hk",
+      "battery_key": "51kwh-netto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "market": "DK",
+      "brand": "Alfa Romeo",
+      "model": "Junior Elettrica",
+      "generation": "Nuværende",
+      "model_year": 2024,
+      "trim": "54 kWh Speciale 156 hk",
+      "battery_key": "51kwh-netto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "alfa-romeo-junior-elettrica-54-kwh-core-bilmo",
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "kind": "list",
+      "price_dkk": 224990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2024); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "alfa-romeo-junior-elettrica-54-kwh-speciale-bilmo",
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "kind": "list",
+      "price_dkk": 244990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2024); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "range_wltp_km",
+      "value": 409,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "usable_kwh",
+      "value": 51,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "trunk_l",
+      "value": 400,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1265,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "consumption_mixed",
+      "value": 15.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "ac_kw",
+      "value": 7,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "range_wltp_km",
+      "value": 409,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "usable_kwh",
+      "value": 51,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "trunk_l",
+      "value": 400,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1265,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

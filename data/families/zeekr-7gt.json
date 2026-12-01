@@ -1,0 +1,241 @@
+{
+  "family": "zeekr-7gt",
+  "variants": [
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "market": "DK",
+      "brand": "Zeekr",
+      "model": "7GT",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "75 kWh Core RWD 422 hk",
+      "battery_key": "75kwh-brutto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-long-range-rwd",
+      "market": "DK",
+      "brand": "Zeekr",
+      "model": "7GT",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "100 kWh Long Range RWD 422 hk",
+      "battery_key": "100kwh-brutto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-privilege-awd",
+      "market": "DK",
+      "brand": "Zeekr",
+      "model": "7GT",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "100 kWh Privilege AWD 646 hk",
+      "battery_key": "100kwh-brutto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "zeekr-7gt-75-kwh-core-rwd-bilmo",
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "kind": "list",
+      "price_dkk": 324900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-zeekr-7gt",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "zeekr-7gt-100-kwh-long-range-rwd-bilmo",
+      "variant_id": "zeekr-7gt-100-kwh-long-range-rwd",
+      "kind": "list",
+      "price_dkk": 379900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-zeekr-7gt",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "zeekr-7gt-100-kwh-privilege-awd-bilmo",
+      "variant_id": "zeekr-7gt-100-kwh-privilege-awd",
+      "kind": "list",
+      "price_dkk": 439900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-zeekr-7gt",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "range_wltp_km",
+      "value": 519,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-7gt",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "trunk_l",
+      "value": 456,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-7gt",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "consumption_mixed",
+      "value": 16.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-7gt",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "dc_peak_kw",
+      "value": 450,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-7gt",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "dc_10_80_min",
+      "value": 13,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-7gt",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-7gt",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-7gt",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-long-range-rwd",
+      "facet_id": "range_wltp_km",
+      "value": 655,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-7gt",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-long-range-rwd",
+      "facet_id": "trunk_l",
+      "value": 456,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-7gt",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-privilege-awd",
+      "facet_id": "range_wltp_km",
+      "value": 558,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-7gt",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-privilege-awd",
+      "facet_id": "trunk_l",
+      "value": 456,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-zeekr-7gt",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

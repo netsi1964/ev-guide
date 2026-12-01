@@ -1,0 +1,306 @@
+{
+  "family": "mercedes-glc",
+  "variants": [
+    {
+      "variant_id": "mercedes-glc-85-kwh-250",
+      "market": "DK",
+      "brand": "Mercedes-Benz",
+      "model": "GLC",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "85 kWh 250 354 hk",
+      "battery_key": "85kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-300-4matic",
+      "market": "DK",
+      "brand": "Mercedes-Benz",
+      "model": "GLC",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "85 kWh 300 4MATIC 421 hk",
+      "battery_key": "85kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mercedes-glc-94-kwh-400-4matic",
+      "market": "DK",
+      "brand": "Mercedes-Benz",
+      "model": "GLC",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "94 kWh 400 4MATIC 489 hk",
+      "battery_key": "94kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "mercedes-glc-85-kwh-250-bilmo",
+      "variant_id": "mercedes-glc-85-kwh-250",
+      "kind": "list",
+      "price_dkk": 522900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "mercedes-glc-85-kwh-300-4matic-bilmo",
+      "variant_id": "mercedes-glc-85-kwh-300-4matic",
+      "kind": "list",
+      "price_dkk": 565900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "mercedes-glc-94-kwh-400-4matic-bilmo",
+      "variant_id": "mercedes-glc-94-kwh-400-4matic",
+      "kind": "list",
+      "price_dkk": 619900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "mercedes-glc-85-kwh-250",
+      "facet_id": "range_wltp_km",
+      "value": 647,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-250",
+      "facet_id": "usable_kwh",
+      "value": 85,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-250",
+      "facet_id": "trunk_l",
+      "value": 570,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-250",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1740,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-250",
+      "facet_id": "consumption_mixed",
+      "value": 15.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-250",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-250",
+      "facet_id": "dc_10_80_min",
+      "value": 22,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-250",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-300-4matic",
+      "facet_id": "range_wltp_km",
+      "value": 613,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-300-4matic",
+      "facet_id": "usable_kwh",
+      "value": 85,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-300-4matic",
+      "facet_id": "trunk_l",
+      "value": 570,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-300-4matic",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1740,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-94-kwh-400-4matic",
+      "facet_id": "range_wltp_km",
+      "value": 672,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-94-kwh-400-4matic",
+      "facet_id": "usable_kwh",
+      "value": 94,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-94-kwh-400-4matic",
+      "facet_id": "trunk_l",
+      "value": 570,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-94-kwh-400-4matic",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1740,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-glc",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

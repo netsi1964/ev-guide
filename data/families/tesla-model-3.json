@@ -14,6 +14,48 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "tesla-model-3-premium-long-range-baghjulstraek",
+      "market": "DK",
+      "brand": "Tesla",
+      "model": "Model 3",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Premium Long Range Baghjulstræk 79 kWh 304 hk",
+      "battery_key": "79kwh-brutto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "tesla-model-3-premium-long-range-firehjulstraek",
+      "market": "DK",
+      "brand": "Tesla",
+      "model": "Model 3",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Premium Long Range Firehjulstræk 79 kWh 392 hk",
+      "battery_key": "79kwh-brutto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "tesla-model-3-performance-firehjulstraek",
+      "market": "DK",
+      "brand": "Tesla",
+      "model": "Model 3",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Performance Firehjulstræk 79 kWh 464 hk",
+      "battery_key": "79kwh-brutto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -28,6 +70,45 @@
       "valid_from": null,
       "valid_until": null,
       "source_id": "src-tesla-dk-model3-design",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "tesla-model-3-premium-long-range-baghjulstraek-bilmo",
+      "variant_id": "tesla-model-3-premium-long-range-baghjulstraek",
+      "kind": "list",
+      "price_dkk": 339990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2027); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-tesla-model-3",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "tesla-model-3-premium-long-range-firehjulstraek-bilmo",
+      "variant_id": "tesla-model-3-premium-long-range-firehjulstraek",
+      "kind": "list",
+      "price_dkk": 359990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2027); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-tesla-model-3",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "tesla-model-3-performance-firehjulstraek-bilmo",
+      "variant_id": "tesla-model-3-performance-firehjulstraek",
+      "kind": "list",
+      "price_dkk": 469990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2027); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-tesla-model-3",
       "checked_at": "2026-12-01T12:00:00Z"
     }
   ],
@@ -290,6 +371,51 @@
         "note": "Kaldt «venderadius» i kilden, men 11,7 m kantsten til kantsten er en vendediameter."
       },
       "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-premium-long-range-baghjulstraek",
+      "facet_id": "range_wltp_km",
+      "value": 750,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-tesla-model-3",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-premium-long-range-firehjulstraek",
+      "facet_id": "range_wltp_km",
+      "value": 660,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-tesla-model-3",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-performance-firehjulstraek",
+      "facet_id": "range_wltp_km",
+      "value": 571,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-tesla-model-3",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
       "missing_reason": null
     }
   ]

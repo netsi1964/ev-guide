@@ -143,7 +143,7 @@
     },
     {
       "brand": "Mercedes-Benz",
-      "model": "GLC med EQ-teknologi",
+      "model": "GLC",
       "priority": 1
     },
     {
@@ -193,7 +193,7 @@
     },
     {
       "brand": "Audi",
-      "model": "A6 e-tron",
+      "model": "A6 Sportback e-tron",
       "priority": 1
     },
     {
@@ -288,7 +288,7 @@
     },
     {
       "brand": "Xpeng",
-      "model": "P7",
+      "model": "P7+",
       "priority": 2
     },
     {
@@ -298,7 +298,7 @@
     },
     {
       "brand": "Mini",
-      "model": "Cooper E",
+      "model": "Cooper",
       "priority": 2
     },
     {
@@ -308,7 +308,7 @@
     },
     {
       "brand": "Mini",
-      "model": "Countryman E",
+      "model": "Countryman",
       "priority": 2
     },
     {
@@ -358,12 +358,12 @@
     },
     {
       "brand": "Omoda",
-      "model": "E5",
+      "model": "5 EV",
       "priority": 2
     },
     {
       "brand": "Jaecoo",
-      "model": "E5",
+      "model": "J5",
       "priority": 2
     },
     {
@@ -450,6 +450,56 @@
       "brand": "Volvo",
       "model": "EX60",
       "priority": 1
+    },
+    {
+      "brand": "Audi",
+      "model": "A6 Avant e-tron",
+      "priority": 1
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "CLA Shooting Brake",
+      "priority": 2
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLA",
+      "priority": 1
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GLB",
+      "priority": 1
+    },
+    {
+      "brand": "Zeekr",
+      "model": "7GT",
+      "priority": 2
+    },
+    {
+      "brand": "Xpeng",
+      "model": "L03",
+      "priority": 2
+    },
+    {
+      "brand": "Toyota",
+      "model": "bZ4X Touring",
+      "priority": 2
+    },
+    {
+      "brand": "Porsche",
+      "model": "Cayenne Electric",
+      "priority": 2
+    },
+    {
+      "brand": "Lexus",
+      "model": "ES",
+      "priority": 2
+    },
+    {
+      "brand": "Lexus",
+      "model": "TZ",
+      "priority": 2
     }
   ]
 }

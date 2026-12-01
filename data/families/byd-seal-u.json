@@ -1,0 +1,212 @@
+{
+  "family": "byd-seal-u",
+  "variants": [
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "market": "DK",
+      "brand": "BYD",
+      "model": "Seal U",
+      "generation": "Nuværende",
+      "model_year": 2024,
+      "trim": "72 kWh Comfort 218 hk",
+      "battery_key": "71.8kwh-brutto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "market": "DK",
+      "brand": "BYD",
+      "model": "Seal U",
+      "generation": "Nuværende",
+      "model_year": 2024,
+      "trim": "87 kWh Design 218 hk",
+      "battery_key": "87kwh-brutto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "byd-seal-u-72-kwh-comfort-bilmo",
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "kind": "list",
+      "price_dkk": 279995,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2024); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-byd-seal-u",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "byd-seal-u-87-kwh-design-bilmo",
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "kind": "list",
+      "price_dkk": 299995,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2024); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-byd-seal-u",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "range_wltp_km",
+      "value": 420,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-byd-seal-u",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "trunk_l",
+      "value": 552,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-byd-seal-u",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1440,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-byd-seal-u",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "consumption_mixed",
+      "value": 19.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-byd-seal-u",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-byd-seal-u",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "dc_10_80_min",
+      "value": 42,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-byd-seal-u",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-byd-seal-u",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "tow_braked_kg",
+      "value": 1300,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-byd-seal-u",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "facet_id": "range_wltp_km",
+      "value": 500,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-byd-seal-u",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "facet_id": "trunk_l",
+      "value": 552,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-byd-seal-u",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1440,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-byd-seal-u",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

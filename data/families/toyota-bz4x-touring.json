@@ -1,0 +1,283 @@
+{
+  "family": "toyota-bz4x-touring",
+  "variants": [
+    {
+      "variant_id": "toyota-bz4x-touring-224-hk-active-tech",
+      "market": "DK",
+      "brand": "Toyota",
+      "model": "bZ4X Touring",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "224 hk Active Tech 74,7 kWh",
+      "battery_key": "74.7kwh-brutto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-380-hk-active-tech-4x4",
+      "market": "DK",
+      "brand": "Toyota",
+      "model": "bZ4X Touring",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "380 hk Active Tech 4x4 74,7 kWh",
+      "battery_key": "74.7kwh-brutto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-380-hk-executive-4x4",
+      "market": "DK",
+      "brand": "Toyota",
+      "model": "bZ4X Touring",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "380 hk Executive 4x4 74,7 kWh",
+      "battery_key": "74.7kwh-brutto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-380-hk-executive-20-4x4",
+      "market": "DK",
+      "brand": "Toyota",
+      "model": "bZ4X Touring",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "380 hk Executive 20\" 4x4 74,7 kWh",
+      "battery_key": "74.7kwh-brutto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "toyota-bz4x-touring-224-hk-active-tech-bilmo",
+      "variant_id": "toyota-bz4x-touring-224-hk-active-tech",
+      "kind": "list",
+      "price_dkk": 349990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "toyota-bz4x-touring-380-hk-active-tech-4x4-bilmo",
+      "variant_id": "toyota-bz4x-touring-380-hk-active-tech-4x4",
+      "kind": "list",
+      "price_dkk": 369990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "toyota-bz4x-touring-380-hk-executive-4x4-bilmo",
+      "variant_id": "toyota-bz4x-touring-380-hk-executive-4x4",
+      "kind": "list",
+      "price_dkk": 399990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "toyota-bz4x-touring-380-hk-executive-20-4x4-bilmo",
+      "variant_id": "toyota-bz4x-touring-380-hk-executive-20-4x4",
+      "kind": "list",
+      "price_dkk": 409990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "toyota-bz4x-touring-224-hk-active-tech",
+      "facet_id": "range_wltp_km",
+      "value": 591,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-224-hk-active-tech",
+      "facet_id": "trunk_l",
+      "value": 600,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-224-hk-active-tech",
+      "facet_id": "consumption_mixed",
+      "value": 14,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-224-hk-active-tech",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-224-hk-active-tech",
+      "facet_id": "dc_10_80_min",
+      "value": 28,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-224-hk-active-tech",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-380-hk-active-tech-4x4",
+      "facet_id": "range_wltp_km",
+      "value": 528,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-380-hk-active-tech-4x4",
+      "facet_id": "trunk_l",
+      "value": 600,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-380-hk-executive-4x4",
+      "facet_id": "range_wltp_km",
+      "value": 520,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-380-hk-executive-4x4",
+      "facet_id": "trunk_l",
+      "value": 600,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-380-hk-executive-20-4x4",
+      "facet_id": "range_wltp_km",
+      "value": 479,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-380-hk-executive-20-4x4",
+      "facet_id": "trunk_l",
+      "value": 600,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-toyota-bz4x-touring",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

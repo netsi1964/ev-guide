@@ -1,0 +1,212 @@
+{
+  "family": "hongqi-ehs7",
+  "variants": [
+    {
+      "variant_id": "hongqi-ehs7-2wd-exclusive-ltd",
+      "market": "DK",
+      "brand": "Hongqi",
+      "model": "EHS7",
+      "generation": "Nuværende",
+      "model_year": 2024,
+      "trim": "2WD Exclusive LTD 104 kWh 344 hk",
+      "battery_key": "104kwh-brutto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "hongqi-ehs7-4wd-performance-ltd",
+      "market": "DK",
+      "brand": "Hongqi",
+      "model": "EHS7",
+      "generation": "Nuværende",
+      "model_year": 2024,
+      "trim": "4WD Performance LTD 104 kWh 619 hk",
+      "battery_key": "104kwh-brutto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "hongqi-ehs7-2wd-exclusive-ltd-bilmo",
+      "variant_id": "hongqi-ehs7-2wd-exclusive-ltd",
+      "kind": "list",
+      "price_dkk": 419990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2024); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-hongqi-ehs7",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "hongqi-ehs7-4wd-performance-ltd-bilmo",
+      "variant_id": "hongqi-ehs7-4wd-performance-ltd",
+      "kind": "list",
+      "price_dkk": 599990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2024); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-hongqi-ehs7",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "hongqi-ehs7-2wd-exclusive-ltd",
+      "facet_id": "range_wltp_km",
+      "value": 600,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hongqi-ehs7",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hongqi-ehs7-2wd-exclusive-ltd",
+      "facet_id": "trunk_l",
+      "value": 643,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hongqi-ehs7",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hongqi-ehs7-2wd-exclusive-ltd",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1709,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hongqi-ehs7",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hongqi-ehs7-2wd-exclusive-ltd",
+      "facet_id": "consumption_mixed",
+      "value": 19.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hongqi-ehs7",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hongqi-ehs7-2wd-exclusive-ltd",
+      "facet_id": "dc_peak_kw",
+      "value": 250,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hongqi-ehs7",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hongqi-ehs7-2wd-exclusive-ltd",
+      "facet_id": "dc_10_80_min",
+      "value": 20,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hongqi-ehs7",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hongqi-ehs7-2wd-exclusive-ltd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hongqi-ehs7",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hongqi-ehs7-2wd-exclusive-ltd",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hongqi-ehs7",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hongqi-ehs7-4wd-performance-ltd",
+      "facet_id": "range_wltp_km",
+      "value": 540,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hongqi-ehs7",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hongqi-ehs7-4wd-performance-ltd",
+      "facet_id": "trunk_l",
+      "value": 643,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hongqi-ehs7",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hongqi-ehs7-4wd-performance-ltd",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1709,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-hongqi-ehs7",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

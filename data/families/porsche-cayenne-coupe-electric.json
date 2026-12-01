@@ -1,0 +1,280 @@
+{
+  "family": "porsche-cayenne-coupe-electric",
+  "variants": [
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "market": "DK",
+      "brand": "Porsche",
+      "model": "Cayenne Coupé Electric",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "113 kWh 442 hk",
+      "battery_key": "113kwh-brutto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh-s",
+      "market": "DK",
+      "brand": "Porsche",
+      "model": "Cayenne Coupé Electric",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "113 kWh S 666 hk",
+      "battery_key": "113kwh-brutto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh-turbo",
+      "market": "DK",
+      "brand": "Porsche",
+      "model": "Cayenne Coupé Electric",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "113 kWh Turbo 1156 hk",
+      "battery_key": "113kwh-brutto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "porsche-cayenne-coupe-electric-113-kwh-bilmo",
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "kind": "list",
+      "price_dkk": 1199900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2027); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "porsche-cayenne-coupe-electric-113-kwh-s-bilmo",
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh-s",
+      "kind": "list",
+      "price_dkk": 1489900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2027); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "porsche-cayenne-coupe-electric-113-kwh-turbo-bilmo",
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh-turbo",
+      "kind": "list",
+      "price_dkk": 1999900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2027); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "facet_id": "range_wltp_km",
+      "value": 661,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "facet_id": "trunk_l",
+      "value": 534,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1347,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "facet_id": "consumption_mixed",
+      "value": 19.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 390,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 16,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 3000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh-s",
+      "facet_id": "range_wltp_km",
+      "value": 668,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh-s",
+      "facet_id": "trunk_l",
+      "value": 534,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh-s",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1347,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh-turbo",
+      "facet_id": "range_wltp_km",
+      "value": 628,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh-turbo",
+      "facet_id": "trunk_l",
+      "value": 534,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh-turbo",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1347,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-porsche-cayenne-coupe-electric",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

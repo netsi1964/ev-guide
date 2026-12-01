@@ -1,0 +1,348 @@
+{
+  "family": "audi-a6-sportback-e-tron",
+  "variants": [
+    {
+      "variant_id": "audi-a6-sportback-e-tron-83-kwh-s-line-plus",
+      "market": "DK",
+      "brand": "Audi",
+      "model": "A6 Sportback e-tron",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "83 kWh S line plus 326 hk",
+      "battery_key": "79kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-100-kwh-s-line-plus-performance",
+      "market": "DK",
+      "brand": "Audi",
+      "model": "A6 Sportback e-tron",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "100 kWh S line plus performance 381 hk",
+      "battery_key": "94.9kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-100-kwh-s-line-plus-quattro",
+      "market": "DK",
+      "brand": "Audi",
+      "model": "A6 Sportback e-tron",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "100 kWh S line plus quattro 462 hk",
+      "battery_key": "94.9kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-s6-100-kwh-quattro",
+      "market": "DK",
+      "brand": "Audi",
+      "model": "A6 Sportback e-tron",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "S6 100 kWh quattro 551 hk",
+      "battery_key": "94.9kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "audi-a6-sportback-e-tron-83-kwh-s-line-plus-bilmo",
+      "variant_id": "audi-a6-sportback-e-tron-83-kwh-s-line-plus",
+      "kind": "list",
+      "price_dkk": 519990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "audi-a6-sportback-e-tron-100-kwh-s-line-plus-performance-bilmo",
+      "variant_id": "audi-a6-sportback-e-tron-100-kwh-s-line-plus-performance",
+      "kind": "list",
+      "price_dkk": 549990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "audi-a6-sportback-e-tron-100-kwh-s-line-plus-quattro-bilmo",
+      "variant_id": "audi-a6-sportback-e-tron-100-kwh-s-line-plus-quattro",
+      "kind": "list",
+      "price_dkk": 599990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "audi-a6-sportback-e-tron-s6-100-kwh-quattro-bilmo",
+      "variant_id": "audi-a6-sportback-e-tron-s6-100-kwh-quattro",
+      "kind": "list",
+      "price_dkk": 939990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "audi-a6-sportback-e-tron-83-kwh-s-line-plus",
+      "facet_id": "range_wltp_km",
+      "value": 617,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-83-kwh-s-line-plus",
+      "facet_id": "usable_kwh",
+      "value": 79,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-83-kwh-s-line-plus",
+      "facet_id": "trunk_l",
+      "value": 502,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-83-kwh-s-line-plus",
+      "facet_id": "consumption_mixed",
+      "value": 13.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-83-kwh-s-line-plus",
+      "facet_id": "dc_peak_kw",
+      "value": 225,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-83-kwh-s-line-plus",
+      "facet_id": "dc_10_80_min",
+      "value": 21,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-83-kwh-s-line-plus",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-83-kwh-s-line-plus",
+      "facet_id": "tow_braked_kg",
+      "value": 2100,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-100-kwh-s-line-plus-performance",
+      "facet_id": "range_wltp_km",
+      "value": 746,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-100-kwh-s-line-plus-performance",
+      "facet_id": "usable_kwh",
+      "value": 94.9,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-100-kwh-s-line-plus-performance",
+      "facet_id": "trunk_l",
+      "value": 502,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-100-kwh-s-line-plus-quattro",
+      "facet_id": "range_wltp_km",
+      "value": 707,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-100-kwh-s-line-plus-quattro",
+      "facet_id": "usable_kwh",
+      "value": 94.9,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-100-kwh-s-line-plus-quattro",
+      "facet_id": "trunk_l",
+      "value": 502,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-s6-100-kwh-quattro",
+      "facet_id": "range_wltp_km",
+      "value": 657,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-s6-100-kwh-quattro",
+      "facet_id": "usable_kwh",
+      "value": 94.9,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a6-sportback-e-tron-s6-100-kwh-quattro",
+      "facet_id": "trunk_l",
+      "value": 502,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-audi-a6-sportback-e-tron",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

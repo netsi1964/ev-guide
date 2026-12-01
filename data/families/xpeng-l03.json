@@ -1,0 +1,348 @@
+{
+  "family": "xpeng-l03",
+  "variants": [
+    {
+      "variant_id": "xpeng-l03-58-kwh-standard-range-rwd",
+      "market": "DK",
+      "brand": "Xpeng",
+      "model": "L03",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "58 kWh Standard Range RWD 221 hk",
+      "battery_key": "58.3kwh-brutto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "xpeng-l03-71-kwh-long-range-rwd",
+      "market": "DK",
+      "brand": "Xpeng",
+      "model": "L03",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "71 kWh Long Range RWD 248 hk",
+      "battery_key": "71.2kwh-brutto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "xpeng-l03-71-kwh-performance-awd",
+      "market": "DK",
+      "brand": "Xpeng",
+      "model": "L03",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "71 kWh Performance AWD 431 hk",
+      "battery_key": "71.2kwh-brutto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "xpeng-l03-71-kwh-performance-ultra-awd",
+      "market": "DK",
+      "brand": "Xpeng",
+      "model": "L03",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "71 kWh Performance Ultra AWD 431 hk",
+      "battery_key": "71.2kwh-brutto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "xpeng-l03-58-kwh-standard-range-rwd-bilmo",
+      "variant_id": "xpeng-l03-58-kwh-standard-range-rwd",
+      "kind": "list",
+      "price_dkk": 239995,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "xpeng-l03-71-kwh-long-range-rwd-bilmo",
+      "variant_id": "xpeng-l03-71-kwh-long-range-rwd",
+      "kind": "list",
+      "price_dkk": 269995,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "xpeng-l03-71-kwh-performance-awd-bilmo",
+      "variant_id": "xpeng-l03-71-kwh-performance-awd",
+      "kind": "list",
+      "price_dkk": 299995,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "xpeng-l03-71-kwh-performance-ultra-awd-bilmo",
+      "variant_id": "xpeng-l03-71-kwh-performance-ultra-awd",
+      "kind": "list",
+      "price_dkk": 329995,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "xpeng-l03-58-kwh-standard-range-rwd",
+      "facet_id": "range_wltp_km",
+      "value": 445,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-58-kwh-standard-range-rwd",
+      "facet_id": "trunk_l",
+      "value": 367,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-58-kwh-standard-range-rwd",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1131,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-58-kwh-standard-range-rwd",
+      "facet_id": "consumption_mixed",
+      "value": 15.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-58-kwh-standard-range-rwd",
+      "facet_id": "dc_peak_kw",
+      "value": 193,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-58-kwh-standard-range-rwd",
+      "facet_id": "dc_10_80_min",
+      "value": 20,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-58-kwh-standard-range-rwd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-58-kwh-standard-range-rwd",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-71-kwh-long-range-rwd",
+      "facet_id": "range_wltp_km",
+      "value": 520,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-71-kwh-long-range-rwd",
+      "facet_id": "trunk_l",
+      "value": 367,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-71-kwh-long-range-rwd",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1131,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-71-kwh-performance-awd",
+      "facet_id": "range_wltp_km",
+      "value": 440,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-71-kwh-performance-awd",
+      "facet_id": "trunk_l",
+      "value": 367,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-71-kwh-performance-awd",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1131,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-71-kwh-performance-ultra-awd",
+      "facet_id": "range_wltp_km",
+      "value": 440,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-71-kwh-performance-ultra-awd",
+      "facet_id": "trunk_l",
+      "value": 367,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-l03-71-kwh-performance-ultra-awd",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1131,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-l03",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "family": "jeep-compass",
+  "variants": [
+    {
+      "variant_id": "jeep-compass-74-kwh-altitude",
+      "market": "DK",
+      "brand": "Jeep",
+      "model": "Compass",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "74 kWh Altitude 213 hk",
+      "battery_key": "74kwh-brutto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "jeep-compass-74-kwh-summit",
+      "market": "DK",
+      "brand": "Jeep",
+      "model": "Compass",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "74 kWh Summit 213 hk",
+      "battery_key": "74kwh-brutto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "jeep-compass-74-kwh-altitude-bilmo",
+      "variant_id": "jeep-compass-74-kwh-altitude",
+      "kind": "list",
+      "price_dkk": 299990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-jeep-compass",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "jeep-compass-74-kwh-summit-bilmo",
+      "variant_id": "jeep-compass-74-kwh-summit",
+      "kind": "list",
+      "price_dkk": 319990,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-jeep-compass",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "jeep-compass-74-kwh-altitude",
+      "facet_id": "range_wltp_km",
+      "value": 467,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-jeep-compass",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-compass-74-kwh-altitude",
+      "facet_id": "trunk_l",
+      "value": 550,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-jeep-compass",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-compass-74-kwh-altitude",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1645,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-jeep-compass",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-compass-74-kwh-altitude",
+      "facet_id": "consumption_mixed",
+      "value": 17.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-jeep-compass",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-compass-74-kwh-altitude",
+      "facet_id": "dc_peak_kw",
+      "value": 160,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-jeep-compass",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-compass-74-kwh-altitude",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-jeep-compass",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-compass-74-kwh-altitude",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-jeep-compass",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-compass-74-kwh-altitude",
+      "facet_id": "tow_braked_kg",
+      "value": 1230,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-jeep-compass",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-compass-74-kwh-summit",
+      "facet_id": "range_wltp_km",
+      "value": 475,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-jeep-compass",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-compass-74-kwh-summit",
+      "facet_id": "trunk_l",
+      "value": 550,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-jeep-compass",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-compass-74-kwh-summit",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1645,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-jeep-compass",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

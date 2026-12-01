@@ -1,0 +1,306 @@
+{
+  "family": "mini-cooper",
+  "variants": [
+    {
+      "variant_id": "mini-cooper-e-essential",
+      "market": "DK",
+      "brand": "Mini",
+      "model": "Cooper",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "E Essential 36,8 kWh 184 hk",
+      "battery_key": "36.8kwh-netto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mini-cooper-se-essential",
+      "market": "DK",
+      "brand": "Mini",
+      "model": "Cooper",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "SE Essential 49,8 kWh 218 hk",
+      "battery_key": "49.8kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mini-cooper-john-cooper-works-e",
+      "market": "DK",
+      "brand": "Mini",
+      "model": "Cooper",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "John Cooper Works E 49,2 kWh 258 hk",
+      "battery_key": "49.2kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "mini-cooper-e-essential-bilmo",
+      "variant_id": "mini-cooper-e-essential",
+      "kind": "list",
+      "price_dkk": 226700,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "mini-cooper-se-essential-bilmo",
+      "variant_id": "mini-cooper-se-essential",
+      "kind": "list",
+      "price_dkk": 257700,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "mini-cooper-john-cooper-works-e-bilmo",
+      "variant_id": "mini-cooper-john-cooper-works-e",
+      "kind": "list",
+      "price_dkk": 321700,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "mini-cooper-e-essential",
+      "facet_id": "range_wltp_km",
+      "value": 300,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-essential",
+      "facet_id": "usable_kwh",
+      "value": 36.8,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-essential",
+      "facet_id": "trunk_l",
+      "value": 210,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-essential",
+      "facet_id": "trunk_seats_down_l",
+      "value": 800,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-essential",
+      "facet_id": "consumption_mixed",
+      "value": 13.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-essential",
+      "facet_id": "dc_peak_kw",
+      "value": 70,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-essential",
+      "facet_id": "dc_10_80_min",
+      "value": 28,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-essential",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-se-essential",
+      "facet_id": "range_wltp_km",
+      "value": 400,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-se-essential",
+      "facet_id": "usable_kwh",
+      "value": 49.8,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-se-essential",
+      "facet_id": "trunk_l",
+      "value": 210,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-se-essential",
+      "facet_id": "trunk_seats_down_l",
+      "value": 800,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-john-cooper-works-e",
+      "facet_id": "range_wltp_km",
+      "value": 364,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-john-cooper-works-e",
+      "facet_id": "usable_kwh",
+      "value": 49.2,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-john-cooper-works-e",
+      "facet_id": "trunk_l",
+      "value": 210,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-john-cooper-works-e",
+      "facet_id": "trunk_seats_down_l",
+      "value": 800,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mini-cooper",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

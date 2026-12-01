@@ -1,0 +1,306 @@
+{
+  "family": "mercedes-gla",
+  "variants": [
+    {
+      "variant_id": "mercedes-gla-bev-58kwh-200-auto",
+      "market": "DK",
+      "brand": "Mercedes-Benz",
+      "model": "GLA",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "BEV 58KWH 200 AUTO 224 hk",
+      "battery_key": "58kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mercedes-gla-bev-85kwh-250-auto",
+      "market": "DK",
+      "brand": "Mercedes-Benz",
+      "model": "GLA",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "BEV 85KWH 250+ AUTO 272 hk",
+      "battery_key": "85kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mercedes-gla-bev-85kwh-350-4matic-auto",
+      "market": "DK",
+      "brand": "Mercedes-Benz",
+      "model": "GLA",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "BEV 85KWH 350 4MATIC AUTO 354 hk",
+      "battery_key": "85kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "mercedes-gla-bev-58kwh-200-auto-bilmo",
+      "variant_id": "mercedes-gla-bev-58kwh-200-auto",
+      "kind": "list",
+      "price_dkk": 385900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "mercedes-gla-bev-85kwh-250-auto-bilmo",
+      "variant_id": "mercedes-gla-bev-85kwh-250-auto",
+      "kind": "list",
+      "price_dkk": 405900,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "mercedes-gla-bev-85kwh-350-4matic-auto-bilmo",
+      "variant_id": "mercedes-gla-bev-85kwh-350-4matic-auto",
+      "kind": "list",
+      "price_dkk": 445901,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2026); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "mercedes-gla-bev-58kwh-200-auto",
+      "facet_id": "range_wltp_km",
+      "value": 446,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-58kwh-200-auto",
+      "facet_id": "usable_kwh",
+      "value": 58,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-58kwh-200-auto",
+      "facet_id": "trunk_l",
+      "value": 410,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-58kwh-200-auto",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1400,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-58kwh-200-auto",
+      "facet_id": "consumption_mixed",
+      "value": 14.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-58kwh-200-auto",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-58kwh-200-auto",
+      "facet_id": "dc_10_80_min",
+      "value": 20,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-58kwh-200-auto",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-85kwh-250-auto",
+      "facet_id": "range_wltp_km",
+      "value": 656,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-85kwh-250-auto",
+      "facet_id": "usable_kwh",
+      "value": 85,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-85kwh-250-auto",
+      "facet_id": "trunk_l",
+      "value": 410,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-85kwh-250-auto",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1400,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-85kwh-350-4matic-auto",
+      "facet_id": "range_wltp_km",
+      "value": 642,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-85kwh-350-4matic-auto",
+      "facet_id": "usable_kwh",
+      "value": 85,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-85kwh-350-4matic-auto",
+      "facet_id": "trunk_l",
+      "value": 410,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-gla-bev-85kwh-350-4matic-auto",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1400,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-mercedes-gla",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

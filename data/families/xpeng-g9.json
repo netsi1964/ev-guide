@@ -1,0 +1,280 @@
+{
+  "family": "xpeng-g9",
+  "variants": [
+    {
+      "variant_id": "xpeng-g9-79-kwh-standard-range-rwd",
+      "market": "DK",
+      "brand": "Xpeng",
+      "model": "G9",
+      "generation": "Nuværende",
+      "model_year": 2025,
+      "trim": "79 kWh Standard Range RWD 351 hk",
+      "battery_key": "79kwh-brutto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "xpeng-g9-93-kwh-long-range-rwd",
+      "market": "DK",
+      "brand": "Xpeng",
+      "model": "G9",
+      "generation": "Nuværende",
+      "model_year": 2025,
+      "trim": "93 kWh Long Range RWD 351 hk",
+      "battery_key": "93.1kwh-brutto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "xpeng-g9-93-kwh-performance-awd",
+      "market": "DK",
+      "brand": "Xpeng",
+      "model": "G9",
+      "generation": "Nuværende",
+      "model_year": 2025,
+      "trim": "93 kWh Performance AWD 575 hk",
+      "battery_key": "93.1kwh-brutto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "xpeng-g9-79-kwh-standard-range-rwd-bilmo",
+      "variant_id": "xpeng-g9-79-kwh-standard-range-rwd",
+      "kind": "list",
+      "price_dkk": 499995,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2025); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "xpeng-g9-93-kwh-long-range-rwd-bilmo",
+      "variant_id": "xpeng-g9-93-kwh-long-range-rwd",
+      "kind": "list",
+      "price_dkk": 579995,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2025); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "xpeng-g9-93-kwh-performance-awd-bilmo",
+      "variant_id": "xpeng-g9-93-kwh-performance-awd",
+      "kind": "list",
+      "price_dkk": 629995,
+      "delivery_dkk": 0,
+      "conditions": "Vejledende «pris fra», inkl. levering, ifølge prisportalen bilmo.dk (modelår 2025); ingen prisdato. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "xpeng-g9-79-kwh-standard-range-rwd",
+      "facet_id": "range_wltp_km",
+      "value": 502,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-79-kwh-standard-range-rwd",
+      "facet_id": "trunk_l",
+      "value": 660,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-79-kwh-standard-range-rwd",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1576,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-79-kwh-standard-range-rwd",
+      "facet_id": "consumption_mixed",
+      "value": 18.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-79-kwh-standard-range-rwd",
+      "facet_id": "dc_peak_kw",
+      "value": 445,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-79-kwh-standard-range-rwd",
+      "facet_id": "dc_10_80_min",
+      "value": 12,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-79-kwh-standard-range-rwd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-79-kwh-standard-range-rwd",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-93-kwh-long-range-rwd",
+      "facet_id": "range_wltp_km",
+      "value": 585,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-93-kwh-long-range-rwd",
+      "facet_id": "trunk_l",
+      "value": 660,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-93-kwh-long-range-rwd",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1576,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-93-kwh-performance-awd",
+      "facet_id": "range_wltp_km",
+      "value": 540,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-93-kwh-performance-awd",
+      "facet_id": "trunk_l",
+      "value": 660,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g9-93-kwh-performance-awd",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1576,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-xpeng-g9",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}
