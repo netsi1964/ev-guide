@@ -5,14 +5,54 @@
 const MEMORY = import.meta.env.MODE === 'artifact';
 const TOP = ['find', 'explore', 'inspiration', 'compare', 'about', 'data'];
 
+// I Artifact-buildet kan filtre og undersider ikke stå i adressen. Ruten (sti + query) gemmes derfor i
+// sessionStorage – den overlever et refresh, men ikke en ny fane – og ellers i localStorage.
+const ROUTE_KEY = 'elbil-guide:route';
+function store(): Storage | null {
+  for (const name of ['sessionStorage', 'localStorage'] as const) {
+    try {
+      const s = window[name];
+      s.setItem(ROUTE_KEY + ':test', '1');
+      s.removeItem(ROUTE_KEY + ':test');
+      return s;
+    } catch {
+      /* blokeret i denne sandkasse */
+    }
+  }
+  return null;
+}
+function savedRoute(): { path: string; search: string } | null {
+  try {
+    const r = JSON.parse(store()?.getItem(ROUTE_KEY) ?? 'null');
+    return r && typeof r.path === 'string' && typeof r.search === 'string' ? r : null;
+  } catch {
+    return null;
+  }
+}
+function saveRoute(path: string, search: string) {
+  try {
+    store()?.setItem(ROUTE_KEY, JSON.stringify({ path, search }));
+  } catch {
+    /* lageret er fuldt eller blokeret – ruten gælder så kun, til siden lukkes */
+  }
+}
+
+/** Startrute i Artifact-buildet: #navn i adressen vinder; ellers den gemte rute (fx en variantside). */
+function initialMemoryRoute(): { path: string; search: string } {
+  const saved = savedRoute();
+  const fromAddress = fromHash();
+  if (location.hash.slice(1) && fromAddress !== '/') return { path: fromAddress, search: saved?.path === fromAddress ? saved.search : '' };
+  return saved ?? { path: '/', search: '' };
+}
+
 function fromHash(): string {
   const h = location.hash.slice(1);
   return TOP.includes(h) ? '/' + h : '/';
 }
 
 class Router {
-  path = $state(MEMORY ? fromHash() : location.pathname);
-  search = $state(MEMORY ? '' : location.search);
+  path = $state(MEMORY ? initialMemoryRoute().path : location.pathname);
+  search = $state(MEMORY ? initialMemoryRoute().search : location.search);
 
   constructor() {
     if (MEMORY) {
@@ -36,6 +76,7 @@ class Router {
   private set(path: string, search: string) {
     this.path = path;
     this.search = search;
+    if (MEMORY) saveRoute(path, search);
     window.scrollTo(0, 0);
   }
   go(to: string) {
@@ -45,6 +86,9 @@ class Router {
       try {
         if (TOP.includes(name)) location.hash = name;
         else if (url.pathname === '/' && location.hash) location.hash = '';
+        // Undersider (fx en variant) har intet #navn. Fjern et gammelt #navn uden at udløse hashchange,
+        // så et refresh åbner den gemte underside og ikke den forrige hovedside.
+        else if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
       } catch {
         /* nogle visninger tillader ikke at ændre adressen */
       }
@@ -59,6 +103,7 @@ class Router {
     const s = params.toString();
     if (!MEMORY) history.replaceState(null, '', location.pathname + (s ? '?' + s : ''));
     this.search = s ? '?' + s : '';
+    if (MEMORY) saveRoute(this.path, this.search);
   }
   get params() {
     return new URLSearchParams(this.search);
