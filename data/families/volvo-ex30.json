@@ -1,0 +1,1863 @@
+{
+  "family": "volvo-ex30",
+  "variants": [
+    {
+      "variant_id": "volvo-ex30-core-p5-standard-range",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX30",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Core P5 Standard Range 51 kWh 272 hk",
+      "battery_key": "49kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-long-range",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX30",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Core P5 Long Range 69 kWh 272 hk",
+      "battery_key": "65kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex30-plus-p5-long-range",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX30",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Plus P5 Long Range 69 kWh 272 hk",
+      "battery_key": "65kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex30-ultra-p5-long-range",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX30",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Ultra P5 Long Range 69 kWh 272 hk",
+      "battery_key": "65kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX30",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Black Edition Ultra P5 Long Range 69 kWh 272 hk",
+      "battery_key": "65kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p8-awd",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX30",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Black Edition Ultra P8 AWD 69 kWh 428 hk",
+      "battery_key": "65kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX30",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Cross Country Plus P5 Long Range 69 kWh 272 hk",
+      "battery_key": "65kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX30",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Cross Country Ultra P5 Long Range 69 kWh 272 hk",
+      "battery_key": "65kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX30",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Cross Country Ultra P8 AWD 69 kWh 428 hk",
+      "battery_key": "65kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "volvo-ex30-core-p5-standard-range-list",
+      "variant_id": "volvo-ex30-core-p5-standard-range",
+      "kind": "list",
+      "price_dkk": 240220,
+      "delivery_dkk": 5680,
+      "conditions": "Vejledende pris 245.900 kr. inkl. moms. forventet registreringsafgift og leveringsomkostninger (5.680 kr.). gældende ved levering 1. januar–31. december 2027 (MY27. prisliste november 2026). Forbehold for afgiftsændringer.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": "2027-12-31",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "volvo-ex30-core-p5-long-range-list",
+      "variant_id": "volvo-ex30-core-p5-long-range",
+      "kind": "list",
+      "price_dkk": 264220,
+      "delivery_dkk": 5680,
+      "conditions": "Vejledende pris 269.900 kr. inkl. moms. forventet registreringsafgift og leveringsomkostninger (5.680 kr.). gældende ved levering 1. januar–31. december 2027 (MY27. prisliste november 2026). Forbehold for afgiftsændringer.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": "2027-12-31",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "volvo-ex30-plus-p5-long-range-list",
+      "variant_id": "volvo-ex30-plus-p5-long-range",
+      "kind": "list",
+      "price_dkk": 274220,
+      "delivery_dkk": 5680,
+      "conditions": "Vejledende pris 279.900 kr. inkl. moms. forventet registreringsafgift og leveringsomkostninger (5.680 kr.). gældende ved levering 1. januar–31. december 2027 (MY27. prisliste november 2026). Forbehold for afgiftsændringer.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": "2027-12-31",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "volvo-ex30-ultra-p5-long-range-list",
+      "variant_id": "volvo-ex30-ultra-p5-long-range",
+      "kind": "list",
+      "price_dkk": 294220,
+      "delivery_dkk": 5680,
+      "conditions": "Vejledende pris 299.900 kr. inkl. moms. forventet registreringsafgift og leveringsomkostninger (5.680 kr.). gældende ved levering 1. januar–31. december 2027 (MY27. prisliste november 2026). Forbehold for afgiftsændringer.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": "2027-12-31",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "volvo-ex30-black-edition-ultra-p5-long-range-list",
+      "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
+      "kind": "list",
+      "price_dkk": 294220,
+      "delivery_dkk": 5680,
+      "conditions": "Vejledende pris 299.900 kr. inkl. moms. forventet registreringsafgift og leveringsomkostninger (5.680 kr.). gældende ved levering 1. januar–31. december 2027 (MY27. prisliste november 2026). Forbehold for afgiftsændringer.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": "2027-12-31",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "volvo-ex30-black-edition-ultra-p8-awd-list",
+      "variant_id": "volvo-ex30-black-edition-ultra-p8-awd",
+      "kind": "list",
+      "price_dkk": 314220,
+      "delivery_dkk": 5680,
+      "conditions": "Vejledende pris 319.900 kr. inkl. moms. forventet registreringsafgift og leveringsomkostninger (5.680 kr.). gældende ved levering 1. januar–31. december 2027 (MY27. prisliste november 2026). Forbehold for afgiftsændringer.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": "2027-12-31",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "volvo-ex30-cross-country-plus-p5-long-range-list",
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "kind": "list",
+      "price_dkk": 289220,
+      "delivery_dkk": 5680,
+      "conditions": "Vejledende pris 294.900 kr. inkl. moms. forventet registreringsafgift og leveringsomkostninger (5.680 kr.). gældende ved levering 1. januar–31. december 2027 (MY27. prisliste november 2026). Forbehold for afgiftsændringer.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": "2027-12-31",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "volvo-ex30-cross-country-ultra-p5-long-range-list",
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "kind": "list",
+      "price_dkk": 309220,
+      "delivery_dkk": 5680,
+      "conditions": "Vejledende pris 314.900 kr. inkl. moms. forventet registreringsafgift og leveringsomkostninger (5.680 kr.). gældende ved levering 1. januar–31. december 2027 (MY27. prisliste november 2026). Forbehold for afgiftsændringer.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": "2027-12-31",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "volvo-ex30-cross-country-ultra-p8-awd-list",
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "kind": "list",
+      "price_dkk": 329220,
+      "delivery_dkk": 5680,
+      "conditions": "Vejledende pris 334.900 kr. inkl. moms. forventet registreringsafgift og leveringsomkostninger (5.680 kr.). gældende ved levering 1. januar–31. december 2027 (MY27. prisliste november 2026). Forbehold for afgiftsændringer.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": "2027-12-31",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "volvo-ex30-core-p5-standard-range",
+      "facet_id": "range_wltp_km",
+      "value": 337,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver «op til» for motorvarianten; afhænger af fælge."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-standard-range",
+      "facet_id": "consumption_mixed",
+      "value": 17.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "171 Wh/km omregnet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-standard-range",
+      "facet_id": "usable_kwh",
+      "value": 49,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Brutto/netto 51/49 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-standard-range",
+      "facet_id": "dc_peak_kw",
+      "value": 134,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-standard-range",
+      "facet_id": "dc_10_80_min",
+      "value": 26,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ved optimal batteri- og udetemperatur."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-standard-range",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "22 kW indbygget lader er standard på Ultra."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-standard-range",
+      "facet_id": "tow_braked_kg",
+      "value": 1400,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-standard-range",
+      "facet_id": "tax_half_year_dkk",
+      "value": 650,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig CO2-afgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-standard-range",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX på bagsædets yderpladser (standard fra Core)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-standard-range",
+      "facet_id": "length_mm",
+      "value": 4233,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-standard-range",
+      "facet_id": "trunk_l",
+      "value": 318,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anden sæderække oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-standard-range",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-long-range",
+      "facet_id": "range_wltp_km",
+      "value": 475,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver «op til» for motorvarianten; afhænger af fælge."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-long-range",
+      "facet_id": "consumption_mixed",
+      "value": 17.0,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "170 Wh/km omregnet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-long-range",
+      "facet_id": "usable_kwh",
+      "value": 65,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Brutto/netto 69/65 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-long-range",
+      "facet_id": "dc_peak_kw",
+      "value": 153,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-long-range",
+      "facet_id": "dc_10_80_min",
+      "value": 27,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ved optimal batteri- og udetemperatur."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-long-range",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "22 kW indbygget lader er standard på Ultra."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-long-range",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-long-range",
+      "facet_id": "tax_half_year_dkk",
+      "value": 650,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig CO2-afgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-long-range",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX på bagsædets yderpladser (standard fra Core)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-long-range",
+      "facet_id": "length_mm",
+      "value": 4233,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-long-range",
+      "facet_id": "trunk_l",
+      "value": 318,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anden sæderække oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-core-p5-long-range",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-plus-p5-long-range",
+      "facet_id": "range_wltp_km",
+      "value": 475,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver «op til» for motorvarianten; afhænger af fælge."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-plus-p5-long-range",
+      "facet_id": "consumption_mixed",
+      "value": 17.0,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "170 Wh/km omregnet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-plus-p5-long-range",
+      "facet_id": "usable_kwh",
+      "value": 65,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Brutto/netto 69/65 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-plus-p5-long-range",
+      "facet_id": "dc_peak_kw",
+      "value": 153,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-plus-p5-long-range",
+      "facet_id": "dc_10_80_min",
+      "value": 27,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ved optimal batteri- og udetemperatur."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-plus-p5-long-range",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "22 kW indbygget lader er standard på Ultra."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-plus-p5-long-range",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-plus-p5-long-range",
+      "facet_id": "tax_half_year_dkk",
+      "value": 650,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig CO2-afgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-plus-p5-long-range",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX på bagsædets yderpladser (standard fra Core)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-plus-p5-long-range",
+      "facet_id": "length_mm",
+      "value": 4233,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-plus-p5-long-range",
+      "facet_id": "trunk_l",
+      "value": 318,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anden sæderække oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-plus-p5-long-range",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-ultra-p5-long-range",
+      "facet_id": "range_wltp_km",
+      "value": 475,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver «op til» for motorvarianten; afhænger af fælge."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-ultra-p5-long-range",
+      "facet_id": "consumption_mixed",
+      "value": 17.0,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "170 Wh/km omregnet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-ultra-p5-long-range",
+      "facet_id": "usable_kwh",
+      "value": 65,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Brutto/netto 69/65 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-ultra-p5-long-range",
+      "facet_id": "dc_peak_kw",
+      "value": 153,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-ultra-p5-long-range",
+      "facet_id": "dc_10_80_min",
+      "value": 27,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ved optimal batteri- og udetemperatur."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-ultra-p5-long-range",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "22 kW indbygget lader er standard på Ultra."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-ultra-p5-long-range",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-ultra-p5-long-range",
+      "facet_id": "tax_half_year_dkk",
+      "value": 650,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig CO2-afgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-ultra-p5-long-range",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX på bagsædets yderpladser (standard fra Core)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-ultra-p5-long-range",
+      "facet_id": "length_mm",
+      "value": 4233,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-ultra-p5-long-range",
+      "facet_id": "trunk_l",
+      "value": 318,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anden sæderække oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-ultra-p5-long-range",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
+      "facet_id": "range_wltp_km",
+      "value": 475,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver «op til» for motorvarianten; afhænger af fælge."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
+      "facet_id": "consumption_mixed",
+      "value": 17.0,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "170 Wh/km omregnet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
+      "facet_id": "usable_kwh",
+      "value": 65,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Brutto/netto 69/65 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
+      "facet_id": "dc_peak_kw",
+      "value": 153,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
+      "facet_id": "dc_10_80_min",
+      "value": 27,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ved optimal batteri- og udetemperatur."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "22 kW indbygget lader er standard på Ultra."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
+      "facet_id": "tax_half_year_dkk",
+      "value": 650,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig CO2-afgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX på bagsædets yderpladser (standard fra Core)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
+      "facet_id": "length_mm",
+      "value": 4233,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
+      "facet_id": "trunk_l",
+      "value": 318,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anden sæderække oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p8-awd",
+      "facet_id": "range_wltp_km",
+      "value": 450,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver «op til» for motorvarianten; afhænger af fælge."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p8-awd",
+      "facet_id": "consumption_mixed",
+      "value": 17.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "175 Wh/km omregnet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p8-awd",
+      "facet_id": "usable_kwh",
+      "value": 65,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Brutto/netto 69/65 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p8-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 153,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p8-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 27,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ved optimal batteri- og udetemperatur."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p8-awd",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "22 kW indbygget lader er standard på Ultra."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p8-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p8-awd",
+      "facet_id": "tax_half_year_dkk",
+      "value": 650,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig CO2-afgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p8-awd",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX på bagsædets yderpladser (standard fra Core)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p8-awd",
+      "facet_id": "length_mm",
+      "value": 4233,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p8-awd",
+      "facet_id": "trunk_l",
+      "value": 318,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anden sæderække oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-black-edition-ultra-p8-awd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "facet_id": "range_wltp_km",
+      "value": 475,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver «op til» for motorvarianten; afhænger af fælge."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "facet_id": "consumption_mixed",
+      "value": 17.0,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "170 Wh/km omregnet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "facet_id": "usable_kwh",
+      "value": 65,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Brutto/netto 69/65 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "facet_id": "dc_peak_kw",
+      "value": 153,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "facet_id": "dc_10_80_min",
+      "value": 27,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ved optimal batteri- og udetemperatur."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "22 kW indbygget lader er standard på Ultra."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "facet_id": "tax_half_year_dkk",
+      "value": 650,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig CO2-afgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX på bagsædets yderpladser (standard fra Core)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "facet_id": "ground_clearance_mm",
+      "value": 190,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Cross Country: frihøjde 19 cm."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "facet_id": "length_mm",
+      "value": 4233,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "facet_id": "trunk_l",
+      "value": 318,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anden sæderække oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "facet_id": "range_wltp_km",
+      "value": 475,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver «op til» for motorvarianten; afhænger af fælge."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "facet_id": "consumption_mixed",
+      "value": 17.0,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "170 Wh/km omregnet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "facet_id": "usable_kwh",
+      "value": 65,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Brutto/netto 69/65 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "facet_id": "dc_peak_kw",
+      "value": 153,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "facet_id": "dc_10_80_min",
+      "value": 27,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ved optimal batteri- og udetemperatur."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "22 kW indbygget lader er standard på Ultra."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "facet_id": "tax_half_year_dkk",
+      "value": 650,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig CO2-afgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX på bagsædets yderpladser (standard fra Core)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "facet_id": "ground_clearance_mm",
+      "value": 190,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Cross Country: frihøjde 19 cm."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "facet_id": "length_mm",
+      "value": 4233,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "facet_id": "trunk_l",
+      "value": 318,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anden sæderække oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "facet_id": "range_wltp_km",
+      "value": 450,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver «op til» for motorvarianten; afhænger af fælge."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "facet_id": "consumption_mixed",
+      "value": 17.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "175 Wh/km omregnet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "facet_id": "usable_kwh",
+      "value": 65,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Brutto/netto 69/65 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 153,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 27,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ved optimal batteri- og udetemperatur."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "22 kW indbygget lader er standard på Ultra."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "facet_id": "tax_half_year_dkk",
+      "value": 650,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig CO2-afgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX på bagsædets yderpladser (standard fra Core)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "facet_id": "ground_clearance_mm",
+      "value": 190,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-prisliste-my27",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Cross Country: frihøjde 19 cm."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "facet_id": "length_mm",
+      "value": 4233,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "facet_id": "trunk_l",
+      "value": 318,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anden sæderække oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex30-cross-country-ultra-p8-awd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex30-spec",
+      "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

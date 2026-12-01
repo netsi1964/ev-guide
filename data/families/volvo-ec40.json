@@ -1,0 +1,118 @@
+{
+  "family": "volvo-ec40",
+  "variants": [
+    {
+      "variant_id": "volvo-ec40-plus-p5-long-range-82kwh",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EC40",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Plus P5 Long Range 82 kWh 252 hk",
+      "battery_key": "82kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "volvo-ec40-plus-p5-long-range-82kwh-list",
+      "variant_id": "volvo-ec40-plus-p5-long-range-82kwh",
+      "kind": "list",
+      "price_dkk": 366900,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift på volvocars.com/dk (MY27.5). «Pris fra» på volvocars.com/dk, knyttet til modellens billigste variant af sprogmodellen, der indsamlede data; prislisten (PDF) er ikke læst. Levering ikke oplyst.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-volvo-dk-electric",
+      "checked_at": "2026-12-01T07:15:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "volvo-ec40-plus-p5-long-range-82kwh",
+      "facet_id": "range_wltp_km",
+      "value": 583,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ec40-spec",
+      "checked_at": "2026-12-01T07:15:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ec40-plus-p5-long-range-82kwh",
+      "facet_id": "consumption_mixed",
+      "value": 16.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ec40-spec",
+      "checked_at": "2026-12-01T07:15:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ec40-plus-p5-long-range-82kwh",
+      "facet_id": "length_mm",
+      "value": 4440,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ec40-spec",
+      "checked_at": "2026-12-01T07:15:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ec40-plus-p5-long-range-82kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2702,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ec40-spec",
+      "checked_at": "2026-12-01T07:15:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ec40-plus-p5-long-range-82kwh",
+      "facet_id": "turning_circle_m",
+      "value": 11,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ec40-spec",
+      "checked_at": "2026-12-01T07:15:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ec40-plus-p5-long-range-82kwh",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ec40-spec",
+      "checked_at": "2026-12-01T07:15:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    }
+  ]
+}

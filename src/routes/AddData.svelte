@@ -96,7 +96,13 @@
         {:else if copied === 'failed'}Browseren tillod ikke kopiering. Teksten er markeret – kopiér den med ⌘/Ctrl+C.
         {:else}Prompten er udfyldt med dagens dato, de modeller fra {brand}, der mangler, og dem kataloget allerede har.{/if}
       </p>
-      <textarea bind:this={textarea} readonly aria-label="Prompt til dataindsamling for {brand}" class="h-80 w-full rounded-md border border-input bg-surface-low p-3 font-mono text-xs" value={prompt}></textarea>
+      <div class="relative">
+        <textarea bind:this={textarea} readonly aria-label="Prompt til dataindsamling for {brand}" class="h-80 w-full rounded-md border border-input bg-surface-low p-3 pr-14 font-mono text-xs" value={prompt}></textarea>
+        <Button variant="outline" size="sm" class="absolute top-2 right-4 bg-card max-sm:size-11 max-sm:px-0" onclick={copy} aria-label="Kopiér prompten">
+          {#if copied === 'copied'}<Check aria-hidden="true" />{:else}<Copy aria-hidden="true" />{/if}
+          <span class="max-sm:hidden">{copied === 'copied' ? 'Kopieret' : 'Kopiér'}</span>
+        </Button>
+      </div>
     </Card.Content>
   </Card.Root>
 
@@ -105,7 +111,7 @@
     <li>Vælg et mærke, kopiér prompten, og sæt den ind i en sprogmodel med websøgning. Ét mærke pr. samtale giver de bedste svar.</li>
     <li>Svaret består af JSON (varianter, priser, målinger og kilder) og en kort dansk rapport om, hvad der ikke kunne findes.</li>
     <li>Åbn et par af kildelinkene, og kontrollér, at priserne og tallene faktisk står der. Sprogmodeller kan tage fejl.</li>
-    <li>Giv svaret til den, der vedligeholder kataloget. Det rettes til, valideres og bygges, før det vises her – og varianter uden en dansk pris kommer ikke med.</li>
+    <li>Giv svaret til den, der vedligeholder kataloget. Det lægges ind med <code>scripts/import-llm-data.ts</code>, valideres og bygges, før det vises her – og varianter uden en dansk pris kommer ikke med.</li>
   </ol>
   <Notice tone="info">Data fra sprogmodeller får samme evidensregler som resten af kataloget: hver værdi skal have en kilde, og intet bliver gættet.</Notice>
 

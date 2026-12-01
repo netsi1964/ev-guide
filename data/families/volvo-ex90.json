@@ -1,0 +1,94 @@
+{
+  "family": "volvo-ex90",
+  "variants": [
+    {
+      "variant_id": "volvo-ex90-single-motor",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX90",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Single Motor 333 hk",
+      "battery_key": "ukendt",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "volvo-ex90-single-motor-list",
+      "variant_id": "volvo-ex90-single-motor",
+      "kind": "list",
+      "price_dkk": 710972,
+      "delivery_dkk": null,
+      "conditions": "Vejledende startpris på volvocars.com/dk ('Pris fra 710.972 kr.'). «Pris fra» på volvocars.com/dk, knyttet til modellens billigste variant af sprogmodellen, der indsamlede data; prislisten (PDF) er ikke læst. Levering ikke oplyst.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-volvo-dk-electric",
+      "checked_at": "2026-12-01T07:15:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "volvo-ex90-single-motor",
+      "facet_id": "range_wltp_km",
+      "value": 564,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex90-spec",
+      "checked_at": "2026-12-01T07:15:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-single-motor",
+      "facet_id": "consumption_mixed",
+      "value": 18.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex90-spec",
+      "checked_at": "2026-12-01T07:15:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-single-motor",
+      "facet_id": "length_mm",
+      "value": 5037,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex90-spec",
+      "checked_at": "2026-12-01T07:15:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-single-motor",
+      "facet_id": "trunk_l",
+      "value": 690,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex90-spec",
+      "checked_at": "2026-12-01T07:15:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anden sæderække oppe"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

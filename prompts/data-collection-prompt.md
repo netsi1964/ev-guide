@@ -15,6 +15,8 @@ Today's date is {TODAY}. Market: Denmark (DK) only. Danish prices in DKK only.
 - New, fully electric (BEV) passenger cars (M1) that are orderable, announced with a Danish price, or sold out in Denmark now.
 - Not in scope: plug-in hybrids, hybrids, petrol/diesel, vans (N1, such as Cargo or Van versions), used cars, and models without Danish introduction.
 - One **variant** = one combination of trim + battery + motor/drivetrain that has its own Danish price. Example: "Long Range 77 kWh 286 hk AWD GT-Line".
+- **Only create a variant when you found its own Danish price.** The catalog cannot show a variant without a price, so variants without one are dropped on import together with all their data. Mention them in `notes` instead, with the values you found. A "fra"/"from" price belongs only to the variant the source names; if the source does not say which variant it is, say so in `conditions`.
+- Look for the full Danish price list (often a PDF) before settling for a "fra" price. If you cannot open it, give its URL in `notes`.
 
 ## Models to collect for {BRAND}
 
@@ -89,72 +91,75 @@ Do not use: forums, dealer ads, leasing offers, other countries' price lists for
 
 ## Output format
 
-Return **one JSON object per model family** (one model = one family), in a single fenced ```json block, followed by a short report.
+Return **one JSON array** with one object per model family (one model = one family), in a single fenced ```json block, followed by a short report. Put every model in the same array, even if there is only one. Each family lists the sources it uses; repeating a shared source in several families is fine.
 
 ```json
-{
-  "family": "volvo-ex30",
-  "variants": [
-    {
-      "variant_id": "volvo-ex30-plus-single-motor-extended-range-69kwh",
-      "market": "DK",
-      "brand": "Volvo",
-      "model": "EX30",
-      "generation": "Nuværende",
-      "model_year": 2026,
-      "trim": "Plus Single Motor Extended Range 69 kWh 272 hk",
-      "battery_key": "69kwh",
-      "drivetrain": "rwd",
-      "order_status": "orderable",
-      "predecessor_id": null,
-      "status": "active"
-    }
-  ],
-  "offers": [
-    {
-      "offer_id": "volvo-ex30-plus-single-motor-extended-range-69kwh-list",
-      "variant_id": "volvo-ex30-plus-single-motor-extended-range-69kwh",
-      "kind": "list",
-      "price_dkk": 0,
-      "delivery_dkk": null,
-      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift. Prisliste dateret …",
-      "option_ids": [],
-      "valid_from": null,
-      "valid_until": null,
-      "source_id": "src-volvo-ex30-prisliste",
-      "checked_at": "{TODAY}T12:00:00Z"
-    }
-  ],
-  "observations": [
-    {
-      "variant_id": "volvo-ex30-plus-single-motor-extended-range-69kwh",
-      "facet_id": "range_wltp_km",
-      "value": 0,
-      "unit": "km",
-      "evidence_kind": "factory",
-      "source_id": "src-volvo-ex30-prisliste",
-      "checked_at": "{TODAY}T12:00:00Z",
-      "tested_at": null,
-      "context": { "method": "WLTP" },
-      "applicability": "exact",
-      "missing_reason": null
-    }
-  ],
-  "sources": [
-    {
-      "source_id": "src-volvo-ex30-prisliste",
-      "url": "https://…",
-      "publisher": "Volvo Car Danmark",
-      "kind": "importer_price_list",
-      "reuse_status": "link_only",
-      "verified_on": "{TODAY}",
-      "scope": "Dansk prisliste for EX30 dateret …: udstyrsniveauer, priser, WLTP, forbrug, ladeeffekt."
-    }
-  ],
-  "notes": [
-    "Free text in Danish: contradictions, values left out and why, sources that could not be opened."
-  ]
-}
+[
+  {
+    "family": "volvo-ex30",
+    "variants": [
+      {
+        "variant_id": "volvo-ex30-plus-single-motor-extended-range-69kwh",
+        "market": "DK",
+        "brand": "Volvo",
+        "model": "EX30",
+        "generation": "Nuværende",
+        "model_year": 2026,
+        "trim": "Plus Single Motor Extended Range 69 kWh 272 hk",
+        "battery_key": "69kwh",
+        "drivetrain": "rwd",
+        "order_status": "orderable",
+        "predecessor_id": null,
+        "status": "active"
+      }
+    ],
+    "offers": [
+      {
+        "offer_id": "volvo-ex30-plus-single-motor-extended-range-69kwh-list",
+        "variant_id": "volvo-ex30-plus-single-motor-extended-range-69kwh",
+        "kind": "list",
+        "price_dkk": 0,
+        "delivery_dkk": null,
+        "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift. Prisliste dateret …",
+        "option_ids": [],
+        "valid_from": null,
+        "valid_until": null,
+        "source_id": "src-volvo-ex30-prisliste",
+        "checked_at": "{TODAY}T12:00:00Z"
+      }
+    ],
+    "observations": [
+      {
+        "variant_id": "volvo-ex30-plus-single-motor-extended-range-69kwh",
+        "facet_id": "range_wltp_km",
+        "value": 0,
+        "unit": "km",
+        "evidence_kind": "factory",
+        "source_id": "src-volvo-ex30-prisliste",
+        "checked_at": "{TODAY}T12:00:00Z",
+        "tested_at": null,
+        "context": { "method": "WLTP" },
+        "applicability": "exact",
+        "missing_reason": null
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "src-volvo-ex30-prisliste",
+        "url": "https://…",
+        "publisher": "Volvo Car Danmark",
+        "kind": "importer_price_list",
+        "reuse_status": "link_only",
+        "verified_on": "{TODAY}",
+        "scope": "Dansk prisliste for EX30 dateret …: udstyrsniveauer, priser, WLTP, forbrug, ladeeffekt."
+      }
+    ],
+    "notes": [
+      "Free text in Danish: contradictions, values left out and why, sources that could not be opened."
+    ]
+  },
+  { "family": "volvo-ex40", "variants": [ … ], "offers": [ … ], "observations": [ … ], "sources": [ … ], "notes": [ … ] }
+]
 ```
 
 The values `0` and the Volvo names above only illustrate the format. Never copy them.
@@ -189,4 +194,5 @@ The values `0` and the Volvo names above only illustrate the format. Never copy 
 - [ ] Charging time is only 10–80 %; other intervals are in `notes`.
 - [ ] No campaign without `valid_until`.
 - [ ] Only facet IDs and enum values from this prompt are used.
-- [ ] The JSON is valid (no comments, no trailing commas).
+- [ ] Every variant has its own Danish price; variants without one are only in `notes`.
+- [ ] All models are in one JSON array, and the JSON is valid (no comments, no trailing commas).

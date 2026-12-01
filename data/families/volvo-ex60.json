@@ -1,0 +1,51 @@
+{
+  "family": "volvo-ex60",
+  "variants": [
+    {
+      "variant_id": "volvo-ex60-p6-rwd",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX60",
+      "generation": "Nuværende",
+      "model_year": 2028,
+      "trim": "P6 Single Motor",
+      "battery_key": "ukendt",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "volvo-ex60-base-list",
+      "variant_id": "volvo-ex60-p6-rwd",
+      "kind": "list",
+      "price_dkk": 580876,
+      "delivery_dkk": null,
+      "conditions": "Vejledende startpris på volvocars.com/dk ('Pris fra 580.876 kr.'). «Pris fra» på volvocars.com/dk, knyttet til modellens billigste variant af sprogmodellen, der indsamlede data; prislisten (PDF) er ikke læst. Levering ikke oplyst.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-volvo-dk-electric",
+      "checked_at": "2026-12-01T07:15:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "volvo-ex60-p6-rwd",
+      "facet_id": "range_wltp_km",
+      "value": 620,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex60-news",
+      "checked_at": "2026-12-01T07:15:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}

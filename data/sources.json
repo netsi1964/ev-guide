@@ -684,6 +684,78 @@
     "scope": "bZ4X priser og WLTP-data pr. udstyrsniveau og motor; trækkrog som tilvalg."
   },
   {
+    "source_id": "src-volvo-dk-electric",
+    "url": "https://www.volvocars.com/dk/cars/electric-cars/",
+    "publisher": "Volvo Car Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Oversigt over fuldelektriske Volvo-modeller i Danmark og startpriser. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-volvo-ec40-spec",
+    "url": "https://www.volvocars.com/dk/cars/ec40-electric/specifications/",
+    "publisher": "Volvo Car Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Tekniske specifikationer for EC40 (bruttobatteri 82 kWh, WLTP, forbrug, dimensioner). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-volvo-ex30-prisliste-my27",
+    "url": "https://www.volvocars.com/dk/l/prislister/",
+    "publisher": "Volvo Car Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Prisliste EX30 MY27, november 2026 (PDF fra volvocars.com/dk/l/prislister/): priser pr. udstyrsniveau og motor for levering i 2027, WLTP, forbrug, brutto/netto-batteri, AC/DC-ladeeffekt, ladetid 10–80 %, trækvægt, CO2-afgift og standardudstyr."
+  },
+  {
+    "source_id": "src-volvo-ex30-spec",
+    "url": "https://www.volvocars.com/dk/cars/ex30-electric/specifications/",
+    "publisher": "Volvo Car Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Tekniske specifikationer for EX30 (bruttobatteri 51/69 kWh, WLTP, forbrug, længde, bagagerum). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-volvo-ex40-dk",
+    "url": "https://www.volvocars.com/dk/cars/ex40-electric/",
+    "publisher": "Volvo Car Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Modeloversigt for EX40 på volvocars.com/dk med rækkevidde, effekt og ladetid. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-volvo-ex40-spec",
+    "url": "https://www.volvocars.com/dk/cars/ex40-electric/specifications/",
+    "publisher": "Volvo Car Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Tekniske specifikationer for EX40 (WLTP-forbrug, dimensioner og vendediameter). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-volvo-ex60-news",
+    "url": "https://www.volvocars.com/dk/news/articles/meet-the-new-all-electric-volvo-ex60/",
+    "publisher": "Volvo Car Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Introduktion af Volvo EX60 i Danmark (P6 RWD med op til 620 km rækkevidde, syv varianter i alt). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-volvo-ex90-spec",
+    "url": "https://www.volvocars.com/dk/cars/ex90-electric/specifications/",
+    "publisher": "Volvo Car Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Tekniske specifikationer for EX90 (106 kWh brutto for Twin Motor, WLTP, forbrug, længde og bagagerum). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-vw-id-cross-prisliste",
     "url": "https://www.volkswagen.dk/app/da/prisliste/id-cross/",
     "publisher": "Volkswagen Danmark (Skandinavisk Motor Co.)",

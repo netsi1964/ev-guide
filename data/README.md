@@ -10,7 +10,7 @@ Dette er den redigerbare kilde til katalogs data. `npm run catalog` validerer og
 - `images.json` – billeder med kilde, licens, kreditering og alt-tekst (højst ét primært foto pr. variant).
   Modelfotos hentes fra Wikimedia Commons med `python3 -I scripts/import-commons-images.py scripts/commons-images.json`. `scripts/commons-images.json` angiver det redaktionelt valgte Commons-filnavn pr. `model_key` (fx `citroen-e-c3`), og skriptet læser licens og fotograf fra Commons, afviser ikke-frie licenser, beskærer til 16:9 og gemmer WebP i `public/images/models/`. Tjek altid visuelt, at fotoet viser den rigtige generation.
 - `inspirations.json`, `coverage.json` – redaktionelt indhold og dækningsoversigt.
-- `wanted-models.json` – kandidater, der mangler i kataloget. Siden «Tilføj data» (/data) viser dem og laver en indsamlingsprompt pr. mærke ud fra `prompts/data-collection-prompt.md`.
+- `wanted-models.json` – kandidater, der mangler i kataloget. Siden «Tilføj data» (/data) viser dem og laver en indsamlingsprompt pr. mærke ud fra `prompts/data-collection-prompt.md`. Svar fra prompten lægges ind med `npx tsx scripts/import-llm-data.ts svar.json` (fjerner varianter uden pris og ugyldige felter og skriver en rapport), derefter `npx tsx scripts/import-euroncap.ts` og `npm run validate`.
 - `schema/catalog.schema.json` – JSON Schema for det sammensatte katalog.
 
 ## Regler for ændringer
