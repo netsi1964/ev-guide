@@ -84,6 +84,8 @@ export function validate(c: any, checkAssets = true): string[] {
         if (f.type === 'number' && t !== 'number') errors.push(`Observation ${key}: forventede tal`);
         if (f.type === 'boolean' && t !== 'boolean') errors.push(`Observation ${key}: forventede boolean`);
       }
+      if (ob.value_max != null && (f.type !== 'number' || typeof ob.value !== 'number' || !(ob.value_max > ob.value)))
+        errors.push(`Observation ${key}: value_max kræver en talværdi, og den skal være større end value`);
     }
     if (!sources.has(ob.source_id)) errors.push(`Observation ${key}: ukendt kilde ${ob.source_id}`);
     if (ob.value === null && !ob.missing_reason) errors.push(`Observation ${key}: manglende værdi kræver missing_reason`);

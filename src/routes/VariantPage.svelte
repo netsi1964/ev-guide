@@ -1,6 +1,6 @@
 <script lang="ts">
   import { app, catalog, idx, today } from '../lib/state.svelte';
-  import { batteryLabel, dkk, formatValue, variantName, drivetrainLabel } from '../lib/catalog';
+  import { batteryLabel, dkk, formatObs, variantName, drivetrainLabel } from '../lib/catalog';
   import { costFor } from '../lib/recommend';
   import TriangleAlert from '@lucide/svelte/icons/triangle-alert';
   import { Button } from '$lib/components/ui/button';
@@ -101,7 +101,7 @@
                   <Explain label="Forklaring" small><p class="m-0 text-sm text-muted-foreground">{f.definition_da} {f.practical_da}</p></Explain>
                 </div>
                 {#if obs.length}
-                  <div class="font-mono text-sm">{#each obs as o}<div class="min-h-6">{o.value === null ? 'Ukendt' : formatValue(o.value, o.unit)}</div>{/each}</div>
+                  <div class="font-mono text-sm">{#each obs as o}<div class="min-h-6">{o.value === null ? 'Ukendt' : formatObs(o, o.unit)}</div>{/each}</div>
                   <div class="flex flex-col items-start gap-1">{#each obs as o}<Evidence obs={o} />{/each}</div>
                   <div class="text-sm text-muted-foreground">
                     {#each obs as o}

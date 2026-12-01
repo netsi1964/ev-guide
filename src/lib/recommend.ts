@@ -1,6 +1,6 @@
 // Deterministisk anbefaling jf. PRD-FEAT-002. Samme input + katalogversion = samme resultat.
 import type { CatalogIndex } from './catalog';
-import { variantName } from './catalog';
+import { formatObs, variantName } from './catalog';
 import { applyScenario, deriveWishes, expectedKm } from './profile';
 import { ownershipCost, weightedConsumption, type CarCosts, type CostResult } from './economics';
 import type { Profile, Wish } from './types';
@@ -273,5 +273,5 @@ function recommend2(idx: CatalogIndex, p: Profile, today: string): number {
 function fmt(idx: CatalogIndex, vid: string, facetId: string): string {
   const r = idx.resolve(vid, facetId);
   const unit = idx.facetById.get(facetId)?.unit;
-  return r ? `${typeof r.value === 'number' ? r.value.toLocaleString('da-DK') : String(r.value)}${unit ? ' ' + unit : ''}` : 'ukendt';
+  return r ? formatObs(r.obs, unit) : 'ukendt';
 }

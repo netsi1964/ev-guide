@@ -90,6 +90,7 @@
           "variant_id": { "$ref": "#/definitions/id" },
           "facet_id": { "type": "string" },
           "value": { "type": ["number", "string", "boolean", "null"] },
+          "value_max": { "type": ["number", "null"] },
           "unit": { "type": ["string", "null"] },
           "evidence_kind": { "enum": ["factory", "independent", "estimate", "demo"] },
           "source_id": { "$ref": "#/definitions/id" },

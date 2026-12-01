@@ -85,7 +85,13 @@ export class CatalogIndex {
         EVIDENCE_RANK[a.evidence_kind] - EVIDENCE_RANK[b.evidence_kind] ||
         a.source_id.localeCompare(b.source_id)
     );
-    return { value: list[0].value as number | string | boolean, obs: list[0] };
+    return { value: this.conservative(list[0]), obs: list[0] };
+  }
+
+  /** For et interval den forsigtige ende: laveste værdi, når højere er bedre (rækkevidde), ellers højeste (forbrug, ladetid). */
+  conservative(o: Observation): number | string | boolean {
+    if (!isRange(o)) return o.value as number | string | boolean;
+    return this.facetById.get(o.facet_id)?.direction === 'lower' ? o.value_max! : (o.value as number);
   }
 
   /** Er prisen fra importøren/producenten (eller en myndighed) – ikke fra en prisportal, et medie eller en fanside? */
@@ -117,7 +123,14 @@ export class CatalogIndex {
     if (c.facet_id === 'price_dkk') {
       value = this.price(variantId, today)?.price;
     } else {
-      value = this.resolve(variantId, c.facet_id)?.value;
+      const r = this.resolve(variantId, c.facet_id);
+      value = r?.value;
+      // Et interval, der ligger på begge sider af grænsen, kan hverken bekræfte eller afvise kravet.
+      if (r && isRange(r.obs) && (c.op === 'gte' || c.op === 'lte')) {
+        const [lo, hi, t] = [r.obs.value as number, r.obs.value_max!, Number(c.value)];
+        const verdict: Verdict = c.op === 'gte' ? (lo >= t ? 'pass' : hi < t ? 'fail' : 'unknown') : hi <= t ? 'pass' : lo > t ? 'fail' : 'unknown';
+        return { verdict, value };
+      }
     }
     if (value === undefined) return { verdict: 'unknown' };
     switch (c.op) {
@@ -131,6 +144,17 @@ export class CatalogIndex {
         return { verdict: value === true ? 'pass' : 'fail', value };
     }
   }
+}
+
+/** Har observationen et interval (value = nedre, value_max = øvre grænse)? */
+export function isRange(o: Observation): boolean {
+  return typeof o.value === 'number' && typeof o.value_max === 'number' && o.value_max > o.value;
+}
+
+/** Viser en observation – et interval som «523–625 km». */
+export function formatObs(o: Observation, unit: string | null | undefined): string {
+  if (!isRange(o)) return formatValue(o.value, unit);
+  return `${(o.value as number).toLocaleString('da-DK')}–${o.value_max!.toLocaleString('da-DK')}${unit ? ' ' + unit : ''}`;
 }
 
 export function formatValue(v: number | string | boolean | null | undefined, unit: string | null | undefined): string {

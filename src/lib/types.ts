@@ -58,6 +58,8 @@ export interface Observation {
   variant_id: string;
   facet_id: string;
   value: number | string | boolean | null;
+  /** Øvre grænse, når kilden kun oplyser et interval (fx WLTP 523–625 km). `value` er så den nedre grænse. */
+  value_max?: number | null;
   unit: string | null;
   evidence_kind: EvidenceKind;
   source_id: string;

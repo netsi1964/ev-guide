@@ -2,7 +2,7 @@
   import PriceSource from '../components/PriceSource.svelte';
   import { router } from '../lib/router.svelte';
   import { app, catalog, idx, today } from '../lib/state.svelte';
-  import { dkk, formatValue, variantName } from '../lib/catalog';
+  import { dkk, formatObs, variantName } from '../lib/catalog';
   import { costFor, currentCarCosts, recommend } from '../lib/recommend';
   import { ownershipCost } from '../lib/economics';
   import { applyScenario, expectedKm } from '../lib/profile';
@@ -56,7 +56,7 @@
   const rows = $derived(
     catalog.facets.map((f) => {
       const cells = ids.map((id) => idx.resolve(id, f.facet_id, false));
-      const vals = cells.map((c) => (c ? String(c.value) : 'Ukendt'));
+      const vals = cells.map((c) => (c ? formatObs(c.obs, null) : 'Ukendt'));
       const differs = new Set(vals).size > 1;
       const methods = new Set(cells.filter(Boolean).map((c) => `${c!.obs.evidence_kind}|${JSON.stringify(c!.obs.context)}`));
       return { f, cells, differs, methodDiff: methods.size > 1 };
@@ -161,7 +161,7 @@
               {#each r.cells as c}
                 <td class="px-4 py-3">
                   {#if c}
-                    <div class="flex flex-wrap items-center gap-2"><span class="font-mono">{formatValue(c.value, null)}</span> <Evidence obs={c.obs} /></div>
+                    <div class="flex flex-wrap items-center gap-2"><span class="font-mono">{formatObs(c.obs, null)}</span> <Evidence obs={c.obs} /></div>
                     {#if r.methodDiff}<div class="mt-1 text-xs opacity-80">Metode: {Object.entries(c.obs.context).map(([k, v]) => `${k}=${v}`).join(', ') || 'ikke angivet'}</div>{/if}
                   {:else}
                     <Unknown />

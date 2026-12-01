@@ -1,6 +1,6 @@
 <script lang="ts">
   import { idx, today } from '../lib/state.svelte';
-  import { dkk, variantName, formatValue, drivetrainLabel } from '../lib/catalog';
+  import { dkk, variantName, formatObs, drivetrainLabel } from '../lib/catalog';
   import { Badge } from '$lib/components/ui/badge';
   import { Button } from '$lib/components/ui/button';
   import CarImage from './CarImage.svelte';
@@ -38,7 +38,7 @@
         {@const r = idx.resolve(id, k)}
         <div>
           <dt class="text-xs text-muted-foreground" title={f?.label_da}>{label}</dt>
-          <dd class="m-0 font-mono text-sm {r ? 'text-foreground' : 'text-unknown-foreground'}">{r ? formatValue(r.value, f?.unit) : 'Ukendt'}</dd>
+          <dd class="m-0 font-mono text-sm {r ? 'text-foreground' : 'text-unknown-foreground'}">{r ? formatObs(r.obs, f?.unit) : 'Ukendt'}</dd>
         </div>
       {/each}
     </dl>

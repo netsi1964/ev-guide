@@ -1,6 +1,6 @@
 // Prompt til "Åbn sammenligning i ChatGPT". Skabelonen ligger i prompts/compare-prompt.md.
 import type { CatalogIndex } from './catalog';
-import { variantName } from './catalog';
+import { isRange, variantName } from './catalog';
 import { costFor, recommend } from './recommend';
 import { deriveWishes, expectedKm } from './profile';
 import type { Profile } from './types';
@@ -45,7 +45,8 @@ export function comparePayload(idx: CatalogIndex, ids: string[], p: Profile, tod
       const r = idx.resolve(id, f.facet_id, false);
       if (!r) continue;
       const ctx = Object.entries(r.obs.context).map(([k, x]) => `${k}=${x}`).join(', ');
-      facts[f.unit ? `${f.label_da} (${f.unit})` : f.label_da] = [r.value, r.obs.evidence_kind, ref(r.obs.source_id), r.obs.checked_at.slice(0, 10), ctx || null, r.obs.applicability];
+      const value = isRange(r.obs) ? `${r.obs.value}–${r.obs.value_max} (interval)` : r.value;
+      facts[f.unit ? `${f.label_da} (${f.unit})` : f.label_da] = [value, r.obs.evidence_kind, ref(r.obs.source_id), r.obs.checked_at.slice(0, 10), ctx || null, r.obs.applicability];
     }
     const blocked = rec.blocked.find((b) => b.variant_id === id);
     const undoc = rec.undocumented_only.find((b) => b.variant_id === id);

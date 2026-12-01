@@ -34,6 +34,23 @@
   "observations": [
     {
       "variant_id": "bmw-i5-edrive40-81-2kwh",
+      "facet_id": "range_wltp_km",
+      "value": 523,
+      "value_max": 625,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-i5-spec",
+      "checked_at": "2026-12-01T08:26:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval for i5 Sedan afhængigt af udstyr og dæk."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "bmw-i5-edrive40-81-2kwh",
       "facet_id": "trunk_l",
       "value": 490,
       "unit": "l",

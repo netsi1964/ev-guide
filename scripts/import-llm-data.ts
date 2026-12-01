@@ -108,7 +108,15 @@ for (const fam of families.values()) {
       : null;
     if (why) report.push(`${fam.family}: ${o.facet_id} for ${o.variant_id} fjernet – ${why}`);
     return !why;
-  }).map((o: any) => ({ ...o, unit: facets.get(o.facet_id).unit ?? null, context: o.context ?? {} }));
+  }).map((o: any) => {
+    const out = { ...o, unit: facets.get(o.facet_id).unit ?? null, context: o.context ?? {} };
+    // Interval: behold kun en gyldig øvre grænse (tal og større end value).
+    if (out.value_max == null || typeof out.value !== 'number' || !(out.value_max > out.value)) {
+      if (out.value_max != null) report.push(`${fam.family}: ugyldigt interval for ${o.facet_id} på ${o.variant_id} – øvre grænse fjernet`);
+      delete out.value_max;
+    }
+    return out;
+  });
 
   const used = new Set([...offers, ...observations].map((x: any) => x.source_id));
   for (const s of fam.sources ?? []) {
