@@ -1,0 +1,475 @@
+{
+  "family": "tesla-model-y",
+  "variants": [
+    {
+      "variant_id": "tesla-model-y-rwd",
+      "market": "DK",
+      "brand": "Tesla",
+      "model": "Model Y",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Baghjulstræk",
+      "battery_key": "ukendt",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-rwd",
+      "market": "DK",
+      "brand": "Tesla",
+      "model": "Model Y",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Premium Long Range Baghjulstræk",
+      "battery_key": "ukendt",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-awd",
+      "market": "DK",
+      "brand": "Tesla",
+      "model": "Model Y",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Premium Long Range Firehjulstræk",
+      "battery_key": "ukendt",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "tesla-model-y-performance-awd",
+      "market": "DK",
+      "brand": "Tesla",
+      "model": "Model Y",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Performance Firehjulstræk",
+      "battery_key": "ukendt",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "tesla-model-y-rwd-list",
+      "variant_id": "tesla-model-y-rwd",
+      "kind": "list",
+      "price_dkk": 304990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift, aflæst i Teslas danske konfigurator ifølge TeslaTips.dk (9. oktober 2026) og Teslahub.dk (15. november 2026); ikke aflæst direkte hos Tesla. Det fremgår ikke, om levering (4.680 kr.) er med. Tesla ændrer priser uden varsel. Indbytningsbonus på 25.000 kr. (til 2026-12-31) er ikke medregnet.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z"
+    },
+    {
+      "offer_id": "tesla-model-y-premium-long-range-rwd-list",
+      "variant_id": "tesla-model-y-premium-long-range-rwd",
+      "kind": "list",
+      "price_dkk": 364990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift, aflæst i Teslas danske konfigurator ifølge TeslaTips.dk (9. oktober 2026) og Teslahub.dk (15. november 2026); ikke aflæst direkte hos Tesla. Det fremgår ikke, om levering (4.680 kr.) er med. Tesla ændrer priser uden varsel.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z"
+    },
+    {
+      "offer_id": "tesla-model-y-premium-long-range-awd-list",
+      "variant_id": "tesla-model-y-premium-long-range-awd",
+      "kind": "list",
+      "price_dkk": 404990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift, aflæst i Teslas danske konfigurator ifølge TeslaTips.dk (9. oktober 2026) og Teslahub.dk (15. november 2026); ikke aflæst direkte hos Tesla. Det fremgår ikke, om levering (4.680 kr.) er med. Tesla ændrer priser uden varsel. Syv sæder koster 18.000 kr. ekstra.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z"
+    },
+    {
+      "offer_id": "tesla-model-y-performance-awd-list",
+      "variant_id": "tesla-model-y-performance-awd",
+      "kind": "list",
+      "price_dkk": 494990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift, aflæst i Teslas danske konfigurator ifølge TeslaTips.dk (9. oktober 2026) og Teslahub.dk (15. november 2026); ikke aflæst direkte hos Tesla. Det fremgår ikke, om levering (4.680 kr.) er med. Tesla ændrer priser uden varsel.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "tesla-model-y-rwd",
+      "facet_id": "range_wltp_km",
+      "value": 525,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Standardhjul. WLTP-tal fra Teslas konfigurator gengivet af TeslaTips.dk (9. oktober 2026)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-rwd",
+      "facet_id": "range_wltp_km",
+      "value": 609,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-tesla-official-intro-modely",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "19\" standardhjul, Teslas danske introside (opdateret april 2026). TeslaTips.dk angiver 603 km fra konfiguratoren i oktober 2026."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-awd",
+      "facet_id": "range_wltp_km",
+      "value": 622,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "5 sæder og 19\" fælge; 600 km med 20\" fælge eller 7 sæder. WLTP-tal fra Teslas konfigurator gengivet af TeslaTips.dk (9. oktober 2026)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-performance-awd",
+      "facet_id": "range_wltp_km",
+      "value": 580,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "21\" fælge. WLTP-tal fra Teslas konfigurator gengivet af TeslaTips.dk (9. oktober 2026)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-rwd",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Oplyst for alle danske Model Y-varianter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-rwd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængertræk er inkluderet i prisen ifølge kilden."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-rwd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-rwd",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Tesla oplyser ikke batterikapaciteten."
+      },
+      "applicability": "exact",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "tesla-model-y-rwd",
+      "facet_id": "dc_10_80_min",
+      "value": null,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Tesla oplyser ikke ladetid 10–80 %."
+      },
+      "applicability": "exact",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-rwd",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Oplyst for alle danske Model Y-varianter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-rwd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængertræk er inkluderet i prisen ifølge kilden."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-rwd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-rwd",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Tesla oplyser ikke batterikapaciteten."
+      },
+      "applicability": "exact",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-rwd",
+      "facet_id": "dc_10_80_min",
+      "value": null,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Tesla oplyser ikke ladetid 10–80 %."
+      },
+      "applicability": "exact",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Oplyst for alle danske Model Y-varianter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-awd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængertræk er inkluderet i prisen ifølge kilden."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-awd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "7 sæder kan tilvælges (+18.000 kr.)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-awd",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Tesla oplyser ikke batterikapaciteten."
+      },
+      "applicability": "exact",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-awd",
+      "facet_id": "dc_10_80_min",
+      "value": null,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Tesla oplyser ikke ladetid 10–80 %."
+      },
+      "applicability": "exact",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "tesla-model-y-performance-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Oplyst for alle danske Model Y-varianter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-performance-awd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængertræk er inkluderet i prisen ifølge kilden."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-performance-awd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-performance-awd",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Tesla oplyser ikke batterikapaciteten."
+      },
+      "applicability": "exact",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "tesla-model-y-performance-awd",
+      "facet_id": "dc_10_80_min",
+      "value": null,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-teslatips-modely-2026",
+      "checked_at": "2026-12-01T08:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Tesla oplyser ikke ladetid 10–80 %."
+      },
+      "applicability": "exact",
+      "missing_reason": "not_published"
+    }
+  ]
+}

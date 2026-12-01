@@ -648,6 +648,33 @@
     "scope": "Dansk instruktionsbog for Model 3 (2024+): anhængervægt. Ikke efterprøvet her."
   },
   {
+    "source_id": "src-tesla-official-intro-modely",
+    "url": "https://www.tesla.com/da_dk/learn/introducing-new-model-y",
+    "publisher": "Tesla Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Teslas danske introduktion af den nye Model Y (opdateret april 2026): WLTP for Premium Long Range Baghjulstræk. Indsamlet af en anden LLM; ikke efterprøvet her."
+  },
+  {
+    "source_id": "src-teslahub-modely",
+    "url": "https://teslahub.dk/modeller/model-y/",
+    "publisher": "Teslahub.dk",
+    "kind": "editorial",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk uafhængig Tesla-side (ikke Tesla): priser og WLTP for Model Y, opdateret november 2026; bekræfter priserne fra TeslaTips.dk. Sekundær kilde; ikke efterprøvet her."
+  },
+  {
+    "source_id": "src-teslatips-modely-2026",
+    "url": "https://teslatips.dk/model-y/",
+    "publisher": "TeslaTips.dk",
+    "kind": "editorial",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk uafhængig Tesla-side (ikke Tesla): priser, WLTP-rækkevidde, anhængervægt og sæder for Model Y, oplyst som aflæst i Teslas danske konfigurator 9. oktober 2026. Sekundær kilde, brugt fordi tesla.com afviser automatisk adgang. Indsamlet af en anden LLM; ikke efterprøvet her."
+  },
+  {
     "source_id": "src-toyota-bz4x-priser",
     "url": "https://www.toyota.dk/nye-biler/bz4x/priser",
     "publisher": "Toyota Danmark",
