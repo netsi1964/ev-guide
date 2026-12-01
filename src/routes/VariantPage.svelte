@@ -12,6 +12,7 @@
   import CompareToggle from '../components/CompareToggle.svelte';
   import CarImage from '../components/CarImage.svelte';
   import PriceSource from '../components/PriceSource.svelte';
+  import VideoLinks from '../components/VideoLinks.svelte';
 
   let { id }: { id: string } = $props();
   const v = $derived(idx.variant(id));
@@ -81,6 +82,7 @@
             {#each cost.notes as n}<p class="my-2 flex gap-2 rounded-md bg-warning-bg px-3 py-2 text-sm text-warning-foreground"><TriangleAlert class="mt-0.5 size-4 shrink-0" aria-hidden="true" /> {n}</p>{/each}
           {:else}<p class="text-muted-foreground">{cost?.notes.join(' ')}</p>{/if}
         </section>
+        <VideoLinks brand={v.brand} model={v.model} />
       </div>
     </div>
 
