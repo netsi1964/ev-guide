@@ -1,5 +1,86 @@
 [
   {
+    "source_id": "src-bilmo-bmw-i3",
+    "url": "https://bilmo.dk/bmw/i3/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke BMW): «Pris fra, inkl. levering», WLTP-rækkevidde, effekt og netto-batteri pr. variant for BMW i3 (modelår 2027); forbrug, ladning og bagagerum kun for den fremhævede variant. Ingen prisdato på siden."
+  },
+  {
+    "source_id": "src-bilmo-bmw-i5",
+    "url": "https://bilmo.dk/bmw/i5/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke BMW): «Pris fra, inkl. levering», WLTP-rækkevidde, effekt og netto-batteri pr. variant for BMW i5 (modelår 2027); forbrug, ladning og bagagerum kun for den fremhævede variant. Ingen prisdato på siden."
+  },
+  {
+    "source_id": "src-bilmo-bmw-i5-touring",
+    "url": "https://bilmo.dk/bmw/i5-touring/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke BMW): «Pris fra, inkl. levering», WLTP-rækkevidde, effekt og netto-batteri pr. variant for BMW i5 Touring (modelår 2027); forbrug, ladning og bagagerum kun for den fremhævede variant. Ingen prisdato på siden."
+  },
+  {
+    "source_id": "src-bilmo-bmw-i7",
+    "url": "https://bilmo.dk/bmw/i7/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke BMW): «Pris fra, inkl. levering», WLTP-rækkevidde, effekt og netto-batteri pr. variant for BMW i7 (modelår 2027); forbrug, ladning og bagagerum kun for den fremhævede variant. Ingen prisdato på siden."
+  },
+  {
+    "source_id": "src-bilmo-bmw-ix",
+    "url": "https://bilmo.dk/bmw/ix/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke BMW): «Pris fra, inkl. levering», WLTP-rækkevidde, effekt og netto-batteri pr. variant for BMW iX (modelår 2027); forbrug, ladning og bagagerum kun for den fremhævede variant. Ingen prisdato på siden."
+  },
+  {
+    "source_id": "src-bilmo-bmw-ix1",
+    "url": "https://bilmo.dk/bmw/ix1/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke BMW): «Pris fra, inkl. levering», WLTP-rækkevidde, effekt og netto-batteri pr. variant for BMW iX1 (modelår 2027); forbrug, ladning og bagagerum kun for den fremhævede variant. Ingen prisdato på siden."
+  },
+  {
+    "source_id": "src-bilmo-bmw-ix2",
+    "url": "https://bilmo.dk/bmw/ix2/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke BMW): «Pris fra, inkl. levering», WLTP-rækkevidde, effekt og netto-batteri pr. variant for BMW iX2 (modelår 2027); forbrug, ladning og bagagerum kun for den fremhævede variant. Ingen prisdato på siden."
+  },
+  {
+    "source_id": "src-bilmo-bmw-ix3",
+    "url": "https://bilmo.dk/bmw/ix3/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke BMW): «Pris fra, inkl. levering», WLTP-rækkevidde, effekt og netto-batteri pr. variant for BMW iX3 (modelår 2026); forbrug, ladning og bagagerum kun for den fremhævede variant. Ingen prisdato på siden."
+  },
+  {
+    "source_id": "src-bilmo-bmw-ix4",
+    "url": "https://bilmo.dk/bmw/ix4/",
+    "publisher": "bilmo.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-01",
+    "scope": "Dansk prisportal (ikke BMW): «Pris fra, inkl. levering», WLTP-rækkevidde, effekt og netto-batteri pr. variant for BMW iX4 (modelår 2027); forbrug, ladning og bagagerum kun for den fremhævede variant. Ingen prisdato på siden."
+  },
+  {
     "source_id": "src-bmw-find-all",
     "url": "https://find.bmw.dk/all",
     "publisher": "BMW Danmark",
