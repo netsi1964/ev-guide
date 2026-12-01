@@ -308,6 +308,10 @@
   {#if p.relaxed.length}<p class="flex flex-wrap items-center gap-2 text-sm">Godkendte lempelser: {p.relaxed.join(', ')} <Button variant="outline" size="sm" onclick={() => (p.relaxed = [])}>Fortryd lempelser</Button></p>{/if}
   {#if rec.coverage.may_change_ranking}<Notice class="mb-6">Manglende oplysninger kan ændre rangeringen.</Notice>{/if}
   {#if rec.primary}
+    <p class="m-0 mb-4 flex flex-wrap items-center gap-3">
+      <Button href="/explore?profil=krav" variant="outline">Se alle {rec.eligible.length} biler, der opfylder dine krav</Button>
+      {#if rec.undocumented_only.length}<a href="/explore?profil=mulig" class="text-sm font-semibold">… og {rec.undocumented_only.length} hvor data mangler</a>{/if}
+    </p>
     {@render candidate(rec.primary, true)}
     {#if rec.alternatives.length}
       <h2>Reelle alternativer</h2>

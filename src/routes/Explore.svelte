@@ -1,6 +1,9 @@
 <script lang="ts">
   import { router } from '../lib/router.svelte';
-  import { catalog, idx, today } from '../lib/state.svelte';
+  import { app, catalog, idx, today } from '../lib/state.svelte';
+  import { recommend } from '../lib/recommend';
+  import { deriveWishes } from '../lib/profile';
+  import UserRound from '@lucide/svelte/icons/user-round';
   import { variantName } from '../lib/catalog';
   import type { Criterion, Facet } from '../lib/types';
   import X from '@lucide/svelte/icons/x';
@@ -28,7 +31,17 @@
   ];
   const params = $derived(router.params);
   const q = $derived(params.get('q') ?? '');
-  const sort = $derived(params.get('sort') ?? 'price');
+
+  // Min profil: «krav» = kun biler, der dokumenteret opfylder de hårde krav; «mulig» = også dem, hvor data mangler.
+  // Profilen selv ligger kun i browseren; et delt link med ?profil=… bruger modtagerens egen profil.
+  const profileMode = $derived((['krav', 'mulig'] as const).find((m) => m === params.get('profil')) ?? null);
+  const wishes = $derived(deriveWishes($state.snapshot(app.profile) as typeof app.profile));
+  const hasProfile = $derived(wishes.hard.length + wishes.prefs.length > 0);
+  const rec = $derived(profileMode ? recommend(idx, $state.snapshot(app.profile) as typeof app.profile, today, false) : null);
+  const fit = $derived(new Map((rec?.eligible ?? []).map((c) => [c.variant_id, c])));
+  const undocumented = $derived(new Map((rec?.undocumented_only ?? []).map((b) => [b.variant_id, b])));
+  const sort = $derived(params.get('sort') ?? (profileMode ? 'match' : 'price'));
+  const sorts = $derived(profileMode ? [{ value: 'match', label: 'Bedst match til mit behov' }, ...SORTS] : SORTS);
   const priceMax = $derived(params.get('price') ? Number(params.get('price')) : null);
 
   const filterable = catalog.facets.filter((f) => f.filterable);
@@ -47,6 +60,12 @@
   /** Aktive filtre fra URL. Enum: komma-separeret (ELLER inden for gruppen). */
   const active = $derived.by(() => {
     const out: { key: string; label: string; test: (id: string) => 'pass' | 'fail' | 'unknown' }[] = [];
+    if (profileMode && rec)
+      out.push({
+        key: 'profil',
+        label: profileMode === 'krav' ? `Opfylder mine krav (${wishes.hard.length})` : `Opfylder mine krav eller ukendt (${wishes.hard.length})`,
+        test: (id) => (fit.has(id) ? 'pass' : undocumented.has(id) ? (profileMode === 'mulig' ? 'pass' : 'unknown') : 'fail'),
+      });
     if (priceMax)
       out.push({
         key: 'price',
@@ -107,7 +126,10 @@
     const ids = [...result.pass];
     const price = (id: string) => idx.price(id, today)?.price ?? Infinity;
     const winter = (id: string) => (idx.resolve(id, 'range_winter_km')?.value as number) ?? -1;
+    const monthly = (id: string) => fit.get(id)?.cost?.monthly ?? Infinity;
+    const score = (id: string) => fit.get(id)?.score ?? -1;
     ids.sort((a, b) => {
+      if (sort === 'match') return score(b) - score(a) || monthly(a) - monthly(b) || price(a) - price(b) || a.localeCompare(b);
       if (sort === 'price_desc') return price(b) - price(a) || a.localeCompare(b);
       if (sort === 'winter') return winter(b) - winter(a) || a.localeCompare(b);
       if (sort === 'name') return variantName(idx.variant(a)!).localeCompare(variantName(idx.variant(b)!), 'da');
@@ -142,6 +164,15 @@
   function enumValues(f: Facet): string[] {
     return [...new Set(catalog.observations.filter((o) => o.facet_id === f.facet_id && o.value !== null).map((o) => String(o.value)))].sort();
   }
+  /** Kort forklaring på kortet, når profilen bruges. */
+  function matchNote(id: string): string {
+    if (!profileMode) return '';
+    const c = fit.get(id);
+    if (c) return c.total_prefs ? `Match: ${Math.round(c.score * 100)} % · ${c.assessed} af ${c.total_prefs} ønsker kan vurderes${c.cost ? ` · ca. ${Math.round(c.cost.monthly).toLocaleString('da-DK')} kr./md.` : ''}` : 'Opfylder dine krav';
+    const u = undocumented.get(id);
+    return u ? `Ukendt: ${u.undocumented.map((w) => w.label_da).join('; ')}` : '';
+  }
+
   let copied = $state(false);
   async function copy() {
     try {
@@ -202,6 +233,30 @@
           <Button variant="outline" size="sm" onclick={copy}>{copied ? 'Link kopieret' : 'Kopiér link'}</Button>
         </div>
       </div>
+      <section aria-labelledby="mine" class="grid gap-3 rounded-md border bg-surface-low p-4">
+        <h3 id="mine" class="m-0 flex items-center gap-2 text-base font-semibold"><UserRound class="size-4" aria-hidden="true" /> Mit behov</h3>
+        {#if hasProfile}
+          <div class="flex min-h-11 items-center gap-3">
+            <Checkbox id="profil" checked={!!profileMode} onCheckedChange={(c) => set('profil', c ? 'krav' : null)} />
+            <Label for="profil">Vis kun biler, der opfylder mine krav</Label>
+          </div>
+          {#if profileMode}
+            <div class="flex min-h-11 items-center gap-3 pl-8">
+              <Checkbox id="profil-mulig" checked={profileMode === 'mulig'} onCheckedChange={(c) => set('profil', c ? 'mulig' : 'krav')} />
+              <Label for="profil-mulig" class="font-normal">Medtag biler, hvor data mangler</Label>
+            </div>
+          {/if}
+          {#if wishes.hard.length}
+            <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0" aria-label="Mine krav">{#each wishes.hard as h}<li><Badge variant="outline">{h.label_da}</Badge></li>{/each}</ul>
+          {:else}
+            <p class="m-0 text-sm text-muted-foreground">Du har ingen hårde krav – kun ønsker. Sortér efter «Bedst match» for at bruge dem.</p>
+          {/if}
+          <a href="/find" class="text-sm font-semibold">Ret mit behov</a>
+        {:else}
+          <p class="m-0 text-sm text-muted-foreground">Beskriv dit behov (kørsel, opladning, plads og budget), så kan du filtrere og sortere efter det.</p>
+          <Button href="/find" variant="outline" size="sm" class="justify-self-start">Find min bil</Button>
+        {/if}
+      </section>
       <div class="grid gap-1.5">
         <Label for="q" class="font-semibold">Søg mærke eller model</Label>
         <Input id="q" type="search" placeholder="Fx Ioniq 5, Škoda" value={q} onValueChange={(v) => set('q', v)} />
@@ -232,7 +287,7 @@
       <h2 id="res" class="m-0 tabular-nums" aria-live="polite">{sorted.length} resultater</h2>
       <div class="flex items-center gap-3">
         <Label for="sort" class="font-semibold">Sortér</Label>
-        <Select id="sort" value={sort} onValueChange={(v) => set('sort', v)} class="min-w-52" items={SORTS} />
+        <Select id="sort" value={sort} onValueChange={(v) => set('sort', v)} class="min-w-52" items={sorts} />
       </div>
     </div>
     {#if active.length}
@@ -251,7 +306,7 @@
       <Notice tone="info" role="status">{result.unknownOnly} bil(er) udelukkes alene fordi en filterværdi er ukendt (ikke fordi de fejler filteret).</Notice>
     {/if}
     {#if sorted.length}
-      <div class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,300px),1fr))] gap-6 max-sm:gap-4">{#each sorted as id (id)}<CarCard {id} />{/each}</div>
+      <div class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,300px),1fr))] gap-6 max-sm:gap-4">{#each sorted as id (id)}<CarCard {id} note={matchNote(id)} />{/each}</div>
     {:else}
       <Card.Root role="status" class="text-base">
         <Card.Content>
