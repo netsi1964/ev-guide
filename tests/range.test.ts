@@ -32,3 +32,13 @@ describe('intervaller', () => {
     expect(ev('lte', 'consumption_mixed', 14)).toBe('fail');
   });
 });
+
+describe('værdier for hele modellen', () => {
+  const o = { ...obs('trunk_l', 450, null), applicability: 'model_level' } as Observation;
+  const idx = new CatalogIndex({ variants: [], images: [], offers: [], sources: [], observations: [o], facets: [{ facet_id: 'trunk_l', type: 'number', unit: 'l', direction: 'higher' }] } as unknown as Catalog);
+  it('bekræfter kun et krav, når brugeren har valgt det', () => {
+    const c = { facet_id: 'trunk_l', op: 'gte', value: 400 } as never;
+    expect(idx.evaluate('v', c, '2026-12-01').verdict).toBe('unknown');
+    expect(idx.evaluate('v', c, '2026-12-01', { modelLevel: true }).verdict).toBe('pass');
+  });
+});

@@ -4,6 +4,7 @@
   import { recommend } from '../lib/recommend';
   import { deriveWishes } from '../lib/profile';
   import UserRound from '@lucide/svelte/icons/user-round';
+  import * as RadioGroup from '$lib/components/ui/radio-group';
   import { variantName } from '../lib/catalog';
   import type { Criterion, Facet } from '../lib/types';
   import X from '@lucide/svelte/icons/x';
@@ -32,12 +33,18 @@
   const params = $derived(router.params);
   const q = $derived(params.get('q') ?? '');
 
-  // Min profil: «krav» = kun biler, der dokumenteret opfylder de hårde krav; «mulig» = også dem, hvor data mangler.
+  // Min profil: «krav» = kun biler, der dokumenteret opfylder de hårde krav for den konkrete variant;
+  // «model» = værdier for hele modellen tæller også; «mulig» = også biler, hvor data mangler.
   // Profilen selv ligger kun i browseren; et delt link med ?profil=… bruger modtagerens egen profil.
-  const profileMode = $derived((['krav', 'mulig'] as const).find((m) => m === params.get('profil')) ?? null);
+  const PROFILE_MODES = [
+    { value: 'krav', label: 'Dokumenteret for varianten', hint: 'Kun værdier for præcis denne variant tæller.' },
+    { value: 'model', label: 'Godtag værdier for hele modellen', hint: 'Fx bagagerum oplyst for modellen. Mærkes på kortet.' },
+    { value: 'mulig', label: 'Medtag biler, hvor data mangler', hint: 'Også biler, hvor et krav ikke kan afgøres.' },
+  ] as const;
+  const profileMode = $derived(PROFILE_MODES.find((m) => m.value === params.get('profil'))?.value ?? null);
   const wishes = $derived(deriveWishes($state.snapshot(app.profile) as typeof app.profile));
   const hasProfile = $derived(wishes.hard.length + wishes.prefs.length > 0);
-  const rec = $derived(profileMode ? recommend(idx, $state.snapshot(app.profile) as typeof app.profile, today, false) : null);
+  const rec = $derived(profileMode ? recommend(idx, $state.snapshot(app.profile) as typeof app.profile, today, false, { modelLevel: profileMode !== 'krav' }) : null);
   const fit = $derived(new Map((rec?.eligible ?? []).map((c) => [c.variant_id, c])));
   const undocumented = $derived(new Map((rec?.undocumented_only ?? []).map((b) => [b.variant_id, b])));
   const sort = $derived(params.get('sort') ?? (profileMode ? 'match' : 'price'));
@@ -63,7 +70,7 @@
     if (profileMode && rec)
       out.push({
         key: 'profil',
-        label: profileMode === 'krav' ? `Opfylder mine krav (${wishes.hard.length})` : `Opfylder mine krav eller ukendt (${wishes.hard.length})`,
+        label: `Mine krav (${wishes.hard.length}) · ${profileMode === 'krav' ? 'dokumenteret for varianten' : profileMode === 'model' ? 'inkl. værdier for modellen' : 'inkl. ukendt'}`,
         test: (id) => (fit.has(id) ? 'pass' : undocumented.has(id) ? (profileMode === 'mulig' ? 'pass' : 'unknown') : 'fail'),
       });
     if (priceMax)
@@ -168,7 +175,10 @@
   function matchNote(id: string): string {
     if (!profileMode) return '';
     const c = fit.get(id);
-    if (c) return c.total_prefs ? `Match: ${Math.round(c.score * 100)} % · ${c.assessed} af ${c.total_prefs} ønsker kan vurderes${c.cost ? ` · ca. ${Math.round(c.cost.monthly).toLocaleString('da-DK')} kr./md.` : ''}` : 'Opfylder dine krav';
+    if (c) {
+      const base = c.total_prefs ? `Match: ${Math.round(c.score * 100)} % · ${c.assessed} af ${c.total_prefs} ønsker kan vurderes${c.cost ? ` · ca. ${Math.round(c.cost.monthly).toLocaleString('da-DK')} kr./md.` : ''}` : 'Opfylder dine krav';
+      return c.model_level_only?.length ? `${base}\nKun bekræftet for modellen: ${c.model_level_only.map((w) => w.label_da).join('; ')}` : base;
+    }
     const u = undocumented.get(id);
     return u ? `Ukendt: ${u.undocumented.map((w) => w.label_da).join('; ')}` : '';
   }
@@ -241,10 +251,14 @@
             <Label for="profil">Vis kun biler, der opfylder mine krav</Label>
           </div>
           {#if profileMode}
-            <div class="flex min-h-11 items-center gap-3 pl-8">
-              <Checkbox id="profil-mulig" checked={profileMode === 'mulig'} onCheckedChange={(c) => set('profil', c ? 'mulig' : 'krav')} />
-              <Label for="profil-mulig" class="font-normal">Medtag biler, hvor data mangler</Label>
-            </div>
+            <RadioGroup.Root value={profileMode} onValueChange={(v: string | null) => v && set('profil', v)} aria-label="Hvor sikkert skal kravene være dokumenteret?" class="gap-1 pl-8">
+              {#each PROFILE_MODES as m}
+                <div class="flex items-start gap-3 py-1">
+                  <RadioGroup.Item value={m.value} id="profil-{m.value}" class="mt-0.5" />
+                  <Label for="profil-{m.value}" class="block leading-5 font-normal">{m.label}<span class="block text-xs text-muted-foreground">{m.hint}</span></Label>
+                </div>
+              {/each}
+            </RadioGroup.Root>
           {/if}
           {#if wishes.hard.length}
             <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0" aria-label="Mine krav">{#each wishes.hard as h}<li><Badge variant="outline">{h.label_da}</Badge></li>{/each}</ul>

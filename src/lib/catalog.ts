@@ -118,12 +118,16 @@ export class CatalogIndex {
     };
   }
 
-  evaluate(variantId: string, c: Criterion, today: string): { verdict: Verdict; value?: number | string | boolean } {
+  /**
+   * Vurderer et krav. Som udgangspunkt tæller kun værdier for den konkrete variant (exact/equivalent).
+   * Med modelLevel tæller også værdier, der gælder hele modellen – brugeren skal have valgt det aktivt.
+   */
+  evaluate(variantId: string, c: Criterion, today: string, opts: { modelLevel?: boolean } = {}): { verdict: Verdict; value?: number | string | boolean } {
     let value: number | string | boolean | undefined;
     if (c.facet_id === 'price_dkk') {
       value = this.price(variantId, today)?.price;
     } else {
-      const r = this.resolve(variantId, c.facet_id);
+      const r = this.resolve(variantId, c.facet_id, !opts.modelLevel);
       value = r?.value;
       // Et interval, der ligger på begge sider af grænsen, kan hverken bekræfte eller afvise kravet.
       if (r && isRange(r.obs) && (c.op === 'gte' || c.op === 'lte')) {

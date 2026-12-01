@@ -19,6 +19,8 @@ export interface Candidate {
   compromises: string[];
   checks: string[];
   role?: string;
+  /** Krav, der kun er opfyldt med en værdi for hele modellen (kun med modelLevel). */
+  model_level_only?: Wish[];
 }
 
 export interface Blocked {
@@ -128,7 +130,7 @@ function scorePref(idx: CatalogIndex, vid: string, w: Wish): number | null {
   return idx.evaluate(vid, w, '9999-12-31').verdict === 'pass' ? 1 : 0;
 }
 
-export function recommend(idx: CatalogIndex, p: Profile, today: string, suggest = true): Recommendation {
+export function recommend(idx: CatalogIndex, p: Profile, today: string, suggest = true, opts: { modelLevel?: boolean } = {}): Recommendation {
   const { hard, prefs } = deriveWishes(p);
   const variants = idx.catalog.variants.filter((v) => v.status === 'active' && v.order_status !== 'discontinued');
   const eligible: Candidate[] = [];
@@ -139,10 +141,12 @@ export function recommend(idx: CatalogIndex, p: Profile, today: string, suggest 
     if (!idx.price(v.variant_id, today)) continue; // ingen gældende pris
     const failed: Wish[] = [];
     const undocumented: Wish[] = [];
+    const modelOnly: Wish[] = [];
     for (const h of hard) {
-      const e = idx.evaluate(v.variant_id, h, today);
+      const e = idx.evaluate(v.variant_id, h, today, opts);
       if (e.verdict === 'fail') failed.push(h);
       else if (e.verdict === 'unknown') undocumented.push(h);
+      else if (opts.modelLevel && idx.evaluate(v.variant_id, h, today).verdict !== 'pass') modelOnly.push(h);
     }
     if (failed.length) {
       blocked.push({ variant_id: v.variant_id, name: variantName(v), failed, undocumented });
@@ -188,6 +192,7 @@ export function recommend(idx: CatalogIndex, p: Profile, today: string, suggest 
       reasons,
       compromises,
       checks,
+      ...(modelOnly.length ? { model_level_only: modelOnly } : {}),
     });
   }
 

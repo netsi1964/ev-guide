@@ -35,14 +35,14 @@
     <dl class="m-0 grid grid-cols-3 gap-2 border-t pt-3">
       {#each keys as [k, label]}
         {@const f = idx.facetById.get(k)}
-        {@const r = idx.resolve(id, k)}
+        {@const r = idx.resolve(id, k, false)}
         <div>
           <dt class="text-xs text-muted-foreground" title={f?.label_da}>{label}</dt>
           <dd class="m-0 font-mono text-sm {r ? 'text-foreground' : 'text-unknown-foreground'}">{r ? formatObs(r.obs, f?.unit) : 'Ukendt'}</dd>
         </div>
       {/each}
     </dl>
-    {#if note}<p class="m-0 text-sm">{note}</p>{/if}
+    {#if note}<p class="m-0 text-sm whitespace-pre-line">{note}</p>{/if}
     <div class="mt-auto flex flex-wrap items-center gap-2 pt-2">
       <CompareToggle {id} wide />
       <Button variant="link" href="/variant/{id}">Detaljer</Button>
