@@ -4,10 +4,10 @@
 //   dist-artifact/page.html   – siden (uden <html>/<head>/<body>; Artifact-værten lægger skelettet om), JS og CSS inlinet
 //   dist-artifact/catalog.json – data; kan udgives alene, når kun data er ændret
 //   dist-artifact/assets/*     – skrifttyper
-//   dist-artifact/images/**    – bilfotos
+//   dist-artifact/images/**    – bilfotos, hentet fra kilden (Wikimedia Commons) ved byggetid; cache i .cache/images/
 //   dist-artifact/files.json   – oversigt over filer, der skal udgives ved siden af page.html
 import { execFileSync } from 'node:child_process';
-import { copyFileSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
 const root = join(import.meta.dirname, '..');
@@ -18,7 +18,35 @@ run('npx', ['tsx', 'scripts/build-catalog.ts']);
 rmSync(out, { recursive: true, force: true });
 run('npx', ['vite', 'build', '--mode', 'artifact']);
 
-copyFileSync(join(root, 'src/generated/catalog.json'), join(out, 'catalog.json'));
+// Fotos ligger ikke i repo'et (kun remote_url). Artifact-sandkassen skal ikke hente fra andre domæner, så
+// fotoene hentes her og lægges ved siden af siden; katalogets kopi peger på de lokale filer.
+const catalog = JSON.parse(readFileSync(join(root, 'src/generated/catalog.json'), 'utf8'));
+const cache = join(root, '.cache/images');
+mkdirSync(cache, { recursive: true });
+mkdirSync(join(out, 'images/models'), { recursive: true });
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+for (const img of catalog.images) {
+  if (!img.remote_url) continue;
+  const ext = (img.remote_url.match(/\.(jpe?g|png|webp)(?:$|\?)/i)?.[1] ?? 'jpg').toLowerCase();
+  const name = `${img.model_key ?? img.variant_id}.${ext}`;
+  const cached = join(cache, name);
+  if (!existsSync(cached) || statSync(cached).size === 0) {
+    for (let attempt = 0; ; attempt++) {
+      const res = await fetch(img.remote_url, { headers: { 'User-Agent': 'ev-guide-catalog/0.1 (artifact build)' } });
+      if (res.ok) {
+        writeFileSync(cached, Buffer.from(await res.arrayBuffer()));
+        break;
+      }
+      if (res.status !== 429 || attempt >= 6) throw new Error(`Kunne ikke hente ${img.remote_url}: HTTP ${res.status}`);
+      await sleep(Number(res.headers.get('retry-after') ?? 0) * 1000 || 10_000 * (attempt + 1));
+    }
+    await sleep(500);
+  }
+  copyFileSync(cached, join(out, 'images/models', name));
+  img.asset_path = `/images/models/${name}`;
+  delete img.remote_url;
+}
+writeFileSync(join(out, 'catalog.json'), JSON.stringify(catalog));
 rmSync(join(out, '_redirects'), { force: true });
 
 const html = readFileSync(join(out, 'index.html'), 'utf8');

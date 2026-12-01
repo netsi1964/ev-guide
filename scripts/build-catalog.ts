@@ -102,7 +102,8 @@ export function validate(c: any, checkAssets = true): string[] {
     if (img.variant_id && !variants.has(img.variant_id)) errors.push(`Billede ${img.image_id}: ukendt variant`);
     if (img.model_key && !modelKeys.has(img.model_key)) errors.push(`Billede ${img.image_id}: ukendt model_key ${img.model_key}`);
     if (!FREE_LICENSE.test(img.rights) && sources.get(img.source_id)?.reuse_status !== 'own_measurement') errors.push(`Billede ${img.image_id}: licens «${img.rights}» er ikke en godkendt fri licens`);
-    if (checkAssets && !existsSync(join(root, 'public', img.asset_path))) errors.push(`Billede ${img.image_id}: filen public${img.asset_path} findes ikke`);
+    if (!img.asset_path && !img.remote_url) errors.push(`Billede ${img.image_id}: asset_path eller remote_url kræves`);
+    if (checkAssets && img.asset_path && !existsSync(join(root, 'public', img.asset_path))) errors.push(`Billede ${img.image_id}: filen public${img.asset_path} findes ikke`);
     const key = `${img.variant_id ?? img.model_key}|${img.view}`;
     if (primary.has(key)) errors.push(`Billede ${img.image_id}: mere end ét ${img.view}-foto for ${key}`);
     primary.add(key);

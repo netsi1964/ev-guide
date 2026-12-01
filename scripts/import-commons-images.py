@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Henter udvalgte modelfotos fra Wikimedia Commons og skriver data/images.json.
+"""Registrerer udvalgte modelfotos fra Wikimedia Commons i data/images.json – uden at gemme billedfiler i repo'et.
 
 Brug:  python3 -I scripts/import-commons-images.py scripts/commons-images.json
 
 Inputfilen mapper model_key -> Commons-filnavn (redaktionelt valgt efter visuel kontrol af generationen).
 Licens og fotograf læses fra Commons' API (extmetadata), så krediteringen altid følger kilden.
 Kun frie licenser (CC BY, CC BY-SA, CC0, public domain) accepteres. Fotos gemmes som WebP 960 px
-i public/images/models/<model_key>.webp og mærkes illustrative (modelniveau, PRD-FEAT-006).
+Fotoet vises direkte fra Commons (remote_url = Commons' miniature i 960 px); Artifact-buildet henter dem ved
+byggetid. Fotos mærkes illustrative (modelniveau, PRD-FEAT-006). «focus_y» (0–1) styrer det lodrette udsnit.
 """
 import io
 import json
@@ -18,7 +19,6 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 UA = {'User-Agent': 'ev-guide-catalog/0.1 (image licensing import; python urllib)'}
@@ -46,13 +46,11 @@ def clean(html: str) -> str:
 
 def main() -> None:
     picks: dict = json.loads(Path(sys.argv[1]).read_text())
-    out_dir = ROOT / 'public' / 'images' / 'models'
-    out_dir.mkdir(parents=True, exist_ok=True)
     records = []
     for key, spec in sorted(picks.items()):
         title = 'File:' + spec['file'].removeprefix('File:')
         q = urllib.parse.urlencode(dict(action='query', format='json', titles=title, prop='imageinfo',
-                                        iiprop='url|extmetadata', iiurlwidth=1280))
+                                        iiprop='url|extmetadata', iiurlwidth=960))
         page = next(iter(json.loads(get('https://commons.wikimedia.org/w/api.php?' + q))['query']['pages'].values()))
         if 'imageinfo' not in page:
             sys.exit(f'{key}: filen {title} findes ikke på Commons')
@@ -64,20 +62,11 @@ def main() -> None:
         if not FREE.match(rights):
             sys.exit(f'{key}: licensen «{rights}» er ikke godkendt')
         artist = clean(md.get('Artist', {}).get('value', '')) or 'Ukendt fotograf'
-        img = Image.open(io.BytesIO(get(info['thumburl']))).convert('RGB')
-        # Beskær til 16:9 omkring midten (justerbar lodret med "focus_y" 0–1) og skalér til 960 px.
-        w, h = img.size
-        target_h = round(w * 9 / 16)
-        if target_h <= h:
-            fy = float(spec.get('focus_y', 0.55))
-            top = min(max(0, round(h * fy - target_h / 2)), h - target_h)
-            img = img.crop((0, top, w, top + target_h))
-        img = img.resize((960, round(960 * img.height / img.width)), Image.LANCZOS)
-        img.save(out_dir / f'{key}.webp', 'WEBP', quality=78, method=6)
         records.append({
             'image_id': f'img-{key}-front',
             'model_key': key,
-            'asset_path': f'/images/models/{key}.webp',
+            'remote_url': info['thumburl'].split('?')[0],  # uden sporingsparametre
+            **({'focus_y': float(spec['focus_y'])} if 'focus_y' in spec else {}),
             'view': 'front',
             'source_id': SOURCE_ID,
             'rights': rights,

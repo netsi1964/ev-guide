@@ -2,7 +2,7 @@
   {
     "image_id": "img-citroen-e-berlingo-front",
     "model_key": "citroen-e-berlingo",
-    "asset_path": "/images/models/citroen-e-berlingo.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Citro%C3%ABn_%C3%AB-Berlingo_Automesse_Ludwigsburg_2024_IMG_1657.jpg/960px-Citro%C3%ABn_%C3%AB-Berlingo_Automesse_Ludwigsburg_2024_IMG_1657.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -15,7 +15,7 @@
   {
     "image_id": "img-citroen-e-c3-front",
     "model_key": "citroen-e-c3",
-    "asset_path": "/images/models/citroen-e-c3.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Citroen_%C3%AB-C3_IMG_4539.jpg/960px-Citroen_%C3%AB-C3_IMG_4539.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -28,7 +28,7 @@
   {
     "image_id": "img-citroen-e-c3-aircross-front",
     "model_key": "citroen-e-c3-aircross",
-    "asset_path": "/images/models/citroen-e-c3-aircross.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Citro%C3%ABn_C3_Aircross_%282024%29_DSC_0591.jpg/960px-Citro%C3%ABn_C3_Aircross_%282024%29_DSC_0591.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -41,7 +41,7 @@
   {
     "image_id": "img-citroen-e-c5-aircross-front",
     "model_key": "citroen-e-c5-aircross",
-    "asset_path": "/images/models/citroen-e-c5-aircross.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Citro%C3%ABn_%C3%AB-C5_Aircross_Auto_Zuerich_2025_DSC_2991.jpg/960px-Citro%C3%ABn_%C3%AB-C5_Aircross_Auto_Zuerich_2025_DSC_2991.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -54,7 +54,7 @@
   {
     "image_id": "img-cupra-born-front",
     "model_key": "cupra-born",
-    "asset_path": "/images/models/cupra-born.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Cupra_Born_IMG_8234.jpg/960px-Cupra_Born_IMG_8234.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -67,7 +67,7 @@
   {
     "image_id": "img-cupra-raval-front",
     "model_key": "cupra-raval",
-    "asset_path": "/images/models/cupra-raval.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Cupra_Raval_VZ_IMG_8811.jpg/960px-Cupra_Raval_VZ_IMG_8811.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -80,7 +80,7 @@
   {
     "image_id": "img-cupra-tavascan-front",
     "model_key": "cupra-tavascan",
-    "asset_path": "/images/models/cupra-tavascan.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Cupra_Tavascan_Leonberg_2024_IMG_0881.jpg/960px-Cupra_Tavascan_Leonberg_2024_IMG_0881.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -93,7 +93,7 @@
   {
     "image_id": "img-dacia-spring-front",
     "model_key": "dacia-spring",
-    "asset_path": "/images/models/dacia-spring.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2024_Dacia_Spring_Extreme_DSC_6019.jpg/960px-2024_Dacia_Spring_Extreme_DSC_6019.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -106,7 +106,7 @@
   {
     "image_id": "img-fiat-grande-panda-front",
     "model_key": "fiat-grande-panda",
-    "asset_path": "/images/models/fiat-grande-panda.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Fiat_Grande_Panda_E_DSC_0734.jpg/960px-Fiat_Grande_Panda_E_DSC_0734.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -119,7 +119,7 @@
   {
     "image_id": "img-ford-capri-front",
     "model_key": "ford-capri",
-    "asset_path": "/images/models/ford-capri.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ford_Capri_%282024%29_Auto_Zuerich_2024_DSC_6382.jpg/960px-Ford_Capri_%282024%29_Auto_Zuerich_2024_DSC_6382.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -132,7 +132,7 @@
   {
     "image_id": "img-ford-explorer-front",
     "model_key": "ford-explorer",
-    "asset_path": "/images/models/ford-explorer.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ford_Explorer_EV_Auto_Zuerich_2024_DSC_6360.jpg/960px-Ford_Explorer_EV_Auto_Zuerich_2024_DSC_6360.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -145,7 +145,7 @@
   {
     "image_id": "img-ford-mustang-mach-e-front",
     "model_key": "ford-mustang-mach-e",
-    "asset_path": "/images/models/ford-mustang-mach-e.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ford_Mustang_Mach-E_Leonberg_2022_1X7A0434.jpg/960px-Ford_Mustang_Mach-E_Leonberg_2022_1X7A0434.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -158,7 +158,7 @@
   {
     "image_id": "img-honda-e-ny1-front",
     "model_key": "honda-e-ny1",
-    "asset_path": "/images/models/honda-e-ny1.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Honda_e-Ny1_IMG_1874.jpg/960px-Honda_e-Ny1_IMG_1874.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -171,7 +171,7 @@
   {
     "image_id": "img-hyundai-inster-front",
     "model_key": "hyundai-inster",
-    "asset_path": "/images/models/hyundai-inster.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Hyundai_Inster_DSC_7945.jpg/960px-Hyundai_Inster_DSC_7945.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -184,7 +184,7 @@
   {
     "image_id": "img-hyundai-ioniq-3-front",
     "model_key": "hyundai-ioniq-3",
-    "asset_path": "/images/models/hyundai-ioniq-3.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Hyundai_Ioniq_3.jpg/960px-Hyundai_Ioniq_3.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -197,7 +197,7 @@
   {
     "image_id": "img-hyundai-ioniq-5-front",
     "model_key": "hyundai-ioniq-5",
-    "asset_path": "/images/models/hyundai-ioniq-5.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Hyundai_Ioniq_5_1X7A0847.jpg/960px-Hyundai_Ioniq_5_1X7A0847.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -210,7 +210,7 @@
   {
     "image_id": "img-hyundai-ioniq-5-n-front",
     "model_key": "hyundai-ioniq-5-n",
-    "asset_path": "/images/models/hyundai-ioniq-5-n.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hyundai_Ioniq_5_N_IMG_0053.jpg/960px-Hyundai_Ioniq_5_N_IMG_0053.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -223,7 +223,7 @@
   {
     "image_id": "img-hyundai-ioniq-6-front",
     "model_key": "hyundai-ioniq-6",
-    "asset_path": "/images/models/hyundai-ioniq-6.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Hyundai_Ioniq_6_1X7A7258.jpg/960px-Hyundai_Ioniq_6_1X7A7258.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -236,7 +236,7 @@
   {
     "image_id": "img-hyundai-staria-electric-front",
     "model_key": "hyundai-staria-electric",
-    "asset_path": "/images/models/hyundai-staria-electric.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Hyundai_Staria_1X7A0321.jpg/960px-Hyundai_Staria_1X7A0321.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -249,7 +249,7 @@
   {
     "image_id": "img-leapmotor-b03x-front",
     "model_key": "leapmotor-b03x",
-    "asset_path": "/images/models/leapmotor-b03x.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Leapmotor_B03X_Leonberg_2026_IMG_8625.jpg/960px-Leapmotor_B03X_Leonberg_2026_IMG_8625.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -262,7 +262,7 @@
   {
     "image_id": "img-leapmotor-b05-front",
     "model_key": "leapmotor-b05",
-    "asset_path": "/images/models/leapmotor-b05.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Leapmotor_B05_IMG_8272.jpg/960px-Leapmotor_B05_IMG_8272.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -275,7 +275,7 @@
   {
     "image_id": "img-leapmotor-b10-front",
     "model_key": "leapmotor-b10",
-    "asset_path": "/images/models/leapmotor-b10.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Leapmotor_B10_IAA_2025_DSC_2067.jpg/960px-Leapmotor_B10_IAA_2025_DSC_2067.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -288,7 +288,7 @@
   {
     "image_id": "img-nissan-ariya-front",
     "model_key": "nissan-ariya",
-    "asset_path": "/images/models/nissan-ariya.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Nissan_Ariya_1X7A1793.jpg/960px-Nissan_Ariya_1X7A1793.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -301,7 +301,7 @@
   {
     "image_id": "img-nissan-leaf-front",
     "model_key": "nissan-leaf",
-    "asset_path": "/images/models/nissan-leaf.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Nissan_Leaf_%28ZE2%29_IMG_8770.jpg/960px-Nissan_Leaf_%28ZE2%29_IMG_8770.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -314,7 +314,7 @@
   {
     "image_id": "img-nissan-micra-front",
     "model_key": "nissan-micra",
-    "asset_path": "/images/models/nissan-micra.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Nissan_Micra_EV_IMG_4978.jpg/960px-Nissan_Micra_EV_IMG_4978.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -327,7 +327,7 @@
   {
     "image_id": "img-renault-4-e-tech-front",
     "model_key": "renault-4-e-tech",
-    "asset_path": "/images/models/renault-4-e-tech.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Renault_4_E-Tech_Electric_DSC_2688.jpg/960px-Renault_4_E-Tech_Electric_DSC_2688.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -340,7 +340,7 @@
   {
     "image_id": "img-renault-5-e-tech-front",
     "model_key": "renault-5-e-tech",
-    "asset_path": "/images/models/renault-5-e-tech.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Renault_5_E-Tech_Electric_DSC_7281.jpg/960px-Renault_5_E-Tech_Electric_DSC_7281.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -353,7 +353,7 @@
   {
     "image_id": "img-renault-megane-e-tech-front",
     "model_key": "renault-megane-e-tech",
-    "asset_path": "/images/models/renault-megane-e-tech.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Renault_Megane_E-Tech_1X7A6019.jpg/960px-Renault_Megane_E-Tech_1X7A6019.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -366,7 +366,7 @@
   {
     "image_id": "img-renault-scenic-e-tech-front",
     "model_key": "renault-scenic-e-tech",
-    "asset_path": "/images/models/renault-scenic-e-tech.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Renault_Sc%C3%A9nic_E-Tech_IMG_9977.jpg/960px-Renault_Sc%C3%A9nic_E-Tech_IMG_9977.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -379,7 +379,7 @@
   {
     "image_id": "img-renault-twingo-e-tech-front",
     "model_key": "renault-twingo-e-tech",
-    "asset_path": "/images/models/renault-twingo-e-tech.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Renault_Twingo_E-Tech_IMG_6605.jpg/960px-Renault_Twingo_E-Tech_IMG_6605.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -392,7 +392,7 @@
   {
     "image_id": "img-toyota-bz4x-front",
     "model_key": "toyota-bz4x",
-    "asset_path": "/images/models/toyota-bz4x.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2026_Toyota_bZ4X_IMG_8455.jpg/960px-2026_Toyota_bZ4X_IMG_8455.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -405,7 +405,7 @@
   {
     "image_id": "img-volkswagen-id-3-neo-front",
     "model_key": "volkswagen-id-3-neo",
-    "asset_path": "/images/models/volkswagen-id-3-neo.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Volkswagen_ID.3_%282023%29_IMG_7972.jpg/960px-Volkswagen_ID.3_%282023%29_IMG_7972.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",
@@ -418,7 +418,7 @@
   {
     "image_id": "img-xpeng-g6-front",
     "model_key": "xpeng-g6",
-    "asset_path": "/images/models/xpeng-g6.webp",
+    "remote_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/XPeng_G6_%282025%29_IAA_2025_DSC_1803.jpg/960px-XPeng_G6_%282025%29_IAA_2025_DSC_1803.jpg",
     "view": "front",
     "source_id": "src-wikimedia-commons",
     "rights": "CC BY-SA 4.0",

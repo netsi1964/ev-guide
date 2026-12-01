@@ -123,12 +123,14 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["image_id", "asset_path", "view", "source_id", "rights", "attribution", "alt_da"],
+        "required": ["image_id", "view", "source_id", "rights", "attribution", "alt_da"],
         "properties": {
           "image_id": { "$ref": "#/definitions/id" },
           "variant_id": { "type": "string" },
           "model_key": { "type": "string" },
           "asset_path": { "type": "string", "pattern": "^/images/" },
+          "remote_url": { "type": "string", "pattern": "^https://(upload|thumb)\\.wikimedia\\.org/" },
+          "focus_y": { "type": "number", "minimum": 0, "maximum": 1 },
           "view": { "enum": ["front", "cabin", "rear_seat", "trunk"] },
           "source_id": { "$ref": "#/definitions/id" },
           "rights": { "type": "string", "minLength": 1 },

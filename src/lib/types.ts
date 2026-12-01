@@ -84,7 +84,12 @@ export interface ImageRecord {
   image_id: string;
   variant_id?: string;
   model_key?: string;
-  asset_path: string;
+  /** Lokal fil under public/ (fx eget foto). Ellers remote_url. */
+  asset_path?: string;
+  /** Billedet hos kilden (Wikimedia Commons-miniature); gemmes ikke i repo'et. */
+  remote_url?: string;
+  /** Lodret udsnit (0 = top, 1 = bund) når fotoet beskæres til 16:9. */
+  focus_y?: number;
   view: 'front' | 'cabin' | 'rear_seat' | 'trunk';
   source_id: string;
   /** Licensnavn, fx «CC BY-SA 4.0». */

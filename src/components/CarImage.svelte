@@ -14,7 +14,9 @@
   {#if img}
     <div class={cn('relative overflow-hidden bg-muted', !flush && 'rounded-lg')}>
       <img
-        src={import.meta.env.BASE_URL + img.asset_path.replace(/^\//, '')}
+        src={img.asset_path ? import.meta.env.BASE_URL + img.asset_path.replace(/^\//, '') : img.remote_url}
+        style:object-position="center {Math.round((img.focus_y ?? 0.55) * 100)}%"
+        referrerpolicy="no-referrer"
         alt={img.alt_da}
         width="960"
         height="540"

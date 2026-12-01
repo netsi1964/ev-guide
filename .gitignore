@@ -11,3 +11,4 @@ agents/.env
 agents/out
 agents/state.json
 agents/inbox
+.cache
