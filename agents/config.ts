@@ -1,4 +1,5 @@
 // Indstillinger for agenterne. Læses fra agents/.env (se .env.example).
+import { execFileSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -10,8 +11,22 @@ if (existsSync(envFile)) process.loadEnvFile(envFile);
 
 const env = (name: string, fallback?: string) => process.env[name]?.trim() || fallback;
 
+/** Navnet, nøglen gemmes under i macOS' nøglering (se `npm run agents:key`). */
+export const KEYCHAIN_SERVICE = env('AGENT_KEYCHAIN_SERVICE', 'ev-guide-openrouter')!;
+
+/** OpenRouter-nøglen: fra miljøet/agents/.env, ellers fra macOS' nøglering. Den skrives aldrig til disk eller log. */
+function apiKey(): string | undefined {
+  const fromEnv = env('OPENROUTER_API_KEY');
+  if (fromEnv || process.platform !== 'darwin') return fromEnv;
+  try {
+    return execFileSync('security', ['find-generic-password', '-s', KEYCHAIN_SERVICE, '-w'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim() || undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 export const config = {
-  apiKey: env('OPENROUTER_API_KEY'),
+  apiKey: apiKey(),
   baseURL: env('OPENROUTER_BASE_URL', 'https://openrouter.ai/api/v1')!,
   models: {
     /** Indsamler: skal kunne kalde værktøjer. */

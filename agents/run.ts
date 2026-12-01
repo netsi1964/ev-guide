@@ -185,7 +185,7 @@ async function main() {
   }
   // Opsætning tjekkes før start, så en manglende nøgle ikke tæller som et mislykket forsøg på et mærke.
   const missing = [
-    !config.apiKey && 'OPENROUTER_API_KEY',
+    !config.apiKey && 'OPENROUTER_API_KEY (eller gem den i nøgleringen med «npm run agents:key»)',
     !args['no-data'] && !config.models.collector && 'AGENT_MODEL_COLLECTOR',
     args.images && !config.models.vision && 'AGENT_MODEL_VISION',
   ].filter(Boolean);

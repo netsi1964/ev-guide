@@ -15,7 +15,8 @@
     "fetch:snapshots": "node scripts/snapshot-browser.mjs",
     "extract": "node scripts/extract-local.mjs",
     "build:artifact": "node scripts/build-artifact.mjs",
-    "agents": "tsx agents/run.ts"
+    "agents": "tsx agents/run.ts",
+    "agents:key": "tsx agents/key.ts"
   },
   "devDependencies": {
     "@internationalized/date": "^3.12.4",

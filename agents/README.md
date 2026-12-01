@@ -36,8 +36,11 @@ npm install
 npx playwright install chromium      # browseren til fetch_page
 brew install poppler                 # pdftotext til PDF-prislister
 python3 -m pip install pillow        # kun til fotos (scripts/import-commons-images.py)
-cp agents/.env.example agents/.env   # udfyld nøgle og modeller
+cp agents/.env.example agents/.env   # vælg modeller
+npm run agents:key                   # gem OpenRouter-nøglen i macOS' nøglering
 ```
+
+**Nøglen** gemmes bedst i nøgleringen. `npm run agents:key` spørger efter den uden at vise den, så den hverken havner i en fil eller i shell-historikken. `npm run agents:key -- --check` viser, om den er der, og `-- --delete` fjerner den. macOS kan spørge, om Terminal/Node må læse nøglen første gang; vælg «Tillad altid». På andre systemer, eller hvis du foretrækker det, kan nøglen stå i `OPENROUTER_API_KEY` i `agents/.env`, som ikke kommer i git.
 
 I `agents/.env` vælger du modeller fra [openrouter.ai/models](https://openrouter.ai/models). Indsamleren skal understøtte værktøjskald, og billedagenten skal kunne se billeder. Vælg en anden model til kontrollanten end til indsamleren.
 
