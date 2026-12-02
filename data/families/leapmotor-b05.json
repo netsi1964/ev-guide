@@ -28,6 +28,20 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "market": "DK",
+      "brand": "Leapmotor",
+      "model": "B05",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Life Promax 67,1 kWh 218 hk",
+      "battery_key": "67.1kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -56,6 +70,19 @@
       "valid_until": null,
       "source_id": "src-leapmotor-b05",
       "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "leapmotor-b05-life-promax-67kwh-list",
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "kind": "list",
+      "price_dkk": 209990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift ifølge Leapmotor Danmarks prisliste for B05, gyldig fra 16.11.2026. 'Priser er gældende ved levering i indeværende år.' Prisen inkluderer 1 års opladning fra Norlys (Oplad 15, kampagne for køb hos autoriseret Wismo-forhandler 16/11–31/12 2026). Leveringsomkostninger er ikke oplyst særskilt.",
+      "option_ids": [],
+      "valid_from": "2026-11-16",
+      "valid_until": null,
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z"
     }
   ],
   "observations": [
@@ -201,6 +228,495 @@
       "tested_at": null,
       "context": {},
       "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "OBC (on board charger) 11 kW."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "ISOFIX 2 stk., bagerste sæderække."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life",
+      "facet_id": "length_mm",
+      "value": 4430,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Prislistens tabel 'Dimensioner udvendige'; modelsiden angiver 4.430 mm."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life",
+      "facet_id": "height_mm",
+      "value": 1520,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life",
+      "facet_id": "wheelbase_mm",
+      "value": 2735,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Modelsiden angiver akselafstand 2.735 mm."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life",
+      "facet_id": "width_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Prislisten opgiver kun bredde inkl. sidespejle (1880 mm), se width_mirrors_mm."
+      },
+      "applicability": "exact",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "leapmotor-b05-life",
+      "facet_id": "width_mirrors_mm",
+      "value": 1880,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Prislisten: 'Bredde (inkl. sidespejle) (mm)'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life",
+      "facet_id": "kerb_weight_kg",
+      "value": 1775,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Køreklar vægt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life",
+      "facet_id": "trunk_l",
+      "value": 345,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Prislisten: 'Bagagerumsvolumen, bagsæder oppe (liter) 345'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "facet_id": "range_wltp_km",
+      "value": 482,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 'Rækkevidde (km)' uden eksplicit WLTP-mærkning."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "facet_id": "consumption_mixed",
+      "value": 15.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 159 Wh/km; omregnet til kWh/100 km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 174,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Prislistens række 'Ladetid DC 174 kW (30-80%)' for 67,1 kWh-kolonnen."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "OBC (on board charger) 11 kW."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "ISOFIX 2 stk., bagerste sæderække."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Grøn afgift 460 kr. pr. halvår."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "facet_id": "length_mm",
+      "value": 4430,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "facet_id": "height_mm",
+      "value": 1520,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2735,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "facet_id": "width_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Prislisten opgiver kun bredde inkl. sidespejle (1880 mm), se width_mirrors_mm."
+      },
+      "applicability": "exact",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 1880,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Prislisten: 'Bredde (inkl. sidespejle) (mm)'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 1855,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Køreklar vægt for 67,1 kWh-kolonnen."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-life-promax-67kwh",
+      "facet_id": "trunk_l",
+      "value": 345,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Prislisten: 'Bagagerumsvolumen, bagsæder oppe (liter) 345'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-design",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "OBC (on board charger) 11 kW."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-design",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "ISOFIX 2 stk., bagerste sæderække."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-design",
+      "facet_id": "length_mm",
+      "value": 4430,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-design",
+      "facet_id": "height_mm",
+      "value": 1520,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-design",
+      "facet_id": "wheelbase_mm",
+      "value": 2735,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-design",
+      "facet_id": "width_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Prislisten opgiver kun bredde inkl. sidespejle (1880 mm), se width_mirrors_mm."
+      },
+      "applicability": "exact",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "leapmotor-b05-design",
+      "facet_id": "width_mirrors_mm",
+      "value": 1880,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Prislisten: 'Bredde (inkl. sidespejle) (mm)'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-design",
+      "facet_id": "kerb_weight_kg",
+      "value": 1855,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Køreklar vægt for 67,1 kWh-kolonnen."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "leapmotor-b05-design",
+      "facet_id": "trunk_l",
+      "value": 345,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-leapmotor-b05-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentoplysning",
+        "note": "Prislisten: 'Bagagerumsvolumen, bagsæder oppe (liter) 345'."
+      },
+      "applicability": "exact",
       "missing_reason": null
     }
   ]

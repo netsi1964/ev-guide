@@ -2286,6 +2286,15 @@
     "scope": "Modelside B03X: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
   },
   {
+    "source_id": "src-leapmotor-b03x-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Leapmotor_B03X.pdf",
+    "publisher": "Leapmotor Danmark (Wismo North East A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Leapmotor B03X, gyldig fra 16.11.2026: priser for Life/Life Promax/Design, udstyrslister, tekniske specifikationer (rækkevidde, forbrug, batteri, ladeeffekt, mål, vægt, bagagerum, ISOFIX, grøn afgift). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-leapmotor-b05",
     "url": "https://leapmotor.dk/modeller/b05/",
     "publisher": "Leapmotor Danmark (Wismo Group)",
@@ -2295,6 +2304,15 @@
     "scope": "Modelside B05: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
   },
   {
+    "source_id": "src-leapmotor-b05-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Leapmotor_B05.pdf",
+    "publisher": "Leapmotor Danmark (Wismo North East A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Leapmotor B05, gyldig fra 16.11.2026: priser for Life/Life Promax/Design, udstyrslister, tekniske specifikationer (rækkevidde, forbrug, batteri, ladeeffekt, mål, vægt, bagagerum, ISOFIX, grøn afgift). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-leapmotor-b10",
     "url": "https://leapmotor.dk/modeller/b10/",
     "publisher": "Leapmotor Danmark (Wismo Group)",
@@ -2302,6 +2320,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Modelside B10: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
+  },
+  {
+    "source_id": "src-leapmotor-b10-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Leapmotor_B10.pdf",
+    "publisher": "Leapmotor Danmark (Wismo North East A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Leapmotor B10, gyldig fra 16.11.2026: priser for Life/Design, udstyrslister, tilbehør (anhængertræk), tekniske specifikationer (rækkevidde, forbrug, batteri, ladeeffekt, mål, vægt, bagagerum, anhængervægt, ISOFIX, grøn afgift). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-mazda-cx6e-model",
