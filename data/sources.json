@@ -2934,6 +2934,33 @@
     "scope": "Tekniske data for MINI Countryman E/SE ALL4: effekt, WLTP-forbrug og -rækkevidde, batterikapacitet, AC/DC-ladeeffekt og -tider, dimensioner, vægt, bagagerum og trækvægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-nio-el6-modelpage",
+    "url": "https://www.nio.dk/modeller/el6",
+    "publisher": "NIO Danmark (Nic. Christiansen Gruppen)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modelside for NIO EL6: variantliste med 'Fra'-priser for Standard Range og Long Range, WLTP-rækkeviddeinterval, forbrug, AC/DC-ladeeffekt, 10-80 %-tid, bagagerum 579/1.341 l og anhængertræk 1.200 kg. Åbnet 2026-12-02. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-nio-et5-modelpage",
+    "url": "https://www.nio.dk/modeller/et5",
+    "publisher": "NIO Danmark (Nic. Christiansen Gruppen)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modelside for NIO ET5: variantliste med 'Fra'-priser for Standard Range og Long Range, WLTP-rækkeviddeinterval, forbrug (Wh/km), AC/DC-ladeeffekt og 10-80 %-tid. Åbnet 2026-12-02. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-nio-et5-touring-modelpage",
+    "url": "https://www.nio.dk/modeller/et5-touring",
+    "publisher": "NIO Danmark (Nic. Christiansen Gruppen)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modelside for NIO ET5 Touring: variantliste med 'Fra'-priser for Standard Range og Long Range, WLTP-rækkeviddeinterval, forbrug, AC/DC-ladeeffekt, 10-80 %-tid, bagagerum 450/1.258 l, benplads 895 mm og anhængertræk 1.400 kg. Åbnet 2026-12-02. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-nissan-ariya-prisliste",
     "url": "https://www-europe.nissan-cdn.net/content/dam/Nissan/dk/brochures/cpls/ARIYA_Prisliste.pdf",
     "publisher": "Nissan Danmark",

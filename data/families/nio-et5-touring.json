@@ -246,6 +246,153 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-touring-100-kwh",
+      "facet_id": "consumption_mixed",
+      "value": 19.3,
+      "value_max": 19.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-nio-et5-touring-modelpage",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 'forbrug 193-198 Wh/km' (÷10). Modelniveau for ET5 Touring."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-touring-100-kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-nio-et5-touring-modelpage",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "'maks. ladeeffekt på 11 kW'. Modelniveau for ET5 Touring."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-touring-100-kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 170,
+      "value_max": 180,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-nio-et5-touring-modelpage",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "'maks. ladeeffekt på 170-180 kW.' Modelniveau for ET5 Touring."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-touring-100-kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 26,
+      "value_max": 27,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-nio-et5-touring-modelpage",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "'Hurtig-/lynopladning 10-80%: ca. 26-27 min.' Modelniveau for ET5 Touring."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-touring-75-kwh",
+      "facet_id": "rear_legroom_mm",
+      "value": 895,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-nio-et5-touring-modelpage",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "'Op til 895 mm benplads i anden række' – 'op til'-angivelse. Modelniveau for ET5 Touring."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-touring-100-kwh",
+      "facet_id": "rear_legroom_mm",
+      "value": 895,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-nio-et5-touring-modelpage",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "'Op til 895 mm benplads.' Modelniveau."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-touring-100-kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1400,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-nio-et5-touring-modelpage",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "'op til 1.400 kg'. Modelniveau."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-touring-75-kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-nio-et5-touring-modelpage",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "'Med elektrisk anhængertræk' – elektrisk anhængertræk nævnes som mulighed; også 'Trailer mode' blandt køreindstillingerne. Modelniveau."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-touring-100-kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-nio-et5-touring-modelpage",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "'Med elektrisk anhængertræk'. Modelniveau."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

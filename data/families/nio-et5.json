@@ -220,6 +220,73 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-100-kwh",
+      "facet_id": "consumption_mixed",
+      "value": 18.6,
+      "value_max": 18.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-nio-et5-modelpage",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 'forbrug 186-189 Wh/km' (÷10). Modelniveau for ET5."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-100-kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-nio-et5-modelpage",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "'maks. ladeeffekt på 11 kW'. Modelniveau for ET5."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-100-kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 170,
+      "value_max": 180,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-nio-et5-modelpage",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "'maks. ladeeffekt på 170-180 kW.' Modelniveau for ET5."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nio-et5-100-kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 26,
+      "value_max": 27,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-nio-et5-modelpage",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "'Hurtig-/lynopladning 10-80%: ca. 26-27 min.' Modelniveau for ET5."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }
