@@ -1,0 +1,1985 @@
+{
+  "family": "vw-id-buzz",
+  "variants": [
+    {
+      "variant_id": "vw-id-buzz-kort-life-pure-190hk-58kwh",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Buzz",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Kort Life Pure 58 kWh 190 hk",
+      "battery_key": "58kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-286hk-79kwh",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Buzz",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Kort Life 79 kWh 286 hk",
+      "battery_key": "79kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-340hk-4motion-79kwh-awd",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Buzz",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Kort Life 4MOTION 79 kWh 340 hk",
+      "battery_key": "79kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-286hk-79kwh",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Buzz",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Kort Style 79 kWh 286 hk",
+      "battery_key": "79kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-340hk-4motion-79kwh-awd",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Buzz",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Kort Style 4MOTION 79 kWh 340 hk",
+      "battery_key": "79kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-gtx-340hk-4motion-79kwh-awd",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Buzz",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Kort GTX 4MOTION 79 kWh 340 hk",
+      "battery_key": "79kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-286hk-86kwh",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Buzz",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Lang Life 86 kWh 286 hk",
+      "battery_key": "86kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-340hk-4motion-86kwh-awd",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Buzz",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Lang Life 4MOTION 86 kWh 340 hk",
+      "battery_key": "86kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-286hk-86kwh",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Buzz",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Lang Style 86 kWh 286 hk",
+      "battery_key": "86kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-340hk-4motion-86kwh-awd",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Buzz",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Lang Style 4MOTION 86 kWh 340 hk",
+      "battery_key": "86kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-gtx-340hk-4motion-86kwh-awd",
+      "market": "DK",
+      "brand": "Volkswagen",
+      "model": "ID. Buzz",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Lang GTX 4MOTION 86 kWh 340 hk",
+      "battery_key": "86kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "vw-id-buzz-kort-life-pure-190hk-58kwh-list",
+      "variant_id": "vw-id-buzz-kort-life-pure-190hk-58kwh",
+      "kind": "list",
+      "price_dkk": 350095,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift iflg. Skandinavisk Motor Co.s prisliste for ID. Buzz Kort, udskrevet 02-12-2026; gælder ved udlevering i 2027. Forhandleren fastsætter selv sine priser.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-buzz-kort-life-286hk-79kwh-list",
+      "variant_id": "vw-id-buzz-kort-life-286hk-79kwh",
+      "kind": "list",
+      "price_dkk": 386695,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift iflg. prisliste for ID. Buzz Kort, udskrevet 02-12-2026; gælder ved udlevering i 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-buzz-kort-life-340hk-4motion-79kwh-awd-list",
+      "variant_id": "vw-id-buzz-kort-life-340hk-4motion-79kwh-awd",
+      "kind": "list",
+      "price_dkk": 427995,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift iflg. prisliste for ID. Buzz Kort, udskrevet 02-12-2026; gælder ved udlevering i 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-buzz-kort-style-286hk-79kwh-list",
+      "variant_id": "vw-id-buzz-kort-style-286hk-79kwh",
+      "kind": "list",
+      "price_dkk": 490295,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift iflg. prisliste for ID. Buzz Kort, udskrevet 02-12-2026; gælder ved udlevering i 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-buzz-kort-style-340hk-4motion-79kwh-awd-list",
+      "variant_id": "vw-id-buzz-kort-style-340hk-4motion-79kwh-awd",
+      "kind": "list",
+      "price_dkk": 522595,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift iflg. prisliste for ID. Buzz Kort, udskrevet 02-12-2026; gælder ved udlevering i 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-buzz-kort-gtx-340hk-4motion-79kwh-awd-list",
+      "variant_id": "vw-id-buzz-kort-gtx-340hk-4motion-79kwh-awd",
+      "kind": "list",
+      "price_dkk": 560195,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift iflg. prisliste for ID. Buzz Kort, udskrevet 02-12-2026; gælder ved udlevering i 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-buzz-lang-life-286hk-86kwh-list",
+      "variant_id": "vw-id-buzz-lang-life-286hk-86kwh",
+      "kind": "list",
+      "price_dkk": 438295,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift iflg. prisliste for ID. Buzz Lang, udskrevet 02-12-2026; gælder ved udlevering i 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-buzz-lang-life-340hk-4motion-86kwh-awd-list",
+      "variant_id": "vw-id-buzz-lang-life-340hk-4motion-86kwh-awd",
+      "kind": "list",
+      "price_dkk": 468795,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift iflg. prisliste for ID. Buzz Lang, udskrevet 02-12-2026; gælder ved udlevering i 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-buzz-lang-style-286hk-86kwh-list",
+      "variant_id": "vw-id-buzz-lang-style-286hk-86kwh",
+      "kind": "list",
+      "price_dkk": 533295,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift iflg. prisliste for ID. Buzz Lang, udskrevet 02-12-2026; gælder ved udlevering i 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-buzz-lang-style-340hk-4motion-86kwh-awd-list",
+      "variant_id": "vw-id-buzz-lang-style-340hk-4motion-86kwh-awd",
+      "kind": "list",
+      "price_dkk": 565595,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift iflg. prisliste for ID. Buzz Lang, udskrevet 02-12-2026; gælder ved udlevering i 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "vw-id-buzz-lang-gtx-340hk-4motion-86kwh-awd-list",
+      "variant_id": "vw-id-buzz-lang-gtx-340hk-4motion-86kwh-awd",
+      "kind": "list",
+      "price_dkk": 603195,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift iflg. prisliste for ID. Buzz Lang, udskrevet 02-12-2026; gælder ved udlevering i 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "vw-id-buzz-kort-life-pure-190hk-58kwh",
+      "facet_id": "range_wltp_km",
+      "value": 355,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-pure-190hk-58kwh",
+      "facet_id": "consumption_mixed",
+      "value": 19.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-pure-190hk-58kwh",
+      "facet_id": "usable_kwh",
+      "value": 58,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Prislisten angiver batterikapacitet (Netto/Brutto) 58 kWh / 61 kWh; netto = brugbar."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-pure-190hk-58kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 105,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-pure-190hk-58kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-pure-190hk-58kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 26,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-pure-190hk-58kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-pure-190hk-58kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "5 siddepladser (2-3) er standard på ID. Buzz Kort Life Pure."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-pure-190hk-58kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Anhængertræk med svingbar krog og el-frigørelse kan tilvælges (13.095 kr.)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-286hk-79kwh",
+      "facet_id": "range_wltp_km",
+      "value": 455,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-286hk-79kwh",
+      "facet_id": "consumption_mixed",
+      "value": 19.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-286hk-79kwh",
+      "facet_id": "usable_kwh",
+      "value": 79,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Netto/brutto 79 kWh / 84 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-286hk-79kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 185,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-286hk-79kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-286hk-79kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 29,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-286hk-79kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-286hk-79kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "5 siddepladser standard; 6/7 fås som ekstraudstyr."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-286hk-79kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-286hk-79kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-press",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden: '1.200 kg i en ID. Buzz med 286 hk og baghjulstræk.'"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-340hk-4motion-79kwh-awd",
+      "facet_id": "range_wltp_km",
+      "value": 420,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-340hk-4motion-79kwh-awd",
+      "facet_id": "consumption_mixed",
+      "value": 21.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-340hk-4motion-79kwh-awd",
+      "facet_id": "usable_kwh",
+      "value": 79,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Netto/brutto 79 kWh / 84 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-340hk-4motion-79kwh-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 185,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-340hk-4motion-79kwh-awd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-340hk-4motion-79kwh-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 29,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-340hk-4motion-79kwh-awd",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-340hk-4motion-79kwh-awd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "5 siddepladser standard; 6/7 fås som ekstraudstyr."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-340hk-4motion-79kwh-awd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-life-340hk-4motion-79kwh-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 1800,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-press",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden: 4MOTION-drivlinjen gør det muligt at trække 'op til 1.800 kg i en ID. Buzz Kort'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-286hk-79kwh",
+      "facet_id": "range_wltp_km",
+      "value": 448,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-286hk-79kwh",
+      "facet_id": "consumption_mixed",
+      "value": 19.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-286hk-79kwh",
+      "facet_id": "usable_kwh",
+      "value": 79,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Netto/brutto 79 kWh / 84 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-286hk-79kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 185,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-286hk-79kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-286hk-79kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 29,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-286hk-79kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-286hk-79kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "5 siddepladser standard; 6/7 fås som ekstraudstyr."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-286hk-79kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-286hk-79kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-press",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden: '1.200 kg i en ID. Buzz med 286 hk og baghjulstræk.'"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-340hk-4motion-79kwh-awd",
+      "facet_id": "range_wltp_km",
+      "value": 417,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-340hk-4motion-79kwh-awd",
+      "facet_id": "consumption_mixed",
+      "value": 21.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-340hk-4motion-79kwh-awd",
+      "facet_id": "usable_kwh",
+      "value": 79,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Netto/brutto 79 kWh / 84 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-340hk-4motion-79kwh-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 185,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-340hk-4motion-79kwh-awd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-340hk-4motion-79kwh-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 29,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-340hk-4motion-79kwh-awd",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-340hk-4motion-79kwh-awd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "5 siddepladser standard; 6/7 fås som ekstraudstyr."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-340hk-4motion-79kwh-awd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-style-340hk-4motion-79kwh-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 1800,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-press",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden: 4MOTION-drivlinjen gør det muligt at trække 'op til 1.800 kg i en ID. Buzz Kort'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-gtx-340hk-4motion-79kwh-awd",
+      "facet_id": "range_wltp_km",
+      "value": 417,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-gtx-340hk-4motion-79kwh-awd",
+      "facet_id": "consumption_mixed",
+      "value": 21.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-gtx-340hk-4motion-79kwh-awd",
+      "facet_id": "usable_kwh",
+      "value": 79,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Netto/brutto 79 kWh / 84 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-gtx-340hk-4motion-79kwh-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 185,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-gtx-340hk-4motion-79kwh-awd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-gtx-340hk-4motion-79kwh-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 29,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-gtx-340hk-4motion-79kwh-awd",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-gtx-340hk-4motion-79kwh-awd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "5 siddepladser standard; 6/7 fås som ekstraudstyr."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-gtx-340hk-4motion-79kwh-awd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-kort-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-kort-gtx-340hk-4motion-79kwh-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 1800,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-press",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden: 4MOTION-drivlinjen gør det muligt at trække 'op til 1.800 kg i en ID. Buzz Kort'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-286hk-86kwh",
+      "facet_id": "range_wltp_km",
+      "value": 480,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-286hk-86kwh",
+      "facet_id": "consumption_mixed",
+      "value": 20.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-286hk-86kwh",
+      "facet_id": "usable_kwh",
+      "value": 86,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Netto/brutto 86 kWh / 91 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-286hk-86kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-286hk-86kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-286hk-86kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 28,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-286hk-86kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-286hk-86kwh",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "7 siddepladser (2-3-2) er standard på ID. Buzz Lang."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-286hk-86kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-286hk-86kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-press",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden: '1.200 kg i en ID. Buzz med 286 hk og baghjulstræk.'"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-340hk-4motion-86kwh-awd",
+      "facet_id": "range_wltp_km",
+      "value": 458,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-340hk-4motion-86kwh-awd",
+      "facet_id": "consumption_mixed",
+      "value": 21,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-340hk-4motion-86kwh-awd",
+      "facet_id": "usable_kwh",
+      "value": 86,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Netto/brutto 86 kWh / 91 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-340hk-4motion-86kwh-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-340hk-4motion-86kwh-awd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-340hk-4motion-86kwh-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 28,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-340hk-4motion-86kwh-awd",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-340hk-4motion-86kwh-awd",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "7 siddepladser (2-3-2) er standard på ID. Buzz Lang."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-340hk-4motion-86kwh-awd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-life-340hk-4motion-86kwh-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-press",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden: 4MOTION-drivlinjen gør det muligt at trække 'op til 1.600 kg i en ID. Buzz Lang'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-286hk-86kwh",
+      "facet_id": "range_wltp_km",
+      "value": 473,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-286hk-86kwh",
+      "facet_id": "consumption_mixed",
+      "value": 20.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-286hk-86kwh",
+      "facet_id": "usable_kwh",
+      "value": 86,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Netto/brutto 86 kWh / 91 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-286hk-86kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-286hk-86kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-286hk-86kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 28,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-286hk-86kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-286hk-86kwh",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "7 siddepladser (2-3-2) er standard på ID. Buzz Lang."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-286hk-86kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-286hk-86kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-press",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden: '1.200 kg i en ID. Buzz med 286 hk og baghjulstræk.'"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-340hk-4motion-86kwh-awd",
+      "facet_id": "range_wltp_km",
+      "value": 455,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-340hk-4motion-86kwh-awd",
+      "facet_id": "consumption_mixed",
+      "value": 21.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-340hk-4motion-86kwh-awd",
+      "facet_id": "usable_kwh",
+      "value": 86,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Netto/brutto 86 kWh / 91 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-340hk-4motion-86kwh-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-340hk-4motion-86kwh-awd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-340hk-4motion-86kwh-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 28,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-340hk-4motion-86kwh-awd",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-340hk-4motion-86kwh-awd",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "7 siddepladser (2-3-2) er standard på ID. Buzz Lang."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-340hk-4motion-86kwh-awd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-style-340hk-4motion-86kwh-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-press",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden: 4MOTION-drivlinjen gør det muligt at trække 'op til 1.600 kg i en ID. Buzz Lang'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-gtx-340hk-4motion-86kwh-awd",
+      "facet_id": "range_wltp_km",
+      "value": 454,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-gtx-340hk-4motion-86kwh-awd",
+      "facet_id": "consumption_mixed",
+      "value": 21.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-gtx-340hk-4motion-86kwh-awd",
+      "facet_id": "usable_kwh",
+      "value": 86,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Netto/brutto 86 kWh / 91 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-gtx-340hk-4motion-86kwh-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-gtx-340hk-4motion-86kwh-awd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-gtx-340hk-4motion-86kwh-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 28,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-gtx-340hk-4motion-86kwh-awd",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-gtx-340hk-4motion-86kwh-awd",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "7 siddepladser (2-3-2) er standard på ID. Buzz Lang."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-gtx-340hk-4motion-86kwh-awd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-lang-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "vw-id-buzz-lang-gtx-340hk-4motion-86kwh-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-vw-id-buzz-press",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden: 4MOTION-drivlinjen gør det muligt at trække 'op til 1.600 kg i en ID. Buzz Lang'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

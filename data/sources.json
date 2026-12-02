@@ -2349,6 +2349,33 @@
     "scope": "Tekniske specifikationer for EX90 (106 kWh brutto for Twin Motor, WLTP, forbrug, længde og bagagerum). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-vw-id-buzz-kort-prisliste",
+    "url": "https://prislister.volkswagen.dk/ID.%20Buzz%20Kort",
+    "publisher": "Skandinavisk Motor Co. A/S (Volkswagen Danmark)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Officiel dansk prisliste (PDF) for ID. Buzz Kort, udskrevet 02-12-2026: vejledende priser pr. variant, batterikapacitet (netto/brutto), WLTP-rækkevidde, forbrug, ladeeffekt (AC/DC), ladetid 10-80 %, halvårlig CO2-ejerafgift, ekstraudstyr (anhængertræk, sædekonfiguration 5/6/7). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-vw-id-buzz-lang-prisliste",
+    "url": "https://prislister.volkswagen.dk/ID.%20Buzz%20Lang",
+    "publisher": "Skandinavisk Motor Co. A/S (Volkswagen Danmark)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Officiel dansk prisliste (PDF) for ID. Buzz Lang, udskrevet 02-12-2026: vejledende priser pr. variant, batterikapacitet (netto/brutto), WLTP-rækkevidde, forbrug, ladeeffekt (AC/DC), ladetid 10-80 %, halvårlig CO2-ejerafgift, 7-personers standard, ekstraudstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-vw-id-buzz-press",
+    "url": "https://www.volkswagen.dk/app/da/nyheder/pressemeddelelse/3444322/",
+    "publisher": "Volkswagen Erhvervsbiler / Volkswagen Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens pressemeddelelse af 22. april 2026 om ID. Buzz modelår 2027: drivlinjer (286 hk baghjulstræk, 340 hk 4MOTION) og anhængervægt (1.800 kg Kort 4MOTION, 1.600 kg Lang 4MOTION, 1.200 kg 286 hk rwd). Ældre prisangivelser afviger fra gældende prisliste. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-vw-id-cross-prisliste",
     "url": "https://www.volkswagen.dk/app/da/prisliste/id-cross/",
     "publisher": "Volkswagen Danmark (Skandinavisk Motor Co.)",
