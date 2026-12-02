@@ -145,24 +145,31 @@
     const needle = q.trim().toLowerCase();
     const pass: string[] = [];
     let unknownOnly = 0;
+    // Biler, der kun er udelukket, fordi en filterværdi er ukendt – med hvilke filtre det gælder.
+    const unknownFor = new Map<string, string[]>();
     for (const v of catalog.variants) {
       if (v.status !== 'active') continue;
       if (needle && !variantName(v).toLowerCase().includes(needle)) continue;
       let fails = 0;
-      let unknowns = 0;
+      const unknowns: string[] = [];
       for (const a of active) {
         if (a.key === skip) continue;
         const t = a.test(v.variant_id);
         if (t === 'fail') fails++;
-        else if (t === 'unknown') unknowns++;
+        else if (t === 'unknown') unknowns.push(a.label);
       }
       if (fails) continue;
-      if (unknowns) unknownOnly++;
-      else pass.push(v.variant_id);
+      if (unknowns.length) {
+        unknownOnly++;
+        unknownFor.set(v.variant_id, unknowns);
+        if (showUnknown) pass.push(v.variant_id);
+      } else pass.push(v.variant_id);
     }
-    return { pass, unknownOnly };
+    return { pass, unknownOnly, unknownFor };
   }
 
+  // ?ukendt=1: vis også biler, der kun er udelukket, fordi en filterværdi er ukendt.
+  const showUnknown = $derived(params.get('ukendt') === '1');
   const result = $derived(run());
   const sorted = $derived.by(() => {
     const ids = [...result.pass];
@@ -170,14 +177,17 @@
     const winter = (id: string) => (idx.resolve(id, 'range_winter_km')?.value as number) ?? -1;
     const monthly = (id: string) => fit.get(id)?.cost?.monthly ?? Infinity;
     const score = (id: string) => fit.get(id)?.score ?? -1;
-    ids.sort((a, b) => {
+    // Biler med ukendte filterværdier (kun vist med «Vis biler med ukendte værdier») kommer efter dem, der opfylder filtrene.
+    const unk = (id: string) => (result.unknownFor.has(id) ? 1 : 0);
+    ids.sort((a, b) => unk(a) - unk(b) || order(a, b));
+    return ids;
+    function order(a: string, b: string) {
       if (sort === 'match') return score(b) - score(a) || monthly(a) - monthly(b) || price(a) - price(b) || a.localeCompare(b);
       if (sort === 'price_desc') return price(b) - price(a) || a.localeCompare(b);
       if (sort === 'winter') return winter(b) - winter(a) || a.localeCompare(b);
       if (sort === 'name') return variantName(idx.variant(a)!).localeCompare(variantName(idx.variant(b)!), 'da');
       return price(a) - price(b) || a.localeCompare(b);
-    });
-    return ids;
+    }
   });
   const suggestion = $derived.by(() => {
     if (result.pass.length || !active.length) return null;
@@ -208,6 +218,11 @@
   }
   /** Kort forklaring på kortet, når profilen bruges. */
   function matchNote(id: string): string {
+    const unk = showUnknown ? result.unknownFor.get(id) : undefined;
+    const base = profileNote(id);
+    return unk ? `Ukendt værdi for filteret: ${unk.join('; ')}${base ? `\n${base}` : ''}` : base;
+  }
+  function profileNote(id: string): string {
     if (!profileMode) return '';
     const c = fit.get(id);
     if (c) {
@@ -377,7 +392,16 @@
       </ul>
     {/if}
     {#if result.unknownOnly}
-      <Notice tone="info" role="status">{result.unknownOnly} bil(er) udelukkes alene fordi en filterværdi er ukendt (ikke fordi de fejler filteret).</Notice>
+      <Notice tone="info" role="status">
+        <p class="m-0">
+          {result.unknownOnly} {result.unknownOnly === 1 ? 'bil' : 'biler'}
+          {showUnknown ? 'vises, selv om en filterværdi er ukendt. De er mærket «Ukendt værdi for filteret».' : 'udelukkes alene, fordi en filterværdi er ukendt (ikke fordi de fejler filteret).'}
+        </p>
+        <div class="mt-2 flex min-h-11 items-center gap-3">
+          <Checkbox id="ukendt" checked={showUnknown} onCheckedChange={(c) => set('ukendt', c ? '1' : null)} />
+          <Label for="ukendt" class="font-normal">Vis biler med ukendte værdier</Label>
+        </div>
+      </Notice>
     {/if}
     {#if sorted.length}
       <div class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,300px),1fr))] gap-6 max-sm:gap-4">{#each sorted as id (id)}<CarCard {id} note={matchNote(id)} />{/each}</div>

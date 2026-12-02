@@ -2,6 +2,12 @@
 
 Appen versioneres efter [semantisk versionering](https://semver.org/lang/da/): større ændringer i, hvordan appen virker, giver et nyt hovednummer, nye funktioner et nyt mellemnummer og rettelser et nyt sidste nummer. Kataloget (data) har sin egen version (`catalog_version`), som skifter automatisk, hver gang data ændres – også når agenterne lægger nyt ind. Begge vises i bunden af siden.
 
+## 1.5.0 – 2026-12-02
+
+- **Videoer som fane på bilsiden:** «Egenskaber» og «Videoer» ligger nu i hver sin fane. Udvalgte videoer kan afspilles direkte på siden. Afspilleren hentes først fra YouTube, når du trykker afspil. I Artifact-versionen åbnes videoerne på YouTube, fordi indlejrede videoer ikke er tilladt dér.
+- **Vis biler med ukendte værdier:** i Udforsk kan du vælge at se de biler, der kun er udelukket, fordi en filterværdi er ukendt. De står efter de biler, der opfylder filtrene, og er mærket med, hvilket filter værdien mangler for.
+- **Ny side for dækning og kilder:** et diagram viser, hvor godt hvert mærke er dokumenteret, og hvor værdierne kommer fra. Kilderne kan søges og filtreres efter type. Siden har navigation i venstre side, og lange noter kan foldes ud.
+
 ## 1.4.0 – 2026-12-02
 
 - **Versionshistorik:** en ny side viser alle versioner med dato og ændringer. Åbn den fra «historik» ved versionsnummeret i bunden eller fra boksen «Nyt i version».

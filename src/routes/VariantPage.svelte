@@ -1,6 +1,6 @@
 <script lang="ts">
   import { app, catalog, idx, today } from '../lib/state.svelte';
-  import { batteryLabel, dkk, formatObs, variantName, drivetrainLabel } from '../lib/catalog';
+  import { batteryLabel, dkk, formatObs, variantName, drivetrainLabel, modelKey } from '../lib/catalog';
   import { costFor } from '../lib/recommend';
   import TriangleAlert from '@lucide/svelte/icons/triangle-alert';
   import { Button } from '$lib/components/ui/button';
@@ -13,6 +13,9 @@
   import CarImage from '../components/CarImage.svelte';
   import PriceSource from '../components/PriceSource.svelte';
   import VideoLinks from '../components/VideoLinks.svelte';
+  import * as Tabs from '$lib/components/ui/tabs';
+  import ListChecks from '@lucide/svelte/icons/list-checks';
+  import PlayCircle from '@lucide/svelte/icons/circle-play';
   import WishFit, { fitFor, type Fit } from '../components/WishFit.svelte';
   import { deriveWishes } from '../lib/profile';
   import type { Wish } from '../lib/types';
@@ -22,6 +25,7 @@
   const offers = $derived(idx.offersByVariant.get(id) ?? []);
   const active = $derived(idx.price(id, today));
   const groups = [...new Set(catalog.facets.map((f) => f.group))];
+  const videoCount = $derived(v ? (catalog.videos ?? []).filter((x) => x.model_key === modelKey(v)).length : 0);
   const cost = $derived(v ? costFor(idx, id, app.profile, today) : null);
   const sources = $derived(new Map(catalog.sources.map((s) => [s.source_id, s])));
   const orderStatus: Record<string, string> = { orderable: 'Kan bestilles', sold_out: 'Udsolgt', announced: 'Annonceret', discontinued: 'Udgået', unknown: 'Bestilling ikke dokumenteret' };
@@ -113,10 +117,15 @@
             {#each cost.notes as n}<p class="my-2 flex gap-2 rounded-md bg-warning-bg px-3 py-2 text-sm text-warning-foreground"><TriangleAlert class="mt-0.5 size-4 shrink-0" aria-hidden="true" /> {n}</p>{/each}
           {:else}<p class="text-muted-foreground">{cost?.notes.join(' ')}</p>{/if}
         </section>
-        <VideoLinks brand={v.brand} model={v.model} />
       </div>
     </div>
 
+    <Tabs.Root defaultValue="specs" class="mt-10">
+      <Tabs.List aria-label="Om bilen">
+        <Tabs.Tab value="specs"><ListChecks aria-hidden="true" /> Egenskaber</Tabs.Tab>
+        <Tabs.Tab value="video"><PlayCircle aria-hidden="true" /> Videoer{#if videoCount}{' '}<span class="rounded-full bg-surface-low px-2 text-xs tabular-nums">{videoCount}</span>{/if}</Tabs.Tab>
+      </Tabs.List>
+      <Tabs.Panel value="specs">
     {#each groups as g, gi}
       {@const fs = catalog.facets.filter((f) => f.group === g)}
       <section aria-labelledby="g-{gi}">
@@ -158,5 +167,11 @@
         </div>
       </section>
     {/each}
+      </Tabs.Panel>
+      <Tabs.Panel value="video">
+        <h2 class="sr-only">Videoer om {v.brand} {v.model}</h2>
+        <VideoLinks brand={v.brand} model={v.model} />
+      </Tabs.Panel>
+    </Tabs.Root>
   </div>
 {/if}
