@@ -382,6 +382,368 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-performance-awd",
+      "facet_id": "consumption_mixed",
+      "value": 18.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-privilege-awd",
+      "facet_id": "consumption_mixed",
+      "value": 18.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-performance-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentens målsætning"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-privilege-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentens målsætning"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-performance-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentens målsætning",
+        "note": "bladet angiver '~30 min'"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-privilege-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentens målsætning",
+        "note": "bladet angiver '~30 min'"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-performance-awd",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "on-board AC-lader"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-privilege-awd",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "on-board AC-lader"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "batteritype NMC ifølge produktbladet (brutto 100 kWh)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-performance-awd",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "batteritype NMC ifølge produktbladet (brutto 100 kWh)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-privilege-awd",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "batteritype NMC ifølge produktbladet (brutto 100 kWh)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "kerb_weight_kg",
+      "value": 2275,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "køreklar vægt/egenvægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-performance-awd",
+      "facet_id": "kerb_weight_kg",
+      "value": 2410,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "køreklar vægt/egenvægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-privilege-awd",
+      "facet_id": "kerb_weight_kg",
+      "value": 2410,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "køreklar vægt/egenvægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "bladet angiver 'towing capacity'; ikke præciseret om bremset"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-performance-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "bladet angiver 'towing capacity'; ikke præciseret om bremset"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-privilege-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "bladet angiver 'towing capacity'; ikke præciseret om bremset"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "length_mm",
+      "value": 4955,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "gælder hele 001"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "wheelbase_mm",
+      "value": 2999,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "gælder hele 001"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "width_mm",
+      "value": 1999,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "uden spejle; bladet angiver bredde inkl./ekskl. spejle 2225/1999 mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "width_mirrors_mm",
+      "value": 2225,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "inkl. spejle"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "height_mm",
+      "value": 1560,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "gælder hele 001"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "ground_clearance_mm",
+      "value": 156,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "bladet angiver frihøjde for/bag 156/158 mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-001-long-range-rwd",
+      "facet_id": "turning_circle_m",
+      "value": 11.8,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-001-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "venderadius kant til kant (diameter)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

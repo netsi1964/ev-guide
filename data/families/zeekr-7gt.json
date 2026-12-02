@@ -275,6 +275,370 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-long-range-rwd",
+      "facet_id": "consumption_mixed",
+      "value": 16.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-privilege-awd",
+      "facet_id": "consumption_mixed",
+      "value": 19.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-long-range-rwd",
+      "facet_id": "dc_peak_kw",
+      "value": 420,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentens målsætning",
+        "note": "NMC-batteri"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-privilege-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 420,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentens målsætning",
+        "note": "NMC-batteri"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-long-range-rwd",
+      "facet_id": "dc_10_80_min",
+      "value": 16,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentens målsætning",
+        "note": "ved 360 kW DC-lader"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-privilege-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 16,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentens målsætning",
+        "note": "ved 360 kW DC-lader"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-long-range-rwd",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "on-board AC-lader"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-privilege-awd",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "on-board AC-lader"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "usable_kwh",
+      "value": 74,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-pm",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "importøren angiver '75 kWh batteri (74 kWh netto)'"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-long-range-rwd",
+      "facet_id": "usable_kwh",
+      "value": 94,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-pm",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "importøren angiver '100 kWh batteri (94 kWh netto)'"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-privilege-awd",
+      "facet_id": "usable_kwh",
+      "value": 94,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-pm",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "importøren angiver '100 kWh batteri (94 kWh netto)'"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Zeekr Golden Battery (LFP)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-long-range-rwd",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "batteritype NMC"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-privilege-awd",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "batteritype NMC"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "kerb_weight_kg",
+      "value": 2265,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "køreklar vægt/egenvægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-long-range-rwd",
+      "facet_id": "kerb_weight_kg",
+      "value": 2285,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "køreklar vægt/egenvægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-100-kwh-privilege-awd",
+      "facet_id": "kerb_weight_kg",
+      "value": 2405,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "køreklar vægt/egenvægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "length_mm",
+      "value": 4817,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "gælder hele 7GT"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "wheelbase_mm",
+      "value": 2900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "gælder hele 7GT"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "width_mm",
+      "value": 1910,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "uden spejle; bladet angiver bredde inkl./ekskl. spejle 2070/1910 mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "width_mirrors_mm",
+      "value": 2070,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "inkl. sidespejle"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "height_mm",
+      "value": 1456,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "gælder hele 7GT"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "ground_clearance_mm",
+      "value": 125,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "bladet angiver frihøjde for/bag 125/123 mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7gt-75-kwh-core-rwd",
+      "facet_id": "turning_circle_m",
+      "value": 11.6,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7gt-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "venderadius kant til kant (diameter)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

@@ -343,6 +343,400 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-core-rwd",
+      "facet_id": "consumption_mixed",
+      "value": 17.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "produktbladet angiver samlet interval 19,9–17,7 kWh/100 km"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-long-range-rwd",
+      "facet_id": "consumption_mixed",
+      "value": 17.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-privilege-awd",
+      "facet_id": "consumption_mixed",
+      "value": 19.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-core-rwd",
+      "facet_id": "dc_peak_kw",
+      "value": 480,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentens målsætning"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-long-range-rwd",
+      "facet_id": "dc_peak_kw",
+      "value": 480,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentens målsætning"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-privilege-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 480,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentens målsætning"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-core-rwd",
+      "facet_id": "dc_10_80_min",
+      "value": 13,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentens målsætning",
+        "note": "ved 360 kW DC-lader"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-long-range-rwd",
+      "facet_id": "dc_10_80_min",
+      "value": 16,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentens målsætning",
+        "note": "ved 360 kW DC-lader"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-privilege-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 16,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentens målsætning",
+        "note": "ved 360 kW DC-lader"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-core-rwd",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "on-board AC-lader"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-long-range-rwd",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "on-board AC-lader"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-privilege-awd",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "on-board AC-lader"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-core-rwd",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "batteritype ifølge produktbladet (brutto 75 kWh)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-long-range-rwd",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "batteritype ifølge produktbladet (brutto 100 kWh)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-privilege-awd",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "batteritype ifølge produktbladet (brutto 100 kWh)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-core-rwd",
+      "facet_id": "kerb_weight_kg",
+      "value": 2395,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "egenvægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-long-range-rwd",
+      "facet_id": "kerb_weight_kg",
+      "value": 2415,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "egenvægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-privilege-awd",
+      "facet_id": "kerb_weight_kg",
+      "value": 2535,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "egenvægt"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-core-rwd",
+      "facet_id": "length_mm",
+      "value": 4787,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "gælder hele 7X"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-core-rwd",
+      "facet_id": "wheelbase_mm",
+      "value": 2900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "gælder hele 7X"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-core-rwd",
+      "facet_id": "width_mm",
+      "value": 1930,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "uden spejle; produktbladet angiver bredde inkl./ekskl. spejle 2100/1930 mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-core-rwd",
+      "facet_id": "width_mirrors_mm",
+      "value": 2100,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "inkl. spejle"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-core-rwd",
+      "facet_id": "height_mm",
+      "value": 1650,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "gælder hele 7X"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-core-rwd",
+      "facet_id": "ground_clearance_mm",
+      "value": 173,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "produktbladet angiver frihøjde for/bag 173/172 mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-core-rwd",
+      "facet_id": "turning_circle_m",
+      "value": 11.6,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "vendediameter"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "zeekr-7x-core-rwd",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-zeekr-7x-leaflet",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "produktbladet angiver 'trækkapacitet'; modelsiden kalder det 'anhængertræk (vægt)'. Ikke præciseret om bremset"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

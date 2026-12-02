@@ -3886,5 +3886,50 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Prisliste-PDF for G6 (publiceret 2025-12-05): frapriser, WLTP, ladeeffekt, trækvægt, længde, højde, forbrug, ejerafgift. Nyere prisliste kan findes."
+  },
+  {
+    "source_id": "src-zeekr-001-leaflet",
+    "url": "https://www.datocms-assets.com/128969/1782894473-zeekr-001-a4-product-leaflet-12-05-26-1.pdf",
+    "publisher": "Zeekr Netherlands B.V.",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Produktblad Zeekr 001, maj 2026: tekniske data pr. variant – batteri (brutto, kemi), rækkevidde WLTP, forbrug, AC/DC-opladning, 10–80 %, mål, frihøjde, venderadius, bagagerum/frunk, vægt, trækkapacitet. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-zeekr-7gt-leaflet",
+    "url": "https://www.datocms-assets.com/128969/1783952133-zeekr-7gt-a4-product-leaflet-danish-07-07-2026.pdf",
+    "publisher": "Zeekr Netherlands B.V.",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk produktblad Zeekr 7GT, juli 2026: tekniske data pr. variant – batteri (brutto, kemi), rækkevidde WLTP, forbrug, AC/DC-opladning, 10–80 %, mål, frihøjde, venderadius, bagagerum/frunk, vægt, trækkapacitet. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-zeekr-7gt-pm",
+    "url": "https://press-dk.zeekr.eu/nye-zeekr-7gt-er-landet-i-danmark",
+    "publisher": "Zeekr Denmark ApS (pressemeddelelse 24/06/2026)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk pressemeddelelse: danske priser for 7GT Core/Long Range/Privilege, netto batterikapacitet (74/94/94 kWh), DC-spidseffekt 450 kW (LFP) og 420 kW (NMC), tilkøbspakker og garanti. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-zeekr-7x-leaflet",
+    "url": "https://www.datocms-assets.com/128969/1781169954-zeekr-7x-product-leaflet-dk-20250505.pdf",
+    "publisher": "Zeekr Netherlands B.V.",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk produktblad Zeekr 7X, april 2026: tekniske data pr. variant – batteri (brutto, kemi), rækkevidde WLTP, forbrug, AC/DC-opladning, 10–80 %, mål, frihøjde, vendediameter, bagagerum/frunk, egenvægt, trækkapacitet. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-zeekr-x-leaflet",
+    "url": "https://www.datocms-assets.com/128969/1773048205-zeekr-x-a2-a4-product-leaflet-en-master.pdf",
+    "publisher": "Zeekr Netherlands B.V.",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Produktblad Zeekr X, modelår 2026, februar 2026: tekniske data pr. variant – batteri (brutto og kemi), rækkevidde WLTP, forbrug, AC/DC-opladning, 10–80 %, mål, frihøjde, venderadius, bagagerum, vægt, trækkapacitet. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   }
 ]
