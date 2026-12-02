@@ -42,6 +42,62 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "market": "DK",
+      "brand": "Citroën",
+      "model": "ë-C3 Aircross",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Iconic 44 kWh 113 hk",
+      "battery_key": "44kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-tonic-44kwh",
+      "market": "DK",
+      "brand": "Citroën",
+      "model": "ë-C3 Aircross",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Tonic 44 kWh 113 hk",
+      "battery_key": "44kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-plus-extended-range-54kwh",
+      "market": "DK",
+      "brand": "Citroën",
+      "model": "ë-C3 Aircross",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Plus Extended Range 54 kWh 113 hk",
+      "battery_key": "54kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-outdoor-54kwh",
+      "market": "DK",
+      "brand": "Citroën",
+      "model": "ë-C3 Aircross",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Outdoor 54 kWh 113 hk",
+      "battery_key": "54kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -83,6 +139,58 @@
       "valid_until": "2026-12-31",
       "source_id": "src-citroen-e-c3-aircross-modelside",
       "checked_at": "2026-11-29T19:55:00Z"
+    },
+    {
+      "offer_id": "citroen-e-c3-aircross-iconic-44kwh-list",
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "kind": "list",
+      "price_dkk": 214990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift iflg. Citroëns prisliste for Ny ë-C3 Aircross, gyldig fra 30.11.2026. Alle priser er inkl. Citroën Care og gælder så længe lager haves; priserne gælder ved indregistrering senest i 2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z"
+    },
+    {
+      "offer_id": "citroen-e-c3-aircross-tonic-44kwh-list",
+      "variant_id": "citroen-e-c3-aircross-tonic-44kwh",
+      "kind": "list",
+      "price_dkk": 249990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift iflg. Citroëns prisliste for Ny ë-C3 Aircross, gyldig fra 30.11.2026; prisen er læst ud fra kolonnepositionen i prislistens varianttabel. Alle priser er inkl. Citroën Care og gælder så længe lager haves.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z"
+    },
+    {
+      "offer_id": "citroen-e-c3-aircross-plus-extended-range-54kwh-list",
+      "variant_id": "citroen-e-c3-aircross-plus-extended-range-54kwh",
+      "kind": "list",
+      "price_dkk": 234990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift iflg. Citroëns prisliste for Ny ë-C3 Aircross, gyldig fra 30.11.2026. Alle priser er inkl. Citroën Care og gælder så længe lager haves; priserne gælder ved indregistrering senest i 2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z"
+    },
+    {
+      "offer_id": "citroen-e-c3-aircross-outdoor-54kwh-list",
+      "variant_id": "citroen-e-c3-aircross-outdoor-54kwh",
+      "kind": "list",
+      "price_dkk": 269990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift iflg. Citroëns prisliste for Ny ë-C3 Aircross, gyldig fra 30.11.2026. Alle priser er inkl. Citroën Care og gælder så længe lager haves; priserne gælder ved indregistrering senest i 2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z"
     }
   ],
   "observations": [
@@ -528,6 +636,501 @@
       "checked_at": "2026-12-01T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "facet_id": "range_wltp_km",
+      "value": 306,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP blandet kørsel, 44 kWh-batteriet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "facet_id": "consumption_mixed",
+      "value": 17.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 176 Wh/km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC 20-80 % 26 min for 44 kWh-batteriet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "OBC 11 kW, 3-faset; AC 20-80 % 2 t 51 min."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver 'Lithium Fer Phosphate'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig grøn ejerafgift."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "facet_id": "length_mm",
+      "value": 4395,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "facet_id": "width_mm",
+      "value": 1850,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde ekskl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 2020,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde inkl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "facet_id": "height_mm",
+      "value": 1660,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2670,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "facet_id": "trunk_l",
+      "value": 460,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1600,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder lagt ned."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-iconic-44kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 350,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. anhængervægt med bremser."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-tonic-44kwh",
+      "facet_id": "range_wltp_km",
+      "value": 306,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "44 kWh-batteriet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-tonic-44kwh",
+      "facet_id": "consumption_mixed",
+      "value": 17.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 176 Wh/km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-tonic-44kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC 20-80 % 26 min for 44 kWh-batteriet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-tonic-44kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "OBC 11 kW, 3-faset."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-tonic-44kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig grøn ejerafgift."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-plus-extended-range-54kwh",
+      "facet_id": "range_wltp_km",
+      "value": 392,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP blandet kørsel, 54 kWh-batteriet; prislisten angiver 392-399 km for batteriet afhængigt af udstyr."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-plus-extended-range-54kwh",
+      "facet_id": "consumption_mixed",
+      "value": 16.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 167 Wh/km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-plus-extended-range-54kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC 20-80 % 27 min for 54 kWh-batteriet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-plus-extended-range-54kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "OBC 11 kW, 3-faset; AC 20-80 % 3 t 25 min."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-plus-extended-range-54kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver 'Lithium Fer Phosphate'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-plus-extended-range-54kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig grøn ejerafgift."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-plus-extended-range-54kwh",
+      "facet_id": "length_mm",
+      "value": 4395,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-plus-extended-range-54kwh",
+      "facet_id": "trunk_l",
+      "value": 460,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-outdoor-54kwh",
+      "facet_id": "range_wltp_km",
+      "value": 399,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP blandet kørsel, 54 kWh-batteriet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-outdoor-54kwh",
+      "facet_id": "consumption_mixed",
+      "value": 16.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 161 Wh/km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-outdoor-54kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC 20-80 % 27 min for 54 kWh-batteriet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-outdoor-54kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "OBC 11 kW, 3-faset."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-outdoor-54kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig grøn ejerafgift."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-c3-aircross-outdoor-54kwh",
+      "facet_id": "trunk_l",
+      "value": 460,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-c3-aircross",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder oppe."
+      },
       "applicability": "model_level",
       "missing_reason": null
     }

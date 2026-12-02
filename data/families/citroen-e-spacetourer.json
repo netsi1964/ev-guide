@@ -1,0 +1,240 @@
+{
+  "family": "citroen-e-spacetourer",
+  "variants": [
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "market": "DK",
+      "brand": "Citroën",
+      "model": "ë-SpaceTourer",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Business 75 kWh 136 hk",
+      "battery_key": "75kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "citroen-e-spacetourer-business-75kwh-list",
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "kind": "list",
+      "price_dkk": 464990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift iflg. Citroëns prisliste for Ny ë-SpaceTourer, gyldig fra 03.08.2026. 'Der tages forbehold for trykfejl. Priser er gældende ved levering i indeværende år.'",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "facet_id": "range_wltp_km",
+      "value": 340,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 340 km; citroen.dk oplyser både 'op til 350 km' og 'op til 250 km' i samme side."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "facet_id": "consumption_mixed",
+      "value": 24.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 244 Wh/km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC 20-80 % ca. 45 min."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "OBC 11 kW; AC 20-100 % ca. 7 timer."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "facet_id": "seats",
+      "value": 9,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver 9 sæder (3+3+3)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig grøn ejerafgift (prislisten af 27.06.2025 angav 420 kr.)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "facet_id": "length_mm",
+      "value": 5306,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "facet_id": "width_mm",
+      "value": 2010,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde ekskl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 2204,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde inkl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "facet_id": "height_mm",
+      "value": 1890,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 3275,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "facet_id": "trunk_l",
+      "value": 912,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerumsvolumen, bagsæder oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2264,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "citroen-e-spacetourer-business-75kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-citroen-prisliste-spacetourer",
+      "checked_at": "2026-12-02T14:32:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. anhængervægt med bremser."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

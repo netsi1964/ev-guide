@@ -1503,6 +1503,24 @@
     "scope": "Specifikationsark 6-7/8 (dateret 28.11.2025): batteri 82,5/91,3 kWh (LFP), WLTP pr. variant, ladning 11/150-230 kW, 10-80 % 32/24 min., vægt, mål, bagagerum, trækvægt, Euro NCAP 5 stjerner. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-citroen-berlingo-model",
+    "url": "https://www.citroen.dk/modeller/e-berlingo.html",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens modelside for ë-Berlingo: priser for Plus (279.990) og Prestige (294.990), rækkevidde 343/341 km, forbrug 18,0 kWh/100 km, 54 kWh batteri, 7 sæder i XL, DC 100 kW. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-citroen-c3-model",
+    "url": "https://www.citroen.dk/modeller/e-c3.html",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens modelside for ë-C3: fremhævede varianter og priser (Iconic 142.990, VTR Sport 169.990), WLTP-rækkevidde, DC-ladeeffekt 30 kW/100 kW, grøn ejerafgift 460 kr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-citroen-e-berlingo-modelside",
     "url": "https://www.citroen.dk/modeller/e-berlingo.html",
     "publisher": "Citroën Danmark (Wismo Automotive A/S)",
@@ -1537,6 +1555,51 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Modelside Citroën ë-C5 Aircross: fremhævede varianter med kontantpris, effekt, batteri, WLTP-rækkevidde, forbrug, ejerafgift, ladeeffekt; FAQ med mål, bagagerum og anhængervægt. Ingen prislistedato."
+  },
+  {
+    "source_id": "src-citroen-prisliste-berlingo",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Citro%C3%ABn_Ny_%C3%AB-Berlingo.pdf",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S) – officiel prisliste-PDF hostet af autoriseret forhandler Cars4ever",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Citroëns prisliste 'Citroën Ny ë-Berlingo', gyldig fra 02.12.2026: alle varianter (You!, Plus, Plus XL, Prestige, Prestige XL, VTR Sport XL) med priser, udstyr, batteri 52 kWh, WLTP-forbrug/rækkevidde, ladetider, mål, volumener, vægte og grøn ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-citroen-prisliste-c3",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Citro%C3%ABn_Ny_%C3%AB-C3.pdf",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S) – officiel prisliste-PDF hostet af autoriseret forhandler Cars4ever",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Citroëns prisliste 'Citroën Ny ë-C3', gyldig fra 01.12.2026: varianter og priser (You!, Iconic, VTR Sport, Outdoor), udstyr, batteri, WLTP-forbrug/rækkevidde, ladetider, mål, vægte og grøn ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-citroen-prisliste-c3-aircross",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Citro%C3%ABn_Ny_%C3%AB-C3_Aircross.pdf",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S) – officiel prisliste-PDF hostet af autoriseret forhandler Cars4ever",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Citroëns prisliste 'Citroën Ny ë-C3 Aircross', gyldig fra 30.11.2026: alle varianter (You!, Iconic, Plus, Tonic, Plus Extended Range, VTR Sport, Outdoor) med priser, udstyr, batteri, WLTP-forbrug/rækkevidde, ladetider, mål, volumener, anhængervægt og grøn ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-citroen-prisliste-c5-aircross",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Citro%C3%ABn_Ny_%C3%AB-C5_Aircross.pdf",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S) – officiel prisliste-PDF hostet af autoriseret forhandler Cars4ever",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Citroëns prisliste 'Citroën Ny ë-C5 Aircross', gyldig fra 27.11.2026: alle varianter (You!, Iconic, Plus, Max, VTR Sport, Prime) med priser, udstyr, batteri 73,7 kWh (netto), WLTP-forbrug/rækkevidde, ladetider, mål, volumener, vægte og grøn ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-citroen-prisliste-spacetourer",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Citro%C3%ABn_%C3%AB-SpaceTourer.pdf",
+    "publisher": "Citroën Danmark (Wismo Automotive A/S) – officiel prisliste-PDF hostet af autoriseret forhandler Cars4ever",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Citroëns prisliste 'Citroën ë-SpaceTourer', gyldig fra 03.08.2026: varianten Business 75 kWh 136 EL med pris 464.990 kr., udstyr, batteri, WLTP-forbrug/rækkevidde, ladetider, mål, vægte og grøn ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-cupra-born-prisliste",
