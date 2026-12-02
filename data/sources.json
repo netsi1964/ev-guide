@@ -1773,6 +1773,24 @@
     "scope": "Samlet stjernerating (Car Safety) pr. model med testår, testet variant og hvilke biler vurderingen gælder for. Vurderinger udløber efter 6 år. Stjerner fra forskellige protokolår kan ikke sammenlignes direkte."
   },
   {
+    "source_id": "src-exlantix-es-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Exlantix_ES.pdf",
+    "publisher": "Exlantix Danmark (Wismo North East A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Exlantix ES gyldig fra 02.11.2026: tre varianter (Advanced, Ultimate, Ultimate S) med priser, WLTP-rækkevidde, forbrug, batterikapacitet/-type, ladeeffekt, mål, vægte, bagagerum og grøn ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-exlantix-et-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Exlantix_ET.pdf",
+    "publisher": "Exlantix Danmark (Wismo North East A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Exlantix ET gyldig fra 30.11.2026: fire varianter (Advanced, Advanced LR, Advanced 4WD, Ultimate) med priser, WLTP-rækkevidde, forbrug, netto batterikapacitet/-type, ladeeffekt, mål, vægte, bagagerum og grøn ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-fdm-ds-n8",
     "url": "https://fdm.dk/tests/proevekoersel/ds-no8-praesidentens-bil",
     "publisher": "FDM",

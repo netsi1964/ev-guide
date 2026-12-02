@@ -1,0 +1,1027 @@
+{
+  "family": "exlantix-et",
+  "variants": [
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "market": "DK",
+      "brand": "Exlantix",
+      "model": "ET",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Advanced 74,7 kWh 313 hk",
+      "battery_key": "74.7kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "market": "DK",
+      "brand": "Exlantix",
+      "model": "ET",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Advanced LR 94 kWh 313 hk",
+      "battery_key": "94kwh-netto",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "market": "DK",
+      "brand": "Exlantix",
+      "model": "ET",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Advanced 4WD 74,7 kWh 480 hk",
+      "battery_key": "74.7kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "market": "DK",
+      "brand": "Exlantix",
+      "model": "ET",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Ultimate 94 kWh 480 hk",
+      "battery_key": "94kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "exlantix-et-advanced-74-7kwh-list",
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "kind": "list",
+      "price_dkk": 399990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift. Importørens prisliste gyldig fra 30.11.2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z"
+    },
+    {
+      "offer_id": "exlantix-et-advanced-lr-94kwh-list",
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "kind": "list",
+      "price_dkk": 429990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift. Importørens prisliste gyldig fra 30.11.2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z"
+    },
+    {
+      "offer_id": "exlantix-et-advanced-4wd-74-7kwh-list",
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "kind": "list",
+      "price_dkk": 439990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift. Importørens prisliste gyldig fra 30.11.2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z"
+    },
+    {
+      "offer_id": "exlantix-et-ultimate-94kwh-list",
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "kind": "list",
+      "price_dkk": 549990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift. Importørens prisliste gyldig fra 30.11.2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "range_wltp_km",
+      "value": 461,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "consumption_mixed",
+      "value": 18.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 185 Wh/km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "usable_kwh",
+      "value": 74.7,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver kapacitet 74,7 kWh (Netto)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 420,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC peak opladningseffekt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ombordlader 11 kW, 3 faser."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver 800V LFP."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "length_mm",
+      "value": 4980,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "width_mm",
+      "value": 1975,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver bredde ekskl. sidespejle."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "height_mm",
+      "value": 1698,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 3000,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "trunk_l",
+      "value": 546,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder oppe."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1835,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder lagt ned."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1100,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Typegodkendt anhængervægt med bremser."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2351,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-74-7kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift, halvårlig."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "range_wltp_km",
+      "value": 560,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "consumption_mixed",
+      "value": 18.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 185 Wh/km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "usable_kwh",
+      "value": 94,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver kapacitet 94 kWh (Netto)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 290,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC peak opladningseffekt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver DC 10-80 %: 24 min. (derudover 30-80 %: 15 min.)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ombordlader 11 kW, 3 faser."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver 800V NMC."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "length_mm",
+      "value": 4980,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "width_mm",
+      "value": 1975,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver bredde ekskl. sidespejle."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "height_mm",
+      "value": 1698,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 3000,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "trunk_l",
+      "value": 546,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder oppe."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1835,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder lagt ned."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1100,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Typegodkendt anhængervægt med bremser."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2351,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-lr-94kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift, halvårlig."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "range_wltp_km",
+      "value": 411,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "consumption_mixed",
+      "value": 20.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 209 Wh/km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "usable_kwh",
+      "value": 74.7,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver kapacitet 74,7 kWh (Netto)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 420,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC peak opladningseffekt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ombordlader 11 kW, 3 faser."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver 800V LFP."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "length_mm",
+      "value": 4980,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "width_mm",
+      "value": 1975,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver bredde ekskl. sidespejle."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "height_mm",
+      "value": 1698,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 3000,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "trunk_l",
+      "value": 546,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder oppe."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1835,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder lagt ned."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Typegodkendt anhængervægt med bremser."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2450,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-advanced-4wd-74-7kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift, halvårlig."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "range_wltp_km",
+      "value": 525,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "consumption_mixed",
+      "value": 20.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 209 Wh/km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "usable_kwh",
+      "value": 94,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver kapacitet 94 kWh (Netto)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 290,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC peak opladningseffekt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver DC 10-80 %: 24 min. (derudover 30-80 %: 15 min.)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ombordlader 11 kW, 3 faser."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver 800V NMC."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "length_mm",
+      "value": 4980,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "width_mm",
+      "value": 1975,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver bredde ekskl. sidespejle."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "height_mm",
+      "value": 1698,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 3000,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "trunk_l",
+      "value": 546,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder oppe."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1835,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder lagt ned."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Typegodkendt anhængervægt med bremser."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2528,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "exlantix-et-ultimate-94kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-exlantix-et-prisliste",
+      "checked_at": "2026-12-02T16:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift, halvårlig."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}
