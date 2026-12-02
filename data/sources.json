@@ -1224,6 +1224,24 @@
     "scope": "Tekniske data for BMW i5 Sedan (G60): batteri 81,2 kWh, bagagerum 490 l, akselafstand 2.995 mm, egenvægt 2.195 kg, trækvægt 1.500 kg. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-bmw-ix5-elbiil",
+    "url": "https://elbiil.dk/elbiler/model/bmw-ix5",
+    "publisher": "elbiil.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk elbil-database: nypriser pr. variant for BMW iX5 samt WLTP-rækkevidde, ladeeffekt, batteristørrelse, trækvægt og bagagerum. Uofficielle priser. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-bmw-ix5-importer",
+    "url": "https://www.bmw.dk/da/alle-modeller/x-modeller/suv/bmw-ix5.html",
+    "publisher": "BMW Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "BMW Danmarks modelside for iX5: udstyrsniveauer (Active, M Sport, Fully Charged, Supercharged, Supercharged M Sport Pro Edition), 800 V Gen6-batteri, 460 kW DC-opladning, 22 kW AC, V2H/V2G, plads til fem voksne. Siden indeholder også modstridende WLTP-tal i fodnote vs. widget. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-citroen-e-berlingo-modelside",
     "url": "https://www.citroen.dk/modeller/e-berlingo.html",
     "publisher": "Citroën Danmark (Wismo Automotive A/S)",

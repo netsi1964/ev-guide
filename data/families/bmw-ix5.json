@@ -1,0 +1,294 @@
+{
+  "family": "bmw-ix5",
+  "variants": [
+    {
+      "variant_id": "bmw-ix5-60-xdrive-active",
+      "market": "DK",
+      "brand": "BMW",
+      "model": "iX5",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "60 xDrive Active 141,2 kWh 578 hk",
+      "battery_key": "141.2kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "bmw-ix5-60-xdrive-m-sport",
+      "market": "DK",
+      "brand": "BMW",
+      "model": "iX5",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "60 xDrive M Sport 141,2 kWh 578 hk",
+      "battery_key": "141.2kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "bmw-ix5-60-xdrive-fully-charged",
+      "market": "DK",
+      "brand": "BMW",
+      "model": "iX5",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "60 xDrive Fully Charged 141,2 kWh 578 hk",
+      "battery_key": "141.2kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "bmw-ix5-60-xdrive-supercharged",
+      "market": "DK",
+      "brand": "BMW",
+      "model": "iX5",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "60 xDrive Supercharged 141,2 kWh 578 hk",
+      "battery_key": "141.2kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "bmw-ix5-60-xdrive-supercharged-m-sport-pro",
+      "market": "DK",
+      "brand": "BMW",
+      "model": "iX5",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "60 xDrive Supercharged M Sport Pro 141,2 kWh 578 hk",
+      "battery_key": "141.2kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "bmw-ix5-60-xdrive-active-elbiil",
+      "variant_id": "bmw-ix5-60-xdrive-active",
+      "kind": "list",
+      "price_dkk": 899900,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel pris. Vejledende nypris (inkl. moms og registreringsafgift) ifølge elbiil.dk, data hentet 2. december 2026. Ikke fra importøren, da BMW's egen kontantprisliste ikke kunne læses (JavaScript-renderet).",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bmw-ix5-elbiil",
+      "checked_at": "2026-12-02T13:25:00Z"
+    },
+    {
+      "offer_id": "bmw-ix5-60-xdrive-m-sport-elbiil",
+      "variant_id": "bmw-ix5-60-xdrive-m-sport",
+      "kind": "list",
+      "price_dkk": 949900,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel pris. Vejledende nypris (inkl. moms og registreringsafgift) ifølge elbiil.dk, data hentet 2. december 2026. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bmw-ix5-elbiil",
+      "checked_at": "2026-12-02T13:25:00Z"
+    },
+    {
+      "offer_id": "bmw-ix5-60-xdrive-fully-charged-elbiil",
+      "variant_id": "bmw-ix5-60-xdrive-fully-charged",
+      "kind": "list",
+      "price_dkk": 1009900,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel pris. Vejledende nypris (inkl. moms og registreringsafgift) ifølge elbiil.dk, data hentet 2. december 2026. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bmw-ix5-elbiil",
+      "checked_at": "2026-12-02T13:25:00Z"
+    },
+    {
+      "offer_id": "bmw-ix5-60-xdrive-supercharged-elbiil",
+      "variant_id": "bmw-ix5-60-xdrive-supercharged",
+      "kind": "list",
+      "price_dkk": 1049900,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel pris. Vejledende nypris (inkl. moms og registreringsafgift) ifølge elbiil.dk, data hentet 2. december 2026. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bmw-ix5-elbiil",
+      "checked_at": "2026-12-02T13:25:00Z"
+    },
+    {
+      "offer_id": "bmw-ix5-60-xdrive-supercharged-m-sport-pro-elbiil",
+      "variant_id": "bmw-ix5-60-xdrive-supercharged-m-sport-pro",
+      "kind": "list",
+      "price_dkk": 1069900,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel pris. Vejledende nypris (inkl. moms og registreringsafgift) ifølge elbiil.dk, data hentet 2. december 2026. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bmw-ix5-elbiil",
+      "checked_at": "2026-12-02T13:25:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "bmw-ix5-60-xdrive-active",
+      "facet_id": "range_wltp_km",
+      "value": 824,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-ix5-elbiil",
+      "checked_at": "2026-12-02T13:25:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "bmw-ix5-60-xdrive-m-sport",
+      "facet_id": "range_wltp_km",
+      "value": 850,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-ix5-elbiil",
+      "checked_at": "2026-12-02T13:25:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "bmw-ix5-60-xdrive-fully-charged",
+      "facet_id": "range_wltp_km",
+      "value": 840,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-ix5-elbiil",
+      "checked_at": "2026-12-02T13:25:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "bmw-ix5-60-xdrive-supercharged",
+      "facet_id": "range_wltp_km",
+      "value": 839,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-ix5-elbiil",
+      "checked_at": "2026-12-02T13:25:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "bmw-ix5-60-xdrive-supercharged-m-sport-pro",
+      "facet_id": "range_wltp_km",
+      "value": 782,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-ix5-elbiil",
+      "checked_at": "2026-12-02T13:25:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "bmw-ix5-60-xdrive-active",
+      "facet_id": "dc_peak_kw",
+      "value": 460,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-ix5-importer",
+      "checked_at": "2026-12-02T13:25:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "800 V DC-opladning (Gen6-batteri)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "bmw-ix5-60-xdrive-active",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-ix5-importer",
+      "checked_at": "2026-12-02T13:25:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "22 kW AC-opladning"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "bmw-ix5-60-xdrive-active",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-ix5-importer",
+      "checked_at": "2026-12-02T13:25:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren skriver 'plads til op til fem voksne'"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "bmw-ix5-60-xdrive-active",
+      "facet_id": "trunk_l",
+      "value": 655,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-ix5-elbiil",
+      "checked_at": "2026-12-02T13:25:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, sæder oppe; ifølge elbiil.dk"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "bmw-ix5-60-xdrive-active",
+      "facet_id": "tow_braked_kg",
+      "value": 2700,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bmw-ix5-elbiil",
+      "checked_at": "2026-12-02T13:25:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bremsevægt; ifølge elbiil.dk"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}
