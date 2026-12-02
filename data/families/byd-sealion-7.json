@@ -340,6 +340,451 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-comfort",
+      "facet_id": "kerb_weight_kg",
+      "value": 2225,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-comfort",
+      "facet_id": "length_mm",
+      "value": 4830,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-comfort",
+      "facet_id": "width_mm",
+      "value": 1925,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-comfort",
+      "facet_id": "height_mm",
+      "value": 1620,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-comfort",
+      "facet_id": "wheelbase_mm",
+      "value": 2930,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-comfort",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver 'med bremser 1.500 kg' og 'uden bremser 750 kg'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-comfort",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "BYD Blade batteri (LFP)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-design",
+      "facet_id": "consumption_mixed",
+      "value": 21.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 214 Wh/km (Wh/km ÷ 10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-design",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-design",
+      "facet_id": "dc_10_80_min",
+      "value": 32,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver også 30-80 % = 24 min., som ikke er indberettet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-design",
+      "facet_id": "kerb_weight_kg",
+      "value": 2340,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-design",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-design",
+      "facet_id": "length_mm",
+      "value": 4830,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-design",
+      "facet_id": "width_mm",
+      "value": 1925,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-design",
+      "facet_id": "height_mm",
+      "value": 1620,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-design",
+      "facet_id": "wheelbase_mm",
+      "value": 2930,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-design",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver 'med bremser 1.500 kg' og 'uden bremser 750 kg'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-83-kwh-design",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "BYD Blade batteri (LFP)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-91-kwh-excellence",
+      "facet_id": "consumption_mixed",
+      "value": 21.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 219 Wh/km (Wh/km ÷ 10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-91-kwh-excellence",
+      "facet_id": "dc_peak_kw",
+      "value": 230,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-91-kwh-excellence",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver også 30-80 % = 18 min., som ikke er indberettet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-91-kwh-excellence",
+      "facet_id": "kerb_weight_kg",
+      "value": 2435,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-91-kwh-excellence",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-91-kwh-excellence",
+      "facet_id": "length_mm",
+      "value": 4830,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-91-kwh-excellence",
+      "facet_id": "width_mm",
+      "value": 1925,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-91-kwh-excellence",
+      "facet_id": "height_mm",
+      "value": 1620,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-91-kwh-excellence",
+      "facet_id": "wheelbase_mm",
+      "value": 2930,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-91-kwh-excellence",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver 'med bremser 1.500 kg' og 'uden bremser 750 kg'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-sealion-7-91-kwh-excellence",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-byd-sealion-7-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "BYD Blade batteri (LFP)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

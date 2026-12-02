@@ -340,6 +340,547 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-30-kwh-active",
+      "facet_id": "kerb_weight_kg",
+      "value": 1294,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-30-kwh-active",
+      "facet_id": "length_mm",
+      "value": 3990,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-30-kwh-active",
+      "facet_id": "width_mm",
+      "value": 1720,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-30-kwh-active",
+      "facet_id": "height_mm",
+      "value": 1590,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-30-kwh-active",
+      "facet_id": "wheelbase_mm",
+      "value": 2500,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-30-kwh-active",
+      "facet_id": "turning_radius_m",
+      "value": 4.95,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver 'Minimums venderadius 4,95 m'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-30-kwh-active",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-model",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "modelside",
+        "note": "Ét beslag på forsædet og to på bagsæderne."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-30-kwh-active",
+      "facet_id": "tow_hitch_available",
+      "value": false,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-model",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "modelside/FAQ",
+        "note": "'DOLPHIN SURF kan ikke leveres med anhængertræk.'"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-30-kwh-active",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "BYD Blade batteri (LFP)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "consumption_mixed",
+      "value": 15.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 156 Wh/km (Wh/km ÷ 10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "dc_peak_kw",
+      "value": 85,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver også 30-80 % = 22 min., som ikke er indberettet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "kerb_weight_kg",
+      "value": 1370,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "length_mm",
+      "value": 3990,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "width_mm",
+      "value": 1720,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "height_mm",
+      "value": 1590,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "wheelbase_mm",
+      "value": 2500,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "turning_radius_m",
+      "value": 4.95,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver 'Minimums venderadius 4,95 m'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-model",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "modelside",
+        "note": "Ét beslag på forsædet og to på bagsæderne."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "tow_hitch_available",
+      "value": false,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-model",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "modelside/FAQ",
+        "note": "'DOLPHIN SURF kan ikke leveres med anhængertræk.'"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-boost",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "BYD Blade batteri (LFP)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "consumption_mixed",
+      "value": 16,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 160 Wh/km (Wh/km ÷ 10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "dc_peak_kw",
+      "value": 85,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver også 30-80 % = 22 min., som ikke er indberettet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "kerb_weight_kg",
+      "value": 1390,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "length_mm",
+      "value": 3990,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "width_mm",
+      "value": 1720,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "height_mm",
+      "value": 1590,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "wheelbase_mm",
+      "value": 2500,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "turning_radius_m",
+      "value": 4.95,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver 'Minimums venderadius 4,95 m'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-model",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "modelside",
+        "note": "Ét beslag på forsædet og to på bagsæderne."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "tow_hitch_available",
+      "value": false,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-model",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "modelside/FAQ",
+        "note": "'DOLPHIN SURF kan ikke leveres med anhængertræk.'"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-dolphin-surf-43-kwh-comfort",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-byd-dolphin-surf-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "BYD Blade batteri (LFP)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

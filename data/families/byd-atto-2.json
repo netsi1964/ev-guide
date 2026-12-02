@@ -165,6 +165,129 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "byd-atto-2-65-kwh-comfort",
+      "facet_id": "kerb_weight_kg",
+      "value": 1720,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-atto-2-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-atto-2-65-kwh-comfort",
+      "facet_id": "length_mm",
+      "value": 4310,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-atto-2-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-atto-2-65-kwh-comfort",
+      "facet_id": "width_mm",
+      "value": 1830,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-atto-2-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-atto-2-65-kwh-comfort",
+      "facet_id": "height_mm",
+      "value": 1675,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-atto-2-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-atto-2-65-kwh-comfort",
+      "facet_id": "wheelbase_mm",
+      "value": 2620,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-atto-2-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-atto-2-65-kwh-comfort",
+      "facet_id": "ground_clearance_mm",
+      "value": 165,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-atto-2-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Frihøjde uden last; fuldt lastet 150 mm."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-atto-2-65-kwh-comfort",
+      "facet_id": "turning_radius_m",
+      "value": 5.25,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-atto-2-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver 'Minimums venderadius 5,25 m'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-atto-2-65-kwh-comfort",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-byd-atto-2-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "BYD Blade batteri (LFP)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

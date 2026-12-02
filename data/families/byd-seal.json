@@ -220,6 +220,282 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-design",
+      "facet_id": "kerb_weight_kg",
+      "value": 2055,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-design",
+      "facet_id": "tow_braked_kg",
+      "value": 1000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver 'tilladt maks. anhængervægt 1.000 kg' uden at præcisere bremset/ubremset."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-design",
+      "facet_id": "length_mm",
+      "value": 4800,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-design",
+      "facet_id": "width_mm",
+      "value": 1875,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-design",
+      "facet_id": "height_mm",
+      "value": 1460,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-design",
+      "facet_id": "wheelbase_mm",
+      "value": 2920,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-design",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "BYD Blade batteri (LFP)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-excellence",
+      "facet_id": "consumption_mixed",
+      "value": 18.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 182 Wh/km (Wh/km ÷ 10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-excellence",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-excellence",
+      "facet_id": "dc_10_80_min",
+      "value": 35,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver 'DC opladning (150 kW) SOC 10-80 %: 0 t 35 min.' og 'SOC 30-80 %: 0 t 26 min.'; kun 10-80 % er indberettet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-excellence",
+      "facet_id": "kerb_weight_kg",
+      "value": 2185,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-excellence",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver 'tilladt maks. anhængervægt 1.500 kg' uden at præcisere bremset/ubremset."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-excellence",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-excellence",
+      "facet_id": "length_mm",
+      "value": 4800,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-excellence",
+      "facet_id": "width_mm",
+      "value": 1875,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-excellence",
+      "facet_id": "height_mm",
+      "value": 1460,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-excellence",
+      "facet_id": "wheelbase_mm",
+      "value": 2920,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-82-5-kwh-excellence",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "BYD Blade batteri (LFP)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

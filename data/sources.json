@@ -1386,6 +1386,123 @@
     "scope": "BMW Danmarks modelside for iX5: udstyrsniveauer (Active, M Sport, Fully Charged, Supercharged, Supercharged M Sport Pro Edition), 800 V Gen6-batteri, 460 kW DC-opladning, 22 kW AC, V2H/V2G, plads til fem voksne. Siden indeholder også modstridende WLTP-tal i fodnote vs. widget. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-byd-atto-2-pris",
+    "url": "https://www.bydauto.dk/modeller/byd-atto-2/pris-og-detaljer",
+    "publisher": "BYD Danmark (bydauto.dk)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Pris- og specifikationsside for ATTO 2: variantspecifikationer, frapris 244.995 kr., rækkevidde, forbrug, sæder, årlig ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-byd-atto-2-spec",
+    "url": "https://katalog.bydauto.dk/NicChristiansenGruppen/byd/specifikationer/byd-atto-2/?Page=4",
+    "publisher": "BYD Danmark (BDK Mobilitet A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Specifikationsark 4-5/8: batteri 64,8 kWh, WLTP 430 km/174 Wh/km, ladning 11/155 kW, 10-80 % 25 min., vægt, mål, bagagerum, trækvægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-byd-dolphin-pris",
+    "url": "https://www.bydauto.dk/modeller/byd-dolphin/pris-og-detaljer",
+    "publisher": "BYD Danmark (bydauto.dk)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Pris- og specifikationsside for DOLPHIN: Comfort 214.995 kr., Design 224.995 kr., rækkevidde 427 km, forbrug 159 Wh/km, sæder, bagagerum 430/1.310 l, DC 30-80 % 26 min. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-byd-dolphin-spec",
+    "url": "https://katalog.bydauto.dk/NicChristiansenGruppen/byd/specifikationer/byd-dolphin/?Page=4",
+    "publisher": "BYD Danmark (BDK Mobilitet A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Specifikationsark 4-5/8 for DOLPHIN: batteri 60,4 kWh, WLTP 427 km/159 Wh/km, ladning 11/110 kW, 10-80 % 36 min., vægt, mål, bagagerum 430/1.329 l. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-byd-dolphin-surf-model",
+    "url": "https://www.bydauto.dk/modeller/byd-dolphin-surf",
+    "publisher": "BYD Danmark (bydauto.dk)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside: Euro NCAP 5 stjerner, tre ISOFIX-beslag, ingen anhængertræk, bagagerum 308 l. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-byd-dolphin-surf-pris",
+    "url": "https://www.bydauto.dk/modeller/byd-dolphin-surf/pris-og-detaljer",
+    "publisher": "BYD Danmark (bydauto.dk)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Pris- og specifikationsside for DOLPHIN SURF: Active 151.995 kr., Boost 179.995 kr., Comfort 194.995 kr., rækkevidde, forbrug, sæder, ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-byd-dolphin-surf-spec",
+    "url": "https://katalog.bydauto.dk/NicChristiansenGruppen/byd/specifikationer/byd-dolphin-surf/?Page=4",
+    "publisher": "BYD Danmark (BDK Mobilitet A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Specifikationsark 4-5/8: batteri 30,0/43,2 kWh, WLTP pr. variant, ladning 11/65-85 kW, 10-80 % 30 min., vægt, mål, bagagerum, venderadius. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-byd-seal-pris",
+    "url": "https://www.bydauto.dk/modeller/byd-seal/pris-og-detaljer",
+    "publisher": "BYD Danmark (bydauto.dk)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Pris- og specifikationsside for SEAL: Design 319.995 kr., Excellence 344.995 kr., rækkevidde 570/520 km, forbrug, sæder, bagagerum 485 l + 72 l frunk. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-byd-seal-spec",
+    "url": "https://katalog.bydauto.dk/NicChristiansenGruppen/byd/specifikationer/byd-seal/?Page=4",
+    "publisher": "BYD Danmark (BDK Mobilitet A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Specifikationsark 4-5/8: batteri 82,5 kWh (LFP), WLTP pr. variant, ladning 11/150 kW, 10-80 % 35 min., vægt, mål, bagagerum, trækvægt, Euro NCAP 5 stjerner. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-byd-seal-u-pris",
+    "url": "https://www.bydauto.dk/modeller/byd-seal-u/pris-og-detaljer",
+    "publisher": "BYD Danmark (bydauto.dk)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Pris- og specifikationsside for SEAL U: Comfort 71,8 kWh, Design 87 kWh, rækkevidde 420/500 km, forbrug, sæder, bagagerum 522 l, DC 30-80 %. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-byd-seal-u-spec",
+    "url": "https://katalog.bydauto.dk/NicChristiansenGruppen/byd/specifikationer/byd-seal-u/?Page=6",
+    "publisher": "BYD Danmark (BDK Mobilitet A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Specifikationsark 6-7/8: batteri 71,8/87,0 kWh (LFP), WLTP pr. variant, ladning 11/115-140 kW, 10-80 % 42/43 min., vægt, mål. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-byd-sealion-7-pris",
+    "url": "https://www.bydauto.dk/modeller/byd-sealion-7/pris-og-detaljer",
+    "publisher": "BYD Danmark (bydauto.dk)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Pris- og specifikationsside for SEALION 7: Comfort 329.995 kr., Design 354.995 kr., Excellence 369.995 kr., rækkevidde 482/456/502 km, forbrug, sæder. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-byd-sealion-7-spec",
+    "url": "https://katalog.bydauto.dk/NicChristiansenGruppen/byd/specifikationer/byd-sealion-7/?Page=6",
+    "publisher": "BYD Danmark (BDK Mobilitet A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Specifikationsark 6-7/8 (dateret 28.11.2025): batteri 82,5/91,3 kWh (LFP), WLTP pr. variant, ladning 11/150-230 kW, 10-80 % 32/24 min., vægt, mål, bagagerum, trækvægt, Euro NCAP 5 stjerner. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-citroen-e-berlingo-modelside",
     "url": "https://www.citroen.dk/modeller/e-berlingo.html",
     "publisher": "Citroën Danmark (Wismo Automotive A/S)",

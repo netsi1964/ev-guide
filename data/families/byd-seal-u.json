@@ -233,6 +233,250 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "kerb_weight_kg",
+      "value": 2020,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "length_mm",
+      "value": 4785,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "width_mm",
+      "value": 1890,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "height_mm",
+      "value": 1668,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "wheelbase_mm",
+      "value": 2765,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-72-kwh-comfort",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "BYD Blade batteri (LFP)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "facet_id": "consumption_mixed",
+      "value": 20.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 205 Wh/km (Wh/km ÷ 10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "facet_id": "dc_peak_kw",
+      "value": 140,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "facet_id": "dc_10_80_min",
+      "value": 43,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "Arket angiver også 30-80 % = 28 min., som ikke er indberettet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "facet_id": "kerb_weight_kg",
+      "value": 2147,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "facet_id": "length_mm",
+      "value": 4785,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "facet_id": "width_mm",
+      "value": 1890,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "facet_id": "height_mm",
+      "value": 1668,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "facet_id": "wheelbase_mm",
+      "value": 2765,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "byd-seal-u-87-kwh-design",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-byd-seal-u-spec",
+      "checked_at": "2026-12-02T14:30:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "specifikationsark",
+        "note": "BYD Blade batteri (LFP)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }
