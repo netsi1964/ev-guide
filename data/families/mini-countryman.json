@@ -28,6 +28,90 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "mini-countryman-e-classic",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Countryman",
+      "generation": "Nuværende (U25)",
+      "model_year": 2026,
+      "trim": "E Classic Trim 65,2 kWh 204 hk",
+      "battery_key": "65.2kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mini-countryman-e-favoured",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Countryman",
+      "generation": "Nuværende (U25)",
+      "model_year": 2026,
+      "trim": "E Favoured Trim 65,2 kWh 204 hk",
+      "battery_key": "65.2kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mini-countryman-e-jcw-trim",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Countryman",
+      "generation": "Nuværende (U25)",
+      "model_year": 2026,
+      "trim": "E John Cooper Works Trim 65,2 kWh 204 hk",
+      "battery_key": "65.2kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mini-countryman-e-blackyard",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Countryman",
+      "generation": "Nuværende (U25)",
+      "model_year": 2026,
+      "trim": "E Blackyard 65,2 kWh 204 hk",
+      "battery_key": "65.2kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mini-countryman-e-blackyard-pro",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Countryman",
+      "generation": "Nuværende (U25)",
+      "model_year": 2026,
+      "trim": "E Blackyard Pro 65,2 kWh 204 hk",
+      "battery_key": "65.2kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mini-countryman-e-untamed",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Countryman",
+      "generation": "Nuværende (U25)",
+      "model_year": 2026,
+      "trim": "E Untamed Edition 65,2 kWh 204 hk",
+      "battery_key": "65.2kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -56,6 +140,84 @@
       "valid_until": null,
       "source_id": "src-bilmo-mini-countryman",
       "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "mini-countryman-e-classic-list",
+      "variant_id": "mini-countryman-e-classic",
+      "kind": "list",
+      "price_dkk": 300084,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Countryman E Classic Trim, hentet på mini.dk's modelside for den fuldelektriske MINI Countryman. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z"
+    },
+    {
+      "offer_id": "mini-countryman-e-favoured-list",
+      "variant_id": "mini-countryman-e-favoured",
+      "kind": "list",
+      "price_dkk": 312584,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Countryman E Favoured Trim, hentet på mini.dk's modelside for den fuldelektriske MINI Countryman. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z"
+    },
+    {
+      "offer_id": "mini-countryman-e-jcw-trim-list",
+      "variant_id": "mini-countryman-e-jcw-trim",
+      "kind": "list",
+      "price_dkk": 324302,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Countryman E John Cooper Works Trim, hentet på mini.dk's modelside for den fuldelektriske MINI Countryman. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z"
+    },
+    {
+      "offer_id": "mini-countryman-e-blackyard-list",
+      "variant_id": "mini-countryman-e-blackyard",
+      "kind": "list",
+      "price_dkk": 300475,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Countryman E Blackyard, hentet på mini.dk's modelside for den fuldelektriske MINI Countryman og på mini.dk's Blackyard-side. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z"
+    },
+    {
+      "offer_id": "mini-countryman-e-blackyard-pro-list",
+      "variant_id": "mini-countryman-e-blackyard-pro",
+      "kind": "list",
+      "price_dkk": 325865,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Countryman E Blackyard Pro, hentet på mini.dk's modelside for den fuldelektriske MINI Countryman. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z"
+    },
+    {
+      "offer_id": "mini-countryman-e-untamed-list",
+      "variant_id": "mini-countryman-e-untamed",
+      "kind": "list",
+      "price_dkk": 327818,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Countryman E Untamed Edition, hentet på mini.dk's modelside for den fuldelektriske MINI Countryman. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z"
     }
   ],
   "observations": [
@@ -257,6 +419,540 @@
       "checked_at": "2026-12-01T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-essential",
+      "facet_id": "length_mm",
+      "value": 4445,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra importørens tekniske data"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-essential",
+      "facet_id": "wheelbase_mm",
+      "value": 2692,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra importørens tekniske data"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-essential",
+      "facet_id": "kerb_weight_kg",
+      "value": 1940,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-se-essential-all4",
+      "facet_id": "consumption_mixed",
+      "value": 15.8,
+      "value_max": 16.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Gælder MINI Countryman SE ALL4 (313 hk)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-se-essential-all4",
+      "facet_id": "dc_peak_kw",
+      "value": 130,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Countryman SE ALL4 – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-se-essential-all4",
+      "facet_id": "dc_10_80_min",
+      "value": 29,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Countryman SE ALL4 – DC 10-80 %"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-se-essential-all4",
+      "facet_id": "kerb_weight_kg",
+      "value": 2075,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-se-essential-all4",
+      "facet_id": "tow_braked_kg",
+      "value": 1200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhænger med bremser op til 12 %, kugletryk 80 kg"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-classic",
+      "facet_id": "range_wltp_km",
+      "value": 472,
+      "value_max": 499,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval fra udstyrsvisningen på mini.dk for Classic Trim"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-classic",
+      "facet_id": "consumption_mixed",
+      "value": 14.8,
+      "value_max": 15.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist på mini.dk's udstyrsvisning (kWh/100 km)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-classic",
+      "facet_id": "dc_peak_kw",
+      "value": 130,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Countryman E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-classic",
+      "facet_id": "length_mm",
+      "value": 4445,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra importørens tekniske data"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-classic",
+      "facet_id": "trunk_l",
+      "value": 460,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagekapacitet 460-1450 l"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-classic",
+      "facet_id": "kerb_weight_kg",
+      "value": 1940,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-favoured",
+      "facet_id": "range_wltp_km",
+      "value": 462,
+      "value_max": 500,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval fra udstyrsvisningen på mini.dk for Favoured Trim"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-favoured",
+      "facet_id": "consumption_mixed",
+      "value": 14.8,
+      "value_max": 16.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist på mini.dk's udstyrsvisning (kWh/100 km)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-favoured",
+      "facet_id": "dc_peak_kw",
+      "value": 130,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Countryman E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-favoured",
+      "facet_id": "kerb_weight_kg",
+      "value": 1940,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-jcw-trim",
+      "facet_id": "range_wltp_km",
+      "value": 454,
+      "value_max": 495,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval fra udstyrsvisningen på mini.dk for John Cooper Works Trim (E)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-jcw-trim",
+      "facet_id": "consumption_mixed",
+      "value": 14.9,
+      "value_max": 16.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist på mini.dk's udstyrsvisning (kWh/100 km)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-jcw-trim",
+      "facet_id": "dc_peak_kw",
+      "value": 130,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Countryman E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-jcw-trim",
+      "facet_id": "kerb_weight_kg",
+      "value": 1940,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-blackyard",
+      "facet_id": "range_wltp_km",
+      "value": 494,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Enkelt værdi vist for Blackyard på mini.dk"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-blackyard",
+      "facet_id": "consumption_mixed",
+      "value": 14.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist for Blackyard på mini.dk"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-blackyard",
+      "facet_id": "dc_peak_kw",
+      "value": 130,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Countryman E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-blackyard",
+      "facet_id": "kerb_weight_kg",
+      "value": 1940,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-blackyard-pro",
+      "facet_id": "range_wltp_km",
+      "value": 474,
+      "value_max": 491,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval fra udstyrsvisningen på mini.dk for Blackyard Pro"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-blackyard-pro",
+      "facet_id": "consumption_mixed",
+      "value": 15,
+      "value_max": 15.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist på mini.dk's udstyrsvisning (kWh/100 km)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-blackyard-pro",
+      "facet_id": "dc_peak_kw",
+      "value": 130,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Countryman E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-blackyard-pro",
+      "facet_id": "kerb_weight_kg",
+      "value": 1940,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-untamed",
+      "facet_id": "range_wltp_km",
+      "value": 474,
+      "value_max": 496,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval fra udstyrsvisningen på mini.dk for Untamed Edition"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-untamed",
+      "facet_id": "consumption_mixed",
+      "value": 14.9,
+      "value_max": 15.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist på mini.dk's udstyrsvisning (kWh/100 km)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-untamed",
+      "facet_id": "dc_peak_kw",
+      "value": 130,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Countryman E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-countryman-e-untamed",
+      "facet_id": "kerb_weight_kg",
+      "value": 1940,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-countryman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
       "applicability": "model_level",
       "missing_reason": null
     }

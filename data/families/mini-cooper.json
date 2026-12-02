@@ -42,6 +42,76 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "mini-cooper-e-classic",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Cooper",
+      "generation": "Nuværende (J01)",
+      "model_year": 2026,
+      "trim": "E Classic Trim 36,6 kWh 184 hk",
+      "battery_key": "36.6kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mini-cooper-e-favoured",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Cooper",
+      "generation": "Nuværende (J01)",
+      "model_year": 2026,
+      "trim": "E Favoured Trim 36,6 kWh 184 hk",
+      "battery_key": "36.6kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mini-cooper-e-jcw-trim",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Cooper",
+      "generation": "Nuværende (J01)",
+      "model_year": 2026,
+      "trim": "E John Cooper Works Trim 36,6 kWh 184 hk",
+      "battery_key": "36.6kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mini-cooper-e-blackyard",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Cooper",
+      "generation": "Nuværende (J01)",
+      "model_year": 2026,
+      "trim": "E Blackyard 36,6 kWh 184 hk",
+      "battery_key": "36.6kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mini-cooper-e-paul-smith",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Cooper",
+      "generation": "Nuværende (J01)",
+      "model_year": 2026,
+      "trim": "E Paul Smith Edition 36,6 kWh 184 hk",
+      "battery_key": "36.6kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -83,6 +153,71 @@
       "valid_until": null,
       "source_id": "src-bilmo-mini-cooper",
       "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "mini-cooper-e-classic-list",
+      "variant_id": "mini-cooper-e-classic",
+      "kind": "list",
+      "price_dkk": 235684,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Cooper E Classic Trim, hentet på mini.dk's modelside for den fuldelektriske MINI Cooper. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z"
+    },
+    {
+      "offer_id": "mini-cooper-e-favoured-list",
+      "variant_id": "mini-cooper-e-favoured",
+      "kind": "list",
+      "price_dkk": 270058,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Cooper E Favoured Trim (inkl. Pakke S 24.218 kr.), hentet på mini.dk's modelside for den fuldelektriske MINI Cooper. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z"
+    },
+    {
+      "offer_id": "mini-cooper-e-jcw-trim-list",
+      "variant_id": "mini-cooper-e-jcw-trim",
+      "kind": "list",
+      "price_dkk": 280214,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Cooper E John Cooper Works Trim (inkl. Pakke S 24.218 kr.), hentet på mini.dk's modelside for den fuldelektriske MINI Cooper. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z"
+    },
+    {
+      "offer_id": "mini-cooper-e-blackyard-list",
+      "variant_id": "mini-cooper-e-blackyard",
+      "kind": "list",
+      "price_dkk": 236075,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Cooper E Blackyard, hentet på mini.dk's modelside for den fuldelektriske MINI Cooper og på mini.dk's Blackyard-side. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z"
+    },
+    {
+      "offer_id": "mini-cooper-e-paul-smith-list",
+      "variant_id": "mini-cooper-e-paul-smith",
+      "kind": "list",
+      "price_dkk": 281386,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Cooper E Paul Smith Edition (inkl. Pakke S 24.218 kr.), hentet på mini.dk's modelside for den fuldelektriske MINI Cooper. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z"
     }
   ],
   "observations": [
@@ -338,6 +473,598 @@
       "checked_at": "2026-12-01T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-essential",
+      "facet_id": "length_mm",
+      "value": 3858,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra importørens tekniske data"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-essential",
+      "facet_id": "wheelbase_mm",
+      "value": 2526,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra importørens tekniske data"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-essential",
+      "facet_id": "kerb_weight_kg",
+      "value": 1615,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm, fra importørens tekniske data"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-se-essential",
+      "facet_id": "consumption_mixed",
+      "value": 14.5,
+      "value_max": 14.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Gælder MINI Cooper SE (218 hk)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-se-essential",
+      "facet_id": "dc_peak_kw",
+      "value": 95,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Cooper SE – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-se-essential",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Cooper SE – DC 10-80 %"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-se-essential",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Cooper SE – maks. AC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-se-essential",
+      "facet_id": "kerb_weight_kg",
+      "value": 1680,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-john-cooper-works-e",
+      "facet_id": "consumption_mixed",
+      "value": 15.3,
+      "value_max": 15.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Gælder MINI JCW Cooper E (258 hk)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-john-cooper-works-e",
+      "facet_id": "dc_peak_kw",
+      "value": 95,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI JCW Cooper E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-john-cooper-works-e",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI JCW Cooper E – DC 10-80 %"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-john-cooper-works-e",
+      "facet_id": "kerb_weight_kg",
+      "value": 1730,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-classic",
+      "facet_id": "range_wltp_km",
+      "value": 292,
+      "value_max": 296,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval fra udstyrsvisningen på mini.dk for Classic Trim"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-classic",
+      "facet_id": "consumption_mixed",
+      "value": 14,
+      "value_max": 14.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist på mini.dk's udstyrsvisning (kWh/100 km)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-classic",
+      "facet_id": "dc_peak_kw",
+      "value": 75,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Cooper E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-classic",
+      "facet_id": "dc_10_80_min",
+      "value": 28,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Cooper E – DC 10-80 %"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-classic",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Cooper E – maks. AC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-classic",
+      "facet_id": "length_mm",
+      "value": 3858,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra importørens tekniske data"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-classic",
+      "facet_id": "wheelbase_mm",
+      "value": 2526,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra importørens tekniske data"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-classic",
+      "facet_id": "trunk_l",
+      "value": 210,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagekapacitet 210-800 l, fra importørens tekniske data"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-classic",
+      "facet_id": "kerb_weight_kg",
+      "value": 1615,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-favoured",
+      "facet_id": "range_wltp_km",
+      "value": 290,
+      "value_max": 294,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval fra udstyrsvisningen på mini.dk for Favoured Trim"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-favoured",
+      "facet_id": "consumption_mixed",
+      "value": 14.1,
+      "value_max": 14.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist på mini.dk's udstyrsvisning (kWh/100 km)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-favoured",
+      "facet_id": "dc_peak_kw",
+      "value": 75,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Cooper E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-favoured",
+      "facet_id": "dc_10_80_min",
+      "value": 28,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Cooper E – DC 10-80 %"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-favoured",
+      "facet_id": "kerb_weight_kg",
+      "value": 1615,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-jcw-trim",
+      "facet_id": "range_wltp_km",
+      "value": 290,
+      "value_max": 293,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval fra udstyrsvisningen på mini.dk for John Cooper Works Trim (E)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-jcw-trim",
+      "facet_id": "consumption_mixed",
+      "value": 14.1,
+      "value_max": 14.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist på mini.dk's udstyrsvisning (kWh/100 km)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-jcw-trim",
+      "facet_id": "dc_peak_kw",
+      "value": 75,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Cooper E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-jcw-trim",
+      "facet_id": "kerb_weight_kg",
+      "value": 1615,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-blackyard",
+      "facet_id": "range_wltp_km",
+      "value": 295,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Enkelt værdi vist for Blackyard på mini.dk"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-blackyard",
+      "facet_id": "consumption_mixed",
+      "value": 14,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist for Blackyard på mini.dk"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-blackyard",
+      "facet_id": "dc_peak_kw",
+      "value": 75,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Cooper E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-blackyard",
+      "facet_id": "kerb_weight_kg",
+      "value": 1615,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-paul-smith",
+      "facet_id": "range_wltp_km",
+      "value": 290,
+      "value_max": 293,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval fra udstyrsvisningen på mini.dk for Paul Smith Edition"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-paul-smith",
+      "facet_id": "consumption_mixed",
+      "value": 14.1,
+      "value_max": 14.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist på mini.dk's udstyrsvisning (kWh/100 km)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-paul-smith",
+      "facet_id": "dc_peak_kw",
+      "value": 75,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Cooper E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-cooper-e-paul-smith",
+      "facet_id": "kerb_weight_kg",
+      "value": 1615,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-cooper-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
       "applicability": "model_level",
       "missing_reason": null
     }

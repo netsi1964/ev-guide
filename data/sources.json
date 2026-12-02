@@ -2880,6 +2880,60 @@
     "scope": "Tekniske specifikationer MGS6 EV: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
   },
   {
+    "source_id": "src-mini-aceman-model",
+    "url": "https://www.mini.dk/da_DK/home/range/all-electric-mini-aceman.html",
+    "publisher": "MINI Danmark (BMW Group)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for den fuldelektriske MINI Aceman: fra-priser pr. udstyrsvariant (Essential/Classic/Favoured/John Cooper Works/Blackyard), WLTP-rækkevidde og elforbrug pr. variant samt modelnøgletal (E/SE/JCW). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mini-aceman-tech",
+    "url": "https://www.mini.dk/da_DK/home/range/all-electric-mini-aceman/technical-data.html",
+    "publisher": "MINI Danmark (BMW Group)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Tekniske data for MINI Aceman E/SE/JCW: effekt, WLTP-forbrug og -rækkevidde, batterikapacitet, AC/DC-ladeeffekt og -tider, dimensioner, vægt, bagagerum og trækvægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mini-cooper-model",
+    "url": "https://www.mini.dk/da_DK/home/range/all-electric-mini-cooper.html",
+    "publisher": "MINI Danmark (BMW Group)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for den fuldelektriske MINI Cooper: fra-priser pr. udstyrsvariant (Essential/Classic/Favoured/John Cooper Works/Blackyard/Paul Smith), WLTP-rækkevidde og elforbrug pr. variant, batterikapacitet og ladeeffekt (E/SE/JCW). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mini-cooper-tech",
+    "url": "https://www.mini.dk/da_DK/home/range/all-electric-mini-cooper/technical-data.html",
+    "publisher": "MINI Danmark (BMW Group)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Tekniske data for MINI Cooper E/SE/JCW: effekt, WLTP-forbrug og -rækkevidde, batterikapacitet, AC/DC-ladeeffekt og -tider, dimensioner, vægt og bagagerum. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mini-countryman-model",
+    "url": "https://www.mini.dk/da_DK/home/range/all-electric-mini-countryman.html",
+    "publisher": "MINI Danmark (BMW Group)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for den fuldelektriske MINI Countryman: fra-priser pr. udstyrsvariant (Essential/Classic/Favoured/John Cooper Works/Blackyard/Blackyard Pro/Untamed), WLTP-rækkevidde og elforbrug pr. variant samt modelnøgletal (E/SE ALL4). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mini-countryman-tech",
+    "url": "https://www.mini.dk/da_DK/home/range/all-electric-mini-countryman/technical-data.html",
+    "publisher": "MINI Danmark (BMW Group)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Tekniske data for MINI Countryman E/SE ALL4: effekt, WLTP-forbrug og -rækkevidde, batterikapacitet, AC/DC-ladeeffekt og -tider, dimensioner, vægt, bagagerum og trækvægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-nissan-ariya-prisliste",
     "url": "https://www-europe.nissan-cdn.net/content/dam/Nissan/dk/brochures/cpls/ARIYA_Prisliste.pdf",
     "publisher": "Nissan Danmark",

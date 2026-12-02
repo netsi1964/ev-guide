@@ -42,6 +42,62 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "mini-aceman-e-classic",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Aceman",
+      "generation": "Nuværende (J05)",
+      "model_year": 2026,
+      "trim": "E Classic Trim 38,5 kWh 184 hk",
+      "battery_key": "38.5kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mini-aceman-e-favoured",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Aceman",
+      "generation": "Nuværende (J05)",
+      "model_year": 2026,
+      "trim": "E Favoured Trim 38,5 kWh 184 hk",
+      "battery_key": "38.5kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mini-aceman-e-jcw-trim",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Aceman",
+      "generation": "Nuværende (J05)",
+      "model_year": 2026,
+      "trim": "E John Cooper Works Trim 38,5 kWh 184 hk",
+      "battery_key": "38.5kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mini-aceman-e-blackyard",
+      "market": "DK",
+      "brand": "MINI",
+      "model": "Aceman",
+      "generation": "Nuværende (J05)",
+      "model_year": 2026,
+      "trim": "E Blackyard 38,5 kWh 184 hk",
+      "battery_key": "38.5kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -83,6 +139,58 @@
       "valid_until": null,
       "source_id": "src-bilmo-mini-aceman",
       "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "mini-aceman-e-classic-list",
+      "variant_id": "mini-aceman-e-classic",
+      "kind": "list",
+      "price_dkk": 251684,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Aceman E Classic Trim, hentet på mini.dk's modelside for den fuldelektriske MINI Aceman. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-aceman-model",
+      "checked_at": "2026-12-02T16:33:00Z"
+    },
+    {
+      "offer_id": "mini-aceman-e-favoured-list",
+      "variant_id": "mini-aceman-e-favoured",
+      "kind": "list",
+      "price_dkk": 286058,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Aceman E Favoured Trim (inkl. Pakke S 24.218 kr.), hentet på mini.dk's modelside for den fuldelektriske MINI Aceman. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-aceman-model",
+      "checked_at": "2026-12-02T16:33:00Z"
+    },
+    {
+      "offer_id": "mini-aceman-e-jcw-trim-list",
+      "variant_id": "mini-aceman-e-jcw-trim",
+      "kind": "list",
+      "price_dkk": 296214,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Aceman E John Cooper Works Trim (inkl. Pakke S 24.218 kr.), hentet på mini.dk's modelside for den fuldelektriske MINI Aceman. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-aceman-model",
+      "checked_at": "2026-12-02T16:33:00Z"
+    },
+    {
+      "offer_id": "mini-aceman-e-blackyard-list",
+      "variant_id": "mini-aceman-e-blackyard",
+      "kind": "list",
+      "price_dkk": 252856,
+      "delivery_dkk": null,
+      "conditions": "Vejledende 'fra'-pris (udsalgspris) inkl. moms og registreringsafgift for MINI Aceman E Blackyard, hentet på mini.dk's modelside for den fuldelektriske MINI Aceman og på mini.dk's Blackyard-side. Prisen er en fra-pris for den nævnte udstyrsvariant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mini-aceman-model",
+      "checked_at": "2026-12-02T16:33:00Z"
     }
   ],
   "observations": [
@@ -351,6 +459,444 @@
       "checked_at": "2026-12-01T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-essential",
+      "facet_id": "length_mm",
+      "value": 4079,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra importørens tekniske data"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-essential",
+      "facet_id": "wheelbase_mm",
+      "value": 2606,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra importørens tekniske data"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-essential",
+      "facet_id": "kerb_weight_kg",
+      "value": 1720,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-se-essential",
+      "facet_id": "consumption_mixed",
+      "value": 14,
+      "value_max": 14.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Gælder MINI Aceman SE (218 hk)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-se-essential",
+      "facet_id": "dc_peak_kw",
+      "value": 95,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Aceman SE – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-se-essential",
+      "facet_id": "dc_10_80_min",
+      "value": 31,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Aceman SE – DC 10-80 %"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-se-essential",
+      "facet_id": "kerb_weight_kg",
+      "value": 1785,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-john-cooper-works-e",
+      "facet_id": "consumption_mixed",
+      "value": 16,
+      "value_max": 16.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Gælder MINI JCW Aceman E (258 hk)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-john-cooper-works-e",
+      "facet_id": "dc_peak_kw",
+      "value": 95,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI JCW Aceman E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-john-cooper-works-e",
+      "facet_id": "kerb_weight_kg",
+      "value": 1825,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-classic",
+      "facet_id": "range_wltp_km",
+      "value": 303,
+      "value_max": 308,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval fra udstyrsvisningen på mini.dk for Classic Trim"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-classic",
+      "facet_id": "consumption_mixed",
+      "value": 14.2,
+      "value_max": 14.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist på mini.dk's udstyrsvisning (kWh/100 km)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-classic",
+      "facet_id": "dc_peak_kw",
+      "value": 75,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Aceman E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-classic",
+      "facet_id": "length_mm",
+      "value": 4079,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra importørens tekniske data"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-classic",
+      "facet_id": "trunk_l",
+      "value": 300,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagekapacitet 300-1005 l"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-classic",
+      "facet_id": "kerb_weight_kg",
+      "value": 1720,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-favoured",
+      "facet_id": "range_wltp_km",
+      "value": 303,
+      "value_max": 307,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval fra udstyrsvisningen på mini.dk for Favoured Trim"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-favoured",
+      "facet_id": "consumption_mixed",
+      "value": 14.3,
+      "value_max": 14.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist på mini.dk's udstyrsvisning (kWh/100 km)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-favoured",
+      "facet_id": "dc_peak_kw",
+      "value": 75,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Aceman E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-favoured",
+      "facet_id": "kerb_weight_kg",
+      "value": 1720,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-jcw-trim",
+      "facet_id": "range_wltp_km",
+      "value": 301,
+      "value_max": 306,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval fra udstyrsvisningen på mini.dk for John Cooper Works Trim (E)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-jcw-trim",
+      "facet_id": "consumption_mixed",
+      "value": 14.3,
+      "value_max": 14.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist på mini.dk's udstyrsvisning (kWh/100 km)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-jcw-trim",
+      "facet_id": "dc_peak_kw",
+      "value": 75,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Aceman E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-jcw-trim",
+      "facet_id": "kerb_weight_kg",
+      "value": 1720,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-blackyard",
+      "facet_id": "range_wltp_km",
+      "value": 308,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Enkelt værdi vist for Blackyard på mini.dk"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-blackyard",
+      "facet_id": "consumption_mixed",
+      "value": 14.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-model",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Elforbrug vist for Blackyard på mini.dk"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-blackyard",
+      "facet_id": "dc_peak_kw",
+      "value": 75,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "MINI Aceman E – maks. DC-ladeeffekt"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mini-aceman-e-blackyard",
+      "facet_id": "kerb_weight_kg",
+      "value": 1720,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mini-aceman-tech",
+      "checked_at": "2026-12-02T16:33:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt efter EU-norm"
+      },
       "applicability": "model_level",
       "missing_reason": null
     }
