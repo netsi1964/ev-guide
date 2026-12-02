@@ -1818,6 +1818,33 @@
     "scope": "Specifikationsside Honda e:Ny1 (Elegance, Advance): «fra»-pris, WLTP-rækkevidde, forbrug, batteri (brutto/ikke angivet), DC/AC-ladeeffekt, ladetid 10–80 %, mål, frihøjde, venderadius, bagagerum (VDA), vægt og sæder."
   },
   {
+    "source_id": "src-honda-ny1-brochure",
+    "url": "https://www.honda.dk/content/dam/local/denmark/brochures/cars/eny1/24YM_eNy1_Brochure_DK_Edt.pdf",
+    "publisher": "Honda Motor Europe Filial Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk e:Ny1-brochure med specifikationstabeller side 52-55: mål, bagagerum 361/1176 l (Elegance) og 344/1136 l (Advance), køreklar vægt 1730/1752 kg, venderadius 5,7 m ved hjulcenter / 11,6 m ved karosseri. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-honda-ny1-prisliste-2026",
+    "url": "https://www.honda.dk/content/dam/local/denmark/brochures/cars/eny1/eNy1_Prisliste_DK_20260925.pdf",
+    "publisher": "Honda Motor Europe Filial Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for e:Ny1, 'Vejledende udsalgspriser, april 2026': priser for Elegance 229 900 kr og Advance 254 900 kr, batteri 68,8 kWh, WLTP 412 km / 18,2 kWh/100 km, grøn ejerafgift 920 kr/år, udstyr, lak- og ekstraudstyrspriser. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-honda-ny1-specs",
+    "url": "https://www.honda.dk/cars/new/e-ny1-electric-suv/specifications.html",
+    "publisher": "Honda Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens specifikationsside pr. udstyrsniveau (Elegance/Advance): batteri 68,8 kWh, 78 kW DC / 45 min 10-80 %, 11 kW AC, mål, frihøjde, venderadius, vægt, bagagerum (VDA), siddepladser. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-hvilkenbil-evitara",
     "url": "https://hvilkenbil.dk/test-suzukis-foerste-elbil-er-baade-hit-og-skidt/",
     "publisher": "hvilkenbil.dk",
