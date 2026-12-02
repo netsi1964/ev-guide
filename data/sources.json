@@ -441,6 +441,24 @@
     "scope": "Dansk prisportal (ikke importøren): «pris fra, inkl. levering», WLTP-rækkevidde, effekt og batteri pr. variant for DS N°8 (modelår 2026); forbrug, ladning og trækvægt kun for den fremhævede variant. Ingen prisdato."
   },
   {
+    "source_id": "src-bilmo-eletre",
+    "url": "https://bilmo.dk/lotus/eletre/",
+    "publisher": "Bilmo",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Priser pr. variant samt mål (5.103/2.019/1.630/3.019 mm), bagagerum 688/1.532 l, 46 l frunk, 5 sæder, DC 355 kW, AC 22 kW, 10-80 % 20 min, forbrug 21,4 kWh/100 km, 109 kWh netto, egenvægt 2.490 kg og ejerafgift 460 kr./halvår for Lotus Eletre. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-bilmo-emeya",
+    "url": "https://bilmo.dk/lotus/emeya/",
+    "publisher": "Bilmo",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Priser pr. variant samt mål (5.139/2.005/1.459/3.069 mm), bagagerum 509/1.388 l, 34 l frunk, 5 sæder, DC 350 kW, AC 22 kW, 10-80 % 20 min, forbrug 18,7 kWh/100 km, 98,9 kWh netto, egenvægt 2.480 kg og ejerafgift 460 kr./halvår for Lotus Emeya. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-bilmo-ford-capri",
     "url": "https://bilmo.dk/ford/capri/",
     "publisher": "bilmo.dk",
@@ -2383,6 +2401,42 @@
     "reuse_status": "link_only",
     "verified_on": "2026-12-02",
     "scope": "Verdenspremiere-side for TZ: foreløbige tekniske data (95,8 kWh lithium-ion, rækkevidde op til 530/480 km, egenvægt 2.630 kg for 550e, 22 kW AC, 150 kW DC, 35 min. 10–80 %, venderadius 5,4/5,8 m) og prisoversigt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-lotus-eletre",
+    "url": "https://www.lotuscars.com/da-DK/eletre",
+    "publisher": "Lotus Cars (importør)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modelside for Eletre: WLTP-elforbrug kombineret 21,4-25,4 kWh/100 km, 800 V-system, 350 kW DC-hurtigoplader, 0-100 på 4,5 s, topfart 258 km/t. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-lotus-eletre-models",
+    "url": "https://www.lotuscars.com/da-DK/eletre/models",
+    "publisher": "Lotus Cars (importør)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modelside for Eletre 600/900: trims (600, 600 GT, 600 GT SE, 600 Sport SE, 900 Sport, 900 Sport Carbon), 'fra'-priser, WLTP-rækkevidde pr. variant, effekt, acceleration, tophastighed. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-lotus-emeya",
+    "url": "https://www.lotuscars.com/da-DK/emeya",
+    "publisher": "Lotus Cars (importør)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modelside for Emeya: WLTP-elforbrug kombineret 18,7-22,4 kWh/100 km, 800 V-batteriteknologi og Lotus Hyper Charging (420 kW). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-lotus-emeya-models",
+    "url": "https://www.lotuscars.com/da-DK/emeya/models",
+    "publisher": "Lotus Cars (importør)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modelside for Emeya 600/900: trims (600 GT, 600 GT SE, 600 Sport SE, 900 Sport, 900 Sport Carbon), 'fra'-priser, WLTP-rækkeviddeintervaller pr. variant, 420 kW DC-ladning og 10-80 % på 15 min (600-serien). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-mazda-cx6e-model",

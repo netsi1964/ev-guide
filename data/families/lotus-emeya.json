@@ -541,6 +541,704 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt",
+      "facet_id": "length_mm",
+      "value": 5139,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt",
+      "facet_id": "width_mm",
+      "value": 2005,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt",
+      "facet_id": "height_mm",
+      "value": 1459,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt",
+      "facet_id": "wheelbase_mm",
+      "value": 3069,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt",
+      "facet_id": "kerb_weight_kg",
+      "value": 2480,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bilmos tal gælder basisvarianten BEV 102KWH 450KW 600 GT 4WD."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift (lav sats) pr. halvår ifølge Bilmo."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt-se",
+      "facet_id": "consumption_mixed",
+      "value": 18.7,
+      "value_max": 22.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval for hele Emeya ifølge Lotus' sidefod."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt-se",
+      "facet_id": "dc_peak_kw",
+      "value": 420,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-emeya-models",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bilmo oplyser 350 kW – modstridende."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt-se",
+      "facet_id": "dc_10_80_min",
+      "value": 15,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-emeya-models",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Lotus oplyser 15 min for 600-serien; Lotus CPH 18 min og Bilmo 20 min."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt-se",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt-se",
+      "facet_id": "tow_braked_kg",
+      "value": 2250,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt-se",
+      "facet_id": "length_mm",
+      "value": 5139,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt-se",
+      "facet_id": "width_mm",
+      "value": 2005,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt-se",
+      "facet_id": "height_mm",
+      "value": 1459,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt-se",
+      "facet_id": "wheelbase_mm",
+      "value": 3069,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-gt-se",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-sport-se",
+      "facet_id": "consumption_mixed",
+      "value": 18.7,
+      "value_max": 22.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval for hele Emeya ifølge Lotus' sidefod."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-sport-se",
+      "facet_id": "dc_peak_kw",
+      "value": 420,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-emeya-models",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-sport-se",
+      "facet_id": "dc_10_80_min",
+      "value": 15,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-emeya-models",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Lotus oplyser 15 min for 600-serien."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-sport-se",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-sport-se",
+      "facet_id": "tow_braked_kg",
+      "value": 2250,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-sport-se",
+      "facet_id": "length_mm",
+      "value": 5139,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-sport-se",
+      "facet_id": "width_mm",
+      "value": 2005,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-sport-se",
+      "facet_id": "height_mm",
+      "value": 1459,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-sport-se",
+      "facet_id": "wheelbase_mm",
+      "value": 3069,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-600-sport-se",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport",
+      "facet_id": "consumption_mixed",
+      "value": 18.7,
+      "value_max": 22.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval for hele Emeya ifølge Lotus' sidefod."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport",
+      "facet_id": "dc_peak_kw",
+      "value": 420,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-emeya-models",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport",
+      "facet_id": "dc_10_80_min",
+      "value": 20,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bilmo: 10-80 % på 20 min. Lotus angiver 15 min for 600-serien og forhandleren 18 min; for 900-serien er kun Bilmos tal fundet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport",
+      "facet_id": "tow_braked_kg",
+      "value": 2250,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport",
+      "facet_id": "length_mm",
+      "value": 5139,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport",
+      "facet_id": "width_mm",
+      "value": 2005,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport",
+      "facet_id": "height_mm",
+      "value": 1459,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport",
+      "facet_id": "wheelbase_mm",
+      "value": 3069,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport-carbon",
+      "facet_id": "consumption_mixed",
+      "value": 18.7,
+      "value_max": 22.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval for hele Emeya ifølge Lotus' sidefod."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport-carbon",
+      "facet_id": "dc_peak_kw",
+      "value": 420,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-emeya-models",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport-carbon",
+      "facet_id": "dc_10_80_min",
+      "value": 20,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bilmo: 10-80 % på 20 min."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport-carbon",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport-carbon",
+      "facet_id": "tow_braked_kg",
+      "value": 2250,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport-carbon",
+      "facet_id": "length_mm",
+      "value": 5139,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport-carbon",
+      "facet_id": "width_mm",
+      "value": 2005,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport-carbon",
+      "facet_id": "height_mm",
+      "value": 1459,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport-carbon",
+      "facet_id": "wheelbase_mm",
+      "value": 3069,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-emeya-900-sport-carbon",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-emeya",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

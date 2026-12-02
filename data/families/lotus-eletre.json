@@ -635,6 +635,856 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600",
+      "facet_id": "length_mm",
+      "value": 5103,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600",
+      "facet_id": "width_mm",
+      "value": 2019,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600",
+      "facet_id": "height_mm",
+      "value": 1630,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600",
+      "facet_id": "wheelbase_mm",
+      "value": 3019,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600",
+      "facet_id": "kerb_weight_kg",
+      "value": 2490,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bilmos tal gælder basisvarianten BEV 112KWH EDS 600 4WD."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift (lav sats) pr. halvår ifølge Bilmo."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt",
+      "facet_id": "consumption_mixed",
+      "value": 21.4,
+      "value_max": 25.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval for hele Eletre-serien ifølge Lotus' sidefod."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Lotus henviser til 350 kW DC-hurtigoplader; Bilmo oplyser 355 kW."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt",
+      "facet_id": "dc_10_80_min",
+      "value": 20,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bilmo: 10-80 % på ned til 20 minutter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Hjemmelader 22 kW."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt",
+      "facet_id": "tow_braked_kg",
+      "value": 2250,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt",
+      "facet_id": "length_mm",
+      "value": 5103,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt",
+      "facet_id": "width_mm",
+      "value": 2019,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt",
+      "facet_id": "height_mm",
+      "value": 1630,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt",
+      "facet_id": "wheelbase_mm",
+      "value": 3019,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge Bilmo."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt-se",
+      "facet_id": "consumption_mixed",
+      "value": 21.4,
+      "value_max": 25.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval for hele Eletre-serien ifølge Lotus' sidefod."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt-se",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bilmo oplyser 355 kW."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt-se",
+      "facet_id": "dc_10_80_min",
+      "value": 20,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bilmo: 10-80 % på ned til 20 minutter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt-se",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt-se",
+      "facet_id": "tow_braked_kg",
+      "value": 2250,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt-se",
+      "facet_id": "length_mm",
+      "value": 5103,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt-se",
+      "facet_id": "width_mm",
+      "value": 2019,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt-se",
+      "facet_id": "height_mm",
+      "value": 1630,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt-se",
+      "facet_id": "wheelbase_mm",
+      "value": 3019,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-gt-se",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-sport-se",
+      "facet_id": "consumption_mixed",
+      "value": 21.4,
+      "value_max": 25.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval for hele Eletre-serien ifølge Lotus' sidefod."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-sport-se",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-sport-se",
+      "facet_id": "dc_10_80_min",
+      "value": 20,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-sport-se",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-sport-se",
+      "facet_id": "tow_braked_kg",
+      "value": 2250,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-sport-se",
+      "facet_id": "length_mm",
+      "value": 5103,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-sport-se",
+      "facet_id": "width_mm",
+      "value": 2019,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-sport-se",
+      "facet_id": "height_mm",
+      "value": 1630,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-sport-se",
+      "facet_id": "wheelbase_mm",
+      "value": 3019,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-600-sport-se",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport",
+      "facet_id": "consumption_mixed",
+      "value": 21.4,
+      "value_max": 25.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval for hele Eletre-serien ifølge Lotus' sidefod."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport",
+      "facet_id": "dc_10_80_min",
+      "value": 20,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport",
+      "facet_id": "tow_braked_kg",
+      "value": 2250,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport",
+      "facet_id": "length_mm",
+      "value": 5103,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport",
+      "facet_id": "width_mm",
+      "value": 2019,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport",
+      "facet_id": "height_mm",
+      "value": 1630,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport",
+      "facet_id": "wheelbase_mm",
+      "value": 3019,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport-carbon",
+      "facet_id": "consumption_mixed",
+      "value": 21.4,
+      "value_max": 25.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval for hele Eletre-serien ifølge Lotus' sidefod."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport-carbon",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-lotus-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport-carbon",
+      "facet_id": "dc_10_80_min",
+      "value": 20,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport-carbon",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport-carbon",
+      "facet_id": "tow_braked_kg",
+      "value": 2250,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport-carbon",
+      "facet_id": "length_mm",
+      "value": 5103,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport-carbon",
+      "facet_id": "width_mm",
+      "value": 2019,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport-carbon",
+      "facet_id": "height_mm",
+      "value": 1630,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport-carbon",
+      "facet_id": "wheelbase_mm",
+      "value": 3019,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lotus-eletre-900-sport-carbon",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-eletre",
+      "checked_at": "2026-12-02T15:50:00Z",
+      "tested_at": null,
+      "context": {
+        "note": ""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }
