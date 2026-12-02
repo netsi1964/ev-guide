@@ -56,9 +56,29 @@ const STATUS = join(AGENTS_DIR, 'out', 'status.md');
  * Løbende status: linje i agents/out/status.md, macOS-notifikation (AGENT_NOTIFY=false slår fra) og – hvis
  * AGENT_NTFY_TOPIC er sat – push til telefonen via ntfy.sh. Kun mærke og antal sendes, aldrig data eller nøgler.
  */
+/**
+ * Statustabel i agents/out/status.md: én tabel pr. kørsel, én række pr. trin, med forbrug for trinnet og
+ * løbende sum. Tabellen skrives som Markdown, så den kan læses direkte i editoren eller på GitHub.
+ */
+let lastSpent = 0;
+function statusHeader(title: string) {
+  mkdirSync(join(AGENTS_DIR, 'out'), { recursive: true });
+  lastSpent = 0;
+  writeFileSync(
+    STATUS,
+    `\n## ${new Date().toLocaleString('da-DK')} · ${title}\n\n| Tid | Trin | Nye varianter | Nye værdier | Forbrug ($) | Sum ($) | Note |\n|---|---|---:|---:|---:|---:|---|\n`,
+    { flag: 'a' },
+  );
+}
+function statusRow(step: string, budget: Budget, v: number | '' = '', o: number | '' = '', note = '') {
+  const step$ = budget.spent - lastSpent;
+  lastSpent = budget.spent;
+  const time = new Date().toLocaleTimeString('da-DK', { hour: '2-digit', minute: '2-digit' });
+  writeFileSync(STATUS, `| ${time} | ${step} | ${v} | ${o} | ${step$.toFixed(3)} | ${budget.spent.toFixed(3)} | ${note.replace(/\|/g, '/')} |\n`, { flag: 'a' });
+}
+
 async function notify(title: string, message: string) {
   mkdirSync(join(AGENTS_DIR, 'out'), { recursive: true });
-  writeFileSync(STATUS, `- ${new Date().toLocaleString('da-DK')} · **${title}** – ${message}\n`, { flag: 'a' });
   if (process.platform === 'darwin' && process.env.AGENT_NOTIFY !== 'false') {
     spawnSync('osascript', ['-e', `display notification ${JSON.stringify(message)} with title ${JSON.stringify('Elbil-agenter: ' + title)}`]);
   }
@@ -166,6 +186,7 @@ async function dataRound(budget: Budget, state: ReturnType<typeof loadState>): P
       const err = imp.status === 0 ? validate() : imp.stderr;
       if (err) {
         restore();
+        statusRow(brand, budget, 0, 0, 'validering fejlede – rullet tilbage');
         await notify(brand, 'validering fejlede – rullet tilbage');
         log(`  ✗ validering fejlede – rullet tilbage:\n${err.split('\n').slice(0, 6).map((l) => '    ' + l).join('\n')}`);
         record(state, 'brands', brand, 0, 'validering fejlede');
@@ -177,10 +198,12 @@ async function dataRound(budget: Budget, state: ReturnType<typeof loadState>): P
       record(state, 'brands', brand, v + o);
       saveBrand(brand, v, o);
       log(`  ✓ ${v} nye varianter, ${o} nye værdier`);
+      statusRow(brand, budget, v, o, v + o ? (args.push ? 'pushet' : '') : 'intet nyt');
       await notify(brand, v + o ? `${v} nye varianter og ${o} nye værdier${args.push ? ' – pushet' : ''} · forbrug ${budget}` : `intet nyt · forbrug ${budget}`);
     } catch (e) {
       if (e instanceof BudgetExhausted) throw e;
       log(`  ✗ fejl: ${(e as Error).message}`);
+      statusRow(brand, budget, 0, 0, `fejl: ${(e as Error).message.slice(0, 100)}`);
       await notify(brand, `fejl: ${(e as Error).message.slice(0, 140)}`);
       record(state, 'brands', brand, 0, (e as Error).message.slice(0, 200));
     } finally {
@@ -259,6 +282,7 @@ async function videoRound(budget: Budget, state: ReturnType<typeof loadState>): 
   saveState(state);
   sh('npx', ['tsx', 'scripts/build-catalog.ts']);
   const added = ((loadCatalog() as any).videos ?? []).length - before;
+  statusRow('videoer', budget, '', added, `${todo.length} modeller`);
   if (added) {
     saveBrand('videoer', 0, added);
     await notify('videoer', `${added} nye videoer til ${todo.length} modeller · forbrug ${budget}`);
@@ -297,6 +321,7 @@ async function main() {
   const budget = new Budget(config.maxUsd);
   const state = loadState();
   log(`# Agentkørsel ${new Date().toISOString()}\nBudget: $${config.maxUsd}`);
+  statusHeader(`${args['all-brands'] ? 'alle mærker' : args.brand?.join(', ') ?? 'mærker med huller'} · budget $${config.maxUsd}${args.push ? ' · pusher løbende' : ''}`);
   await notify('start', `${args['all-brands'] ? 'alle mærker' : args.brand?.join(', ') ?? 'mærker med huller'} · budget $${config.maxUsd}${args.push ? ' · pusher løbende' : ''}`);
   try {
     for (let round = 1; ; round++) {
@@ -310,6 +335,7 @@ async function main() {
   } catch (e) {
     if (!(e instanceof BudgetExhausted)) throw e;
     log(`\nStoppet: ${(e as Error).message}`);
+    statusRow('stoppet', budget, '', '', (e as Error).message);
     await notify('stoppet', (e as Error).message);
   } finally {
     await closeTools();
@@ -324,6 +350,7 @@ async function main() {
   } else if (changed) log('\nÆndringer ligger i arbejdsmappen (ikke committet).');
   log(`Rapport: ${runDir}/report.md`);
   writeFileSync(join(runDir, 'report.md'), summary.join('\n') + '\n');
+  writeFileSync(STATUS, `| | **I alt** | | | | **${budget.spent.toFixed(3)}** | ${budget.calls} kald |\n`, { flag: 'a' });
   await notify('færdig', `forbrug ${budget} · rapport i agents/out/`);
 }
 

@@ -2,6 +2,12 @@
 
 Appen versioneres efter [semantisk versionering](https://semver.org/lang/da/): større ændringer i, hvordan appen virker, giver et nyt hovednummer, nye funktioner et nyt mellemnummer og rettelser et nyt sidste nummer. Kataloget (data) har sin egen version (`catalog_version`), som skifter automatisk, hver gang data ændres – også når agenterne lægger nyt ind. Begge vises i bunden af siden.
 
+## 1.3.0 – 2026-12-02
+
+- **Del din profil:** kopiér et delingslink eller en profilkode under Find min bil (resultatet) eller Dækning og kilder. Profilen gemmes ingen steder – den findes kun i linket eller koden, du sender.
+- **Indlæs en profil:** åbn et delingslink, eller indsæt en profilkode. Du bliver altid spurgt, før den erstatter din egen.
+- **Agenternes status som tabel** med forbrug pr. trin og løbende sum (`npm run agents:status`).
+
 ## 1.2.0 – 2026-12-02
 
 - **Nyt i denne version:** en lille boks nederst til højre fortæller, hvad der er nyt, når appen er opdateret. Den kan altid åbnes igen fra versionsnummeret i bunden af siden.

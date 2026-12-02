@@ -11,6 +11,7 @@
   import CircleX from '@lucide/svelte/icons/circle-x';
   import { SegmentedControl } from '$lib/components/ui/segmented-control';
   import * as RadioGroup from '$lib/components/ui/radio-group';
+  import ShareProfile from '../components/ShareProfile.svelte';
   import * as Table from '$lib/components/ui/table';
   import { Badge } from '$lib/components/ui/badge';
   import { Button } from '$lib/components/ui/button';
@@ -337,6 +338,10 @@
       <ul>{#each rec.blocked as u}<li>{u.name}: ✗ {u.failed.map((x) => x.label_da).join('; ')}</li>{/each}</ul>
     </Explain>
   {/if}
+  <section aria-labelledby="share-profile" class="mt-8 rounded-lg border bg-card p-6 max-sm:p-4">
+    <h2 id="share-profile" class="mt-0 text-xl">Del eller indlæs profil</h2>
+    <ShareProfile />
+  </section>
 {/if}
 {#if step !== 'result'}
   <div class="mt-6 flex flex-wrap items-center gap-3 border-t pt-4">

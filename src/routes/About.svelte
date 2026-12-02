@@ -7,6 +7,7 @@
   import DisclaimerText from '../components/DisclaimerText.svelte';
   import Evidence from '../components/Evidence.svelte';
   import Unknown from '../components/Unknown.svelte';
+  import ShareProfile from '../components/ShareProfile.svelte';
   import PriceSource from '../components/PriceSource.svelte';
   let confirmed = $state(false);
 </script>
@@ -72,7 +73,9 @@
 
 <section class="mt-10 rounded-lg border bg-surface-low p-6 max-sm:p-4" aria-labelledby="privacy">
 <h2 id="privacy" class="mt-0">Privatliv</h2>
-<p>Ingen konti, ingen brugersporing og ingen annoncer. Din profil, dit budget og din nuværende bil gemmes kun i denne browser (LocalStorage) og sendes aldrig i delingslinks. Bruger du «Åbn sammenligning i ChatGPT», sendes bildata til ChatGPT (OpenAI) – og din profil kun, hvis du selv sætter flueben ved det. Hosten kan føre almindelig serverlog (fx IP-adresse og tidspunkt) efter sin egen standard. Anbefalinger påvirkes aldrig af betalte placeringer.</p>
+<p>Ingen konti, ingen brugersporing og ingen annoncer. Din profil, dit budget og din nuværende bil gemmes kun i denne browser (LocalStorage) og sendes aldrig i almindelige delingslinks. Vælger du selv at dele din profil, ligger den kun i den profilkode eller det profillink, du sender – den gemmes ingen andre steder. Bruger du «Åbn sammenligning i ChatGPT», sendes bildata til ChatGPT (OpenAI) – og din profil kun, hvis du selv sætter flueben ved det. Hosten kan føre almindelig serverlog (fx IP-adresse og tidspunkt) efter sin egen standard. Anbefalinger påvirkes aldrig af betalte placeringer.</p>
+<h3>Del eller indlæs profil</h3>
+<ShareProfile />
 {#if app.storage !== 'ok'}
   <Notice role="alert" class="my-3">Lokal lagring er {app.storage === 'full' ? 'fuld' : 'blokeret'}. Din profil kan ikke gemmes; den gælder kun, til du lukker siden.</Notice>
 {/if}
