@@ -55,7 +55,12 @@ def oembed(vid: str):
 
 def needles(brand: str, model: str) -> list[str]:
     core = norm(GENERIC.sub('', model)) or norm(model)
-    out = [norm(brand) + core] + [a + core for a in BRAND_ALIASES.get(brand, [])]
+    out = []
+    # Både det fulde navn («Audi e-tron GT») og navnet uden generiske ord («Audi Q4» for «Q4 e-tron»).
+    for c in dict.fromkeys([norm(model), core]):
+        out += [norm(brand) + c] + [a + c for a in BRAND_ALIASES.get(brand, [])]
+    if len(norm(model)) >= 5 and re.search(r'[a-z]', norm(model)):
+        out.append(norm(model))
     if len(core) >= 3 and re.search(r'[a-z]', core) and re.search(r'\d', core) or len(core) >= 5:
         out.append(core)  # fx «ev3», «ioniq5», «cyberster» kan stå uden mærke
     return out

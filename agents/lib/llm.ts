@@ -37,7 +37,10 @@ function getClient() {
 type Message = OpenAI.Chat.Completions.ChatCompletionMessageParam;
 
 /** Ét kald til OpenRouter. Prisen læses fra usage.cost (OpenRouter returnerer den med usage.include). */
-async function complete(model: string, messages: Message[], tools: Tool[], budget: Budget) {
+/** OpenRouters websøgning. Exa angives eksplicit: «:online»-genvejen gav søgeresultater, der ikke handlede om forespørgslen. */
+const WEB = { plugins: [{ id: 'web', engine: 'exa', max_results: 8 }] };
+
+async function complete(model: string, messages: Message[], tools: Tool[], budget: Budget, web = false) {
   if (budget.exhausted) throw new BudgetExhausted(`Budgettet er brugt: ${budget}`);
   const res = await getClient().chat.completions.create({
     model,
@@ -45,6 +48,7 @@ async function complete(model: string, messages: Message[], tools: Tool[], budge
     ...(tools.length ? { tools: tools.map((t) => ({ type: 'function' as const, function: { name: t.name, description: t.description, parameters: t.parameters } })) } : {}),
     // OpenRouter-specifikt: returnér pris pr. kald.
     usage: { include: true },
+    ...(web ? WEB : {}),
   } as any);
   budget.add(Number((res as any).usage?.cost ?? 0));
   return res.choices[0].message;
@@ -62,6 +66,8 @@ export async function runAgent(opts: {
   budget: Budget;
   maxSteps?: number;
   log?: (s: string) => void;
+  /** Websøgning (OpenRouter web-plugin med Exa). */
+  webSearch?: boolean;
 }): Promise<string> {
   const tools = opts.tools ?? [];
   const byName = new Map(tools.map((t) => [t.name, t]));
@@ -73,7 +79,7 @@ export async function runAgent(opts: {
   for (let step = 0; step <= maxSteps; step++) {
     const last = step === maxSteps;
     if (last) messages.push({ role: 'user', content: 'Du har brugt alle værktøjskald. Giv nu dit endelige svar i det aftalte format ud fra det, du har fundet.' });
-    const msg = await complete(opts.model, messages, last ? [] : tools, opts.budget);
+    const msg = await complete(opts.model, messages, last ? [] : tools, opts.budget, opts.webSearch);
     const calls = msg.tool_calls ?? [];
     if (!calls.length) return msg.content ?? '';
     messages.push(msg as Message);
@@ -92,6 +98,15 @@ export async function runAgent(opts: {
     }
   }
   return '';
+}
+
+/** Én websøgning: de links (og titler), søgemaskinen fandt – uden at modellen selv skriver dem af. */
+export async function searchWeb(query: string, model: string, budget: Budget): Promise<{ url: string; title: string }[]> {
+  const msg: any = await complete(model, [{ role: 'user', content: query }], [], budget, true);
+  return (msg.annotations ?? [])
+    .map((a: any) => a.url_citation)
+    .filter((c: any) => c?.url)
+    .map((c: any) => ({ url: c.url as string, title: (c.title ?? '') as string }));
 }
 
 /** Første JSON-objekt i et svar (til korte strukturerede svar fra kontrollant og billedagent). */

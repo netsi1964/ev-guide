@@ -13,7 +13,8 @@ const SYSTEM = `You collect verifiable data about electric cars sold in Denmark 
 export async function collect(brand: string, prompt: string, budget: Budget, log: (s: string) => void) {
   const model = requireModel('collector');
   const raw = await runAgent({
-    model: config.webSearch ? `${model}:online` : model,
+    model,
+    webSearch: config.webSearch,
     system: SYSTEM,
     user: prompt,
     tools: [fetchPage, readPdf],
