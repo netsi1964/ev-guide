@@ -6,6 +6,7 @@
 //   npm run agents -- --max-brands 3 --images   tre mærker med flest huller + fotos
 //   npm run agents -- --until-done --commit     bliv ved til intet nyt kommer ind; commit på en agents/-gren
 //   npm run agents -- --inbox                   kør de mærker, der ligger PDF'er til i agents/inbox/<mærke>/
+//   npm run agents -- --all-brands --push       alle mærker; hvert mærke valideres, committes og pushes med det samme
 //
 // Se agents/README.md.
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -25,7 +26,9 @@ const { values: args } = parseArgs({
   options: {
     plan: { type: 'boolean', default: false },
     brand: { type: 'string', multiple: true },
-    'max-brands': { type: 'string', default: '3' },
+    'max-brands': { type: 'string' },
+    'all-brands': { type: 'boolean', default: false },
+    push: { type: 'boolean', default: false },
     images: { type: 'boolean', default: false },
     'max-images': { type: 'string', default: '10' },
     'no-data': { type: 'boolean', default: false },
@@ -43,10 +46,43 @@ const log = (s: string) => {
   console.log(s);
   summary.push(s);
 };
+const STATUS = join(AGENTS_DIR, 'out', 'status.md');
+/**
+ * Løbende status: linje i agents/out/status.md, macOS-notifikation (AGENT_NOTIFY=false slår fra) og – hvis
+ * AGENT_NTFY_TOPIC er sat – push til telefonen via ntfy.sh. Kun mærke og antal sendes, aldrig data eller nøgler.
+ */
+async function notify(title: string, message: string) {
+  mkdirSync(join(AGENTS_DIR, 'out'), { recursive: true });
+  writeFileSync(STATUS, `- ${new Date().toLocaleString('da-DK')} · **${title}** – ${message}\n`, { flag: 'a' });
+  if (process.platform === 'darwin' && process.env.AGENT_NOTIFY !== 'false') {
+    spawnSync('osascript', ['-e', `display notification ${JSON.stringify(message)} with title ${JSON.stringify('Elbil-agenter: ' + title)}`]);
+  }
+  const topic = process.env.AGENT_NTFY_TOPIC?.trim();
+  if (topic) {
+    await fetch(`https://ntfy.sh/${encodeURIComponent(topic)}`, { method: 'POST', body: message, headers: { Title: `Elbil-agenter: ${title}` } }).catch(() => {});
+  }
+}
+
 const sh = (cmd: string, a: string[]) => spawnSync(cmd, a, { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 });
 const git = (...a: string[]) => execFileSync('git', a, { cwd: ROOT, encoding: 'utf8' }).trim();
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 const variantCount = () => loadCatalog().variants.length;
+const counts = () => {
+  const c = loadCatalog();
+  return { variants: c.variants.length, values: c.observations.filter((o: any) => o.value !== null).length };
+};
+
+/** Committer (og evt. pusher) det, ét mærke har lagt ind, så intet går tabt, hvis kørslen stopper. */
+function saveBrand(brand: string, v: number, o: number) {
+  if (!args.commit && !args.push) return;
+  if (!git('status', '--porcelain', 'data')) return;
+  git('add', 'data');
+  git('commit', '-m', `Agenter: ${brand} (+${v} varianter, +${o} værdier)\n\nIndsamlet og kontrolleret af agents/ ${today}; rapporter i agents/out/ lokalt.`);
+  if (!args.push) return;
+  const upstream = sh('git', ['rev-parse', '--abbrev-ref', '@{u}']).status === 0;
+  const r = sh('git', ['push', ...(upstream ? [] : ['-u', 'origin', git('branch', '--show-current')])]);
+  if (r.status !== 0) throw new Error(`git push fejlede: ${(r.stderr || r.stdout).trim().split('\n').pop()}`);
+}
 
 /** Sikkerhedskopi af de filer, en import kan ændre, så en fejlet validering kan rulles tilbage. */
 function snapshot(files: string[], dirs: string[]) {
@@ -90,21 +126,23 @@ const inboxBrands = () =>
   existsSync(join(AGENTS_DIR, 'inbox')) ? readdirSync(join(AGENTS_DIR, 'inbox')).filter((d) => readdirSync(join(AGENTS_DIR, 'inbox', d)).some((f) => f.endsWith('.pdf'))) : [];
 
 async function dataRound(budget: Budget, state: ReturnType<typeof loadState>): Promise<number> {
-  const max = Number(args['max-brands']);
+  const max = args['max-brands'] ? Number(args['max-brands']) : args['all-brands'] ? Infinity : 3;
   const known = [...new Set(loadCatalog().variants.map((v: any) => v.brand).concat(brandsWithGaps().map((b) => b.brand)))];
   const fromInbox = args.inbox ? inboxBrands().map((d) => known.find((b) => slug(b).replace(/^-|-$/g, '') === d) ?? d) : [];
   const brands = args.brand?.length
     ? args.brand
     : args.inbox
       ? fromInbox
-      : brandsWithGaps().map((b) => b.brand).filter((b) => !exhausted(state, 'brands', b)).slice(0, max);
+      : [...new Set([...brandsWithGaps().map((b) => b.brand), ...(args['all-brands'] ? known.sort((a, b) => a.localeCompare(b, 'da')) : [])])]
+          .filter((b) => !exhausted(state, 'brands', b))
+          .slice(0, max);
   let added = 0;
   for (const brand of brands) {
     if (budget.exhausted) break;
     log(`\n## ${brand}`);
     const dir = join(runDir, slug(brand));
     mkdirSync(dir, { recursive: true });
-    const before = variantCount();
+    const before = counts();
     try {
       const { raw, families } = await collect(brand, brandPrompt(brand, today) + inbox(brand), budget, log);
       writeFileSync(join(dir, 'answer.md'), raw);
@@ -123,17 +161,22 @@ async function dataRound(budget: Budget, state: ReturnType<typeof loadState>): P
       const err = imp.status === 0 ? validate() : imp.stderr;
       if (err) {
         restore();
+        await notify(brand, 'validering fejlede – rullet tilbage');
         log(`  ✗ validering fejlede – rullet tilbage:\n${err.split('\n').slice(0, 6).map((l) => '    ' + l).join('\n')}`);
         record(state, 'brands', brand, 0, 'validering fejlede');
         continue;
       }
-      const n = variantCount() - before;
-      added += n;
-      record(state, 'brands', brand, n);
-      log(`  ✓ ${n} nye varianter`);
+      const after = counts();
+      const [v, o] = [after.variants - before.variants, after.values - before.values];
+      added += v + o;
+      record(state, 'brands', brand, v + o);
+      saveBrand(brand, v, o);
+      log(`  ✓ ${v} nye varianter, ${o} nye værdier`);
+      await notify(brand, v + o ? `${v} nye varianter og ${o} nye værdier${args.push ? ' – pushet' : ''} · forbrug ${budget}` : `intet nyt · forbrug ${budget}`);
     } catch (e) {
       if (e instanceof BudgetExhausted) throw e;
       log(`  ✗ fejl: ${(e as Error).message}`);
+      await notify(brand, `fejl: ${(e as Error).message.slice(0, 140)}`);
       record(state, 'brands', brand, 0, (e as Error).message.slice(0, 200));
     } finally {
       saveState(state);
@@ -205,6 +248,7 @@ async function main() {
   const budget = new Budget(config.maxUsd);
   const state = loadState();
   log(`# Agentkørsel ${new Date().toISOString()}\nBudget: $${config.maxUsd}`);
+  await notify('start', `${args['all-brands'] ? 'alle mærker' : args.brand?.join(', ') ?? 'mærker med huller'} · budget $${config.maxUsd}${args.push ? ' · pusher løbende' : ''}`);
   try {
     for (let round = 1; ; round++) {
       let added = 0;
@@ -216,18 +260,21 @@ async function main() {
   } catch (e) {
     if (!(e instanceof BudgetExhausted)) throw e;
     log(`\nStoppet: ${(e as Error).message}`);
+    await notify('stoppet', (e as Error).message);
   } finally {
     await closeTools();
   }
   sh('npx', ['tsx', 'scripts/build-catalog.ts']);
   const changed = git('status', '--porcelain', 'data', 'scripts/commons-images.json', 'public/images');
-  if (args.commit && changed) {
+  if ((args.commit || args.push) && changed) {
     git('add', 'data', 'scripts/commons-images.json', 'public/images');
     git('commit', '-m', `Agenter: data indsamlet ${today}\n\nSe agents/out/ lokalt for svar og kontrolrapporter. Gennemgå før merge.`);
-    log(`\nCommittet på ${git('branch', '--show-current')}. Gennemgå ændringerne, og push grenen / lav en pull request, når de er i orden.`);
+    if (args.push) sh('git', ['push']);
+    log(`\nCommittet på ${git('branch', '--show-current')}${args.push ? ' og pushet' : '. Gennemgå ændringerne, og push grenen / lav en pull request, når de er i orden'}.`);
   } else if (changed) log('\nÆndringer ligger i arbejdsmappen (ikke committet).');
   log(`Rapport: ${runDir}/report.md`);
   writeFileSync(join(runDir, 'report.md'), summary.join('\n') + '\n');
+  await notify('færdig', `forbrug ${budget} · rapport i agents/out/`);
 }
 
 main().catch(async (e) => {

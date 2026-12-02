@@ -26,7 +26,7 @@ This is a list of candidates to check, not a confirmation that the models are so
 
 ## Already in the catalog for {BRAND}
 
-Do not repeat these. Only add variants (trims, batteries, drivetrains) that are missing from this list, or facets that are missing for them.
+Do not repeat these. Only add variants (trims, batteries, drivetrains) that are missing from this list, or facts (facets) that are missing for the listed variants. To add facts to a listed variant, reuse its `variant_id` from the brackets exactly and leave its existing price alone; the import never overwrites existing values.
 
 {COVERED}
 

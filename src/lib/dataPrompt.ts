@@ -36,7 +36,7 @@ export function fillDataPrompt(template: string, brand: string, today: string, w
   const missing = missingModels(wanted, variants).filter((w) => norm(w.brand) === b);
   const covered = new Map<string, string[]>();
   for (const v of variants.filter((v) => norm(v.brand) === b && v.status === 'active')) {
-    covered.set(v.model, [...(covered.get(v.model) ?? []), v.trim]);
+    covered.set(v.model, [...(covered.get(v.model) ?? []), `${v.trim} [${v.variant_id}]`]);
   }
   const missingText = missing.length
     ? missing.map((w) => `- ${brand} ${w.model}${w.priority === 1 ? ' (high priority)' : ''}`).join('\n')

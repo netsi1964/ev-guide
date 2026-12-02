@@ -21,7 +21,7 @@ run.ts (orkestrator – ingen sprogmodel)
 
 | Rolle | Hvad den gør | Model |
 |---|---|---|
-| Orkestrator | Vælger opgaver, budget, stopregler, import, validering, tilbagerulning, commit | Ingen – almindelig kode |
+| Orkestrator | Vælger opgaver, budget, stopregler, import, validering, tilbagerulning, commit/push, status | Ingen – almindelig kode |
 | Indsamler | Kører indsamlingsprompten for ét mærke og returnerer JSON | Billig model med værktøjskald |
 | Kontrollant | Tjekker hver pris og hvert tal mod kilden. Først mekanisk (står tallet på siden?), derefter en model for det, der ikke kan tjekkes mekanisk | En anden model end indsamleren |
 | Billedagent | Vælger et frit foto af den rigtige generation blandt kandidater fra Commons | Model, der kan se billeder |
@@ -52,7 +52,14 @@ npm run agents -- --brand Volvo                # ét mærke
 npm run agents -- --max-brands 3 --images      # de tre mærker med flest huller + fotos
 npm run agents -- --inbox                      # mærker med PDF'er i agents/inbox/
 npm run agents -- --until-done --images --commit
+npm run agents -- --all-brands --push         # alle mærker; hvert mærke lægges ind, valideres, committes og pushes
 ```
+
+**Direkte ind i appens data (`--push`).** Hvert mærke committes og pushes, så snart det er valideret. Uden `--commit` sker det på den gren, du står på (normalt main), så data ender direkte i appen på GitHub. Med `--commit` i stedet havner det på grenen `agents/<dato>` til gennemsyn. Den offentlige Claude-Artifact opdateres ikke af agenterne: bed Claude om at «opdatere artefakten», så bygges og udgives den med de nye data.
+
+**Alle mærker (`--all-brands`).** Først mærker med manglende modeller, derefter alle mærker i kataloget. For de kendte mærker får indsamleren de eksisterende varianter med id, så den kun tilføjer manglende varianter og manglende værdier – eksisterende data overskrives aldrig. Et mærke, der intet nyt giver i `AGENT_MAX_ATTEMPTS` kørsler, springes over.
+
+**Løbende status.** Efter hvert mærke: en linje i `agents/out/status.md`, en macOS-notifikation og – hvis `AGENT_NTFY_TOPIC` er sat – en besked på telefonen via [ntfy](https://ntfy.sh). Notifikationerne indeholder kun mærke, antal og forbrug.
 
 - `--until-done` gentager runder, til en runde ikke giver noget nyt, eller budgettet (`AGENT_MAX_USD`) er brugt.
 - `--commit` skifter til grenen `agents/<dato>` og committer dér. Den pusher ikke: gennemgå ændringerne, og push eller lav en pull request, når de er i orden.
