@@ -1692,6 +1692,15 @@
     "scope": "Officiel dansk prisliste \"NY DACIA SPRING\", gældende fra 25. november 2026: pris 145.990 kr. inkl. levering 4.780 kr., trim Journey, WLTP-rækkevidde 250 km, forbrug 12,7 kWh/100 km, 27,5 kWh LFP-batteri, 4 siddepladser, 2× ISOFIX, ladeeffekter (AC op til 11 kW), vægte, bagagerum 325/1.283 L. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-ds-n8-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/DS_No._8.pdf",
+    "publisher": "DS Automobiles Danmark (Wismo Automotive A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Officiel dansk prisliste 'DS No. 8', gyldig fra 02.11.2026: priser pr. variant (Pallas/Étoile), WLTP-rækkevidde og -forbrug, grøn ejerafgift, batterikapacitet, ladeeffekter og ladetider, mål, vægte, bagagerumsvolumener, anhængervægte, udstyr og optioner. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-euroncap",
     "url": "https://www.euroncap.com/assessments/",
     "publisher": "Euro NCAP",
@@ -1699,6 +1708,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-30",
     "scope": "Samlet stjernerating (Car Safety) pr. model med testår, testet variant og hvilke biler vurderingen gælder for. Vurderinger udløber efter 6 år. Stjerner fra forskellige protokolår kan ikke sammenlignes direkte."
+  },
+  {
+    "source_id": "src-fdm-ds-n8",
+    "url": "https://fdm.dk/tests/proevekoersel/ds-no8-praesidentens-bil",
+    "publisher": "FDM",
+    "kind": "independent_test",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "FDMs prøvekørsel af DS No.8 Étoile, offentliggjort 04.12.2025: WLTP 712 km, AC/DC 11/160 kW, maks. 180 kW/245 hk, bagagerum 620 l, anhængervægt 1.200 kg, pris 535.000 kr. (daværende prisniveau), 2 års fabriksgaranti med serviceaktiveret forlængelse til 8 år/160.000 km. Ingen målte vinter- eller motorvejsværdier. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-fiat-grande-panda-modelside",

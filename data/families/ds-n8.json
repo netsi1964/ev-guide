@@ -528,6 +528,982 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-pallas",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig grøn ejerafgift, gælder alle N°8-varianter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-pallas",
+      "facet_id": "dc_10_80_min",
+      "value": null,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden oplyser kun 20-80 %: ca. 31 min. (74 kWh) og ca. 27 min. (97 kWh); AC 20-80 %: 4 t 45 min. / 6 t 10 min."
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-pallas",
+      "facet_id": "length_mm",
+      "value": 4820,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Også oplyst på importørens konfiguratorside (4.820 mm)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-pallas",
+      "facet_id": "width_mm",
+      "value": 1900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bredde ekskl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-pallas",
+      "facet_id": "width_mirrors_mm",
+      "value": 2100,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bredde inkl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-pallas",
+      "facet_id": "height_mm",
+      "value": 1580,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-pallas",
+      "facet_id": "wheelbase_mm",
+      "value": 2900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-pallas",
+      "facet_id": "kerb_weight_kg",
+      "value": 2132,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Køreklar vægt for 74 kWh 230 hk (kolonneværdi i prislistens spec-tabel, gælder både Pallas og Étoile)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-pallas",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Anhængertræk som fabriksoption til 20.000 kr."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-pallas",
+      "facet_id": "isofix_count",
+      "value": null,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Antal ISOFIX-positioner er ikke oplyst."
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-pallas",
+      "facet_id": "rear_legroom_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Prislisten oplyser kun indvendig bredde for/bag (1.451-1.489 mm / 1.426-1.482 mm), ikke benplads."
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-pallas",
+      "facet_id": "range_winter_km",
+      "value": null,
+      "unit": "km",
+      "evidence_kind": "independent",
+      "source_id": "src-fdm-ds-n8",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Ingen dansk eller nordisk vintertest fundet for N°8; FDM's prøvekørsel 04.12.2025 indeholder ingen målte vinterværdier."
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-pallas",
+      "facet_id": "consumption_winter",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-fdm-ds-n8",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Ingen målte vinterværdier fundet."
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-etoile",
+      "facet_id": "consumption_mixed",
+      "value": 16.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 166 Wh/km (divideret med 10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-etoile",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-etoile",
+      "facet_id": "dc_peak_kw",
+      "value": 160,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-etoile",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-etoile",
+      "facet_id": "length_mm",
+      "value": 4820,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-etoile",
+      "facet_id": "width_mm",
+      "value": 1900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Ekskl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-etoile",
+      "facet_id": "width_mirrors_mm",
+      "value": 2100,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-etoile",
+      "facet_id": "height_mm",
+      "value": 1580,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-etoile",
+      "facet_id": "wheelbase_mm",
+      "value": 2900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-etoile",
+      "facet_id": "kerb_weight_kg",
+      "value": 2132,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Køreklar vægt for 74 kWh 230 hk."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-etoile",
+      "facet_id": "tow_braked_kg",
+      "value": 1260,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Typegodkendt anhængervægt med bremser for 74 kWh-versionen."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-74-kwh-230-etoile",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Anhængertræk som fabriksoption til 20.000 kr."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-pallas",
+      "facet_id": "consumption_mixed",
+      "value": 16,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 160 Wh/km (divideret med 10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-pallas",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-pallas",
+      "facet_id": "dc_peak_kw",
+      "value": 160,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-pallas",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-pallas",
+      "facet_id": "length_mm",
+      "value": 4820,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-pallas",
+      "facet_id": "width_mm",
+      "value": 1900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Ekskl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-pallas",
+      "facet_id": "width_mirrors_mm",
+      "value": 2100,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-pallas",
+      "facet_id": "height_mm",
+      "value": 1580,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-pallas",
+      "facet_id": "wheelbase_mm",
+      "value": 2900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-pallas",
+      "facet_id": "kerb_weight_kg",
+      "value": 2180,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Køreklar vægt for 97 kWh 245 hk. Euro NCAP oplyser 2.178 kg for den testede Long Range FWD-variant."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-pallas",
+      "facet_id": "tow_braked_kg",
+      "value": 1200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Typegodkendt anhængervægt med bremser for 97 kWh 245 hk."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-pallas",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Anhængertræk som fabriksoption til 20.000 kr."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-etoile",
+      "facet_id": "consumption_mixed",
+      "value": 16.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 169 Wh/km (divideret med 10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-etoile",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-etoile",
+      "facet_id": "dc_peak_kw",
+      "value": 160,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-etoile",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-etoile",
+      "facet_id": "length_mm",
+      "value": 4820,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-etoile",
+      "facet_id": "width_mm",
+      "value": 1900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Ekskl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-etoile",
+      "facet_id": "width_mirrors_mm",
+      "value": 2100,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-etoile",
+      "facet_id": "height_mm",
+      "value": 1580,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-etoile",
+      "facet_id": "wheelbase_mm",
+      "value": 2900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-etoile",
+      "facet_id": "kerb_weight_kg",
+      "value": 2180,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Køreklar vægt for 97 kWh 245 hk."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-etoile",
+      "facet_id": "tow_braked_kg",
+      "value": 1200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Typegodkendt anhængervægt med bremser; FDM oplyser samme (1.200 kg) for Étoile."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-245-etoile",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Anhængertræk som fabriksoption til 20.000 kr."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-350-etoile-awd",
+      "facet_id": "consumption_mixed",
+      "value": 17.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 174 Wh/km (divideret med 10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-350-etoile-awd",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-350-etoile-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 160,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Prislistens ladespecifikation er kun udfyldt for 74 kWh og 97 kWh 245 hk; 160 kW er modeloplysning på importørens modelside."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-350-etoile-awd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "11 kW OBC er modeloplysning i prislisten."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-350-etoile-awd",
+      "facet_id": "length_mm",
+      "value": 4820,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Målene er fælles for modelprogrammet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-350-etoile-awd",
+      "facet_id": "width_mm",
+      "value": 1900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Ekskl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-350-etoile-awd",
+      "facet_id": "width_mirrors_mm",
+      "value": 2100,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-350-etoile-awd",
+      "facet_id": "height_mm",
+      "value": 1580,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-350-etoile-awd",
+      "facet_id": "wheelbase_mm",
+      "value": 2900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-350-etoile-awd",
+      "facet_id": "kerb_weight_kg",
+      "value": null,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Prislistens spec-tabel har kun vægt for 74 kWh og 97 kWh 245 hk; AWD-kolonnen er tom."
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-350-etoile-awd",
+      "facet_id": "tow_braked_kg",
+      "value": null,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Prislisten oplyser 1.260 kg (74 kWh) og 1.200 kg (97 kWh 245 hk); AWD-variantens anhængervægt fremgår ikke."
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "ds-n8-97-kwh-350-etoile-awd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-ds-n8-prisliste",
+      "checked_at": "2026-12-02T14:50:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Anhængertræk som fabriksoption til 20.000 kr."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }
