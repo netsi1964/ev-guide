@@ -16,6 +16,8 @@
   import { cn } from '$lib/utils';
   import Notice from './components/Notice.svelte';
   import Disclaimer from './components/Disclaimer.svelte';
+  import WhatsNew from './components/WhatsNew.svelte';
+  import BuyMeCoffee from './components/BuyMeCoffee.svelte';
   import Home from './routes/Home.svelte';
   import Find from './routes/Find.svelte';
   import Explore from './routes/Explore.svelte';
@@ -25,6 +27,7 @@
   import About from './routes/About.svelte';
   import AddData from './routes/AddData.svelte';
 
+  let whatsNew = $state(false);
   const links = [
     ['/find', 'Find min bil'],
     ['/explore', 'Udforsk biler'],
@@ -111,7 +114,8 @@
   <footer class="border-t bg-surface-low">
     <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-6 text-sm text-muted-foreground lg:px-8">
       <p class="m-0 flex items-start gap-2"><ShieldCheck class="mt-0.5 size-4 shrink-0 text-success" aria-hidden="true" /> Ingen konti, ingen sporing. Din profil og økonomi gemmes kun på din egen enhed.</p>
-      <p class="m-0 text-xs"><span class="font-semibold">Ingen betalte placeringer</span> · Version {__APP_VERSION__} · data opdateret {catalog.generated_at.slice(0, 10)} ({catalog.variants.length} varianter, katalog {catalog.catalog_version.slice(0, 7)})</p>
+      <BuyMeCoffee />
+      <p class="m-0 text-xs"><span class="font-semibold">Ingen betalte placeringer</span> · <button type="button" class="cursor-pointer border-0 bg-transparent p-0 text-xs text-primary underline" onclick={() => (whatsNew = true)}>Version {__APP_VERSION__}</button> · data opdateret {catalog.generated_at.slice(0, 10)} ({catalog.variants.length} varianter, katalog {catalog.catalog_version.slice(0, 7)})</p>
     </div>
   </footer>
 </div>
@@ -134,3 +138,4 @@
   </aside>
 {/if}
 <Disclaimer />
+<WhatsNew bind:open={whatsNew} />

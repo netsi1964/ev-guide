@@ -2,6 +2,12 @@
 
 Appen versioneres efter [semantisk versionering](https://semver.org/lang/da/): større ændringer i, hvordan appen virker, giver et nyt hovednummer, nye funktioner et nyt mellemnummer og rettelser et nyt sidste nummer. Kataloget (data) har sin egen version (`catalog_version`), som skifter automatisk, hver gang data ændres – også når agenterne lægger nyt ind. Begge vises i bunden af siden.
 
+## 1.2.0 – 2026-12-02
+
+- **Nyt i denne version:** en lille boks nederst til højre fortæller, hvad der er nyt, når appen er opdateret. Den kan altid åbnes igen fra versionsnummeret i bunden af siden.
+- **Støt projektet:** «Buy me a coffee» i bunden af siden.
+- **Flere data:** agenterne gennemgår alle mærker og udfylder manglende værdier, kampagner og videoer.
+
 ## 1.1.0 – 2026-12-02
 
 - **Tilbage og frem** i toppen af appen – også i desktop-appen og Artifact'en, hvor der ingen browserknapper er.
