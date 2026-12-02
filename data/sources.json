@@ -1710,6 +1710,51 @@
     "scope": "Officiel dansk prisliste \"NY DACIA SPRING\", gældende fra 25. november 2026: pris 145.990 kr. inkl. levering 4.780 kr., trim Journey, WLTP-rækkevidde 250 km, forbrug 12,7 kWh/100 km, 27,5 kWh LFP-batteri, 4 siddepladser, 2× ISOFIX, ladeeffekter (AC op til 11 kW), vægte, bagagerum 325/1.283 L. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-deepal-configurator-s05",
+    "url": "https://www.changaneurope.com/dk/konfigurator/deepal-s05",
+    "publisher": "Changan Danmark (Andersen Motors Bilimport A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens konfigurator for Deepal S05: aktuelle priser for PRO (264.990 kr.), MAX (286.990 kr.) og MAX AWD (326.990 kr.), alle inkl. leveringsomkostninger. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-deepal-configurator-s07",
+    "url": "https://www.changaneurope.com/dk/konfigurator/deepal-s07",
+    "publisher": "Changan Danmark (Andersen Motors Bilimport A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens konfigurator for Deepal S07: aktuel pris for MAX (309.990 kr.) inkl. leveringsomkostninger. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-deepal-s05-prisliste",
+    "url": "https://www.changaneurope.com/Portals/12/adam/ContentBlocks/gQ0D-xpa-E-xxwqFAyRGGQ/Path/S05%20Prisliste%20og%20specifikationer.pdf",
+    "publisher": "Changan Danmark (Andersen Motors Bilimport A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Changan Deepal S05 dateret 23.03.2026: priser for PRO/MAX/MAX AWD, batteri og opladning, WLTP-rækkevidde og -forbrug, mål, vægt, bagagerum, anhængervægt, udstyr og Euro NCAP. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-deepal-s07-spec",
+    "url": "https://kofoedthomsen.dk/wp-content/uploads/2026/10/Deepal_S07_priser_og_specifikationer.pdf",
+    "publisher": "Changan Danmark (Andersen Motors Bilimport A/S), hostet af forhandleren Kofoed & Thomsen",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens specifikationsark for Changan Deepal S07 dateret 30.09.2026: pris, batteri, opladning, WLTP, mål, vægt, bagagerum, anhængervægt, udstyr og Euro NCAP. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-deepal-s07-spec-page",
+    "url": "https://www.changaneurope.com/dk/modeller/changan-deepal-s07/specifikationer",
+    "publisher": "Changan Danmark (Andersen Motors Bilimport A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens side 'Udstyr og specifikationer' for Deepal S07 MAX: batteritype LFP, 78 kWh, 11 kW AC, 200 kW DC og 10–80 % på 24 min. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-ds-n8-prisliste",
     "url": "https://prisliste.cars4ever.eu/price-lists/retail/DS_No._8.pdf",
     "publisher": "DS Automobiles Danmark (Wismo Automotive A/S)",

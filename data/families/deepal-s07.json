@@ -1,0 +1,372 @@
+{
+  "family": "deepal-s07",
+  "variants": [
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "market": "DK",
+      "brand": "Deepal",
+      "model": "S07",
+      "generation": "Nuværende",
+      "model_year": 2025,
+      "trim": "MAX 77,94 kWh 258 hk",
+      "battery_key": "77.94kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "deepal-s07-max-77-94kwh-list",
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "kind": "list",
+      "price_dkk": 309990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms, registreringsafgift og levering iflg. importørens konfigurator (set 2. december 2026); leveringsomkostningernes størrelse er ikke oplyst særskilt.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-deepal-configurator-s07",
+      "checked_at": "2026-12-02T15:57:39Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "range_wltp_km",
+      "value": 500,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "consumption_mixed",
+      "value": 17.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec-page",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "200 kW ved SOC under 10 %, 168 kW ved SOC over 10 %."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec-page",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "trunk_l",
+      "value": 510,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bagagerum angivet i VDA-liter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1385,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Elektrisk svingbart træk (tilvalg, 15.000 kr.)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "length_mm",
+      "value": 4750,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "width_mm",
+      "value": 1930,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "height_mm",
+      "value": 1625,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "ground_clearance_mm",
+      "value": 165,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "turning_radius_m",
+      "value": 5.8,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden angiver 'Venderadius (m) 5,8'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2110,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Egenvægt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "range_winter_km",
+      "value": null,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "consumption_winter",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "deepal-s07-max-77-94kwh",
+      "facet_id": "rear_legroom_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s07-spec",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    }
+  ]
+}

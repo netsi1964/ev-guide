@@ -1,0 +1,1098 @@
+{
+  "family": "deepal-s05",
+  "variants": [
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "market": "DK",
+      "brand": "Deepal",
+      "model": "S05",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "PRO 68,82 kWh 272 hk",
+      "battery_key": "68.82kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "market": "DK",
+      "brand": "Deepal",
+      "model": "S05",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "MAX 68,82 kWh 272 hk",
+      "battery_key": "68.82kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "market": "DK",
+      "brand": "Deepal",
+      "model": "S05",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "MAX AWD 68,82 kWh 408 hk",
+      "battery_key": "68.82kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "deepal-s05-pro-68-82kwh-list",
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "kind": "list",
+      "price_dkk": 264990,
+      "delivery_dkk": 4680,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift iflg. importørens konfigurator (set 2. december 2026); leveringsomkostninger 4.680 kr. er inkluderet jf. importørens prisliste.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-deepal-configurator-s05",
+      "checked_at": "2026-12-02T15:57:39Z"
+    },
+    {
+      "offer_id": "deepal-s05-max-68-82kwh-list",
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "kind": "list",
+      "price_dkk": 286990,
+      "delivery_dkk": 4680,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift iflg. importørens konfigurator (set 2. december 2026); leveringsomkostninger 4.680 kr. er inkluderet jf. importørens prisliste.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-deepal-configurator-s05",
+      "checked_at": "2026-12-02T15:57:39Z"
+    },
+    {
+      "offer_id": "deepal-s05-max-awd-68-82kwh-list",
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "kind": "list",
+      "price_dkk": 326990,
+      "delivery_dkk": 4680,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift iflg. importørens konfigurator (set 2. december 2026); leveringsomkostninger 4.680 kr. er inkluderet jf. importørens prisliste.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-deepal-configurator-s05",
+      "checked_at": "2026-12-02T15:57:39Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "range_wltp_km",
+      "value": 485,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "consumption_mixed",
+      "value": 16,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "200 kW ved SOC under 10 %, 168 kW ved SOC over 10 %."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 23,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "trunk_l",
+      "value": 492,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bagagerum angivet i VDA-liter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1250,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Aftageligt anhængertræk (tilvalg på PRO og MAX, standard på MAX AWD)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "length_mm",
+      "value": 4598,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "width_mm",
+      "value": 1900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "height_mm",
+      "value": 1600,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2880,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "ground_clearance_mm",
+      "value": 169,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "turning_radius_m",
+      "value": 5.8,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden angiver 'Venderadius (m) 5,8'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 1940,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Egenvægt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "range_winter_km",
+      "value": null,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "consumption_winter",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "deepal-s05-pro-68-82kwh",
+      "facet_id": "rear_legroom_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "range_wltp_km",
+      "value": 485,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "consumption_mixed",
+      "value": 16,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "200 kW ved SOC under 10 %, 168 kW ved SOC over 10 %."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 23,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "trunk_l",
+      "value": 492,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bagagerum angivet i VDA-liter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1250,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Aftageligt anhængertræk (tilvalg)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "length_mm",
+      "value": 4598,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "width_mm",
+      "value": 1900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "height_mm",
+      "value": 1600,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2880,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "ground_clearance_mm",
+      "value": 169,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "turning_radius_m",
+      "value": 5.8,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden angiver 'Venderadius (m) 5,8'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 1940,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Egenvægt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "range_winter_km",
+      "value": null,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "consumption_winter",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "deepal-s05-max-68-82kwh",
+      "facet_id": "rear_legroom_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "range_wltp_km",
+      "value": 445,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "consumption_mixed",
+      "value": 17.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "200 kW ved SOC under 10 %, 168 kW ved SOC over 10 %."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 23,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "trunk_l",
+      "value": 492,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bagagerum angivet i VDA-liter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1250,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Aftageligt anhængertræk (standard på MAX AWD)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "length_mm",
+      "value": 4598,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "width_mm",
+      "value": 1900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "height_mm",
+      "value": 1600,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2880,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "ground_clearance_mm",
+      "value": 169,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "turning_radius_m",
+      "value": 5.8,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden angiver 'Venderadius (m) 5,8'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2040,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Egenvægt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "range_winter_km",
+      "value": null,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "consumption_winter",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "deepal-s05-max-awd-68-82kwh",
+      "facet_id": "rear_legroom_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-deepal-s05-prisliste",
+      "checked_at": "2026-12-02T15:57:39Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    }
+  ]
+}
