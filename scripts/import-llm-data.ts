@@ -46,8 +46,22 @@ const report: string[] = [];
 const slug = (id: string) => String(id).toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '');
 const brandKey = (b: string) => b.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
 
+// Sprogmodeller finder af og til på ekstra felter (fx «reuse_source»). Skemaet tillader dem ikke, og ét ukendt felt
+// ville få hele mærket afvist ved valideringen. Felter, skemaet ikke kender, fjernes derfor her og nævnes i rapporten.
+const schemaProps = readJson('data/schema/catalog.schema.json').properties;
+const allowed = (k: string) => new Set(Object.keys(schemaProps[k].items.properties));
+const ALLOWED = { variants: allowed('variants'), offers: allowed('offers'), observations: allowed('observations'), sources: allowed('sources') };
+function stripUnknown(fam: any) {
+  for (const k of Object.keys(ALLOWED) as (keyof typeof ALLOWED)[]) {
+    const extra = new Set<string>();
+    for (const x of fam[k] ?? []) for (const p of Object.keys(x)) if (!ALLOWED[k].has(p)) { extra.add(p); delete x[p]; }
+    if (extra.size) report.push(`${fam.family}: ukendte felter fjernet fra ${k}: ${[...extra].join(', ')}`);
+  }
+}
+
 for (const fam of families.values()) {
   fam.family = slug(fam.family);
+  stripUnknown(fam);
   for (const v of fam.variants ?? []) {
     v.variant_id = slug(v.variant_id);
     if (!brandKey(v.brand ?? '').startsWith(fam.family.split('-')[0])) report.push(`${fam.family}: mærket «${v.brand}» på ${v.variant_id} passer ikke til familien – ret det`);

@@ -112,10 +112,15 @@ function saveBrand(brand: string, v: number, o: number) {
 /** Sikkerhedskopi af de filer, en import kan ændre, så en fejlet validering kan rulles tilbage. */
 function snapshot(files: string[], dirs: string[]) {
   const content = new Map(files.map((f) => [f, existsSync(join(ROOT, f)) ? readFileSync(join(ROOT, f)) : null]));
-  const listing = new Map(dirs.map((d) => [d, new Set(readdirSync(join(ROOT, d)))]));
+  // Hele mappens indhold gemmes – ikke kun fillisten – så også ændrede filer kan gendannes. Ellers efterlader en
+  // fejlet import observationer, der peger på kilder, som tilbagerulningen har fjernet, og alle senere mærker fejler.
+  const listing = new Map(dirs.map((d) => [d, new Map(readdirSync(join(ROOT, d)).map((f) => [f, readFileSync(join(ROOT, d, f))]))]));
   return () => {
     for (const [f, c] of content) c ? writeFileSync(join(ROOT, f), c) : rmSync(join(ROOT, f), { force: true });
-    for (const [d, before] of listing) for (const f of readdirSync(join(ROOT, d))) if (!before.has(f)) rmSync(join(ROOT, d, f), { force: true });
+    for (const [d, before] of listing) {
+      for (const f of readdirSync(join(ROOT, d))) if (!before.has(f)) rmSync(join(ROOT, d, f), { force: true });
+      for (const [f, c] of before) if (!existsSync(join(ROOT, d, f)) || !readFileSync(join(ROOT, d, f)).equals(c)) writeFileSync(join(ROOT, d, f), c);
+    }
   };
 }
 
