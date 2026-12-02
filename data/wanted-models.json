@@ -1,5 +1,5 @@
 {
-  "note": "Kandidater til kataloget: elbiler, der menes at blive solgt i Danmark, men som ikke er bekræftet. Siden /data viser dem, der endnu ikke findes i kataloget (mærke + model sammenlignes uden mellemrum og tegn). Prioritet 1 = stort dansk salg, 2 = øvrige.",
+  "note": "Kandidater til kataloget: elbiler, der menes at blive solgt i Danmark, men som ikke er bekræftet. Siden /data viser dem, der endnu ikke findes i kataloget (mærke + model sammenlignes uden mellemrum og tegn). Prioritet 1 = stort dansk salg, 2 = øvrige. Nyere mærker (Firefly, Deepal, Exlantix, Skyworth, GAC) er tilføjet 2026-12-02 som kandidater; agenterne skal bekræfte, at de sælges i Danmark nu, og springe udsolgte og kommende biler over.",
   "models": [
     {
       "brand": "Tesla",
@@ -499,6 +499,51 @@
     {
       "brand": "Lexus",
       "model": "TZ",
+      "priority": 2
+    },
+    {
+      "brand": "Firefly",
+      "model": "Firefly",
+      "priority": 2
+    },
+    {
+      "brand": "Deepal",
+      "model": "S07",
+      "priority": 2
+    },
+    {
+      "brand": "Deepal",
+      "model": "S05",
+      "priority": 2
+    },
+    {
+      "brand": "Exlantix",
+      "model": "ES",
+      "priority": 2
+    },
+    {
+      "brand": "Exlantix",
+      "model": "ET",
+      "priority": 2
+    },
+    {
+      "brand": "Skyworth",
+      "model": "EV6",
+      "priority": 2
+    },
+    {
+      "brand": "GAC",
+      "model": "Aion V",
+      "priority": 2
+    },
+    {
+      "brand": "GAC",
+      "model": "Aion Y",
+      "priority": 2
+    },
+    {
+      "brand": "GAC",
+      "model": "Hyptec HT",
       "priority": 2
     }
   ]
