@@ -119,7 +119,6 @@
   <footer class="border-t bg-surface-low">
     <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-6 text-sm text-muted-foreground lg:px-8">
       <p class="m-0 flex items-start gap-2"><ShieldCheck class="mt-0.5 size-4 shrink-0 text-success" aria-hidden="true" /> Ingen konti, ingen sporing. Din profil og økonomi gemmes kun på din egen enhed.</p>
-      <BuyMeCoffee />
       <p class="m-0 text-xs"><span class="font-semibold">Ingen betalte placeringer</span> · <button type="button" class="cursor-pointer border-0 bg-transparent p-0 text-xs text-primary underline" onclick={() => (whatsNew = true)}>Version {__APP_VERSION__}</button> (<a href="/versioner" class="text-xs">historik</a>) · data opdateret {catalog.generated_at.slice(0, 10)} ({catalog.variants.length} varianter, katalog {catalog.catalog_version.slice(0, 7)})</p>
     </div>
   </footer>
@@ -141,8 +140,12 @@
         {/each}
       </ul>
       <Button class="ml-auto" href="/compare?ids={app.compare.join(',')}">Åbn sammenligning</Button>
+      <BuyMeCoffee />
     </div>
   </aside>
+{:else}
+  <!-- Uden sammenligningsbakke står kaffeknappen fast nederst til højre. -->
+  <BuyMeCoffee class="fixed right-4 bottom-4 z-30 lg:right-8" />
 {/if}
 <Disclaimer />
 <WhatsNew bind:open={whatsNew} />

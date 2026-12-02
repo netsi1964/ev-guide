@@ -1,7 +1,6 @@
 @layer ui-sdk;
 @import "tailwindcss";
 @import "tw-animate-css";
-@import "@fontsource-variable/dm-sans/wght.css";
 @import "@fontsource/noto-serif/latin-700.css";
 @import "@fontsource/dm-mono/latin-500.css";
 
@@ -95,7 +94,7 @@
 }
 
 @theme inline {
-  --font-sans: 'DM Sans Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: Avenir, Montserrat, Corbel, 'URW Gothic', source-sans-pro, sans-serif;
   --font-serif: 'Noto Serif', Georgia, 'Times New Roman', serif;
   --font-mono: 'DM Mono', ui-monospace, 'SF Mono', Menlo, monospace;
   --radius-sm: 4px;
@@ -146,7 +145,7 @@
 @layer base {
   * { @apply border-border; }
   html { scroll-padding-top: 5rem; }
-  body { @apply bg-background text-foreground font-sans antialiased; min-width: 320px; font-size: 16px; line-height: 1.5; }
+  body { @apply bg-background text-foreground font-sans antialiased; min-width: 320px; font-size: 16px; line-height: 1.5; font-weight: normal; }
   h1 { @apply font-serif text-[30px] leading-[38px] font-bold tracking-[-0.25px] mt-1 mb-4 lg:text-[44px] lg:leading-[52px] lg:tracking-[-0.5px]; text-wrap: balance; }
   h2 { @apply text-2xl leading-8 font-bold tracking-[-0.15px] mt-10 mb-4; text-wrap: balance; }
   h3 { @apply text-xl leading-7 font-semibold mt-6 mb-2; }

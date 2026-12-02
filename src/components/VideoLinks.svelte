@@ -53,7 +53,7 @@
             {#if EMBED}<img src="https://i.ytimg.com/vi/{selected.video_id}/hqdefault.jpg" alt="" class="absolute inset-0 size-full object-cover opacity-80" loading="lazy" />{/if}
             <div class="absolute inset-0 grid place-content-center justify-items-center gap-3 bg-gradient-to-t from-black/70 via-black/20 to-transparent p-4 text-center text-white">
               {#if EMBED}
-                <Button size="lg" onclick={() => (playing = true)} aria-label="Afspil {selected.title}"><Play aria-hidden="true" /> Afspil video</Button>
+                <Button size="lg" onclick={() => (playing = true)} aria-label="Afspil video: {selected.title}"><Play aria-hidden="true" /> Afspil video</Button>
                 <span class="max-w-[42ch] text-xs text-white/80">Videoen indlæses fra YouTube, når du trykker afspil.</span>
               {:else}
                 <Button size="lg" href={watch(selected.video_id)} target="_blank" rel="noopener noreferrer"><ExternalLink aria-hidden="true" /> Se på YouTube</Button>

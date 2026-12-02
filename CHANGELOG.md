@@ -2,6 +2,14 @@
 
 Appen versioneres efter [semantisk versionering](https://semver.org/lang/da/): større ændringer i, hvordan appen virker, giver et nyt hovednummer, nye funktioner et nyt mellemnummer og rettelser et nyt sidste nummer. Kataloget (data) har sin egen version (`catalog_version`), som skifter automatisk, hver gang data ændres – også når agenterne lægger nyt ind. Begge vises i bunden af siden.
 
+## 1.6.0 – 2026-12-02
+
+- **Ny skrifttype:** brødteksten bruger nu Avenir (eller Montserrat, Corbel eller URW Gothic, afhængigt af enheden). Overskrifterne bruger stadig Noto Serif.
+- **Buy me a coffee:** en gul knap med en kaffekop står fast nederst til højre, også i sammenligningsbakken ved siden af «Åbn sammenligning». Teksten glider frem, når du holder musen over knappen eller går til den med tastaturet.
+- **Tilgængelighed:** alle sider er tjekket i lyst og mørkt tema efter WCAG 2.2 AA. Tjekket dækker også hover, åbne menuer og alle trin i Find min bil, og der er ingen fejl. Det kan køres igen med `npm run a11y`.
+- **Rettelse:** knappen «Afspil video» har nu et tilgængeligt navn, der starter med knappens synlige tekst.
+- **Rettelse:** Sammenlign går ikke længere i stå, hvis en gemt bil ikke længere findes i kataloget.
+
 ## 1.5.0 – 2026-12-02
 
 - **Videoer som fane på bilsiden:** «Egenskaber» og «Videoer» ligger nu i hver sin fane. Udvalgte videoer kan afspilles direkte på siden. Afspilleren hentes først fra YouTube, når du trykker afspil. I Artifact-versionen åbnes videoerne på YouTube, fordi indlejrede videoer ikke er tilladt dér.

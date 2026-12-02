@@ -36,7 +36,7 @@ class AppState {
     return true;
   }
   setCompare(ids: string[]) {
-    this.compare = ids.slice(0, MAX_COMPARE);
+    this.compare = ids.filter((x) => idx.variant(x)).slice(0, MAX_COMPARE);
     try {
       localStorage.setItem(CMP_KEY, JSON.stringify(this.compare));
     } catch {
@@ -48,7 +48,8 @@ class AppState {
 function readCompare(): string[] {
   try {
     const v = JSON.parse(localStorage.getItem(CMP_KEY) ?? '[]');
-    return Array.isArray(v) ? v.filter((x) => typeof x === 'string').slice(0, MAX_COMPARE) : [];
+    // Id'er, der ikke længere findes i kataloget (fx omdøbte varianter), springes over, så siderne ikke fejler.
+    return Array.isArray(v) ? v.filter((x) => typeof x === 'string' && idx.variant(x)).slice(0, MAX_COMPARE) : [];
   } catch {
     return [];
   }
