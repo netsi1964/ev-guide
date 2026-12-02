@@ -434,6 +434,270 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-58-kwh-170-hk",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Prislisten opgiver DC-ladetid 10-80 %; AC-ladetid er opgivet 0-100 % og er ikke indberettet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-58-kwh-170-hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-68-kwh-190-hk",
+      "facet_id": "consumption_mixed",
+      "value": 13.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-68-kwh-190-hk",
+      "facet_id": "dc_peak_kw",
+      "value": 105,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-68-kwh-190-hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-68-kwh-190-hk",
+      "facet_id": "dc_10_80_min",
+      "value": 26,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "DC-ladetid 10-80 %."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-68-kwh-190-hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-90-kwh-231-hk",
+      "facet_id": "consumption_mixed",
+      "value": 14,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Kun ved tilkøb af 19\" fælge (C7D) og rullemodstandsoptimerede dæk (I13); uden tilkøb er forbruget 14,7 kWh/100 km."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-90-kwh-231-hk",
+      "facet_id": "dc_peak_kw",
+      "value": 183,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-90-kwh-231-hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-90-kwh-231-hk",
+      "facet_id": "dc_10_80_min",
+      "value": 29,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "DC-ladetid 10-80 %."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-90-kwh-231-hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-90-kwh-326-hk",
+      "facet_id": "consumption_mixed",
+      "value": 14.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-90-kwh-326-hk",
+      "facet_id": "dc_peak_kw",
+      "value": 183,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-90-kwh-326-hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-90-kwh-326-hk",
+      "facet_id": "dc_10_80_min",
+      "value": 29,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "DC-ladetid 10-80 %."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "audi-a2-e-tron-90-kwh-326-hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-a2-etron-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }

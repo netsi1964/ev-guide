@@ -27,6 +27,114 @@
     "scope": "Officiel dansk prisliste for Alfa Romeo Junior, gyldig fra 17.06.2026: priser pr. variant (Core 224.990, Speciale 244.990, Veloce 324.990), udstyr, farver, tekniske specifikationer (54 kWh batteri, WLTP-rækkevidde 409/315 km, forbrug 152/190 Wh/km, DC 100 kW, AC 11 kW, mål, vægt, grøn ejerafgift 460/420 kr., anhængervægt 0 kg). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-audi-a2-etron-prisliste",
+    "url": "https://prislister.audi.dk/a2%20e-tron",
+    "publisher": "Audi Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for A2 e-tron, genereret 02-12-2026: priser, netto/brutto batterikapacitet, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, ladetid, halvårlig CO2-ejerafgift, standard- og ekstraudstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-audi-a6-avant-etron-prisliste",
+    "url": "https://prislister.audi.dk/a6%20e-tron%20avant",
+    "publisher": "Audi Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for A6 e-tron Avant S line plus, genereret 02-12-2026: priser, netto/brutto batterikapacitet, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, ladetid, halvårlig CO2-ejerafgift, udstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-audi-a6-sportback-etron-prisliste",
+    "url": "https://prislister.audi.dk/a6%20e-tron%20sportback",
+    "publisher": "Audi Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for A6 e-tron Sportback S line plus, genereret 02-12-2026: priser, netto/brutto batterikapacitet, WLTP-rækkevidde, forbrug, ladeeffekt, ladetid, halvårlig CO2-ejerafgift, udstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-audi-etron-gt-prisliste",
+    "url": "https://prislister.audi.dk/e-tron%20gt",
+    "publisher": "Audi Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for e-tron GT Pro, genereret 02-12-2026: pris, netto/brutto batterikapacitet, WLTP-rækkevidde, forbrug, ladeeffekt, ladetid, halvårlig CO2-ejerafgift, udstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-audi-q4-etron-prisliste",
+    "url": "https://prislister.audi.dk/q4%20e-tron",
+    "publisher": "Audi Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Q4 e-tron, genereret 02-12-2026: priser, netto/brutto batterikapacitet, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, ladetid, halvårlig CO2-ejerafgift, udstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-audi-q4-sportback-etron-prisliste",
+    "url": "https://prislister.audi.dk/q4%20e-tron%20sportback",
+    "publisher": "Audi Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Q4 e-tron Sportback, genereret 02-12-2026: priser, netto/brutto batterikapacitet, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, ladetid, halvårlig CO2-ejerafgift, udstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-audi-q6-etron-prisliste",
+    "url": "https://prislister.audi.dk/q6%20e-tron",
+    "publisher": "Audi Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Q6 e-tron S line plus, genereret 02-12-2026: priser, netto/brutto batterikapacitet, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, ladetid, halvårlig CO2-ejerafgift, udstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-audi-q6-sportback-etron-prisliste",
+    "url": "https://prislister.audi.dk/q6%20e-tron%20sportback",
+    "publisher": "Audi Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Q6 e-tron Sportback S line plus, genereret 02-12-2026: priser, netto/brutto batterikapacitet, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, ladetid, halvårlig CO2-ejerafgift, udstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-audi-s6-avant-etron-prisliste",
+    "url": "https://prislister.audi.dk/s6%20e-tron%20avant",
+    "publisher": "Audi Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for S6 e-tron Avant, genereret 02-12-2026: pris, netto/brutto batterikapacitet, WLTP-rækkevidde, forbrug, ladeeffekt, ladetid, halvårlig CO2-ejerafgift, udstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-audi-s6-sportback-etron-prisliste",
+    "url": "https://prislister.audi.dk/s6%20e-tron%20sportback",
+    "publisher": "Audi Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for S6 e-tron Sportback, genereret 02-12-2026: pris, netto/brutto batterikapacitet, WLTP-rækkevidde, forbrug, ladeeffekt, ladetid, halvårlig CO2-ejerafgift, udstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-audi-sq6-etron-prisliste",
+    "url": "https://prislister.audi.dk/sq6%20e-tron",
+    "publisher": "Audi Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for SQ6 e-tron, genereret 02-12-2026: pris, netto/brutto batterikapacitet, WLTP-rækkevidde, forbrug, ladeeffekt, ladetid, halvårlig CO2-ejerafgift, udstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-audi-sq6-sportback-etron-prisliste",
+    "url": "https://prislister.audi.dk/sq6%20e-tron%20sportback",
+    "publisher": "Audi Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for SQ6 e-tron Sportback, genereret 02-12-2026: pris, netto/brutto batterikapacitet, WLTP-rækkevidde, forbrug, ladeeffekt, ladetid, halvårlig CO2-ejerafgift, udstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-bilmagasinet-evitara",
     "url": "https://bilmagasinet.dk/suzuki/evitara",
     "publisher": "Bil Magasinet (Bonnier Publications)",

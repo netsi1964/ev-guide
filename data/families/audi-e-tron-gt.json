@@ -382,6 +382,22 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "audi-e-tron-gt-quattro-pro",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-audi-etron-gt-prisliste",
+      "checked_at": "2026-12-02T14:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Halvårlig CO2-ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }
