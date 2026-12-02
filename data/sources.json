@@ -3591,6 +3591,42 @@
     "scope": "bZ4X priser og WLTP-data pr. udstyrsniveau og motor; trækkrog som tilvalg."
   },
   {
+    "source_id": "src-toyota-bz4x-prisliste",
+    "url": "https://modelinformation.toyota.dk/Toyota/specs/Prislister/bz4x/",
+    "publisher": "Toyota Danmark A/S",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk personbilsprisliste for bZ4X dateret 20. november 2026 (flipbook, 8 sider): trin, priser, WLTP-forbrug/rækkevidde, batteri brutto/netto, grøn ejerafgift, DC/AC-ladning, anhængertræk, mål og bagagerum. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-toyota-bz4x-touring-prisliste",
+    "url": "https://modelinformation.toyota.dk/Toyota/specs/Prislister/bz4x-touring/",
+    "publisher": "Toyota Danmark A/S",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk personbilsprisliste for bZ4X Touring dateret 20. november 2026 (flipbook, 7 sider): trin, priser, WLTP-forbrug/rækkevidde, batteri brutto/netto, grøn ejerafgift, DC/AC-ladning, anhængertræk, mål og bagagerum. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-toyota-proace-verso-prisliste",
+    "url": "https://modelinformation.toyota.dk/Toyota/specs/Prislister/proace-verso/",
+    "publisher": "Toyota Danmark A/S",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Proace Verso / Proace Verso Electric (flipbook, 6 sider): priser, elektrisk rækkevidde og forbrug, batterikapacitet netto, grøn ejerafgift, sædeantal og standardudstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-toyota-urban-cruiser-prisliste",
+    "url": "https://modelinformation.toyota.dk/Toyota/specs/Prislister/urban-cruiser/",
+    "publisher": "Toyota Danmark A/S",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk personbilsprisliste for Urban Cruiser dateret 20. november 2026 (flipbook, 9 sider): trin, priser, WLTP-forbrug/rækkevidde, batteri brutto/netto, grøn ejerafgift, DC/AC-ladning, anhængertræk, mål og bagagerum. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-volvo-dk-electric",
     "url": "https://www.volvocars.com/dk/cars/electric-cars/",
     "publisher": "Volvo Car Danmark",

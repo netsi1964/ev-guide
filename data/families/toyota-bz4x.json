@@ -673,6 +673,22 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-active-123kw-2wd",
+      "facet_id": "usable_kwh",
+      "value": 54,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-prisliste",
+      "checked_at": "2026-12-02T17:25:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Batterikapacitet brutto/netto 57,7 / 54,0 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }

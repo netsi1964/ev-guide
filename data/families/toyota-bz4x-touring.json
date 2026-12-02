@@ -330,6 +330,38 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-224-hk-active-tech",
+      "facet_id": "usable_kwh",
+      "value": 71,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-touring-prisliste",
+      "checked_at": "2026-12-02T17:25:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Netto 71 kWh (brutto 74,7 kWh)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-bz4x-touring-224-hk-active-tech",
+      "facet_id": "usable_kwh",
+      "value": 71,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-bz4x-touring-prisliste",
+      "checked_at": "2026-12-02T17:25:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Netto 71 kWh (brutto 74,7 kWh) – gælder alle Touring-varianter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

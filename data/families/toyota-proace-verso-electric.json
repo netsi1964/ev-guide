@@ -220,6 +220,38 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-proace-verso-electric-long-75-kwh-136-hk-shuttle",
+      "facet_id": "consumption_mixed",
+      "value": 24.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-proace-verso-prisliste",
+      "checked_at": "2026-12-02T17:25:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "246 Wh/km omregnet til kWh/100 km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-proace-verso-electric-long-75-kwh-136-hk-combi",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-proace-verso-prisliste",
+      "checked_at": "2026-12-02T17:25:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Grøn ejerafgift pr. halvår 460 kr. for begge elvarianter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

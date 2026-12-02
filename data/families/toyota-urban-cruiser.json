@@ -528,6 +528,38 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-urban-cruiser-active-61-kwh-awd",
+      "facet_id": "consumption_mixed",
+      "value": 16.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-urban-cruiser-prisliste",
+      "checked_at": "2026-12-02T17:25:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "166 Wh/km omregnet til kWh/100 km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "toyota-urban-cruiser-executive-61-kwh-awd",
+      "facet_id": "consumption_mixed",
+      "value": 16.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-toyota-urban-cruiser-prisliste",
+      "checked_at": "2026-12-02T17:25:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "166 Wh/km omregnet til kWh/100 km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }
