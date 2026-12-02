@@ -14,6 +14,62 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-plus-91kwh-netto",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX60",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "P10 AWD Plus 91 kWh 510 hk",
+      "battery_key": "91kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex60-p12-awd-plus-112kwh",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX60",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "P12 AWD Plus 112 kWh 680 hk",
+      "battery_key": "112kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-ultra-91kwh-netto",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX60",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "P10 AWD Ultra 91 kWh 510 hk",
+      "battery_key": "91kwh-netto",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex60-p12-awd-ultra-112kwh",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX60",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "P12 AWD Ultra 112 kWh 680 hk",
+      "battery_key": "112kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -29,6 +85,58 @@
       "valid_until": null,
       "source_id": "src-volvo-dk-electric",
       "checked_at": "2026-12-01T07:15:00Z"
+    },
+    {
+      "offer_id": "volvo-ex60-p10-awd-plus-91kwh-netto-list",
+      "variant_id": "volvo-ex60-p10-awd-plus-91kwh-netto",
+      "kind": "list",
+      "price_dkk": 580876,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren. Volvos egen EX60-prisliste på volvocars-assets indeholder kun privatleasingpriser (P10 AWD Plus 6.615 kr/md), ikke udsalgspriser.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex60",
+      "checked_at": "2026-12-02T17:45:00Z"
+    },
+    {
+      "offer_id": "volvo-ex60-p12-awd-plus-112kwh-list",
+      "variant_id": "volvo-ex60-p12-awd-plus-112kwh",
+      "kind": "list",
+      "price_dkk": 646873,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex60",
+      "checked_at": "2026-12-02T17:45:00Z"
+    },
+    {
+      "offer_id": "volvo-ex60-p10-awd-ultra-91kwh-netto-list",
+      "variant_id": "volvo-ex60-p10-awd-ultra-91kwh-netto",
+      "kind": "list",
+      "price_dkk": 660873,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex60",
+      "checked_at": "2026-12-02T17:45:00Z"
+    },
+    {
+      "offer_id": "volvo-ex60-p12-awd-ultra-112kwh-list",
+      "variant_id": "volvo-ex60-p12-awd-ultra-112kwh",
+      "kind": "list",
+      "price_dkk": 730873,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex60",
+      "checked_at": "2026-12-02T17:45:00Z"
     }
   ],
   "observations": [
@@ -58,6 +166,308 @@
       "tested_at": null,
       "context": {},
       "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-plus-91kwh-netto",
+      "facet_id": "dc_peak_kw",
+      "value": 370,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex60",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning' i elbiil.dk's varianttabel (800V DC)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-plus-91kwh-netto",
+      "facet_id": "range_wltp_km",
+      "value": 660,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex60-privatleasing-myj27",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Volvos prisliste angiver 'Rækkevidde, op til, km: 660' for P10 AWD (dækker både Plus og Ultra)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-plus-91kwh-netto",
+      "facet_id": "consumption_mixed",
+      "value": 15.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex60-privatleasing-myj27",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "157 Wh/km i prislisten; omregnet Wh/km ÷ 10 = kWh/100 km."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-plus-91kwh-netto",
+      "facet_id": "usable_kwh",
+      "value": 91,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex60-privatleasing-myj27",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver 'Batteri, brutto / netto, kWh: 95 / 91' for P10 AWD – nettokapaciteten er altså oplyst."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-plus-91kwh-netto",
+      "facet_id": "dc_10_80_min",
+      "value": 15,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex60-privatleasing-myj27",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "'Ladetider 800V DC: 15 min. 10-80 %' for P10 AWD."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-plus-91kwh-netto",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex60-privatleasing-myj27",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "'Onboard charger (OBC) 22 kW' står som standardudstyr; prislisten angiver samtidig ladetid 9 timer 0-100 % ved 11 kW, hvilket kan skyldes kabel/afbrydergrænse. Værdien 22 kW er bilens indbyggede lader."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-plus-91kwh-netto",
+      "facet_id": "tow_braked_kg",
+      "value": 2400,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex60-privatleasing-myj27",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "'Trækvægt, kg: 2.400' for P10 AWD."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-plus-91kwh-netto",
+      "facet_id": "trunk_l",
+      "value": 523,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex60-privatleasing-myj27",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "'Bagagerum: 523 L /1.467 L (hhv. V211-2, V214-2)' i Plus-udstyrslisten."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-plus-91kwh-netto",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1467,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex60-privatleasing-myj27",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "'Bagagerum: 523 L /1.467 L' – 1.467 l med bagsædet nede."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-plus-91kwh-netto",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex60-privatleasing-myj27",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "'Halvårlig CO2-afgift, dkk: 460,-' for P10 AWD."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-plus-91kwh-netto",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-volvo-ex60-privatleasing-myj27",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "'ISOfix beslag 2. sæderække, yderpladser' = 2 positioner ifølge Plus-udstyrslisten."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-ultra-91kwh-netto",
+      "facet_id": "range_wltp_km",
+      "value": 660,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex60",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-ultra-91kwh-netto",
+      "facet_id": "dc_peak_kw",
+      "value": 370,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex60",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p10-awd-ultra-91kwh-netto",
+      "facet_id": "tow_braked_kg",
+      "value": 2400,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex60",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p12-awd-plus-112kwh",
+      "facet_id": "range_wltp_km",
+      "value": 810,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex60",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p12-awd-plus-112kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 370,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex60",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p12-awd-plus-112kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2400,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex60",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p12-awd-ultra-112kwh",
+      "facet_id": "range_wltp_km",
+      "value": 810,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex60",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p12-awd-ultra-112kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 370,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex60",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex60-p12-awd-ultra-112kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2400,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex60",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
       "missing_reason": null
     }
   ]

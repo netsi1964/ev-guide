@@ -314,6 +314,66 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-es90-106-kwh-twin-motor-ultra-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-es90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-es90-106-kwh-twin-motor-ultra-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-es90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-es90-106-kwh-twin-motor-performance-ultra-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-es90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-es90-106-kwh-twin-motor-performance-ultra-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-es90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }

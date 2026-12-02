@@ -1800,6 +1800,69 @@
     "scope": "Dansk prisportal-side for Tesla Model Y: varianttabel med batteri, WLTP-rækkevidde, lynladning (kW), effekt, trækvægt, antal sæder og nypris pr. variant (inkl. 7-sædersudgaven). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-elbiil-volvo-ec40",
+    "url": "https://elbiil.dk/elbiler/model/volvo-ec40",
+    "publisher": "elbiil.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modeloversigt for Volvo EC40: 5 bestillbare varianter med nypris, batteri (kWh), rækkevidde (WLTP), lynladning (kW), effekt (hk), trækvægt, bagagerum og sæder. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-elbiil-volvo-es90",
+    "url": "https://elbiil.dk/elbiler/model/volvo-es90",
+    "publisher": "elbiil.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modeloversigt for Volvo ES90: 3 bestillbare varianter med nypris, batteri (kWh), rækkevidde (WLTP), lynladning (kW), effekt (hk), trækvægt, bagagerum og sæder. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-elbiil-volvo-ex30",
+    "url": "https://elbiil.dk/elbiler/model/volvo-ex30",
+    "publisher": "elbiil.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modeloversigt for Volvo EX30: 9 bestillbare varianter med nypriser, batteri (kWh), rækkevidde (WLTP), lynladning (kW), effekt (hk), trækvægt, bagagerum og antal sæder. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-elbiil-volvo-ex40",
+    "url": "https://elbiil.dk/elbiler/model/volvo-ex40",
+    "publisher": "elbiil.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modeloversigt for Volvo EX40: 5 bestillbare varianter med nypris, batteri (kWh), rækkevidde (WLTP), lynladning (kW), effekt (hk), trækvægt, bagagerum og sæder. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-elbiil-volvo-ex40-variant",
+    "url": "https://elbiil.dk/elbiler/bil/volvo-ex40-black-edition-p5-long-range/481468",
+    "publisher": "elbiil.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Variantside for EX40 Black Edition P5 Long Range med sammenligningstabeller: forbrug i Wh/km for Plus P5 (166), Black Edition P5 (171) og Ultra P8 AWD (181) samt rækkevidde og lynladning. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-elbiil-volvo-ex60",
+    "url": "https://elbiil.dk/elbiler/model/volvo-ex60",
+    "publisher": "elbiil.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modeloversigt for Volvo EX60: 4 bestillbare varianter (P10 AWD Plus/Ultra, P12 AWD Plus/Ultra) med nypris, batteri (kWh), rækkevidde (WLTP), lynladning (kW), effekt (hk) og trækvægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-elbiil-volvo-ex90",
+    "url": "https://elbiil.dk/elbiler/model/volvo-ex90",
+    "publisher": "elbiil.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modeloversigt for Volvo EX90: 8 bestillbare varianter med nypris, batteri (kWh), rækkevidde (WLTP), lynladning (kW), effekt (hk), trækvægt, antal sæder og bagagerum. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-euroncap",
     "url": "https://www.euroncap.com/assessments/",
     "publisher": "Euro NCAP",
@@ -3688,6 +3751,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-12-01",
     "scope": "Introduktion af Volvo EX60 i Danmark (P6 RWD med op til 620 km rækkevidde, syv varianter i alt). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-volvo-ex60-privatleasing-myj27",
+    "url": "https://azure-eu-assets.contentstack.com/v3/assets/blt84e01a6904dbd2e8/blte54b69957ee30c8e/6ac73f33b879a858ffa740e0/MY27_EX60_oktober_2026_Privatleasing_27-afgift.pdf",
+    "publisher": "Volvo Car Danmark (PDF på Volvos asset-CDN)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Volvos danske privatleasing-prisliste for EX60 (MY27), oktober 2026: tekniske data for P10 AWD (510 hk/375 kW, 660 km, 157 Wh/km, batteri 95/91 kWh brutto/netto, 15 min 10-80 % 800V DC, trækvægt 2.400 kg, halvårlig CO2-afgift 460 kr), bagagerum 523/1.467 l, ISOfix i 2. sæderække, udstyrslister for Plus og Ultra samt leasingydelser. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-volvo-ex90-spec",

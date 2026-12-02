@@ -14,6 +14,62 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex40-ultra-p5-long-range-79kwh",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX40",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Ultra P5 Long Range 79 kWh 252 hk",
+      "battery_key": "79kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex40-black-edition-p5-long-range-79kwh",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX40",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Black Edition P5 Long Range 79 kWh 252 hk",
+      "battery_key": "79kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex40-ultra-p8-awd-79kwh",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX40",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Ultra P8 AWD 79 kWh 408 hk",
+      "battery_key": "79kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex40-black-edition-p8-awd-79kwh",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX40",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Black Edition P8 AWD 79 kWh 408 hk",
+      "battery_key": "79kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -29,6 +85,58 @@
       "valid_until": null,
       "source_id": "src-volvo-dk-electric",
       "checked_at": "2026-12-01T07:15:00Z"
+    },
+    {
+      "offer_id": "volvo-ex40-ultra-p5-long-range-79kwh-list",
+      "variant_id": "volvo-ex40-ultra-p5-long-range-79kwh",
+      "kind": "list",
+      "price_dkk": 380900,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren, hvis prisliste ikke kunne åbnes (HTTP 403).",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z"
+    },
+    {
+      "offer_id": "volvo-ex40-black-edition-p5-long-range-79kwh-list",
+      "variant_id": "volvo-ex40-black-edition-p5-long-range-79kwh",
+      "kind": "list",
+      "price_dkk": 380900,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren, hvis prisliste ikke kunne åbnes (HTTP 403).",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z"
+    },
+    {
+      "offer_id": "volvo-ex40-ultra-p8-awd-79kwh-list",
+      "variant_id": "volvo-ex40-ultra-p8-awd-79kwh",
+      "kind": "list",
+      "price_dkk": 424900,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren, hvis prisliste ikke kunne åbnes (HTTP 403).",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z"
+    },
+    {
+      "offer_id": "volvo-ex40-black-edition-p8-awd-79kwh-list",
+      "variant_id": "volvo-ex40-black-edition-p8-awd-79kwh",
+      "kind": "list",
+      "price_dkk": 424900,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren, hvis prisliste ikke kunne åbnes (HTTP 403).",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z"
     }
   ],
   "observations": [
@@ -124,6 +232,278 @@
       "checked_at": "2026-12-01T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-plus-p5-long-range-82kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 205,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-plus-p5-long-range-82kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-ultra-p5-long-range-79kwh",
+      "facet_id": "range_wltp_km",
+      "value": 558,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-ultra-p5-long-range-79kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 205,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-ultra-p5-long-range-79kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-black-edition-p5-long-range-79kwh",
+      "facet_id": "range_wltp_km",
+      "value": 558,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-black-edition-p5-long-range-79kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 205,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-black-edition-p5-long-range-79kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-black-edition-p5-long-range-79kwh",
+      "facet_id": "consumption_mixed",
+      "value": 17.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40-variant",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "171 Wh/km på variantens egen side; omregnet Wh/km ÷ 10 = kWh/100 km."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-ultra-p8-awd-79kwh",
+      "facet_id": "range_wltp_km",
+      "value": 524,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-ultra-p8-awd-79kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 205,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-ultra-p8-awd-79kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1800,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-ultra-p8-awd-79kwh",
+      "facet_id": "consumption_mixed",
+      "value": 18.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40-variant",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "181 Wh/km i sammenligningstabellen; omregnet Wh/km ÷ 10 = kWh/100 km."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-black-edition-p8-awd-79kwh",
+      "facet_id": "range_wltp_km",
+      "value": 524,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-black-edition-p8-awd-79kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 205,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-black-edition-p8-awd-79kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1800,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-ultra-p5-long-range-79kwh",
+      "facet_id": "trunk_l",
+      "value": 410,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau: 'Bagagerum 410 l' for EX40."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex40-ultra-p5-long-range-79kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex40",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau: '5 sæder'."
+      },
       "applicability": "model_level",
       "missing_reason": null
     }

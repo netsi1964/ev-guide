@@ -441,7 +441,7 @@
     {
       "variant_id": "volvo-ex30-core-p5-long-range",
       "facet_id": "consumption_mixed",
-      "value": 17.0,
+      "value": 17,
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-volvo-ex30-prisliste-my27",
@@ -615,7 +615,7 @@
     {
       "variant_id": "volvo-ex30-plus-p5-long-range",
       "facet_id": "consumption_mixed",
-      "value": 17.0,
+      "value": 17,
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-volvo-ex30-prisliste-my27",
@@ -789,7 +789,7 @@
     {
       "variant_id": "volvo-ex30-ultra-p5-long-range",
       "facet_id": "consumption_mixed",
-      "value": 17.0,
+      "value": 17,
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-volvo-ex30-prisliste-my27",
@@ -963,7 +963,7 @@
     {
       "variant_id": "volvo-ex30-black-edition-ultra-p5-long-range",
       "facet_id": "consumption_mixed",
-      "value": 17.0,
+      "value": 17,
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-volvo-ex30-prisliste-my27",
@@ -1311,7 +1311,7 @@
     {
       "variant_id": "volvo-ex30-cross-country-plus-p5-long-range",
       "facet_id": "consumption_mixed",
-      "value": 17.0,
+      "value": 17,
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-volvo-ex30-prisliste-my27",
@@ -1500,7 +1500,7 @@
     {
       "variant_id": "volvo-ex30-cross-country-ultra-p5-long-range",
       "facet_id": "consumption_mixed",
-      "value": 17.0,
+      "value": 17,
       "unit": "kWh/100 km",
       "evidence_kind": "factory",
       "source_id": "src-volvo-ex30-prisliste-my27",

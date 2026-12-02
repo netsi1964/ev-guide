@@ -14,6 +14,104 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex90-plus-twin-motor-7-saeder-103kwh",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX90",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Plus Twin Motor 7 sæder 103 kWh 456 hk",
+      "battery_key": "103kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-6-saeder-103kwh",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX90",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Ultra Twin Motor 6 sæder 103 kWh 456 hk",
+      "battery_key": "103kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-7-saeder-103kwh",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX90",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Ultra Twin Motor 7 sæder 103 kWh 456 hk",
+      "battery_key": "103kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex90-black-edition-twin-motor-7-saeder-103kwh",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX90",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Black Edition Twin Motor 7 sæder 103 kWh 456 hk",
+      "battery_key": "103kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-performance-6-saeder-103kwh",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX90",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Ultra Twin Motor Performance 6 sæder 103 kWh 680 hk",
+      "battery_key": "103kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-performance-7-saeder-103kwh",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX90",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Ultra Twin Motor Performance 7 sæder 103 kWh 680 hk",
+      "battery_key": "103kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "volvo-ex90-black-edition-twin-motor-performance-7-saeder-103kwh",
+      "market": "DK",
+      "brand": "Volvo",
+      "model": "EX90",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Black Edition Twin Motor Performance 7 sæder 103 kWh 680 hk",
+      "battery_key": "103kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -29,6 +127,97 @@
       "valid_until": null,
       "source_id": "src-volvo-dk-electric",
       "checked_at": "2026-12-01T07:15:00Z"
+    },
+    {
+      "offer_id": "volvo-ex90-plus-twin-motor-7-saeder-103kwh-list",
+      "variant_id": "volvo-ex90-plus-twin-motor-7-saeder-103kwh",
+      "kind": "list",
+      "price_dkk": 773972,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren, hvis prisliste ikke kunne åbnes (HTTP 403).",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z"
+    },
+    {
+      "offer_id": "volvo-ex90-ultra-twin-motor-6-saeder-103kwh-list",
+      "variant_id": "volvo-ex90-ultra-twin-motor-6-saeder-103kwh",
+      "kind": "list",
+      "price_dkk": 847972,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren, hvis prisliste ikke kunne åbnes (HTTP 403).",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z"
+    },
+    {
+      "offer_id": "volvo-ex90-ultra-twin-motor-7-saeder-103kwh-list",
+      "variant_id": "volvo-ex90-ultra-twin-motor-7-saeder-103kwh",
+      "kind": "list",
+      "price_dkk": 847972,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren, hvis prisliste ikke kunne åbnes (HTTP 403).",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z"
+    },
+    {
+      "offer_id": "volvo-ex90-black-edition-twin-motor-7-saeder-103kwh-list",
+      "variant_id": "volvo-ex90-black-edition-twin-motor-7-saeder-103kwh",
+      "kind": "list",
+      "price_dkk": 847972,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren, hvis prisliste ikke kunne åbnes (HTTP 403).",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z"
+    },
+    {
+      "offer_id": "volvo-ex90-ultra-twin-motor-performance-6-saeder-103kwh-list",
+      "variant_id": "volvo-ex90-ultra-twin-motor-performance-6-saeder-103kwh",
+      "kind": "list",
+      "price_dkk": 1009972,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren, hvis prisliste ikke kunne åbnes (HTTP 403).",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z"
+    },
+    {
+      "offer_id": "volvo-ex90-ultra-twin-motor-performance-7-saeder-103kwh-list",
+      "variant_id": "volvo-ex90-ultra-twin-motor-performance-7-saeder-103kwh",
+      "kind": "list",
+      "price_dkk": 1009972,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren, hvis prisliste ikke kunne åbnes (HTTP 403).",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z"
+    },
+    {
+      "offer_id": "volvo-ex90-black-edition-twin-motor-performance-7-saeder-103kwh-list",
+      "variant_id": "volvo-ex90-black-edition-twin-motor-performance-7-saeder-103kwh",
+      "kind": "list",
+      "price_dkk": 1009972,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel vejledende nypris inkl. moms og registreringsafgift ifølge elbiil.dk (hentet 2. december 2026); ikke fra importøren, hvis prisliste ikke kunne åbnes (HTTP 403).",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z"
     }
   ],
   "observations": [
@@ -101,6 +290,471 @@
       "tested_at": null,
       "context": {
         "note": "Også 6-personers udgaver"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-single-motor",
+      "facet_id": "dc_peak_kw",
+      "value": 310,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-single-motor",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-plus-twin-motor-7-saeder-103kwh",
+      "facet_id": "range_wltp_km",
+      "value": 617,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-plus-twin-motor-7-saeder-103kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-plus-twin-motor-7-saeder-103kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-plus-twin-motor-7-saeder-103kwh",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Varianten hedder '7 sæder'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-6-saeder-103kwh",
+      "facet_id": "range_wltp_km",
+      "value": 617,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-6-saeder-103kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-6-saeder-103kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-6-saeder-103kwh",
+      "facet_id": "seats",
+      "value": 6,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Varianten hedder '6 sæder'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-7-saeder-103kwh",
+      "facet_id": "range_wltp_km",
+      "value": 617,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-7-saeder-103kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-7-saeder-103kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-7-saeder-103kwh",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Varianten hedder '7 sæder'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-black-edition-twin-motor-7-saeder-103kwh",
+      "facet_id": "range_wltp_km",
+      "value": 617,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-black-edition-twin-motor-7-saeder-103kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-black-edition-twin-motor-7-saeder-103kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-black-edition-twin-motor-7-saeder-103kwh",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Varianten hedder '7 sæder'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-performance-6-saeder-103kwh",
+      "facet_id": "range_wltp_km",
+      "value": 609,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-performance-6-saeder-103kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-performance-6-saeder-103kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-performance-6-saeder-103kwh",
+      "facet_id": "seats",
+      "value": 6,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Varianten hedder '6 sæder'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-performance-7-saeder-103kwh",
+      "facet_id": "range_wltp_km",
+      "value": 609,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-performance-7-saeder-103kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-performance-7-saeder-103kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-ultra-twin-motor-performance-7-saeder-103kwh",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Varianten hedder '7 sæder'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-black-edition-twin-motor-performance-7-saeder-103kwh",
+      "facet_id": "range_wltp_km",
+      "value": 609,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-black-edition-twin-motor-performance-7-saeder-103kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Lynladning'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-black-edition-twin-motor-performance-7-saeder-103kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kolonne 'Træk'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-black-edition-twin-motor-performance-7-saeder-103kwh",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Varianten hedder '7 sæder'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "volvo-ex90-plus-twin-motor-7-saeder-103kwh",
+      "facet_id": "trunk_l",
+      "value": 690,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-volvo-ex90",
+      "checked_at": "2026-12-02T17:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau: 'Bagagerum 690 l' for EX90 (7-sæders)."
       },
       "applicability": "model_level",
       "missing_reason": null
