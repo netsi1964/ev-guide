@@ -1584,6 +1584,60 @@
     "scope": "Modelside B10: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
   },
   {
+    "source_id": "src-mazda-cx6e-model",
+    "url": "https://www.mazda.dk/modeller/mazda-cx-6e/",
+    "publisher": "Mazda Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens modelside for Mazda CX-6e: udstyrsvarianter (Takumi, Takumi Plus), rækkevidde op til 484 km, forbrug 18,9–19,4 kWh/100 km, 78 kWh, 258 hk (190 kW), 200 kW hurtigopladning 30–80 %-baseret 15 min-claim, bagagerum 468/1.434 l + 80 l frunk, bremset trækkapacitet 1.500 kg. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+    "url": "https://media-assets.mazda.eu/raw/upload/mazdadk/globalassets/mmdk/2026-prislister/september/mazda-cx-6e-priser-og-udstyr-september-update.pdf",
+    "publisher": "Mazda Motor Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste \"Den nye Mazda CX-6e – priser og specifikationer\", september 2026: priser pr. udstyrsniveau/hjulstørrelse (Takumi 19\" 329.990 kr., Takumi 21\" 339.980 kr., Takumi Plus 352.490 kr.), WLTP-rækkevidde 484/468 km, forbrug 18,9/19,4 kWh/100 km, batteri 78 kWh (LFP), DC 200 kW/10–80 % 24 min, AC 11 kW, mål, vægte, bagagerum, halvårlig ejerafgift 460 kr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mazda-modeller",
+    "url": "https://www.mazda.dk/modeller/",
+    "publisher": "Mazda Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Mazdas danske modeloversigt: hvilke modeller og drivlinjer der sælges, samt fra-priser (Mazda6e Elektrisk fra 299.990 kr., Mazda CX-6e Elektrisk fra 329.990 kr.; øvrige modeller er benzin, mildhybrid, fuldhybrid eller plugin-hybrid). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mazda6e-model",
+    "url": "https://www.mazda.dk/modeller/mazda-6e/",
+    "publisher": "Mazda Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens modelside for Mazda6e 2027: udstyrsniveauer med priser (Takumi 299.990 kr., Homura Plus 317.500 kr., Takumi Plus 317.500 kr.), 78 kWh batteri, 258 hk, 560 km, 10–80 % på 24 min, Euro NCAP 5 stjerner, elektrisk anhængertræk 1.500 kg. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mazda6e-prisliste-dec-2026",
+    "url": "https://media-assets.mazda.eu/raw/upload/mazdadk/globalassets/mmdk/2026-prislister/december/mazda6e-priser-og-udstyr-december-2026.pdf",
+    "publisher": "Mazda Motor Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste \"Mazda6e – specifikationer og priser\", december 2026: priser pr. udstyrsniveau (Takumi 299.990 kr., Takumi Plus og Homura Plus 317.490 kr.), udstyr, WLTP-rækkevidde 560 km, batteri 78 kWh (LFP), DC 10–80 % 24 min/200 kW, AC 11 kW, mål, vægte, bagagerum, anhængervægt og halvårlig ejerafgift 460 kr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mazda6e-spec",
+    "url": "https://www.mazda.dk/modeller/mazda-6e/specifikationer-og-sammenligning/",
+    "publisher": "Mazda Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens specifikations- og udstyrsside for Mazda6e 2027 Takumi: WLTP-rækkevidde 560 km, forbrug 16,1 kWh/100 km, mål (4.921/1.890/1.485 mm, akselafstand 2.895 mm), bagagerum 466/1.074 l, frunk 72 l, vendediameter 11,6 m, ISOFIX-placeringer, vægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-mb-eqb-onepager",
     "url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/onepagers-2026/firmabil/01_2026/FB_EQB_One-Pager_2026.pdf",
     "publisher": "Mercedes-Benz Danmark",

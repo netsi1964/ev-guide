@@ -1,0 +1,912 @@
+{
+  "family": "mazda-cx-6e",
+  "variants": [
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "market": "DK",
+      "brand": "Mazda",
+      "model": "CX-6e",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Takumi 19\" 78 kWh 258 hk",
+      "battery_key": "78kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "market": "DK",
+      "brand": "Mazda",
+      "model": "CX-6e",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Takumi 21\" 78 kWh 258 hk",
+      "battery_key": "78kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "market": "DK",
+      "brand": "Mazda",
+      "model": "CX-6e",
+      "generation": "Nuværende",
+      "model_year": null,
+      "trim": "Takumi Plus 21\" 78 kWh 258 hk",
+      "battery_key": "78kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "mazda-cx-6e-takumi-78kwh-list",
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "kind": "list",
+      "price_dkk": 329990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms, registreringsafgift og leveringsomkostninger (levering udgør 4.680 kr. og er indeholdt i prisen; prisen er inkl. mobilitetsservice). Ifølge Mazda Motor Danmarks prisliste \"Den nye Mazda CX-6e – priser og specifikationer\", september 2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z"
+    },
+    {
+      "offer_id": "mazda-cx-6e-takumi-21-78kwh-list",
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "kind": "list",
+      "price_dkk": 339980,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms, registreringsafgift og leveringsomkostninger (levering udgør 4.680 kr. og er indeholdt i prisen). Gælder Takumi med 21\" hjul. Ifølge Mazda Motor Danmarks prisliste \"Den nye Mazda CX-6e – priser og specifikationer\", september 2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z"
+    },
+    {
+      "offer_id": "mazda-cx-6e-takumi-plus-78kwh-list",
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "kind": "list",
+      "price_dkk": 352490,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms, registreringsafgift og leveringsomkostninger (levering udgør 4.680 kr. og er indeholdt i prisen). Gælder Takumi Plus med 21\" hjul og digitale sidespejle. Ifølge Mazda Motor Danmarks prisliste \"Den nye Mazda CX-6e – priser og specifikationer\", september 2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "range_wltp_km",
+      "value": 484,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Blandet kørsel, 19\" hjul"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "consumption_mixed",
+      "value": 18.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Blandet kørsel, 19\" hjul"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Ved 200 kW DC-lader"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "AC 0–100 % angives til 8 timer"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-modeller",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "\"Sæder til op til 5 passagerer\""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "importørens udstyrsliste",
+        "note": "ISO-FIX bag på de to yderste pladser samt i forreste passagersæde"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "trunk_l",
+      "value": 468,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Alle sæder i brug"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1434,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Bagsæderyglænene lagt ned, målt til loftet"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-model",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Bremset trækkapacitet op til 1.500 kg"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-model",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Elektrisk foldbart anhængertræk tilbydes"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "length_mm",
+      "value": 4850,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 2098,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Bredde inkl. sidespejle for Takumi (traditionelle spejle)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "height_mm",
+      "value": 1620,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2902,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "ground_clearance_mm",
+      "value": 158,
+      "value_max": 160,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "158 mm med læs, 160 mm uden læs"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2130,
+      "value_max": 2155,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Køreklar vægt uden fører, min./maks."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-78kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "prisliste",
+        "note": "Halvårlig grøn ejerafgift"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "range_wltp_km",
+      "value": 468,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Blandet kørsel, 21\" hjul"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "consumption_mixed",
+      "value": 19.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Blandet kørsel, 21\" hjul"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Ved 200 kW DC-lader"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-modeller",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "\"Sæder til op til 5 passagerer\""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "trunk_l",
+      "value": 468,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Alle sæder i brug"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1434,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Målt til loftet"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-model",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-model",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Elektrisk foldbart anhængertræk tilbydes"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "length_mm",
+      "value": 4850,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 2098,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Bredde inkl. sidespejle for Takumi"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "height_mm",
+      "value": 1620,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2902,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "ground_clearance_mm",
+      "value": 158,
+      "value_max": 160,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "158 mm med læs, 160 mm uden læs"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2130,
+      "value_max": 2155,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Køreklar vægt uden fører, min./maks."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-21-78kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "prisliste",
+        "note": "Halvårlig grøn ejerafgift"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "range_wltp_km",
+      "value": 468,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Blandet kørsel, 21\" hjul"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "consumption_mixed",
+      "value": 19.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Blandet kørsel, 21\" hjul"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 24,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Ved 200 kW DC-lader"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-modeller",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "\"Sæder til op til 5 passagerer\""
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "trunk_l",
+      "value": 468,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Alle sæder i brug"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1434,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Målt til loftet"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-model",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-model",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Elektrisk foldbart anhængertræk tilbydes"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "length_mm",
+      "value": 4850,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 2088,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Bredde inkl. digitale sidespejle for Takumi Plus"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "height_mm",
+      "value": 1620,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2902,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "ground_clearance_mm",
+      "value": 158,
+      "value_max": 160,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "158 mm med læs, 160 mm uden læs"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2130,
+      "value_max": 2155,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "fabrikantangivelse",
+        "note": "Køreklar vægt uden fører, min./maks."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mazda-cx-6e-takumi-plus-78kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-mazda-cx6e-prisliste-sep-2026",
+      "checked_at": "2026-12-02T13:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "prisliste",
+        "note": "Halvårlig grøn ejerafgift"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}
