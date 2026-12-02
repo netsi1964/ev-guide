@@ -23,7 +23,7 @@
     "Tesla (Model 3 og Model Y; Model 3 Premium/Performance og Model Y-priser fra sekundære kilder)",
     "Mercedes-Benz, Audi, Porsche, BYD, Polestar, Zeekr, Peugeot, Opel, DS, Jeep, Alfa Romeo, Mini, Lotus, Lexus, Xpeng, Nio, Hongqi, Omoda, Jaecoo – fra prisportalen bilmo.dk 2026-12-01 (uofficielle priser)"
   ],
-  "brands_missing_note": "Over 40 mærker er dækket (639 varianter) ud fra importørernes egne prislister og – hvor de mangler – prisportalen bilmo.dk (vist som uofficielle priser). Euro NCAP-stjerner er koblet på fra euroncap.com. Enkelte mærker og modeller mangler stadig (se mangler).",
+  "brands_missing_note": "Over 40 mærker er dækket (644 varianter) ud fra importørernes egne prislister og – hvor de mangler – prisportalen bilmo.dk (vist som uofficielle priser). Euro NCAP-stjerner er koblet på fra euroncap.com. Enkelte mærker og modeller mangler stadig (se mangler).",
   "source_date": "2026-11-30",
   "gaps": [
     "Mærker uden data: Smart, Lancia, Lynk & Co, Mazda, Subaru, Suzuki m.fl. Modeller, der mangler: Opel Corsa/Mokka/Astra Electric, Peugeot e-308, Mercedes EQB, BMW i4, Volkswagen ID. Buzz, Xpeng X9 (se /data).",
