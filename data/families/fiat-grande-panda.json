@@ -14,6 +14,20 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "market": "DK",
+      "brand": "Fiat",
+      "model": "Grande Panda",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Iconic 44 kWh 113 hk",
+      "battery_key": "44kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -29,18 +43,578 @@
       "valid_until": null,
       "source_id": "src-fiat-grande-panda-modelside",
       "checked_at": "2026-11-29T20:00:57Z"
+    },
+    {
+      "offer_id": "fiat-grande-panda-iconic-44kwh-113hk-list",
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "kind": "list",
+      "price_dkk": 199990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift ifølge Fiat Danmarks prisliste gyldig fra 01.12.2026. Prislisten: \"Priserne gælder så længe lager haves\" og \"Viste priser gælder ved indregistrering senest i 2026\".",
+      "option_ids": [],
+      "valid_from": "2026-12-01",
+      "valid_until": null,
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z"
     }
   ],
   "observations": [
-    { "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk", "facet_id": "range_wltp_km", "value": 322, "unit": "km", "evidence_kind": "factory", "source_id": "src-fiat-grande-panda-modelside", "checked_at": "2026-11-29T20:00:57Z", "tested_at": null, "context": { "method": "WLTP" }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk", "facet_id": "consumption_mixed", "value": 16.8, "unit": "kWh/100 km", "evidence_kind": "factory", "source_id": "src-fiat-grande-panda-modelside", "checked_at": "2026-11-29T20:00:57Z", "tested_at": null, "context": { "method": "WLTP" }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk", "facet_id": "tax_half_year_dkk", "value": 460, "unit": "kr.", "evidence_kind": "factory", "source_id": "src-fiat-grande-panda-modelside", "checked_at": "2026-11-29T20:00:57Z", "tested_at": null, "context": {}, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk", "facet_id": "dc_peak_kw", "value": 100, "unit": "kW", "evidence_kind": "factory", "source_id": "src-fiat-grande-panda-modelside", "checked_at": "2026-11-29T20:00:57Z", "tested_at": null, "context": { "note": "Hurtig-/lynopladning 20–80 %: 33 min. ved max. ladeeffekt på 100 kW (ikke 10–80 %)" }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk", "facet_id": "ac_kw", "value": 11, "unit": "kW", "evidence_kind": "factory", "source_id": "src-fiat-grande-panda-modelside", "checked_at": "2026-11-29T20:00:57Z", "tested_at": null, "context": { "note": "Normalopladning 20–100 %: 3 t. 30 min. ved max. ladeeffekt (11 kW)" }, "applicability": "exact", "missing_reason": null },
-    { "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk", "facet_id": "length_mm", "value": 3999, "unit": "mm", "evidence_kind": "factory", "source_id": "src-fiat-grande-panda-modelside", "checked_at": "2026-11-29T20:00:57Z", "tested_at": null, "context": { "source_text": "«Længde: 3.999 mm»" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk", "facet_id": "width_mm", "value": 1763, "unit": "mm", "evidence_kind": "factory", "source_id": "src-fiat-grande-panda-modelside", "checked_at": "2026-11-29T20:00:57Z", "tested_at": null, "context": { "source_text": "«Bredde: 1.763 mm»", "note": "Bredde; spejlstatus ikke angivet i kilden" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk", "facet_id": "height_mm", "value": 1615, "unit": "mm", "evidence_kind": "factory", "source_id": "src-fiat-grande-panda-modelside", "checked_at": "2026-11-29T20:00:57Z", "tested_at": null, "context": { "source_text": "«Højde: 1.573-1615 mm»", "range_note": "Kilden angiver interval 1.573–1.615 mm uden at knytte det til udstyr; højeste værdi er brugt (konservativt ift. garagehøjde)" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk", "facet_id": "trunk_l", "value": 361, "unit": "l", "evidence_kind": "factory", "source_id": "src-fiat-grande-panda-modelside", "checked_at": "2026-11-29T20:00:57Z", "tested_at": null, "context": { "source_text": "«Bagagerumsvolumen: 361 liter»", "note": "Målemetode ikke oplyst" }, "applicability": "model_level", "missing_reason": null },
-    { "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk", "facet_id": "seats", "value": 5, "unit": "stk.", "evidence_kind": "factory", "source_id": "src-fiat-grande-panda-modelside", "checked_at": "2026-11-29T20:00:57Z", "tested_at": null, "context": { "source_text": "«Siddepladser: 5»" }, "applicability": "model_level", "missing_reason": null }
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "range_wltp_km",
+      "value": 322,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-modelside",
+      "checked_at": "2026-11-29T20:00:57Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "consumption_mixed",
+      "value": 16.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-modelside",
+      "checked_at": "2026-11-29T20:00:57Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-modelside",
+      "checked_at": "2026-11-29T20:00:57Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-modelside",
+      "checked_at": "2026-11-29T20:00:57Z",
+      "tested_at": null,
+      "context": {
+        "note": "Hurtig-/lynopladning 20–80 %: 33 min. ved max. ladeeffekt på 100 kW (ikke 10–80 %)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-modelside",
+      "checked_at": "2026-11-29T20:00:57Z",
+      "tested_at": null,
+      "context": {
+        "note": "Normalopladning 20–100 %: 3 t. 30 min. ved max. ladeeffekt (11 kW)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "length_mm",
+      "value": 3999,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-modelside",
+      "checked_at": "2026-11-29T20:00:57Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«Længde: 3.999 mm»"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "width_mm",
+      "value": 1763,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-modelside",
+      "checked_at": "2026-11-29T20:00:57Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«Bredde: 1.763 mm»",
+        "note": "Bredde; spejlstatus ikke angivet i kilden"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "height_mm",
+      "value": 1615,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-modelside",
+      "checked_at": "2026-11-29T20:00:57Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«Højde: 1.573-1615 mm»",
+        "range_note": "Kilden angiver interval 1.573–1.615 mm uden at knytte det til udstyr; højeste værdi er brugt (konservativt ift. garagehøjde)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "trunk_l",
+      "value": 361,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-modelside",
+      "checked_at": "2026-11-29T20:00:57Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«Bagagerumsvolumen: 361 liter»",
+        "note": "Målemetode ikke oplyst"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-modelside",
+      "checked_at": "2026-11-29T20:00:57Z",
+      "tested_at": null,
+      "context": {
+        "source_text": "«Siddepladser: 5»"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "width_mirrors_mm",
+      "value": 2017,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Bredde inkl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 1536,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Køreklar vægt."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "tow_braked_kg",
+      "value": 550,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Typegodkendt anhængervægt med bremser."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Aftageligt anhængertræk tilbydes som tilbehør (13.229 kr.)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver batteritype som \"Lithium Fer Phosphate\"."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "wheelbase_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "fiat-grande-panda-la-prima-44kwh-113hk",
+      "facet_id": "isofix_count",
+      "value": null,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "range_wltp_km",
+      "value": 320,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "consumption_mixed",
+      "value": 17.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 174 Wh/km (÷10) for Iconic."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "OBC (on board charger) 11 kW, 3-faset."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Halvårlig grøn ejerafgift."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "trunk_l",
+      "value": 361,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Bagagerumsvolumen, bagsæder oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "length_mm",
+      "value": 3999,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "width_mm",
+      "value": 1763,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Bredde ekskl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "height_mm",
+      "value": 1615,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Højde med tagrails 1615 mm; uden tagrails 1573 mm."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "width_mirrors_mm",
+      "value": 2017,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Bredde inkl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 1536,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Køreklar vægt."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "tow_braked_kg",
+      "value": 550,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Typegodkendt anhængervægt med bremser."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Aftageligt anhængertræk tilbydes som tilbehør (13.229 kr.)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver batteritype som \"Lithium Fer Phosphate\"."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "seats",
+      "value": null,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "wheelbase_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "fiat-grande-panda-iconic-44kwh-113hk",
+      "facet_id": "isofix_count",
+      "value": null,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-fiat-grande-panda-prisliste",
+      "checked_at": "2026-12-02T14:54:30Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    }
   ]
 }

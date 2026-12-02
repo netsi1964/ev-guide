@@ -1719,6 +1719,15 @@
     "scope": "FDMs prøvekørsel af DS No.8 Étoile, offentliggjort 04.12.2025: WLTP 712 km, AC/DC 11/160 kW, maks. 180 kW/245 hk, bagagerum 620 l, anhængervægt 1.200 kg, pris 535.000 kr. (daværende prisniveau), 2 års fabriksgaranti med serviceaktiveret forlængelse til 8 år/160.000 km. Ingen målte vinter- eller motorvejsværdier. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-fiat-grande-panda-model",
+    "url": "https://www.fiat.dk/modeller/grande-panda-electric",
+    "publisher": "Fiat Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Fiat Danmarks modelside for Grande Panda Electric: pris (La Prima 174.990 kr.), rækkevidde 322 km, forbrug 16,8 kWh/100 km, ladeeffekt 11 kW AC og 100 kW DC, halvårlig grøn ejerafgift 460 kr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-fiat-grande-panda-modelside",
     "url": "https://www.fiat.dk/modeller/grande-panda-electric",
     "publisher": "Fiat Danmark (Wismo Automotive A/S)",
@@ -1726,6 +1735,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Modelside Fiat Grande Panda (elektrisk): La Prima 113 hk med kontantpris («gælder så længe lager haves»), WLTP-rækkevidde, forbrug, ejerafgift, AC/DC-ladeeffekt; tekniske specifikationer med længde, bredde, højde, bagagerum og antal pladser. Ingen prislistedato."
+  },
+  {
+    "source_id": "src-fiat-grande-panda-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Fiat_Grande_Panda.pdf",
+    "publisher": "Fiat Danmark (Wismo Automotive A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Fiat Grande Panda, gyldig fra 01.12.2026: priser pr. udstyrsniveau (Iconic 199.990 kr., La Prima 174.990 kr.), forbrug, rækkevidde, batteri (44 kWh, LFP), ladeeffekt (11 kW AC / 100 kW DC), mål, vægt, anhængervægt, grøn afgift (460 kr.). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-ford-capri-prisliste",
