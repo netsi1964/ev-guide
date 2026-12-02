@@ -13,6 +13,9 @@
   import CarImage from '../components/CarImage.svelte';
   import PriceSource from '../components/PriceSource.svelte';
   import VideoLinks from '../components/VideoLinks.svelte';
+  import WishFit, { fitFor, type Fit } from '../components/WishFit.svelte';
+  import { deriveWishes } from '../lib/profile';
+  import type { Wish } from '../lib/types';
 
   let { id }: { id: string } = $props();
   const v = $derived(idx.variant(id));
@@ -22,6 +25,21 @@
   const cost = $derived(v ? costFor(idx, id, app.profile, today) : null);
   const sources = $derived(new Map(catalog.sources.map((s) => [s.source_id, s])));
   const orderStatus: Record<string, string> = { orderable: 'Kan bestilles', sold_out: 'Udsolgt', announced: 'Annonceret', discontinued: 'Udgået', unknown: 'Bestilling ikke dokumenteret' };
+  // Brugerens krav og ønsker (fra Find min bil) holdt op mod netop denne variant.
+  const fits = $derived.by(() => {
+    if (!v) return [] as { wish: Wish; hard: boolean; fit: Fit }[];
+    const { hard, prefs } = deriveWishes($state.snapshot(app.profile) as typeof app.profile);
+    return [...hard.map((w) => ({ wish: w, hard: true })), ...prefs.map((w) => ({ wish: w, hard: false }))].map((x) => ({ ...x, fit: fitFor(idx, id, x.wish, today) }));
+  });
+  const fitsFor = (facetId: string) => fits.filter((f) => f.wish.facet_id === facetId);
+  const tally = $derived({
+    hardOk: fits.filter((f) => f.hard && f.fit.startsWith('pass')).length,
+    hard: fits.filter((f) => f.hard).length,
+    hardFail: fits.filter((f) => f.hard && f.fit.startsWith('fail')).length,
+    prefOk: fits.filter((f) => !f.hard && f.fit.startsWith('pass')).length,
+    pref: fits.filter((f) => !f.hard).length,
+    unknown: fits.filter((f) => f.fit === 'unknown').length,
+  });
   const applicability: Record<string, string> = { exact: 'gælder varianten', equivalent: 'teknisk ækvivalent variant', model_level: 'kun modelniveau' };
 </script>
 
@@ -37,6 +55,19 @@
       <Notice class="my-3">Denne variant er udgået. Id'et bevares, så gamle sammenligningslinks virker.</Notice>
     {/if}
     <div class="mt-4 flex flex-wrap gap-2"><CompareToggle {id} primary /></div>
+    <section aria-labelledby="fit-h" class="mt-6 rounded-lg border bg-surface-low p-4">
+      {#if fits.length}
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 id="fit-h" class="m-0 text-base font-semibold">Dit behov: {#if tally.hard}{tally.hardOk} af {tally.hard} krav opfyldt{/if}{#if tally.hard && tally.pref}{' · '}{/if}{#if tally.pref}{tally.prefOk} af {tally.pref} ønsker passer{/if}{#if tally.unknown}{' · '}{tally.unknown} kan ikke afgøres{/if}</h2>
+          <a href="/find" class="text-sm font-semibold">Ret dit behov</a>
+        </div>
+        {#if tally.hardFail}<p class="m-0 mt-1 text-sm text-destructive">Bilen opfylder ikke {tally.hardFail === 1 ? 'et af dine krav' : `${tally.hardFail} af dine krav`}.</p>{/if}
+        <ul class="m-0 mt-3 flex list-none flex-wrap gap-2 p-0">{#each fits as f}<li><WishFit wish={f.wish} hard={f.hard} fit={f.fit} /></li>{/each}</ul>
+      {:else}
+        <h2 id="fit-h" class="m-0 text-base font-semibold">Passer bilen til dig?</h2>
+        <p class="m-0 mt-1 text-sm text-muted-foreground">Beskriv dit behov i <a href="/find">Find min bil</a>, så viser hver egenskab her, om den opfylder dine krav og ønsker.</p>
+      {/if}
+    </section>
 
     <div class="mt-8 grid items-start gap-8 lg:grid-cols-2">
       <CarImage {id} credit="full" eager class="min-w-0" />
@@ -101,6 +132,7 @@
                 <div>
                   <h3 class="m-0 text-base font-semibold">{f.label_da}</h3>
                   <Explain label="Forklaring" small><p class="m-0 text-sm text-muted-foreground">{f.definition_da} {f.practical_da}</p></Explain>
+                  {#each fitsFor(f.facet_id) as x}<div class="mt-1"><WishFit wish={x.wish} hard={x.hard} fit={x.fit} /></div>{/each}
                 </div>
                 {#if obs.length}
                   <div class="font-mono text-sm">{#each obs as o}<div class="min-h-6">{o.value === null ? 'Ukendt' : formatObs(o, o.unit)}</div>{/each}</div>
