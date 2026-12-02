@@ -29,6 +29,13 @@ jobs:
           BASE_PATH: /ev-guide/
       # Pages kender ikke appens ruter (fx /ev-guide/explore). 404.html er en kopi af appen, så de alligevel virker.
       - run: cp dist/index.html dist/404.html && touch dist/.nojekyll
+      # Åbne data til andre apps (se want-to-use-data-for-your-own-app.md): det samlede katalog, skemaet og de enkelte filer.
+      - run: |
+          mkdir -p dist/data
+          cp src/generated/catalog.json dist/data/catalog.json
+          cp data/schema/catalog.schema.json dist/data/catalog.schema.json
+          cp data/facets.json data/sources.json data/brands.json data/videos.json data/images.json dist/data/
+          node -e "const c=require('./src/generated/catalog.json');require('fs').writeFileSync('dist/data/version.json',JSON.stringify({catalog_version:c.catalog_version,generated_at:c.generated_at,variants:c.variants.length,observations:c.observations.length})+'\n')"
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
 

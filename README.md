@@ -2,6 +2,9 @@
 
 Responsiv SPA (Svelte + Vite + TypeScript) uden backend. Implementerer [PRD 2.md](PRD%202.md).
 
+**Vil du bruge dataene i din egen app?** Se [want-to-use-data-for-your-own-app.md](want-to-use-data-for-your-own-app.md) (på engelsk): download, struktur, regler og kildehenvisning.
+
+
 ```bash
 npm install
 npm run dev        # validerer/bygger katalog og starter dev-server
