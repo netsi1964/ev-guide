@@ -1,0 +1,1848 @@
+{
+  "family": "suzuki-e-vitara",
+  "variants": [
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "market": "DK",
+      "brand": "Suzuki",
+      "model": "e Vitara",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Club 49 kWh 144 hk",
+      "battery_key": "49kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "market": "DK",
+      "brand": "Suzuki",
+      "model": "e Vitara",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Active 61 kWh 174 hk",
+      "battery_key": "61kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "market": "DK",
+      "brand": "Suzuki",
+      "model": "e Vitara",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Active AllGrip-e 61 kWh 184 hk",
+      "battery_key": "61kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "market": "DK",
+      "brand": "Suzuki",
+      "model": "e Vitara",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Adventure 61 kWh 174 hk",
+      "battery_key": "61kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "market": "DK",
+      "brand": "Suzuki",
+      "model": "e Vitara",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Adventure AllGrip-e 61 kWh 184 hk",
+      "battery_key": "61kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "suzuki-e-vitara-club-49kwh-list",
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "kind": "list",
+      "price_dkk": 229990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. leveringsomkostninger (4.680 kr.) og ekskl. evt. metallak (suzuki.dk's fodnote). Importøren oplyser prisen som 'Fra 229.990 kr.' for Club.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "suzuki-e-vitara-active-61kwh-list",
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "kind": "list",
+      "price_dkk": 246990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende bilpris ('Bilens vejl. pris') ifølge Suzukis egen privatleasingoversigt på suzuki.dk, inkl. leveringsomkostninger (4.680 kr.) og ekskl. evt. metallak. Leasingsatserne på siden er pr. oktober 2025.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-suzuki-dk-privatleasing",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd-list",
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "kind": "list",
+      "price_dkk": 259990,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel pris: Bil Magasinets test (07.01.2026) angiver, at e Vitara med det store batteri og firehjulstræk starter ved 259.990 kr. Svarer til Suzuki Bilimports oplyste merpris på 13.000 kr. for AllGrip-e oveni samme udstyrsversion. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmagasinet-evitara",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "suzuki-e-vitara-adventure-61kwh-list",
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "kind": "list",
+      "price_dkk": 266990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende bilpris ('Bilens vejl. pris') ifølge Suzukis egen privatleasingoversigt på suzuki.dk, inkl. leveringsomkostninger (4.680 kr.) og ekskl. evt. metallak. Leasingsatserne på siden er pr. oktober 2025.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-suzuki-dk-privatleasing",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd-list",
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "kind": "list",
+      "price_dkk": 279990,
+      "delivery_dkk": null,
+      "conditions": "Uofficiel pris ifølge Bil Magasinets test (07.01.2026): testbilen Suzuki e Vitara 4WD Adventure har vejl. pris 279.990 kr. (291.990 kr. med ekstraudstyr). Svarer til Suzuki Bilimports oplyste merpris på 13.000 kr. for AllGrip-e. Ikke fra importøren.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-bilmagasinet-evitara",
+      "checked_at": "2026-12-02T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "range_wltp_km",
+      "value": 344,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP blandet kørsel for Club (49 kWh)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "consumption_mixed",
+      "value": 14.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Importøren angiver 149 Wh/km; omregnet til kWh/100 km ved at dividere med 10"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 53,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren: 'Max. 67 kW (Club: 53 kW)'"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "3-faset AC-opladning 11 kW er standard på alle e Vitara-versioner"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "dc_10_80_min",
+      "value": null,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 750,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Max. anhængervægt 750 kg for alle versioner"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-ekstraudstyr",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængertræk findes som originalt ekstraudstyr til e Vitara (4.795 kr. + kabelsæt 2.595 kr.)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren: 'god plads til fem personer'"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren: højvoltsbatteriet er af LFP-typen (litium-jernfosfat)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "length_mm",
+      "value": 4275,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC's fabriksdatatabel for 61 kWh 2WD; Bil Magasinet angiver 4.270 mm og hvilkenbil.dk 4.280 mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "width_mm",
+      "value": 1800,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC fabriksdata (uden spejle); samme bredde hos Bil Magasinet og hvilkenbil.dk"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "height_mm",
+      "value": 1635,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC fabriksdata; Bil Magasinet 1.630 mm, hvilkenbil.dk 1.640 mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 2030,
+      "unit": "mm",
+      "evidence_kind": "independent",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": "2026-05-29",
+      "context": {
+        "note": "ADAC-måling 'Fahrzeugbreite inkl. Außenspiegel 2,03 m' for den testede 61 kWh 2WD; omregnet m → mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "turning_circle_m",
+      "value": 11.2,
+      "unit": "m",
+      "evidence_kind": "independent",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": "2026-05-29",
+      "context": {
+        "note": "ADAC-målt venderadius (Wendekreis) for den testede 61 kWh 2WD"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 1835,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC fabriksdata 'Leergewicht (EU) 1.835 kg' for teknisk ækvivalent 61 kWh 2WD (dansk Active/Adventure 2WD); hvilkenbil.dk opgiver 1.760 kg for Active 2WD"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "trunk_l",
+      "value": null,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "range_winter_km",
+      "value": null,
+      "unit": "km",
+      "evidence_kind": "independent",
+      "source_id": "src-hvilkenbil-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "consumption_winter",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-hvilkenbil-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "consumption_highway",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "rear_legroom_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "isofix_count",
+      "value": null,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-club-49kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": null,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "range_wltp_km",
+      "value": 426,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP blandet kørsel for Active/Adventure 2WD (61 kWh)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "consumption_mixed",
+      "value": 15.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Importøren angiver 151 Wh/km; omregnet til kWh/100 km ved at dividere med 10"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 67,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Max. DC-hurtigladning 67 kW for versionerne med 61 kWh"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 45,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren: 'Opladning fra 10 til 80 % (ved 90 kW): ca. 45 minutter' — oplyst for modellerne med 61 kWh batteri. ADAC målte 41 min på samme variant"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "3-faset AC-opladning 11 kW standard på alle e Vitara-versioner"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 750,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Max. anhængervægt 750 kg"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-ekstraudstyr",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængertræk som originalt ekstraudstyr til e Vitara (4.795 kr.)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren: 'god plads til fem personer'; Bil Magasinet: 'Fem sæder, fem døre'"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren: batterierne er af LFP-typen (litium-jernfosfat)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "length_mm",
+      "value": 4275,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC's fabriksdatatabel for netop denne version (61 kWh eAxle 2WD); Bil Magasinet 4.270 mm, hvilkenbil.dk 4.280 mm"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "width_mm",
+      "value": 1800,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC fabriksdata (uden spejle)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "height_mm",
+      "value": 1635,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC fabriksdata; Bil Magasinet 1.630 mm, hvilkenbil.dk 1.640 mm"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2700,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-hvilkenbil-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "hvilkenbil.dk's faktaboks for Active 2WD: 'Akselafstand 270 cm'; omregnet cm → mm"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 2030,
+      "unit": "mm",
+      "evidence_kind": "independent",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": "2026-05-29",
+      "context": {
+        "note": "ADAC-måling 'Fahrzeugbreite inkl. Außenspiegel 2,03 m'; omregnet m → mm"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "turning_circle_m",
+      "value": 11.2,
+      "unit": "m",
+      "evidence_kind": "independent",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": "2026-05-29",
+      "context": {
+        "note": "ADAC-målt venderadius (Wendekreis)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 1835,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC fabriksdata 'Leergewicht (EU) 1.835 kg'; ADAC's egen måling 1.802 kg, hvilkenbil.dk opgiver 1.760 kg for Active 2WD"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "trunk_l",
+      "value": 238,
+      "value_max": 310,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Interval: ADAC citerer Suzuki for 238 l med bagsædet tilbagetrukket og 310 l med bagsædet skubbet helt frem — afhænger af bagsædets 16 cm længdejustering. ADAC's egen måling i midterposition: 255 l"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1052,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC fabriksdata ('dachhoch mit umgeklappter Rücksitzbank'); ADAC's egen måling 1.100 l, hvilkenbil.dk angiver 1.058 l"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "range_winter_km",
+      "value": null,
+      "unit": "km",
+      "evidence_kind": "independent",
+      "source_id": "src-hvilkenbil-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "consumption_winter",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-hvilkenbil-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "consumption_highway",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "rear_legroom_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "isofix_count",
+      "value": null,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-61kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": null,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "range_wltp_km",
+      "value": 395,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP blandet kørsel for Active/Adventure med AllGrip-e (4WD, 61 kWh)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "consumption_mixed",
+      "value": 16.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Importøren angiver 166 Wh/km; omregnet til kWh/100 km ved at dividere med 10"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 67,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Max. DC-hurtigladning 67 kW for versionerne med 61 kWh"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 45,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren: 'Opladning fra 10 til 80 % (ved 90 kW): ca. 45 minutter' — oplyst for modellerne med 61 kWh"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "3-faset AC-opladning 11 kW standard på alle e Vitara-versioner"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 750,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Max. anhængervægt 750 kg også for AllGrip-e"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-ekstraudstyr",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængertræk som originalt ekstraudstyr til e Vitara (4.795 kr.)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "ground_clearance_mm",
+      "value": 180,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren i afsnittet om AllGrip-e: 'Med en frihøjde på hele 18 cm'; omregnet cm → mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren: 'god plads til fem personer'"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Allgrip-e kombineres med 61 kWh LFP-batteri"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "length_mm",
+      "value": 4275,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC fabriksdata (61 kWh); kilden dækker 2WD-versionen, samme karrosseri. Bil Magasinet 4.270 mm, hvilkenbil.dk 4.280 mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "width_mm",
+      "value": 1800,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC fabriksdata (uden spejle)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "height_mm",
+      "value": 1635,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC fabriksdata; Bil Magasinet 1.630 mm, hvilkenbil.dk 1.640 mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "width_mirrors_mm",
+      "value": 2030,
+      "unit": "mm",
+      "evidence_kind": "independent",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": "2026-05-29",
+      "context": {
+        "note": "ADAC-måling på 61 kWh 2WD: 'Fahrzeugbreite inkl. Außenspiegel 2,03 m'; omregnet m → mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "turning_circle_m",
+      "value": 11.2,
+      "unit": "m",
+      "evidence_kind": "independent",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": "2026-05-29",
+      "context": {
+        "note": "ADAC-målt venderadius (Wendekreis) på 61 kWh 2WD"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "kerb_weight_kg",
+      "value": null,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "trunk_l",
+      "value": null,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "range_winter_km",
+      "value": null,
+      "unit": "km",
+      "evidence_kind": "independent",
+      "source_id": "src-hvilkenbil-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "consumption_winter",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-hvilkenbil-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "consumption_highway",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "rear_legroom_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "isofix_count",
+      "value": null,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-active-allgrip-e-61kwh-awd",
+      "facet_id": "tax_half_year_dkk",
+      "value": null,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "range_wltp_km",
+      "value": 426,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP blandet kørsel for Active/Adventure 2WD (61 kWh)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "consumption_mixed",
+      "value": 15.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Importøren angiver 151 Wh/km; omregnet til kWh/100 km ved at dividere med 10"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 67,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Max. DC-hurtigladning 67 kW for versionerne med 61 kWh"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 45,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren: 'Opladning fra 10 til 80 % (ved 90 kW): ca. 45 minutter' — oplyst for modellerne med 61 kWh"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "3-faset AC-opladning 11 kW standard på alle e Vitara-versioner"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 750,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Max. anhængervægt 750 kg"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-ekstraudstyr",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængertræk som originalt ekstraudstyr til e Vitara (4.795 kr.)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren: 'god plads til fem personer'"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren: batterierne er af LFP-typen (litium-jernfosfat)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "length_mm",
+      "value": 4275,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC's fabriksdatatabel for 61 kWh 2WD — samme drivlinje som dansk Adventure 2WD; Bil Magasinet 4.270 mm, hvilkenbil.dk 4.280 mm"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "width_mm",
+      "value": 1800,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC fabriksdata (uden spejle)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "height_mm",
+      "value": 1635,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC fabriksdata; Bil Magasinet 1.630 mm, hvilkenbil.dk 1.640 mm"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 2030,
+      "unit": "mm",
+      "evidence_kind": "independent",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": "2026-05-29",
+      "context": {
+        "note": "ADAC-måling 'Fahrzeugbreite inkl. Außenspiegel 2,03 m'; omregnet m → mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "turning_circle_m",
+      "value": 11.2,
+      "unit": "m",
+      "evidence_kind": "independent",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": "2026-05-29",
+      "context": {
+        "note": "ADAC-målt venderadius (Wendekreis)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 1835,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC fabriksdata 'Leergewicht (EU) 1.835 kg' for 61 kWh 2WD; ADAC's egen måling 1.802 kg"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "trunk_l",
+      "value": 238,
+      "value_max": 310,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Interval: ADAC citerer Suzuki for 238 l med bagsædet tilbagetrukket og 310 l med bagsædet skubbet helt frem — afhænger af bagsædets 16 cm længdejustering. ADAC's egen måling i midterposition: 255 l"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1052,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ADAC fabriksdata ('dachhoch mit umgeklappter Rücksitzbank'); ADAC's egen måling 1.100 l, hvilkenbil.dk angiver 1.058 l"
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "range_winter_km",
+      "value": null,
+      "unit": "km",
+      "evidence_kind": "independent",
+      "source_id": "src-hvilkenbil-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "consumption_winter",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-hvilkenbil-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "consumption_highway",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-bilmagasinet-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "rear_legroom_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "isofix_count",
+      "value": null,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-61kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": null,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "range_wltp_km",
+      "value": 395,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "WLTP blandet kørsel for AllGrip-e (4WD, 61 kWh); bekræftet af Bil Magasinets testskema for 4WD Adventure"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "consumption_mixed",
+      "value": 16.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Importøren angiver 166 Wh/km; omregnet til kWh/100 km ved at dividere med 10. Bekræftet af Bil Magasinets testskema"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 67,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Max. DC-hurtigladning 67 kW; Bil Magasinet opgiver 11/67 kW AC/DC for testbilen"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 45,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren: 'Opladning fra 10 til 80 % (ved 90 kW): ca. 45 minutter'; Bil Magasinet: '45 minutter' med det store batteri. ADAC målte 41 min"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "3-faset AC-opladning 11 kW standard på alle e Vitara-versioner"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 750,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Max. anhængervægt 750 kg for AllGrip-e"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-ekstraudstyr",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængertræk som originalt ekstraudstyr til e Vitara (4.795 kr.); importøren nævner også Hill-decent med AllGrip-e"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "ground_clearance_mm",
+      "value": 180,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren i afsnittet om AllGrip-e: 'Med en frihøjde på hele 18 cm'; omregnet cm → mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmagasinet-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bil Magasinets testskema for 4WD Adventure: 'Fem sæder, fem døre'"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Allgrip-e kombineres med 61 kWh batteri af LFP-typen"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "width_mirrors_mm",
+      "value": 2030,
+      "unit": "mm",
+      "evidence_kind": "independent",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": "2026-05-29",
+      "context": {
+        "note": "ADAC-måling på 61 kWh 2WD: 'Fahrzeugbreite inkl. Außenspiegel 2,03 m'; omregnet m → mm"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "turning_circle_m",
+      "value": 11.2,
+      "unit": "m",
+      "evidence_kind": "independent",
+      "source_id": "src-adac-evitara-test",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": "2026-05-29",
+      "context": {
+        "note": "ADAC-målt venderadius (Wendekreis) på 61 kWh 2WD"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "kerb_weight_kg",
+      "value": 1935,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmagasinet-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bil Magasinets testskema for 4WD Adventure: 'Køreklar vægt 1.935 kg'"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "trunk_l",
+      "value": 238,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmagasinet-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bil Magasinets testskema for 4WD Adventure: 'Bagagerum 238-1.280 liter'; 238 l er mindsteværdien med bagsædet tilbagetrukket. hvilkenbil.dk angiver 238 l for 2WD"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1280,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmagasinet-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Øverste værdi i Bil Magasinets interval '238-1.280 liter' for 4WD Adventure. ADAC opgiver 1.052 l (fabrik) / 1.100 l (målt) for 2WD — forskellige målemetoder"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "range_winter_km",
+      "value": null,
+      "unit": "km",
+      "evidence_kind": "independent",
+      "source_id": "src-hvilkenbil-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "consumption_winter",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-hvilkenbil-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "consumption_highway",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-bilmagasinet-evitara",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "rear_legroom_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "isofix_count",
+      "value": null,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "suzuki-e-vitara-adventure-allgrip-e-61kwh-awd",
+      "facet_id": "tax_half_year_dkk",
+      "value": null,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-suzuki-dk-evitara-modell",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "unknown",
+      "missing_reason": "not_published"
+    }
+  ]
+}

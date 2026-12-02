@@ -1,5 +1,23 @@
 [
   {
+    "source_id": "src-adac-evitara-test",
+    "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/suzuki-e-vitara-test/",
+    "publisher": "ADAC",
+    "kind": "independent_test",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "ADAC-test 29.05.2026 af Suzuki e Vitara eAxle 61 kWh 2WD: fabriksdatatabel (mål 4.275 × 1.800 × 1.635 mm, vægt 1.835 kg, WLTP-forbrug 15,1 kWh/100 km, bagagerum 238/310 l og 1.052 l), ADAC-målinger (testforbrug 18,8 kWh/100 km, rækkevidde 340 km, venderadius 11,2 m, bredde med spejle 2,03 m, ladetid 10-80 % i 41 min). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-bilmagasinet-evitara",
+    "url": "https://bilmagasinet.dk/suzuki/evitara",
+    "publisher": "Bil Magasinet (Bonnier Publications)",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Bil Magasinets test af Suzuki e Vitara 4WD Adventure, publiceret 07.01.26: vejl. priser (229.990/246.990 kr., 4WD-startpris 259.990 kr., testbil 4WD Adventure 279.990 kr.), testskema med mål, vægt, bagagerum, WLTP-data og udstyrsniveauer. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
     "url": "https://bilmo.dk/alfa-romeo/junior/",
     "publisher": "bilmo.dk",
@@ -1377,6 +1395,15 @@
     "scope": "Specifikationsside Honda e:Ny1 (Elegance, Advance): «fra»-pris, WLTP-rækkevidde, forbrug, batteri (brutto/ikke angivet), DC/AC-ladeeffekt, ladetid 10–80 %, mål, frihøjde, venderadius, bagagerum (VDA), vægt og sæder."
   },
   {
+    "source_id": "src-hvilkenbil-evitara",
+    "url": "https://hvilkenbil.dk/test-suzukis-foerste-elbil-er-baade-hit-og-skidt/",
+    "publisher": "hvilkenbil.dk",
+    "kind": "independent_test",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Hvilkenbils test 10.01.2026 af Suzuki e Vitara Active 2WD (61 kWh, 174 hk): Euro NCAP 4 stjerner (2025), forbrug i test 3,8 km/kWh (-5 til 9 °C), faktaboks med pris 246.990 kr., mål, vægt, bagagerum 238/1.058 l og årlig ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-hyundai-inster-specifikationer",
     "url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/inster/",
     "publisher": "Hyundai Danmark (Nic. Christiansen Gruppen)",
@@ -2131,6 +2158,33 @@
     "reuse_status": "link_only",
     "verified_on": "2026-12-02",
     "scope": "Uncharted pris- og specifikationsside: versioner, WLTP-rækkevidde, batteri, hk, drivlinje, mål, frihøjde, trækkapacitet, DC-ladning. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-suzuki-dk-evitara-ekstraudstyr",
+    "url": "https://suzuki.dk/assets/modelfiler/e-vitara/e-vitara-0126-suzuki.dk.pdf",
+    "publisher": "Suzuki Bilimport Danmark A/S",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Ekstraudstyrsprisliste for e Vitara (dateret 7.01.26): anhængertræk 4.795 kr., kabelsæt, ladekabler, hjul, styling m.v. Ingen bilpriser. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-suzuki-dk-evitara-modell",
+    "url": "https://suzuki.dk/modeller/e-vitara",
+    "publisher": "Suzuki Bilimport Danmark A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens danske e Vitara-side: pris for Club ('Fra 229.990 kr.'), tre udstyrsversioner, to batterier (49/61 kWh), motor- og batteridata pr. version, WLTP-rækkevidde og -forbrug, AC/DC-ladeeffekt, frihøjde, anhængervægt, sikkerhedsudstyr og garanti. Fodnote: priser inkl. leveringsomkostninger 4.680 kr., ekskl. metallak. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-suzuki-dk-privatleasing",
+    "url": "https://suzuki.dk/privatleasing",
+    "publisher": "Suzuki Bilimport Danmark A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Suzuki Privatleasing: tabel med 'Bilens vejl. pris' for Suzuki e Vitara Active 246.990 kr. og Adventure 266.990 kr. samt leasingydelser (satser pr. oktober 2025). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-tesla-dk-model3",
