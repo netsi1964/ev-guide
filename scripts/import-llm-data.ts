@@ -79,11 +79,12 @@ for (const fam of families.values()) {
     report.push(`${fam.family}: findes allerede – sprunget over (brug --replace)`);
     continue;
   }
-  const priced = new Set((fam.offers ?? []).filter((o: any) => Number.isInteger(o.price_dkk) && o.price_dkk > 0).map((o: any) => o.variant_id));
+  // Kataloget kræver en listepris for hver aktiv variant; en kampagnepris alene er ikke nok.
+  const priced = new Set((fam.offers ?? []).filter((o: any) => o.kind === 'list' && Number.isInteger(o.price_dkk) && o.price_dkk > 0).map((o: any) => o.variant_id));
   const variants = (fam.variants ?? []).filter((v: any) => {
     if (v.status === 'active' && !priced.has(v.variant_id)) {
       const facts = (fam.observations ?? []).filter((o: any) => o.variant_id === v.variant_id && o.value != null).map((o: any) => `${o.facet_id}=${o.value}`);
-      report.push(`${fam.family}: «${v.trim}» fjernet – ingen pris${facts.length ? ` (havde ${facts.join(', ')})` : ''}`);
+      report.push(`${fam.family}: «${v.trim}» fjernet – ingen listepris${facts.length ? ` (havde ${facts.join(', ')})` : ''}`);
       return false;
     }
     return true;
@@ -98,6 +99,7 @@ for (const fam of families.values()) {
       : !EVIDENCE.has(o.evidence_kind) ? `ukendt evidenstype «${o.evidence_kind}»`
       : !APPLIES.has(o.applicability) ? `ukendt applicability «${o.applicability}»`
       : o.value == null && !MISSING.has(o.missing_reason) ? 'tom værdi uden gyldig begrundelse'
+      : o.value != null && o.applicability === 'unknown' ? 'værdi uden angivelse af, om den gælder varianten (applicability unknown)'
       : null;
     if (why) report.push(`${fam.family}: ${o.facet_id} for ${o.variant_id} fjernet – ${why}`);
     return !why;
