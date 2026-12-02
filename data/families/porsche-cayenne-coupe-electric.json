@@ -314,6 +314,105 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh-s",
+      "facet_id": "consumption_mixed",
+      "value": 18.9,
+      "value_max": 21.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-cayenne-coupe-electric-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh-turbo",
+      "facet_id": "consumption_mixed",
+      "value": 19.9,
+      "value_max": 22.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-cayenne-coupe-electric-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-cayenne-coupe-electric-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængertræk fås som ekstraudstyr."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "facet_id": "length_mm",
+      "value": 4985,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-cayenne-coupe-electric-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "facet_id": "width_mm",
+      "value": 1980,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-cayenne-coupe-electric-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "facet_id": "height_mm",
+      "value": 1650,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-cayenne-coupe-electric-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-cayenne-coupe-electric-113-kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 3023,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-cayenne-coupe-electric-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }

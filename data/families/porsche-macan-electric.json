@@ -541,6 +541,175 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan-4",
+      "facet_id": "consumption_mixed",
+      "value": 17.7,
+      "value_max": 20.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-macan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan-4s",
+      "facet_id": "consumption_mixed",
+      "value": 17.7,
+      "value_max": 20.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-macan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan-gts",
+      "facet_id": "consumption_mixed",
+      "value": 18.5,
+      "value_max": 20.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-macan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Modeloversigten angiver 20,5-18,5 kWh/100 km."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan-turbo",
+      "facet_id": "consumption_mixed",
+      "value": 18.3,
+      "value_max": 20.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-macan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan",
+      "facet_id": "length_mm",
+      "value": 4784,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-macan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan",
+      "facet_id": "width_mm",
+      "value": 1938,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-macan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan",
+      "facet_id": "height_mm",
+      "value": 1623,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-macan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan",
+      "facet_id": "wheelbase_mm",
+      "value": 2893,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-macan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan-4",
+      "facet_id": "length_mm",
+      "value": 4784,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-macan-4-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan-4",
+      "facet_id": "width_mm",
+      "value": 1938,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-macan-4-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan-4",
+      "facet_id": "height_mm",
+      "value": 1624,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-macan-4-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-macan-electric-macan-4",
+      "facet_id": "wheelbase_mm",
+      "value": 2893,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-macan-4-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }

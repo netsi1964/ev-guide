@@ -3195,6 +3195,69 @@
     "scope": "Dansk specifikationsside for Polestar 5: priser (1.150.000 / 1.400.000 kr.), rækkevidde WLTP, forbrug, batteri (112 kWh, 800 V NMC), ladeeffekt, vægt, trækkraft, mål og bagagerum. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-porsche-cayenne-coupe-electric-modeller",
+    "url": "https://www.porsche.dk/modeller/cayenne/cayenne-coupe-electric-modeller/cayenne-coupe-electric/",
+    "publisher": "Porsche Danmark / Skandinavisk Motor Co. Premium Import A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for Cayenne Coupé Electric: 3 varianter med 'fra'-pris, WLTP-rækkevidde og -forbrug, ladeeffekt, dimensioner, bagagerum, anhængervægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-porsche-cayenne-electric-modeller",
+    "url": "https://www.porsche.dk/modeller/cayenne/cayenne-electric-modeller/cayenne-electric/",
+    "publisher": "Porsche Danmark / Skandinavisk Motor Co. Premium Import A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for Cayenne Electric (SUV): 3 varianter med 'fra'-pris, WLTP-rækkevidde og -forbrug, ladeeffekt, dimensioner, bagagerum, anhængervægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-porsche-macan-4-modeller",
+    "url": "https://www.porsche.dk/modeller/macan/macan-modeller/macan-4/",
+    "publisher": "Porsche Danmark / Skandinavisk Motor Co. Premium Import A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for Macan 4: tekniske data (dimensioner) og variantoversigt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-porsche-macan-modeller",
+    "url": "https://www.porsche.dk/modeller/macan/macan-modeller/macan/",
+    "publisher": "Porsche Danmark / Skandinavisk Motor Co. Premium Import A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for Macan Electric (basisvariant): variantoversigt med 'fra'-pris, WLTP-rækkevidde og -forbrug, ladeeffekt, dimensioner, bagagerum (100,0 kWh bruttobatteri). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-porsche-taycan-ct-modeller",
+    "url": "https://www.porsche.dk/modeller/taycan/taycan-cross-turismo-modeller/taycan-4-cross-turismo/",
+    "publisher": "Porsche Danmark / Skandinavisk Motor Co. Premium Import A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for Taycan Cross Turismo: 4 varianter med WLTP-rækkevidde og -forbrug, ladeeffekt, dimensioner. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-porsche-taycan-modeller",
+    "url": "https://www.porsche.dk/modeller/taycan/taycan-modeller/taycan/",
+    "publisher": "Porsche Danmark / Skandinavisk Motor Co. Premium Import A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for Taycan (Sport Saloon): 11 varianter med 'fra'-pris, WLTP-rækkevidde og -forbrug, ladeeffekt, dimensioner. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-porsche-taycan-st-modeller",
+    "url": "https://www.porsche.dk/modeller/taycan/taycan-sport-turismo-modeller/taycan-sport-turismo/",
+    "publisher": "Porsche Danmark / Skandinavisk Motor Co. Premium Import A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for Taycan Sport Turismo: 7 varianter med WLTP-rækkevidde og -forbrug, ladeeffekt, dimensioner. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-renault-megane-prisliste",
     "url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments/prisliste-megane-e-tech-electric.pdf",
     "publisher": "Renault Danmark (RN Nordic)",

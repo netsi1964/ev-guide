@@ -1541,6 +1541,702 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh-4",
+      "facet_id": "consumption_mixed",
+      "value": 17.6,
+      "value_max": 19.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval 19,9-17,6 skrevet som på kilden."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-black-edition",
+      "facet_id": "consumption_mixed",
+      "value": 17.4,
+      "value_max": 19.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-black-edition-4wd",
+      "facet_id": "consumption_mixed",
+      "value": 18,
+      "value_max": 20.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-4s-black-edition-4wd",
+      "facet_id": "consumption_mixed",
+      "value": 18,
+      "value_max": 20.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-gts",
+      "facet_id": "consumption_mixed",
+      "value": 17.7,
+      "value_max": 20.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo",
+      "facet_id": "consumption_mixed",
+      "value": 17.7,
+      "value_max": 20,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo-s",
+      "facet_id": "consumption_mixed",
+      "value": 17.8,
+      "value_max": 19.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo-gt",
+      "facet_id": "consumption_mixed",
+      "value": 20.5,
+      "value_max": 21.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo-gt-weissach-pakke",
+      "facet_id": "consumption_mixed",
+      "value": 20.6,
+      "value_max": 24.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh-4",
+      "facet_id": "dc_peak_kw",
+      "value": 270,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-black-edition",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-black-edition-4wd",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-4s-black-edition-4wd",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-gts",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo-s",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo-gt",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo-gt-weissach-pakke",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 18,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Gælder Taycan-serien (10-80 %)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh",
+      "facet_id": "length_mm",
+      "value": 4963,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Sport Saloon."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh",
+      "facet_id": "width_mm",
+      "value": 1966,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh",
+      "facet_id": "height_mm",
+      "value": 1379,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh-sport-turismo",
+      "facet_id": "consumption_mixed",
+      "value": 16.9,
+      "value_max": 19.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-sport-turismo-black-edition",
+      "facet_id": "consumption_mixed",
+      "value": 18.1,
+      "value_max": 20.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-4s-sport-turismo-black-edition",
+      "facet_id": "consumption_mixed",
+      "value": 18.8,
+      "value_max": 21.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-gts-sport-turismo",
+      "facet_id": "consumption_mixed",
+      "value": 18.6,
+      "value_max": 21.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo-sport-turismo",
+      "facet_id": "consumption_mixed",
+      "value": 18.6,
+      "value_max": 20.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo-s-sport-turismo",
+      "facet_id": "consumption_mixed",
+      "value": 18.7,
+      "value_max": 20.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh-sport-turismo",
+      "facet_id": "dc_peak_kw",
+      "value": 270,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-sport-turismo-black-edition",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-4s-sport-turismo-black-edition",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-gts-sport-turismo",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo-sport-turismo",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo-s-sport-turismo",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh-sport-turismo",
+      "facet_id": "length_mm",
+      "value": 4963,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh-sport-turismo",
+      "facet_id": "width_mm",
+      "value": 1966,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh-sport-turismo",
+      "facet_id": "height_mm",
+      "value": 1390,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh-sport-turismo",
+      "facet_id": "wheelbase_mm",
+      "value": 2900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-st-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh-4-cross-turismo",
+      "facet_id": "consumption_mixed",
+      "value": 18.7,
+      "value_max": 21.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-ct-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo-cross-turismo",
+      "facet_id": "consumption_mixed",
+      "value": 18.9,
+      "value_max": 21.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-ct-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo-s-cross-turismo",
+      "facet_id": "consumption_mixed",
+      "value": 19,
+      "value_max": 21.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-ct-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh-4-cross-turismo",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-ct-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo-cross-turismo",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-ct-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-105-kwh-turbo-s-cross-turismo",
+      "facet_id": "dc_peak_kw",
+      "value": 320,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-ct-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh-4-cross-turismo",
+      "facet_id": "length_mm",
+      "value": 4974,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-ct-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh-4-cross-turismo",
+      "facet_id": "width_mm",
+      "value": 1967,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-ct-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh-4-cross-turismo",
+      "facet_id": "height_mm",
+      "value": 1409,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-ct-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "porsche-taycan-89-kwh-4-cross-turismo",
+      "facet_id": "wheelbase_mm",
+      "value": 2904,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-porsche-taycan-ct-modeller",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }
