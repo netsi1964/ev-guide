@@ -206,9 +206,32 @@ async function dataRound(budget: Budget, state: ReturnType<typeof loadState>): P
       const restore = snapshot(['data/sources.json'], ['data/families']);
       const imp = sh('npx', ['tsx', 'scripts/import-llm-data.ts', join(dir, 'verified.json'), '--merge']);
       writeFileSync(join(dir, 'import-report.txt'), imp.stdout + imp.stderr);
-      const err = imp.status === 0 ? validate() : imp.stderr;
+      let err = imp.status === 0 ? validate() : imp.stderr;
+      let partial = '';
       if (err) {
         restore();
+        // Én dårlig modelfamilie skal ikke koste hele mærket: prøv hver familie for sig, og behold dem, der består.
+        const kept: string[] = [];
+        const dropped: string[] = [];
+        for (const fam of checked.families) {
+          const one = join(dir, `family-${slug(fam.family ?? 'ukendt')}.json`);
+          writeFileSync(one, JSON.stringify([fam], null, 2));
+          const undo = snapshot(['data/sources.json'], ['data/families']);
+          const r = sh('npx', ['tsx', 'scripts/import-llm-data.ts', one, '--merge']);
+          const e = r.status === 0 ? validate() : r.stderr;
+          if (e) {
+            undo();
+            dropped.push(`${fam.family}: ${e.split('\n').slice(1, 2).join('').replace(/^- /, '')}`);
+          } else kept.push(fam.family);
+        }
+        writeFileSync(join(dir, 'import-report.txt'), `${imp.stdout + imp.stderr}\n\nFamilie for familie:\nbeholdt: ${kept.join(', ')}\nfjernet:\n${dropped.join('\n')}\n`);
+        if (kept.length) {
+          err = null;
+          partial = ` · ${dropped.length} familie(r) fjernet ved validering`;
+          log(`  ! validering fejlede for ${dropped.length} familie(r) – resten beholdt:\n${dropped.map((l) => '    ' + l).join('\n')}`);
+        }
+      }
+      if (err) {
         statusRow(brand, budget, 0, 0, 'validering fejlede – rullet tilbage');
         await notify(brand, 'validering fejlede – rullet tilbage');
         log(`  ✗ validering fejlede – rullet tilbage:\n${err.split('\n').slice(0, 6).map((l) => '    ' + l).join('\n')}`);
@@ -221,7 +244,7 @@ async function dataRound(budget: Budget, state: ReturnType<typeof loadState>): P
       record(state, 'brands', brand, v + o);
       saveBrand(brand, v, o);
       log(`  ✓ ${v} nye varianter, ${o} nye værdier`);
-      statusRow(brand, budget, v, o, v + o ? (args.push ? 'pushet' : '') : 'intet nyt');
+      statusRow(brand, budget, v, o, (v + o ? (args.push ? 'pushet' : '') : 'intet nyt') + partial);
       await notify(brand, v + o ? `${v} nye varianter og ${o} nye værdier${args.push ? ' – pushet' : ''} · forbrug ${budget}` : `intet nyt · forbrug ${budget}`);
     } catch (e) {
       if (e instanceof BudgetExhausted) throw e;
