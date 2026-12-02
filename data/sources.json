@@ -1683,6 +1683,15 @@
     "scope": "Modelside Dacia Spring: «fra»-pris, WLTP-rækkevidde, forbrug, ejerafgift, ladetid 15–80 %, antal sæder, bagagerum, længde og venderadius. Ingen prislistedato; udstyrsniveau ikke oplyst."
   },
   {
+    "source_id": "src-dacia-spring-prisliste",
+    "url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/daciadksite/cardocuments/prisliste-spring.pdf",
+    "publisher": "Dacia Danmark (RN Danmark, filial af RN Nordic AB)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Officiel dansk prisliste \"NY DACIA SPRING\", gældende fra 25. november 2026: pris 145.990 kr. inkl. levering 4.780 kr., trim Journey, WLTP-rækkevidde 250 km, forbrug 12,7 kWh/100 km, 27,5 kWh LFP-batteri, 4 siddepladser, 2× ISOFIX, ladeeffekter (AC op til 11 kW), vægte, bagagerum 325/1.283 L. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-euroncap",
     "url": "https://www.euroncap.com/assessments/",
     "publisher": "Euro NCAP",
