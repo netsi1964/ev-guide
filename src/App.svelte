@@ -29,6 +29,7 @@
   import AddData from './routes/AddData.svelte';
 
   let whatsNew = $state(false);
+  let trayHeight = $state(0);
   const links = [
     ['/find', 'Find min bil'],
     ['/explore', 'Udforsk biler'],
@@ -120,10 +121,12 @@
       <p class="m-0 text-xs"><span class="font-semibold">Ingen betalte placeringer</span> · <button type="button" class="cursor-pointer border-0 bg-transparent p-0 text-xs text-primary underline" onclick={() => (whatsNew = true)}>Version {__APP_VERSION__}</button> · data opdateret {catalog.generated_at.slice(0, 10)} ({catalog.variants.length} varianter, katalog {catalog.catalog_version.slice(0, 7)})</p>
     </div>
   </footer>
+  <!-- Plads til sammenligningsbakken, så den ikke dækker bunden af siden. -->
+  {#if app.compare.length && router.path !== '/compare'}<div aria-hidden="true" style:height="{trayHeight}px"></div>{/if}
 </div>
 
 {#if app.compare.length && router.path !== '/compare'}
-  <aside class="fixed inset-x-0 bottom-0 z-30 border-t bg-card shadow-[0_-4px_16px] shadow-foreground/5" aria-label="Sammenligningsbakke">
+  <aside bind:clientHeight={trayHeight} class="fixed inset-x-0 bottom-0 z-30 border-t bg-card shadow-[0_-4px_16px] shadow-foreground/5" aria-label="Sammenligningsbakke">
     <div class="mx-auto flex max-w-7xl flex-wrap items-center gap-x-3 gap-y-2 px-4 py-3 lg:px-8">
       <strong class="text-sm">Sammenlign ({app.compare.length}/3):</strong>
       <ul class="m-0 flex list-none flex-wrap gap-2 p-0 max-sm:order-last max-sm:basis-full">

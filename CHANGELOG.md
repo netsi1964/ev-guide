@@ -2,6 +2,10 @@
 
 Appen versioneres efter [semantisk versionering](https://semver.org/lang/da/): større ændringer i, hvordan appen virker, giver et nyt hovednummer, nye funktioner et nyt mellemnummer og rettelser et nyt sidste nummer. Kataloget (data) har sin egen version (`catalog_version`), som skifter automatisk, hver gang data ændres – også når agenterne lægger nyt ind. Begge vises i bunden af siden.
 
+## 1.3.1 – 2026-12-02
+
+- **Rettelse:** sammenligningsbakken i bunden dækker ikke længere bunden af siden (fx «Buy me a coffee» og versionsnummeret), heller ikke i desktop-appen.
+
 ## 1.3.0 – 2026-12-02
 
 - **Del din profil:** kopiér et delingslink eller en profilkode under Find min bil (resultatet) eller Dækning og kilder. Profilen gemmes ingen steder – den findes kun i linket eller koden, du sender.
