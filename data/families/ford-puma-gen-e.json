@@ -28,6 +28,20 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "ford-puma-gen-e-47-kwh-black-edition",
+      "market": "DK",
+      "brand": "Ford",
+      "model": "Puma Gen-E",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Black Edition 46.8 kWh 168 hk",
+      "battery_key": "46.8kwh-netto",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -56,6 +70,19 @@
       "valid_until": null,
       "source_id": "src-bilmo-ford-puma-gen-e",
       "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "ford-puma-gen-e-47-kwh-black-edition-list",
+      "variant_id": "ford-puma-gen-e-47-kwh-black-edition",
+      "kind": "list",
+      "price_dkk": 224990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift ifølge Fords prisliste dateret 1/12-2026 (modelår 2027.00). Priserne gælder så længe lager haves og ved registrering i 2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-ford-puma-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z"
     }
   ],
   "observations": [
@@ -258,6 +285,125 @@
       "tested_at": null,
       "context": {},
       "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-puma-gen-e-47-kwh-black-edition",
+      "facet_id": "range_wltp_km",
+      "value": 405,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-puma-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-puma-gen-e-47-kwh-black-edition",
+      "facet_id": "consumption_mixed",
+      "value": 13.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-puma-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 136 Wh/km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-puma-gen-e-47-kwh-black-edition",
+      "facet_id": "usable_kwh",
+      "value": 46.8,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-puma-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver \"Batterikapacitet (Netto) 46,8 kWh\" for hele Puma Gen-E."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-puma-gen-e-47-kwh-black-edition",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-puma-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. ladeeffekt AC/DC 11/100 kW for hele Puma Gen-E."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-puma-gen-e-47-kwh-black-edition",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-puma-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-puma-gen-e-47-kwh-black-edition",
+      "facet_id": "dc_10_80_min",
+      "value": 26,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-puma-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC 10-80 %; AC 0-100 % er 8 t. 24 min. (ikke en 10-80 %-værdi og derfor udeladt)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-puma-gen-e-47-kwh-black-edition",
+      "facet_id": "tow_braked_kg",
+      "value": 750,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-puma-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. anhængervægt med/uden bremser 750/750 kg."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-puma-gen-e-47-kwh-black-edition",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-puma-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig ejerafgift 460 kr. Ford.dk angiver 920 kr./år."
+      },
+      "applicability": "exact",
       "missing_reason": null
     }
   ]

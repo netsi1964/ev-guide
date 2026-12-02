@@ -1,0 +1,213 @@
+{
+  "family": "ford-e-tourneo-custom",
+  "variants": [
+    {
+      "variant_id": "ford-e-tourneo-custom-titanium-71-kwh",
+      "market": "DK",
+      "brand": "Ford",
+      "model": "E-Tourneo Custom",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Titanium 71 kWh 218 hk",
+      "battery_key": "71kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "ford-e-tourneo-custom-titanium-x-71-kwh",
+      "market": "DK",
+      "brand": "Ford",
+      "model": "E-Tourneo Custom",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Titanium X 71 kWh 218 hk",
+      "battery_key": "71kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "ford-e-tourneo-custom-titanium-71-kwh-list",
+      "variant_id": "ford-e-tourneo-custom-titanium-71-kwh",
+      "kind": "list",
+      "price_dkk": 359995,
+      "delivery_dkk": null,
+      "conditions": "Frapris inkl. moms og registreringsafgift ifølge Ford.dk's modelside og pris- og udstyrsoversigt for E-Tourneo Custom (Titanium). Priserne gælder modelår 2027.00, så længe lager haves, med levering i 2026 og registrering i 2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-ford-etourneo-model",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "ford-e-tourneo-custom-titanium-x-71-kwh-list",
+      "variant_id": "ford-e-tourneo-custom-titanium-x-71-kwh",
+      "kind": "list",
+      "price_dkk": 399995,
+      "delivery_dkk": null,
+      "conditions": "Frapris inkl. moms og registreringsafgift ifølge Ford.dk's modelside og pris- og udstyrsoversigt for E-Tourneo Custom (Titanium X). Priserne gælder modelår 2027.00, så længe lager haves, med levering i 2026 og registrering i 2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-ford-etourneo-model",
+      "checked_at": "2026-12-02T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "ford-e-tourneo-custom-titanium-71-kwh",
+      "facet_id": "consumption_mixed",
+      "value": 24.3,
+      "value_max": 27.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-etourneo-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 243-273 Wh/km (÷10) på ford.dk's modelside; gælder E-Tourneo Custom samlet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-e-tourneo-custom-titanium-71-kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-etourneo-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-e-tourneo-custom-titanium-71-kwh",
+      "facet_id": "isofix_count",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-etourneo-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Specifikationen angiver 5 IsoFix-beslag for Titanium; Titanium X har 6."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-e-tourneo-custom-titanium-71-kwh",
+      "facet_id": "trunk_l",
+      "value": 819,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-etourneo-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum med alle 8 sæder i brug ifølge ford.dk."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-e-tourneo-custom-titanium-71-kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 5472,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-etourneo-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "\"Op til 5.472 liter\" ifølge ford.dk — opnås ved at fjerne sæderækker, ikke kun ved at folde dem."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-e-tourneo-custom-titanium-x-71-kwh",
+      "facet_id": "consumption_mixed",
+      "value": 24.3,
+      "value_max": 27.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-etourneo-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 243-273 Wh/km (÷10) på ford.dk's modelside; gælder E-Tourneo Custom samlet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-e-tourneo-custom-titanium-x-71-kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-etourneo-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-e-tourneo-custom-titanium-x-71-kwh",
+      "facet_id": "isofix_count",
+      "value": 6,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-etourneo-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Specifikationen angiver 6 IsoFix-beslag for Titanium X; Titanium har 5."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-e-tourneo-custom-titanium-x-71-kwh",
+      "facet_id": "trunk_l",
+      "value": 819,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-etourneo-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum med alle 8 sæder i brug ifølge ford.dk."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "ford-e-tourneo-custom-titanium-x-71-kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 5472,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-ford-etourneo-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "\"Op til 5.472 liter\" ifølge ford.dk — opnås ved at fjerne sæderækker."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

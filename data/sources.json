@@ -1755,6 +1755,24 @@
     "scope": "Prisliste Capri d. 2026-09-28: pris inkl. levering, rækkevidde, trækvægt, ejerafgift, batteri (netto), ladeeffekt og -tid."
   },
   {
+    "source_id": "src-ford-etourneo-model",
+    "url": "https://www.ford.dk/modeller/e-tourneo-custom",
+    "publisher": "Ford Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Ford.dk's modelside for E-Tourneo Custom: frapriser (Titanium 359.995 kr., Titanium X 399.995 kr.), forbrug 243-273 Wh/km, rækkevidde op til 336 km, bagagerum 819 l / op til 5.472 l, 8 siddepladser, 6 ISOFIX. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-ford-etourneo-spec",
+    "url": "https://katalog.ford.dk/specifikationer/e-tourneo-custom/",
+    "publisher": "Ford Motor Company Danmark (NCG Motor Company A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Fords specifikationsark for E-Tourneo Custom (modelår 2027.00, opdateret 07/2026): udstyr, batterikapacitet (effektiv), rækkevidde WLTP, ladeeffekt/-tid, mål pr. Titanium og Titanium X (RWD/AWD, L1/L2), IsoFix-antal. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-ford-explorer-prisliste",
     "url": "https://katalog.ford.dk/prislister/personbiler/explorer/",
     "publisher": "Ford Danmark",
@@ -1771,6 +1789,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Prisliste Mustang Mach-E d. 2026-08-18: pris inkl. levering, rækkevidde, trækvægt, ejerafgift, batteri (netto), ladeeffekt og -tid."
+  },
+  {
+    "source_id": "src-ford-puma-prisliste",
+    "url": "https://katalog.ford.dk/prislister/personbiler/puma_gen-E/",
+    "publisher": "Ford Motor Company Danmark (NCG Motor Company A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk vejl. prisliste for Puma Gen-E dateret 1/12-2026 (modelår 2027.00): Select, Black Edition, Premium, priser, batterikapacitet (netto), rækkevidde, forbrug, ladeeffekt, anhængervægt, halvårlig ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-honda-e-ny1-konfigurator",
