@@ -568,6 +568,236 @@
       },
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-enjoy",
+      "facet_id": "consumption_mixed",
+      "value": 17.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 176 Wh/km; omregnet til kWh/100 km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-elegance",
+      "facet_id": "consumption_mixed",
+      "value": 18.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 182 Wh/km; omregnet til kWh/100 km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-gs",
+      "facet_id": "consumption_mixed",
+      "value": 18.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 184 Wh/km; omregnet til kWh/100 km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-54-kwh-elegance-extended-range",
+      "facet_id": "consumption_mixed",
+      "value": 16.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 165 Wh/km; omregnet til kWh/100 km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-54-kwh-gs",
+      "facet_id": "consumption_mixed",
+      "value": 16.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 161 Wh/km; omregnet til kWh/100 km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-54-kwh-elegance-extended-range",
+      "facet_id": "range_wltp_km",
+      "value": 390,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-54-kwh-gs",
+      "facet_id": "range_wltp_km",
+      "value": 399,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-edition",
+      "facet_id": "length_mm",
+      "value": 4385,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabriksdata fra prislisten; gælder begge batterivarianter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-edition",
+      "facet_id": "width_mm",
+      "value": 1795,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde ekskl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-edition",
+      "facet_id": "height_mm",
+      "value": 1655,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabriksdata fra prislisten."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-edition",
+      "facet_id": "wheelbase_mm",
+      "value": 2670,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabriksdata fra prislisten."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-edition",
+      "facet_id": "width_mirrors_mm",
+      "value": 2020,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde inkl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-edition",
+      "facet_id": "kerb_weight_kg",
+      "value": 2030,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt for 44 kWh-versionen."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-54-kwh-gs",
+      "facet_id": "kerb_weight_kg",
+      "value": 2070,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt for 54 kWh-versionen."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-edition",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Aftageligt anhængertræk findes som tilbehør ('Startpakke Plus med aftageligt træk')."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

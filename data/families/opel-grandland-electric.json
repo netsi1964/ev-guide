@@ -402,6 +402,142 @@
       },
       "applicability": "exact",
       "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-enjoy",
+      "facet_id": "consumption_mixed",
+      "value": 16.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-grandland-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 169 Wh/km; omregnet til kWh/100 km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-grandland-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver 'Grøn afgift 460 kr.' pr. halvår."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "length_mm",
+      "value": 4650,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-grandland-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabriksdata fra prislisten; gælder alle varianter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "width_mm",
+      "value": 1905,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-grandland-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde ekskl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "height_mm",
+      "value": 1666,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-grandland-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabriksdata fra prislisten."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "wheelbase_mm",
+      "value": 2795,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-grandland-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabriksdata fra prislisten."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "width_mirrors_mm",
+      "value": 2103,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-grandland-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde inkl. sidespejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "kerb_weight_kg",
+      "value": 2132,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-grandland-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-edition",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-opel-grandland-prisliste",
+      "checked_at": "2026-12-02T13:10:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Aftageligt anhængertræk (svanehalstype) tilbydes som ekstraudstyr, 12.000 kr."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

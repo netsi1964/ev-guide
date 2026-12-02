@@ -1737,6 +1737,15 @@
     "scope": "Dansk modelside for Frontera Electric: kampagnepriser per trim (Edition/Elegance/GS), WLTP-forbrug og -rækkevidde, ladeeffekt, halvårlig ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-opel-frontera-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Opel_Ny_Frontera_Electric.pdf",
+    "publisher": "Opel Danmark (Wismo Automotive A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Opel Frontera Electric, gyldig fra 18.11.2026: priser pr. variant, forbrug (Wh/km), rækkevidde (km), grøn afgift, mål, volumener, vægte og anhængervægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-opel-grandland-page",
     "url": "https://www.opel.dk/modeller/grandland-modeller/overview-new.html",
     "publisher": "Opel Danmark (Wismo Automotive A/S)",
@@ -1744,6 +1753,24 @@
     "reuse_status": "link_only",
     "verified_on": "2026-12-02",
     "scope": "Dansk modelside for Grandland Electric: GS med 73 kWh, rækkevidde op til 513 km, forbrug 17,3 kWh/100 km, ladeeffekt og grøn ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-opel-grandland-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Opel_Grandland_Electric.pdf",
+    "publisher": "Opel Danmark (Wismo Automotive A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Opel Grandland Electric, gyldig fra 02.11.2026: priser pr. variant, forbrug (Wh/km), rækkevidde (km), batteri (netto), ladeeffekt, mål, volumener og vægte. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-opel-zafira-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Opel_Zafira-e.pdf",
+    "publisher": "Opel Danmark (Wismo Automotive A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Opel Zafira-e, gyldig fra 03.08.2026: pris (Shuttle 409.990 kr.), forbrug, rækkevidde, batteri, ladeeffekt, sæder, mål, volumener og vægte. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-renault-megane-prisliste",
