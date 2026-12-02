@@ -84,6 +84,20 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "market": "DK",
+      "brand": "Peugeot",
+      "model": "E-208",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Style 50 kWh 136 hk",
+      "battery_key": "50kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -164,6 +178,19 @@
       "valid_until": null,
       "source_id": "src-bilmo-peugeot-e-208",
       "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "peugeot-e-208-style-50-kwh-136-hk-list",
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "kind": "list",
+      "price_dkk": 189990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift, inkl. Peugeot Care. Ifølge Peugeot Danmarks prisliste gyldig fra 02.12.2026 og importørens modelside; gælder ved indregistrering senest i 2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z"
     }
   ],
   "observations": [
@@ -608,6 +635,306 @@
       "tested_at": null,
       "context": {},
       "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "facet_id": "range_wltp_km",
+      "value": 362,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "facet_id": "consumption_mixed",
+      "value": 15.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "154 Wh/km omregnet til kWh/100 km (÷10)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. DC-ladeeffekt 100 kW gælder hele E-208-serien"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Onboard charger (OBC) 11 kW, 3-faset"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "facet_id": "length_mm",
+      "value": 4055,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "facet_id": "width_mm",
+      "value": 1745,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde ekskl. sidespejle"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "facet_id": "width_mirrors_mm",
+      "value": 1960,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde inkl. sidespejle"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "facet_id": "height_mm",
+      "value": 1465,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "facet_id": "wheelbase_mm",
+      "value": 2540,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "facet_id": "trunk_l",
+      "value": 311,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder oppe"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1106,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder lagt ned"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX på bagsædet (2 stk.)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 1530,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt for 50 og 54 kWh; GTi 1610 kg"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-style-50-kwh-136-hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig grøn ejerafgift"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-prestige-54-kwh-156-hk",
+      "facet_id": "consumption_mixed",
+      "value": 14.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "141 Wh/km omregnet til kWh/100 km (÷10)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-allure-54-kwh-156-hk",
+      "facet_id": "consumption_mixed",
+      "value": 14.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "141 Wh/km omregnet til kWh/100 km (÷10)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-gt-pack-54-kwh-156-hk",
+      "facet_id": "consumption_mixed",
+      "value": 14.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "145 Wh/km omregnet til kWh/100 km (÷10)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-gt-54-kwh-156-hk",
+      "facet_id": "consumption_mixed",
+      "value": 14.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "144 Wh/km omregnet til kWh/100 km (÷10)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-gti-54-kwh-281-hk",
+      "facet_id": "consumption_mixed",
+      "value": 17,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "170 Wh/km omregnet til kWh/100 km (÷10)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-208-gti-54-kwh-281-hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 1610,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e208-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt for GTi (281 hk)"
+      },
+      "applicability": "exact",
       "missing_reason": null
     }
   ]

@@ -1899,6 +1899,51 @@
     "scope": "Dansk prisliste for Opel Zafira-e, gyldig fra 03.08.2026: pris (Shuttle 409.990 kr.), forbrug, rækkevidde, batteri, ladeeffekt, sæder, mål, volumener og vægte. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-peugeot-e2008-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Peugeot_E-2008.pdf",
+    "publisher": "Peugeot Danmark / Wismo Automotive A/S (prisliste hostet på prisliste.cars4ever.eu)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Peugeot E-2008, gyldig fra 01.12.2026: priser (Style 219.990, GT 234.990, GT Limited 249.990, GT White Edition 229.990), udstyr, WLTP-forbrug/-rækkevidde, ladetid, mål, vægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-peugeot-e2008-side",
+    "url": "https://www.peugeot.dk/modeller/e-2008.html",
+    "publisher": "Peugeot Danmark / Wismo Automotive A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens modelside for E-2008: udvendige mål (4304 mm længde, 1815 mm bredde ekskl. spejle, 1523/1550 mm højde) og bagagerum 434–1467 l. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-peugeot-e208-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Peugeot_E-208.pdf",
+    "publisher": "Peugeot Danmark / Wismo Automotive A/S (prisliste hostet på prisliste.cars4ever.eu)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Peugeot E-208, gyldig fra 02.12.2026: priser (Style 189.990, Prestige 189.990, Allure 204.990, GT Pack 219.990, GT 229.990, GTi 299.990), udstyr, WLTP-forbrug/-rækkevidde, ladetid, mål, vægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-peugeot-e3008-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Peugeot_E-3008.pdf",
+    "publisher": "Peugeot Danmark / Wismo Automotive A/S (prisliste hostet på prisliste.cars4ever.eu)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Peugeot E-3008, gyldig fra 03.11.2026: priser (GT 304.990, GT Pack 314.990), udstyr, WLTP-forbrug/-rækkevidde, ladetid, mål, vægt, anhængervægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-peugeot-e5008-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Peugeot_E-5008.pdf",
+    "publisher": "Peugeot Danmark / Wismo Automotive A/S (prisliste hostet på prisliste.cars4ever.eu)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Peugeot E-5008, gyldig fra 02.11.2026: priser (Vision 314.990 kampagne, Allure 349.990, GT Limited 359.990, GT Pack 379.990), udstyr, WLTP-forbrug/-rækkevidde, ladetid, mål, vægt, anhængervægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-renault-megane-prisliste",
     "url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments/prisliste-megane-e-tech-electric.pdf",
     "publisher": "Renault Danmark (RN Nordic)",

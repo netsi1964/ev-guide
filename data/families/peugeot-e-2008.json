@@ -70,6 +70,20 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "market": "DK",
+      "brand": "Peugeot",
+      "model": "E-2008",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "GT Limited 54 kWh 156 hk",
+      "battery_key": "54kwh",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -137,6 +151,19 @@
       "valid_until": null,
       "source_id": "src-bilmo-peugeot-e-2008",
       "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk-list",
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "kind": "list",
+      "price_dkk": 249990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift, inkl. Peugeot Care, ifølge Peugeot Danmarks prisliste gyldig fra 01.12.2026 (PDF hostet på prisliste.cars4ever.eu); gælder ved indregistrering senest i 2026. Importørens modelside på peugeot.dk kunne ikke åbnes for denne variant.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z"
     }
   ],
   "observations": [
@@ -514,6 +541,244 @@
       "tested_at": null,
       "context": {},
       "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "facet_id": "range_wltp_km",
+      "value": 401,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "facet_id": "consumption_mixed",
+      "value": 15.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "154 Wh/km omregnet til kWh/100 km (÷10)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "facet_id": "length_mm",
+      "value": 4300,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "facet_id": "width_mm",
+      "value": 1770,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde ekskl. sidespejle"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "facet_id": "width_mirrors_mm",
+      "value": 1987,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde inkl. sidespejle"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "facet_id": "height_mm",
+      "value": 1550,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "facet_id": "wheelbase_mm",
+      "value": 2605,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "facet_id": "trunk_l",
+      "value": 434,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-side",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum, bagsæder oppe (importøren angiver 434–1467 l afhængigt af udstyr/motor)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1467,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-side",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum med bagsædet nedfældet"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX på bagsædet (2 stk.)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ladetid AC 11 kW oplyst; OBC 11 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ladetid DC 100 kW oplyst"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 1623,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt oplyst som interval 1623–1702 kg"
+      },
+      "value_max": 1702,
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-limited-54-kwh-156-hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig grøn ejerafgift"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-54-kwh-156-hk",
+      "facet_id": "consumption_mixed",
+      "value": 15.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "154 Wh/km omregnet til kWh/100 km (÷10)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-2008-gt-white-edition-54-kwh-156-hk",
+      "facet_id": "consumption_mixed",
+      "value": 15.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e2008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "154 Wh/km omregnet til kWh/100 km (÷10)"
+      },
+      "applicability": "exact",
       "missing_reason": null
     }
   ]

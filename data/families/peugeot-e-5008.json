@@ -434,6 +434,200 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-vision-73-kwh",
+      "facet_id": "consumption_mixed",
+      "value": 17.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e5008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "178 Wh/km omregnet til kWh/100 km (÷10)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-vision-73-kwh",
+      "facet_id": "length_mm",
+      "value": 4791,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e5008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-vision-73-kwh",
+      "facet_id": "width_mm",
+      "value": 1895,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e5008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde ekskl. sidespejle"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-vision-73-kwh",
+      "facet_id": "height_mm",
+      "value": 1694,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e5008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-vision-73-kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2901,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e5008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-vision-73-kwh",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e5008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX i 2. sæderække (2 stk., yderste sæder)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-vision-73-kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 160,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e5008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ladetid DC oplyst ved op til 160 kW"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-vision-73-kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e5008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "OBC 11 kW, 3 faser"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-vision-73-kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e5008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Typegodkendt anhængervægt med bremser"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-vision-73-kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2293,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e5008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt oplyst som interval 2293–2408 kg"
+      },
+      "value_max": 2408,
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-vision-73-kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e5008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig grøn ejerafgift"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-gt-limited-73-kwh",
+      "facet_id": "consumption_mixed",
+      "value": 17.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e5008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "179 Wh/km omregnet til kWh/100 km (÷10)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "peugeot-e-5008-gt-pack-73-kwh",
+      "facet_id": "consumption_mixed",
+      "value": 17.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-peugeot-e5008-prisliste",
+      "checked_at": "2026-12-02T13:35:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten oplyser kun et modelinterval: 178–181 Wh/km (17,8–18,1 kWh/100 km); GT Pack er ikke oplyst enkeltvis"
+      },
+      "value_max": 18.1,
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }
