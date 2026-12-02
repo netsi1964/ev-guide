@@ -564,6 +564,282 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-basis-190hk",
+      "facet_id": "trunk_l",
+      "value": 385,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-basis-190hk",
+      "facet_id": "length_mm",
+      "value": 4336,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-basis-190hk",
+      "facet_id": "width_mm",
+      "value": 1809,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-basis-190hk",
+      "facet_id": "height_mm",
+      "value": 1543,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-basis-190hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 1899,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt inkl. fører på 75 kg jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-plus-190hk",
+      "facet_id": "trunk_l",
+      "value": 385,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-plus-190hk",
+      "facet_id": "length_mm",
+      "value": 4336,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-plus-190hk",
+      "facet_id": "width_mm",
+      "value": 1809,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-plus-190hk",
+      "facet_id": "height_mm",
+      "value": 1543,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-plus-190hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 1899,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt inkl. fører på 75 kg jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-endurance-231hk",
+      "facet_id": "trunk_l",
+      "value": 385,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-endurance-231hk",
+      "facet_id": "length_mm",
+      "value": 4336,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-endurance-231hk",
+      "facet_id": "width_mm",
+      "value": 1809,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-endurance-231hk",
+      "facet_id": "height_mm",
+      "value": 1543,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-endurance-231hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 1964,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt inkl. fører på 75 kg jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-vz-326hk",
+      "facet_id": "trunk_l",
+      "value": 385,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-vz-326hk",
+      "facet_id": "length_mm",
+      "value": 4336,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-vz-326hk",
+      "facet_id": "width_mm",
+      "value": 1809,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-vz-326hk",
+      "facet_id": "height_mm",
+      "value": 1543,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-born-vz-326hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 2004,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-born-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt inkl. fører på 75 kg jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }

@@ -42,6 +42,62 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "market": "DK",
+      "brand": "Cupra",
+      "model": "Tavascan",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Plus 58 kWh 190 hk",
+      "battery_key": "58kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "market": "DK",
+      "brand": "Cupra",
+      "model": "Tavascan",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Endurance 77 kWh 286 hk",
+      "battery_key": "77kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "market": "DK",
+      "brand": "Cupra",
+      "model": "Tavascan",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Adrenaline 77 kWh 286 hk",
+      "battery_key": "77kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "market": "DK",
+      "brand": "Cupra",
+      "model": "Tavascan",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Adrenaline Black Edition 77 kWh 286 hk",
+      "battery_key": "77kwh-netto",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -83,6 +139,58 @@
       "valid_until": "2026-12-31",
       "source_id": "src-cupra-tavascan-prisliste",
       "checked_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "offer_id": "cupra-tavascan-plus-190hk-list",
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "kind": "list",
+      "price_dkk": 299990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift ifølge Skandinavisk Motor Co.s danske prisliste for CUPRA Tavascan, udskrevet 02-12-2026. Gælder ved levering i 2026. Priserne er vejledende priser til forhandlerne.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z"
+    },
+    {
+      "offer_id": "cupra-tavascan-endurance-286hk-list",
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "kind": "list",
+      "price_dkk": 334990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift ifølge Skandinavisk Motor Co.s danske prisliste for CUPRA Tavascan, udskrevet 02-12-2026. Gælder ved levering i 2026. Priserne er vejledende priser til forhandlerne.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z"
+    },
+    {
+      "offer_id": "cupra-tavascan-adrenaline-286hk-list",
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "kind": "list",
+      "price_dkk": 364990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift ifølge Skandinavisk Motor Co.s danske prisliste for CUPRA Tavascan, udskrevet 02-12-2026. Gælder ved levering i 2026. Priserne er vejledende priser til forhandlerne.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z"
+    },
+    {
+      "offer_id": "cupra-tavascan-adrenaline-black-edition-286hk-list",
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "kind": "list",
+      "price_dkk": 374990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift ifølge Skandinavisk Motor Co.s danske prisliste for CUPRA Tavascan, udskrevet 02-12-2026. Gælder ved levering i 2026. Priserne er vejledende priser til forhandlerne.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z"
     }
   ],
   "observations": [
@@ -422,6 +530,1425 @@
       "checked_at": "2026-12-01T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "range_wltp_km",
+      "value": 439,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "consumption_mixed",
+      "value": 15.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "usable_kwh",
+      "value": 58,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Netto batterikapacitet jf. dansk prisliste (58/61 kWh)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "dc_peak_kw",
+      "value": 105,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. lynopladning jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "dc_10_80_min",
+      "value": 26,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC 10-80 % jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. AC (onboard charger) jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "trunk_l",
+      "value": 540,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "length_mm",
+      "value": 4644,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "height_mm",
+      "value": 1597,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "width_mm",
+      "value": 1861,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle ifølge fabrikantens tekniske skema; dansk prisliste angiver 2.108 mm for 286/340 hk-varianterne (bredde med spejle)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "width_mirrors_mm",
+      "value": 2108,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabrikantens skema: 1.861 mm (2.108 mm con retrovisores)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "wheelbase_mm",
+      "value": 2766,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Akselafstand 'batalla' ifølge fabrikantens tekniske skema"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 2096,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt inkl. fører på 75 kg jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "tow_braked_kg",
+      "value": 1000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængervægt med bremser 12 % jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "'5 plazas' ifølge fabrikantens tekniske skema"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "turning_circle_m",
+      "value": 10.2,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Vendediameter mellem vægge ('diámetro giro entre paredes') for 190/286 hk ifølge fabrikantens skema; VZ 340 hk angives til 11,5 m"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabrikantens skema: 58 kWh = LFP (cell-to-pack), 77/82 kWh = NMC"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-plus-190hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig CO2-ejerafgift jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "range_wltp_km",
+      "value": 542,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "consumption_mixed",
+      "value": 16.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "usable_kwh",
+      "value": 77,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Netto batterikapacitet jf. dansk prisliste (77/82 kWh)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "dc_peak_kw",
+      "value": 135,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. lynopladning jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "dc_10_80_min",
+      "value": 29,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC 10-80 % jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. AC (onboard charger) jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "trunk_l",
+      "value": 540,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "length_mm",
+      "value": 4644,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "height_mm",
+      "value": 1597,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "width_mm",
+      "value": 1861,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle ifølge fabrikantens tekniske skema; dansk prisliste angiver 2.108 mm for denne variant (bredde med spejle)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "width_mirrors_mm",
+      "value": 2108,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabrikantens skema: 1.861 mm (2.108 mm con retrovisores)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "wheelbase_mm",
+      "value": 2766,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Akselafstand 'batalla' ifølge fabrikantens tekniske skema"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 2177,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt inkl. fører på 75 kg jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "tow_braked_kg",
+      "value": 1000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængervægt med bremser 12 % jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "'5 plazas' ifølge fabrikantens tekniske skema"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "turning_circle_m",
+      "value": 10.2,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Vendediameter mellem vægge for 286 hk ifølge fabrikantens skema; VZ 340 hk angives til 11,5 m"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabrikantens skema: 58 kWh = LFP, 77/82 kWh = NMC"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-endurance-286hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig CO2-ejerafgift jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "range_wltp_km",
+      "value": 532,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "consumption_mixed",
+      "value": 16.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "usable_kwh",
+      "value": 77,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Netto batterikapacitet jf. dansk prisliste (77/82 kWh)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "dc_peak_kw",
+      "value": 135,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. lynopladning jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "dc_10_80_min",
+      "value": 28,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC 10-80 % jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. AC (onboard charger) jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "trunk_l",
+      "value": 540,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "length_mm",
+      "value": 4644,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "height_mm",
+      "value": 1597,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "width_mm",
+      "value": 1861,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle ifølge fabrikantens tekniske skema; dansk prisliste angiver 2.108 mm for denne variant (bredde med spejle)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "width_mirrors_mm",
+      "value": 2108,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabrikantens skema: 1.861 mm (2.108 mm con retrovisores)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "wheelbase_mm",
+      "value": 2766,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Akselafstand 'batalla' ifølge fabrikantens tekniske skema"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 2250,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt inkl. fører på 75 kg jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "tow_braked_kg",
+      "value": 1000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængervægt med bremser 12 % jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "'5 plazas' ifølge fabrikantens tekniske skema"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "turning_circle_m",
+      "value": 10.2,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Vendediameter mellem vægge for 286 hk ifølge fabrikantens skema; VZ 340 hk angives til 11,5 m"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabrikantens skema: 58 kWh = LFP, 77/82 kWh = NMC"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-286hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig CO2-ejerafgift jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "range_wltp_km",
+      "value": 531,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "consumption_mixed",
+      "value": 16.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "usable_kwh",
+      "value": 77,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Netto batterikapacitet jf. dansk prisliste (77/82 kWh)"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "dc_peak_kw",
+      "value": 135,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. lynopladning jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "dc_10_80_min",
+      "value": 28,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC 10-80 % jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. AC (onboard charger) jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "trunk_l",
+      "value": 540,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "length_mm",
+      "value": 4644,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "height_mm",
+      "value": 1597,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "width_mm",
+      "value": 1861,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle ifølge fabrikantens tekniske skema; dansk prisliste angiver 2.108 mm for denne variant (bredde med spejle)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "width_mirrors_mm",
+      "value": 2108,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabrikantens skema: 1.861 mm (2.108 mm con retrovisores)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "wheelbase_mm",
+      "value": 2766,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Akselafstand 'batalla' ifølge fabrikantens tekniske skema"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 2250,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt inkl. fører på 75 kg jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "tow_braked_kg",
+      "value": 1000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængervægt med bremser 12 % jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "'5 plazas' ifølge fabrikantens tekniske skema"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "turning_circle_m",
+      "value": 10.2,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Vendediameter mellem vægge for 286 hk ifølge fabrikantens skema; VZ 340 hk angives til 11,5 m"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabrikantens skema: 58 kWh = LFP, 77/82 kWh = NMC"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-adrenaline-black-edition-286hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-prisliste",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig CO2-ejerafgift jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-190hk",
+      "facet_id": "trunk_l",
+      "value": 540,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-190hk",
+      "facet_id": "length_mm",
+      "value": 4644,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-190hk",
+      "facet_id": "height_mm",
+      "value": 1597,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-190hk",
+      "facet_id": "width_mm",
+      "value": 1861,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-190hk",
+      "facet_id": "width_mirrors_mm",
+      "value": 2108,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabrikantens skema: 1.861 mm (2.108 mm con retrovisores)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-190hk",
+      "facet_id": "wheelbase_mm",
+      "value": 2766,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Akselafstand 'batalla' ifølge fabrikantens tekniske skema"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-190hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 2096,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt inkl. fører på 75 kg jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-190hk",
+      "facet_id": "tow_braked_kg",
+      "value": 1000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængervægt med bremser 12 % jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-190hk",
+      "facet_id": "turning_circle_m",
+      "value": 10.2,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Vendediameter mellem vægge for 190 hk ifølge fabrikantens skema"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-190hk",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabrikantens skema: 58 kWh = LFP (cell-to-pack), 77/82 kWh = NMC"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-4x4-340hk",
+      "facet_id": "trunk_l",
+      "value": 540,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-4x4-340hk",
+      "facet_id": "length_mm",
+      "value": 4644,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-4x4-340hk",
+      "facet_id": "height_mm",
+      "value": 1597,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-4x4-340hk",
+      "facet_id": "width_mm",
+      "value": 1861,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle ifølge fabrikantens tekniske skema; dansk prisliste angiver 2.108 mm for denne variant (bredde med spejle)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-4x4-340hk",
+      "facet_id": "width_mirrors_mm",
+      "value": 2108,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabrikantens skema: 1.861 mm (2.108 mm con retrovisores)"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-4x4-340hk",
+      "facet_id": "wheelbase_mm",
+      "value": 2766,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Akselafstand 'batalla' ifølge fabrikantens tekniske skema"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-4x4-340hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 2268,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt inkl. fører på 75 kg jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-4x4-340hk",
+      "facet_id": "tow_braked_kg",
+      "value": 1800,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængervægt med bremser 12 % jf. dansk prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-4x4-340hk",
+      "facet_id": "turning_circle_m",
+      "value": 11.5,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Vendediameter mellem vægge for VZ 340 hk ifølge fabrikantens skema"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-4x4-340hk",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fabrikantens skema: 58 kWh = LFP, 77/82 kWh = NMC"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-286hk",
+      "facet_id": "trunk_l",
+      "value": 540,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum er identisk for alle Tavascan-varianter jf. dansk prisliste"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-286hk",
+      "facet_id": "length_mm",
+      "value": 4644,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Mål er identiske for alle Tavascan-varianter jf. dansk prisliste"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-286hk",
+      "facet_id": "height_mm",
+      "value": 1597,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-tekniske-data",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Mål er identiske for alle Tavascan-varianter jf. dansk prisliste"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-286hk",
+      "facet_id": "width_mm",
+      "value": 1861,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle; gælder hele Tavascan-modellen jf. fabrikantens tekniske skema"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "cupra-tavascan-basis-286hk",
+      "facet_id": "wheelbase_mm",
+      "value": 2766,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-cupra-tavascan-ficha",
+      "checked_at": "2026-12-02T14:39:03Z",
+      "tested_at": null,
+      "context": {
+        "note": "Akselafstand 'batalla' ifølge fabrikantens tekniske skema"
+      },
       "applicability": "model_level",
       "missing_reason": null
     }

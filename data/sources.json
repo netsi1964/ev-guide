@@ -1611,6 +1611,15 @@
     "scope": "Prisliste Cupra born: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift."
   },
   {
+    "source_id": "src-cupra-born-tekniske-data",
+    "url": "https://prislister.cupradanmark.dk/cupra%20born/tekniskedata",
+    "publisher": "CUPRA Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Tekniske data pr. CUPRA Born-variant: mål (l/b/h), bagagerumskapacitet, køreklar vægt, totalvægt, dækstørrelse. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-cupra-raval-prisliste",
     "url": "https://www.cupra.dk/prisliste/raval/",
     "publisher": "Cupra Danmark (Skandinavisk Motor Co.)",
@@ -1620,6 +1629,33 @@
     "scope": "Prisliste Cupra raval: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift."
   },
   {
+    "source_id": "src-cupra-raval-tekniske-data",
+    "url": "https://prislister.cupradanmark.dk/cupra%20raval/tekniskedata",
+    "publisher": "CUPRA Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Tekniske data pr. CUPRA Raval-variant: mål (l/b/h), bagagerumskapacitet, køreklar vægt, totalvægt, anhængervægt med/uden bremser. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-cupra-raval-web",
+    "url": "https://www.cupra.dk/prisliste/raval/",
+    "publisher": "CUPRA Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens prisside for CUPRA Raval: variantpriser, batteristørrelser og batterikemi (37 kWh LFP / 52 kWh NMC), ladeeffekt og rækkevidde. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-cupra-tavascan-ficha",
+    "url": "https://www.seat-cupra-mediacenter.es/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-tavascan/technical-data/Ficha%20te%CC%81cnica%20CUPRA%20Tavascan%2026.pdf",
+    "publisher": "CUPRA / SEAT S.A. (mediacenter)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Fabrikantens tekniske skema for CUPRA Tavascan 2026: mål 4.644/1.861 (2.108 med spejle)/1.597 mm, akselafstand 2.766 mm, 5 pladser, bagagerum 540 l, batterikemi (58 kWh LFP, 77/82 kWh NMC), vendediameter 10,2/11,5 m. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-cupra-tavascan-prisliste",
     "url": "https://www.cupra.dk/prisliste/tavascan/",
     "publisher": "Cupra Danmark (Skandinavisk Motor Co.)",
@@ -1627,6 +1663,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Prisliste Cupra tavascan: pris, rækkevidde, forbrug, ladeeffekter, ladetid, batteri, ejerafgift."
+  },
+  {
+    "source_id": "src-cupra-tavascan-tekniske-data",
+    "url": "https://prislister.cupradanmark.dk/cupra%20tavascan/tekniskedata",
+    "publisher": "CUPRA Danmark (Skandinavisk Motor Co. A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Tekniske data pr. CUPRA Tavascan-variant: mål (l/b/h), bagagerumskapacitet, køreklar vægt, totalvægt, anhængervægt med/uden bremser. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-dacia-spring-modelside",
