@@ -1,0 +1,637 @@
+{
+  "family": "skyworth-k",
+  "variants": [
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "market": "DK",
+      "brand": "Skyworth",
+      "model": "K",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Core 62,4 kWh 204 hk",
+      "battery_key": "62.4kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "market": "DK",
+      "brand": "Skyworth",
+      "model": "K",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Infinity 62,4 kWh 204 hk",
+      "battery_key": "62.4kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "skyworth-k-core-62-4kwh-list",
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "kind": "list",
+      "price_dkk": 219990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift ifølge Skyworth K-prislisten, gyldig fra 11.11.2026. Importøren oplyser på skyworth.dk, at prisen gælder så længe lager haves. Metalfarve (Blue Astral, Cosmic Grey, Eclipse Black) koster 10.000 kr. ekstra; Tech-pakke og Komfort-pakke 30.000 kr. og Lydpakke 5.000 kr. er tilvalg.",
+      "option_ids": [],
+      "valid_from": "2026-11-11",
+      "valid_until": null,
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z"
+    },
+    {
+      "offer_id": "skyworth-k-infinity-62-4kwh-list",
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "kind": "list",
+      "price_dkk": 249990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift ifølge Skyworth K-prislisten, gyldig fra 11.11.2026. Importøren oplyser på skyworth.dk, at prisen gælder så længe lager haves. Infinity inkluderer Tech-pakke, Komfort-pakke og Lydpakke som standard. Metalfarve (Blue Astral, Cosmic Grey, Eclipse Black) koster 10.000 kr. ekstra.",
+      "option_ids": [],
+      "valid_from": "2026-11-11",
+      "valid_until": null,
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "range_wltp_km",
+      "value": 380,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "consumption_mixed",
+      "value": 19,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 190 Wh/km (÷10) ifølge prislisten."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 280,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. DC-ladeeffekt ifølge prislisten (800V-system)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 11,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "10-80 % ved maks. 280 kW."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ombordlader (OBC) 11 kW; 0-100 % ca. 7 timer."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "trunk_l",
+      "value": 724,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerumsvolumen, bagsæder oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1141,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerumsvolumen, bagsæder lagt ned."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "length_mm",
+      "value": 4720,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "height_mm",
+      "value": 1696,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2800,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 1908,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten oplyser 'Bredde (inkl. sidespejle) 1908 mm'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 1935,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig grøn ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver 'Kapacitet 62,4 kWh' uden at skelne mellem brutto- og nettokapacitet."
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "seats",
+      "value": null,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "isofix_count",
+      "value": null,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten nævner ISOFIX-beslag på bagsædet, men ikke antal."
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "tow_braked_kg",
+      "value": null,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "tow_hitch_available",
+      "value": null,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "width_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kun bredde inkl. sidespejle er oplyst i prislisten."
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "skyworth-k-core-62-4kwh",
+      "facet_id": "battery_chemistry",
+      "value": null,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "range_wltp_km",
+      "value": 380,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "consumption_mixed",
+      "value": 19,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 190 Wh/km (÷10) ifølge prislisten."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 280,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Maks. DC-ladeeffekt ifølge prislisten (800V-system)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 11,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "10-80 % ved maks. 280 kW."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ombordlader (OBC) 11 kW; 0-100 % ca. 7 timer."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "trunk_l",
+      "value": 724,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerumsvolumen, bagsæder oppe."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1141,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerumsvolumen, bagsæder lagt ned."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "length_mm",
+      "value": 4720,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "height_mm",
+      "value": 1696,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2800,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "width_mirrors_mm",
+      "value": 1908,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten oplyser 'Bredde (inkl. sidespejle) 1908 mm'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 1935,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig grøn ejerafgift."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver 'Kapacitet 62,4 kWh' uden at skelne mellem brutto- og nettokapacitet."
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "seats",
+      "value": null,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "isofix_count",
+      "value": null,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten nævner ISOFIX-beslag på bagsædet, men ikke antal."
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "tow_braked_kg",
+      "value": null,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "tow_hitch_available",
+      "value": null,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "width_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kun bredde inkl. sidespejle er oplyst i prislisten."
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "skyworth-k-infinity-62-4kwh",
+      "facet_id": "battery_chemistry",
+      "value": null,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-skyworth-k-prisliste",
+      "checked_at": "2026-12-02T16:17:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    }
+  ]
+}

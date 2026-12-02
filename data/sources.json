@@ -3015,6 +3015,15 @@
     "scope": "Prisliste Škoda Peaq (priser for levering i 2027): pris, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 %, netto/brutto-batteri og ejerafgift pr. variant."
   },
   {
+    "source_id": "src-skyworth-k-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Skyworth_K.pdf",
+    "publisher": "Wismo North East A/S (Skyworth Danmark)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Officiel dansk prisliste for Skyworth K, gyldig fra 11.11.2026: varianterne Core og Infinity med priser (219.990 / 249.990 kr.), WLTP-rækkevidde 380 km, forbrug 190 Wh/km, batteri 62,4 kWh, ladeeffekt 280 kW DC / 11 kW AC, 10-80 % på 11 min., dimensioner, vægt og grøn ejerafgift 460 kr. Prislisten leveres af cars4ever.eu og indlejres på skyworth.dk/priser-og-specifikationer/. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-subaru-eoutback-spec",
     "url": "https://www.subaru.dk/modellerne/e-outback/specifikationer/",
     "publisher": "Subaru Danmark (Subaru Nordic AB)",
