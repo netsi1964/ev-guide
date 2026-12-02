@@ -2934,6 +2934,15 @@
     "scope": "Tekniske data for MINI Countryman E/SE ALL4: effekt, WLTP-forbrug og -rækkevidde, batterikapacitet, AC/DC-ladeeffekt og -tider, dimensioner, vægt, bagagerum og trækvægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-mobilsiden-omoda-5ev",
+    "url": "https://mobilsiden.dk/elbilmatch/omoda/5-ev/",
+    "publisher": "Mobilsiden.dk (NewsOnline Group ApS)",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk bilspec-database for Omoda 5 EV: mål (4545/1830/1588 mm, akselafstand 2630 mm), køreklar vægt 1860 kg, bagagerum 442/1149 l, Isofix 2, træk 750 kg, batteri 58,9 kWh (LFP), 11 kW AC / 130 kW DC, 430 km WLTP, 5/5 Euro NCAP samt Mobilsidens egne rækkeviddeberegninger (sommer/vinter). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-nio-el6-modelpage",
     "url": "https://www.nio.dk/modeller/el6",
     "publisher": "NIO Danmark (Nic. Christiansen Gruppen)",
@@ -3013,6 +3022,24 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Micra tekniske data, mål og specifikationer 2025: dimensioner, venderadius, bagagerum, træk, ladeeffekt."
+  },
+  {
+    "source_id": "src-omoda-5ev-model",
+    "url": "https://www.omoda.dk/modeller/omoda-5-ev",
+    "publisher": "OMODA Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens modelside for nye OMODA 5 EV: 430 km rækkevidde, 34 min DC 10-80 %, 171 km/t, 7,2 s 0-100, 288 Nm, 211 hk, 61 kWh batteri, 5 sæder, 750 kg anhængervægt (med/uden bremser), lancering 2. januar 2027. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-omoda-prisliste",
+    "url": "https://www.omoda.dk/modeller/omoda-5-ev/prisliste",
+    "publisher": "OMODA Danmark (CDK Mobilitet A/S / Nic. Christiansen Gruppen)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for nye OMODA 5 EV: udstyrsniveauerne Comfort og Premium med frapriser inkl. moms, forbrug 159 Wh/km, ladeeffekt 11/130 kW, ladetid 7 t AC 0-100 % / 34 min DC 10-80 %, 5 sæder, årlig ejerafgift 920 kr. og modelrækkevidde 'op til 430 km'. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-opel-frontera-page",

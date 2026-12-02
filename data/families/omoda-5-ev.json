@@ -14,6 +14,20 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "market": "DK",
+      "brand": "Omoda",
+      "model": "5 EV",
+      "generation": "2027",
+      "model_year": 2027,
+      "trim": "Comfort 60.9 kWh 211 hk",
+      "battery_key": "60.9kwh",
+      "drivetrain": "fwd",
+      "order_status": "announced",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -29,6 +43,19 @@
       "valid_until": null,
       "source_id": "src-bilmo-omoda-5-ev",
       "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "omoda-5-ev-comfort-60-9kwh-list",
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "kind": "list",
+      "price_dkk": 219900,
+      "delivery_dkk": null,
+      "conditions": "Vejledende frapris inkl. moms og registreringsafgift ifølge OMODA Danmarks prisliste ('Ny OMODA 5 prisliste'). Bilen lanceres 2. januar 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-omoda-prisliste",
+      "checked_at": "2026-12-02T16:51:00Z"
     }
   ],
   "observations": [
@@ -150,6 +177,435 @@
       "checked_at": "2026-12-01T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "range_wltp_km",
+      "value": 430,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-omoda-prisliste",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Importøren angiver 'op til 430 km'; gælder modellen, ikke den enkelte udstyrsvariant."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "consumption_mixed",
+      "value": 15.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-omoda-prisliste",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Importøren angiver 159 Wh/km for denne variant; omregnet 159 Wh/km ÷ 10 = 15,9 kWh/100 km."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 130,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-omoda-prisliste",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-omoda-prisliste",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 34,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-omoda-prisliste",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Importøren: DC 10-80 % ca. 34 min. (AC 0-100 % angives til 7 timer og er ikke lagt ind, da det ikke er 10-80 %)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-omoda-prisliste",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-omoda-prisliste",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Importøren angiver 'Årlig ejerafgift 920 kr.' for varianten; 920/2 = 460 kr. pr. halvår."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 750,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-omoda-5ev-model",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Importøren: 750 kg på krogen med eller uden bremser."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-omoda-5ev-model",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Importøren: bilen kan leveres med træk eller få det eftermonteret."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden angiver '58,9 kWh (LFP)'. Importøren oplyser ikke batterikemi."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "length_mm",
+      "value": 4545,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Fra dansk spec-database (aggregator)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "width_mm",
+      "value": 1830,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bredde uden spejle ifølge dansk spec-database (aggregator)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "height_mm",
+      "value": 1588,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Fra dansk spec-database (aggregator)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2630,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Fra dansk spec-database (aggregator)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 1860,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Køreklar vægt ifølge dansk spec-database (aggregator)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "trunk_l",
+      "value": 442,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bagagerum med sæder oppe ifølge dansk spec-database (aggregator); VDA ikke angivet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1149,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Maks. bagagerum ifølge dansk spec-database (aggregator)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-comfort-60-9kwh",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Fra dansk spec-database (aggregator)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-61-kwh-premium",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-omoda-prisliste",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Importøren angiver 'Årlig ejerafgift 920 kr.' for varianten; 920/2 = 460 kr. pr. halvår."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-61-kwh-premium",
+      "facet_id": "tow_hitch_available",
+      "value": true,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-omoda-5ev-model",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Importøren: bilen kan leveres med træk eller få det eftermonteret."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-61-kwh-premium",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Kilden angiver '58,9 kWh (LFP)'. Importøren oplyser ikke batterikemi."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-61-kwh-premium",
+      "facet_id": "length_mm",
+      "value": 4545,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Fra dansk spec-database (aggregator)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-61-kwh-premium",
+      "facet_id": "width_mm",
+      "value": 1830,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bredde uden spejle ifølge dansk spec-database (aggregator)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-61-kwh-premium",
+      "facet_id": "height_mm",
+      "value": 1588,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Fra dansk spec-database (aggregator)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-61-kwh-premium",
+      "facet_id": "wheelbase_mm",
+      "value": 2630,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Fra dansk spec-database (aggregator)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-61-kwh-premium",
+      "facet_id": "kerb_weight_kg",
+      "value": 1860,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Køreklar vægt ifølge dansk spec-database (aggregator)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "omoda-5-ev-61-kwh-premium",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-mobilsiden-omoda-5ev",
+      "checked_at": "2026-12-02T16:51:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Fra dansk spec-database (aggregator)."
+      },
       "applicability": "model_level",
       "missing_reason": null
     }
