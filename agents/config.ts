@@ -13,13 +13,15 @@ const env = (name: string, fallback?: string) => process.env[name]?.trim() || fa
 
 /** Navnet, nøglen gemmes under i macOS' nøglering (se `npm run agents:key`). */
 export const KEYCHAIN_SERVICE = env('AGENT_KEYCHAIN_SERVICE', 'ev-guide-openrouter')!;
+/** Valgfri konto i nøgleringen (fx når nøglen deles med et andet projekt). */
+export const KEYCHAIN_ACCOUNT = env('AGENT_KEYCHAIN_ACCOUNT');
 
 /** OpenRouter-nøglen: fra miljøet/agents/.env, ellers fra macOS' nøglering. Den skrives aldrig til disk eller log. */
 function apiKey(): string | undefined {
   const fromEnv = env('OPENROUTER_API_KEY');
   if (fromEnv || process.platform !== 'darwin') return fromEnv;
   try {
-    return execFileSync('security', ['find-generic-password', '-s', KEYCHAIN_SERVICE, '-w'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim() || undefined;
+    return execFileSync('security', ['find-generic-password', '-s', KEYCHAIN_SERVICE, ...(KEYCHAIN_ACCOUNT ? ['-a', KEYCHAIN_ACCOUNT] : []), '-w'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim() || undefined;
   } catch {
     return undefined;
   }
