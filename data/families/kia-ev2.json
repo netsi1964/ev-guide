@@ -1740,6 +1740,111 @@
       "context": {},
       "applicability": "exact",
       "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev2-access-standard-range-42-2kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev2-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (LFP)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev2-prestige-standard-range-42-2kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev2-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (LFP)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev2-prestige-long-range-61kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev2-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (NCM)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev2-upgrade-standard-range-42-2kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev2-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (LFP)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev2-upgrade-long-range-61kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev2-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (NCM)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev2-gt-line-long-range-61kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev2-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (NCM)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev2-black-line-long-range-61kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev2-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (NCM)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }

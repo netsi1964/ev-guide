@@ -2079,6 +2079,15 @@
     "scope": "Prisliste EV2 (udskrevet 2026-11-30, modelår 2027): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
   },
   {
+    "source_id": "src-kia-ev2-spec",
+    "url": "https://api.kiaonline.dk/dokumenter/ev2-specifikationer.pdf",
+    "publisher": "Kia Import Danmark A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Tekniske specifikationer for EV2: mål, egenvægt, bagagerum, påhængsvægt, batteristørrelse og batteritype pr. variant. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-kia-ev2-specifikationer",
     "url": "https://api.kiaonline.dk/dokumenter/ev2-specifikationer.pdf",
     "publisher": "Kia Import Danmark",
@@ -2097,6 +2106,15 @@
     "scope": "Prisliste EV3 (udskrevet 2026-11-30, modelår 2027): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
   },
   {
+    "source_id": "src-kia-ev3-spec",
+    "url": "https://api.kiaonline.dk/dokumenter/ev3-specifikationer.pdf",
+    "publisher": "Kia Import Danmark A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Tekniske specifikationer for EV3: mål, egenvægt, bagagerum, påhængsvægt, batteristørrelse og batteritype pr. variant. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-kia-ev3-specifikationer",
     "url": "https://api.kiaonline.dk/dokumenter/ev3-specifikationer.pdf",
     "publisher": "Kia Import Danmark",
@@ -2106,6 +2124,24 @@
     "scope": "Tekniske specifikationer EV3: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
   },
   {
+    "source_id": "src-kia-ev4-fastback-prisliste",
+    "url": "https://api.kiaonline.dk/dokumenter/ev4-fastback-priser.pdf",
+    "publisher": "Kia Import Danmark A/S",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for EV4 Fastback, modelår 2027, udskrevet 02-11-2026: udstyrsvarianter, priser, WLTP-rækkevidde, forbrug, AC/DC-ladning, halvårlig CO2-afgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-kia-ev4-fastback-spec",
+    "url": "https://api.kiaonline.dk/dokumenter/ev4-fastback-specifikationer.pdf",
+    "publisher": "Kia Import Danmark A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Tekniske specifikationer for EV4 Fastback: mål, egenvægt, bagagerum, påhængsvægt, batteristørrelse og batteritype. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-kia-ev4-prisliste",
     "url": "https://api.kiaonline.dk/dokumenter/ev4-priser.pdf",
     "publisher": "Kia Import Danmark",
@@ -2113,6 +2149,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-30",
     "scope": "Prisliste EV4 (udskrevet 2026-11-30, modelår 2027): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-ev4-spec",
+    "url": "https://api.kiaonline.dk/dokumenter/ev4-specifikationer.pdf",
+    "publisher": "Kia Import Danmark A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Tekniske specifikationer for EV4: mål, egenvægt, bagagerum, påhængsvægt, batteristørrelse og batteritype pr. variant. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-kia-ev4-specifikationer",
@@ -2133,6 +2178,15 @@
     "scope": "Prisliste EV5 (udskrevet 2026-11-30, modelår 2027): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
   },
   {
+    "source_id": "src-kia-ev5-spec",
+    "url": "https://api.kiaonline.dk/dokumenter/ev5-specifikationer.pdf",
+    "publisher": "Kia Import Danmark A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Tekniske specifikationer for EV5: mål, egenvægt, bagagerum, påhængsvægt, batteristørrelse og batteritype pr. variant. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-kia-ev5-specifikationer",
     "url": "https://api.kiaonline.dk/dokumenter/ev5-specifikationer.pdf",
     "publisher": "Kia Import Danmark",
@@ -2151,6 +2205,15 @@
     "scope": "Prisliste EV6 (udskrevet 2026-11-30, modelår 2027): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
   },
   {
+    "source_id": "src-kia-ev6-spec",
+    "url": "https://api.kiaonline.dk/dokumenter/ev6-specifikationer.pdf",
+    "publisher": "Kia Import Danmark A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Tekniske specifikationer for EV6: mål, egenvægt, bagagerum, påhængsvægt, batteristørrelse og batteritype pr. variant. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-kia-ev6-specifikationer",
     "url": "https://api.kiaonline.dk/dokumenter/ev6-specifikationer.pdf",
     "publisher": "Kia Import Danmark",
@@ -2167,6 +2230,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-30",
     "scope": "Prisliste EV9 (udskrevet 2026-11-30, modelår 2026): pris inkl. levering, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 % og ejerafgift pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-ev9-spec",
+    "url": "https://api.kiaonline.dk/dokumenter/ev9-specifikationer.pdf",
+    "publisher": "Kia Import Danmark A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Tekniske specifikationer for EV9: mål, egenvægt, bagagerum, påhængsvægt, batteristørrelse og batteritype pr. variant. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-kia-ev9-specifikationer",
@@ -2194,6 +2266,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-30",
     "scope": "Tekniske specifikationer PV5 Passenger: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-kia-pv5-spec",
+    "url": "https://api.kiaonline.dk/dokumenter/pv5-passenger-specifikationer.pdf",
+    "publisher": "Kia Import Danmark A/S",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Tekniske specifikationer for PV5 Passenger: mål, egenvægt, bagagerum, påhængsvægt, batteristørrelse og batteritype pr. variant. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-leapmotor-b03x",

@@ -98,6 +98,20 @@
       "order_status": "unknown",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "market": "DK",
+      "brand": "Kia",
+      "model": "EV5",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Access Standard Range 60.3 kWh 156 hk",
+      "battery_key": "60.3kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -191,6 +205,19 @@
       "valid_until": "2026-12-31",
       "source_id": "src-kia-ev5-prisliste",
       "checked_at": "2026-11-30T12:00:00Z"
+    },
+    {
+      "offer_id": "kia-ev5-access-standard-range-60-3kwh-list",
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "kind": "list",
+      "price_dkk": 299999,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift samt leveringsomkostninger (4.680 kr.). Prisliste for modelår 2027 dateret 02-12-2026, gælder ved levering i 2026. Rækkevidde for Standard Range er foreløbig, da varianten afventer homologering.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-kia-ev5-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z"
     }
   ],
   "observations": [
@@ -1725,6 +1752,341 @@
       "tested_at": null,
       "context": {},
       "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "range_wltp_km",
+      "value": 366,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Ifølge Kias prisliste foreløbig rækkevidde, da batterivarianten afventer homologering."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "consumption_mixed",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 120,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "length_mm",
+      "value": 4610,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "width_mm",
+      "value": 1875,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "height_mm",
+      "value": 1680,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2750,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "ground_clearance_mm",
+      "value": 167,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 1894,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "trunk_l",
+      "value": 566,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1650,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (NCM)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-standard-range-60-3kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig CO2-afgift ifølge prislisten."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-access-long-range-81-4kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (NCM)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-prestige-long-range-81-4kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (NCM)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-upgrade-long-range-81-4kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (NCM)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-upgrade-long-range-performance-81-4kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (NCM)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-gt-line-long-range-81-4kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (NCM)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-gt-line-long-range-performance-81-4kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (NCM)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "kia-ev5-gt-long-range-performance-81-4kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-kia-ev5-spec",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver Lithium-Ion Polymer (NCM)."
+      },
+      "applicability": "exact",
       "missing_reason": null
     }
   ]
