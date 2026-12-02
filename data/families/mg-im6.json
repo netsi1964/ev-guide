@@ -496,6 +496,38 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "mg-im6-100-awd-performance-100kwh",
+      "facet_id": "turning_circle_m",
+      "value": 10.18,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-mg-im6-page",
+      "checked_at": "2026-12-02T16:24:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentdata",
+        "note": "Importøren angiver vendediameter på 10,18 m (firehjulsstyring)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mg-im6-100-long-range-100kwh",
+      "facet_id": "turning_circle_m",
+      "value": 10.18,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-mg-im6-page",
+      "checked_at": "2026-12-02T16:24:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "Producentdata",
+        "note": "Importøren angiver vendediameter på 10,18 m (firehjulsstyring)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

@@ -1764,6 +1764,15 @@
     "scope": "Officiel dansk prisliste 'DS No. 8', gyldig fra 02.11.2026: priser pr. variant (Pallas/Étoile), WLTP-rækkevidde og -forbrug, grøn ejerafgift, batterikapacitet, ladeeffekter og ladetider, mål, vægte, bagagerumsvolumener, anhængervægte, udstyr og optioner. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-elbiil-mg",
+    "url": "https://elbiil.dk/elbiler/mg",
+    "publisher": "elbiil.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk elbil-database: alle 17 MG-varianter med nypris, rækkevidde, lynladning, effektivitet, bagage, træk og antal sæder. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-euroncap",
     "url": "https://www.euroncap.com/assessments/",
     "publisher": "Euro NCAP",
@@ -1798,6 +1807,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-12-02",
     "scope": "FDMs prøvekørsel af DS No.8 Étoile, offentliggjort 04.12.2025: WLTP 712 km, AC/DC 11/160 kW, maks. 180 kW/245 hk, bagagerum 620 l, anhængervægt 1.200 kg, pris 535.000 kr. (daværende prisniveau), 2 års fabriksgaranti med serviceaktiveret forlængelse til 8 år/160.000 km. Ingen målte vinter- eller motorvejsværdier. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-fdm-mg4-er",
+    "url": "https://fdm.dk/tests/biltest/mg-4-extended-range-laengere-tur-med-drillende-assistenter",
+    "publisher": "FDM",
+    "kind": "independent_test",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "FDMs biltest af MG 4 Extended Range (19. januar 2024): målt rækkevidde 415 km ved 20 grader og 345 km ved 0 grader ved 110 km/t, lynladning 155 km/15 min og 270 km/30 min, bagagerum 385 l. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-fiat-grande-panda-model",
@@ -2673,6 +2691,15 @@
     "scope": "Dansk prisliste 'GLC electric MY807' dateret 09.06.2026: GLC 250, 300 4MATIC og 400 4MATIC electric, kW/hk, Nm, rækkevidde, Wh/km, ejerafgift, pris. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-mg-cyberster-page",
+    "url": "https://www.mgmotors.dk/biler/mg-cyberster",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens modelside for MG Cyberster: 'Fra 499.999 kr.', WLTP-rækkevidde 443-507 km, forbrug 167-191 Wh/km, DC 144 kW / 10-80 % 38 min, AC 11 kW, grøn ejerafgift 460 kr./halvår. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-mg-cyberster-prisliste",
     "url": "https://api.mgmotors.dk/dokumenter/mg-cyberster-priser.pdf",
     "publisher": "MG Motor Danmark",
@@ -2689,6 +2716,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-30",
     "scope": "Tekniske specifikationer Cyberster: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-im5-page",
+    "url": "https://www.mgmotors.dk/biler/mg-im5",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens modelside for MG IM5: 'Fra 389.999 kr.', WLTP 575-710 km, forbrug 160-186 Wh/km, DC 396 kW / 10-80 % 17 min, AC 11 kW, grøn ejerafgift 460 kr./halvår, 800 V, firehjulsstyring. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-mg-im5-prisliste",
@@ -2709,6 +2745,15 @@
     "scope": "Tekniske specifikationer IM5: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
   },
   {
+    "source_id": "src-mg-im6-page",
+    "url": "https://www.mgmotors.dk/biler/mg-im6",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens modelside for MG IM6: 'Fra 399.999 kr.', WLTP 505-625 km, forbrug 182-234 Wh/km, DC 396 kW / 10-80 % 17 min, AC 11 kW, 665 l bagagerum, 32 l frunk, vendediameter 10,18 m, grøn ejerafgift 460 kr./halvår. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-mg-im6-prisliste",
     "url": "https://api.mgmotors.dk/dokumenter/mg-im6-priser.pdf",
     "publisher": "MG Motor Danmark",
@@ -2725,6 +2770,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-30",
     "scope": "Tekniske specifikationer IM6: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-mg4-ev-page",
+    "url": "https://www.mgmotors.dk/biler/mg4-ev",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens modelside for MG4 EV: 'Fra 219.999 kr.', WLTP 405-545 km, forbrug 161-190 Wh/km, DC 140-154 kW / 10-80 % 25-40 min, AC 11 kW, 388 l/1.164 l bagagerum, baghjulstræk, 50:50 vægtfordeling, grøn ejerafgift 460 kr./halvår. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-mg-mg4-ev-prisliste",
@@ -2745,6 +2799,15 @@
     "scope": "Tekniske specifikationer MG4 EV: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
   },
   {
+    "source_id": "src-mg-mg4-ev-urban-page",
+    "url": "https://www.mgmotors.dk/biler/mg4-ev-urban",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens modelside for MG4 EV Urban: 'Fra 174.999 kr.', WLTP 325-416 km, forbrug 153-155 Wh/km, DC 82-87 kW / 10-80 % 28-30 min, AC 11 kW, 1.364 l bagagerum med sæderne nede, forhjulstræk, grøn ejerafgift 460 kr./halvår. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-mg-mg4-ev-urban-prisliste",
     "url": "https://api.mgmotors.dk/dokumenter/mg4-ev-urban-priser.pdf",
     "publisher": "MG Motor Danmark",
@@ -2763,6 +2826,15 @@
     "scope": "Tekniske specifikationer MG4 EV Urban: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
   },
   {
+    "source_id": "src-mg-mgs5-ev-page",
+    "url": "https://www.mgmotors.dk/biler/mgs5-ev",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens modelside for MGS5 EV: 'Fra 199.999 kr.', WLTP 340-480 km, forbrug 155-166 Wh/km, DC 120-139 kW / 10-80 % 24-28 min, AC 3,6-11 kW, 453 l/1.441 l bagagerum, baghjulstræk, grøn ejerafgift 460 kr./halvår. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-mg-mgs5-ev-prisliste",
     "url": "https://api.mgmotors.dk/dokumenter/mgs5-ev-priser.pdf",
     "publisher": "MG Motor Danmark",
@@ -2779,6 +2851,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-30",
     "scope": "Tekniske specifikationer MGS5 EV: drivaksel, vægt, anhængervægt, mål, bagagerum og batteritype pr. udstyrsvariant."
+  },
+  {
+    "source_id": "src-mg-mgs6-ev-page",
+    "url": "https://www.mgmotors.dk/biler/mgs6-ev",
+    "publisher": "MG Motor Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens modelside for MGS6 EV: 'Fra 299.999 kr.', WLTP 485-530 km, forbrug 166-181 Wh/km, DC 144 kW / 10-80 % 38 min, AC 11 kW, 674 l/1.910 l bagagerum, 124 l frunk, både RWD- og AWD-varianter, grøn ejerafgift 460 kr./halvår. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-mg-mgs6-ev-prisliste",

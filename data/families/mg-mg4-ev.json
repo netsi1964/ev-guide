@@ -781,6 +781,25 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "mg-mg4-ev-premium-extended-range-77kwh",
+      "facet_id": "range_winter_km",
+      "value": 345,
+      "unit": "km",
+      "evidence_kind": "independent",
+      "source_id": "src-fdm-mg4-er",
+      "checked_at": "2026-12-02T16:24:00Z",
+      "tested_at": "2024-01-19",
+      "context": {
+        "method": "FDM rækkeviddemåling",
+        "temperature_c": 0,
+        "speed_kmh": 110,
+        "measured_at": "battery",
+        "note": "FDM målte 415 km ved 20 grader og 345 km ved 0 grader ved 110 km/t på motorvej. FDM's testbil hed 'MG 4 Trophy Extended Range', 245 hk, 74 kWh netto – samme drivlinje som Premium Extended Range 77 kWh 245 hk."
+      },
+      "applicability": "equivalent",
+      "missing_reason": null
     }
   ]
 }
