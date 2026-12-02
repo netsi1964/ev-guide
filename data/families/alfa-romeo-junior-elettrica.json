@@ -28,6 +28,20 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "market": "DK",
+      "brand": "Alfa Romeo",
+      "model": "Junior Elettrica",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Veloce 54 kWh 280 hk",
+      "battery_key": "54kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -56,6 +70,19 @@
       "valid_until": null,
       "source_id": "src-bilmo-alfa-romeo-junior-elettrica",
       "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "alfa-romeo-junior-elettrica-54-kwh-veloce-list",
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "kind": "list",
+      "price_dkk": 324990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift ifølge den officielle Alfa Romeo Junior-prisliste gyldig fra 17.06.2026. Ifølge prislisten gælder priserne ved levering i indeværende år. Grøn ejerafgift 420 kr./halvår.",
+      "option_ids": [],
+      "valid_from": "2026-06-17",
+      "valid_until": null,
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z"
     }
   ],
   "observations": [
@@ -231,6 +258,557 @@
       "checked_at": "2026-12-01T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "length_mm",
+      "value": 4173,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "width_mm",
+      "value": 1781,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bredde ekskl. sidespejle."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "height_mm",
+      "value": 1532,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "wheelbase_mm",
+      "value": 2562,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "width_mirrors_mm",
+      "value": 1981,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bredde inkl. sidespejle."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "kerb_weight_kg",
+      "value": 1545,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Køreklar vægt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "tow_braked_kg",
+      "value": 0,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Maks. anhængervægt med bremser oplyst til 0 kg."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "tow_hitch_available",
+      "value": false,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Ingen anhængervægt oplyst (0 kg)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-core",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Grøn ejerafgift, halvårlig."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "consumption_mixed",
+      "value": 15.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Kilden angiver 152 Wh/km; omregnet til 15,2 kWh/100 km (Wh/km ÷ 10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Oplyst som 'Ladetid DC 100 kW'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "OBC 11 kW, 3 faser."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "length_mm",
+      "value": 4173,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "width_mm",
+      "value": 1781,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bredde ekskl. sidespejle."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "height_mm",
+      "value": 1532,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "wheelbase_mm",
+      "value": 2562,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "width_mirrors_mm",
+      "value": 1981,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bredde inkl. sidespejle."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "kerb_weight_kg",
+      "value": 1545,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Køreklar vægt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "tow_braked_kg",
+      "value": 0,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Maks. anhængervægt med bremser oplyst til 0 kg."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "tow_hitch_available",
+      "value": false,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Ingen anhængervægt oplyst (0 kg)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-speciale",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Grøn ejerafgift, halvårlig."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "facet_id": "range_wltp_km",
+      "value": 315,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "facet_id": "consumption_mixed",
+      "value": 19,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Kilden angiver 190 Wh/km; omregnet til 19 kWh/100 km (Wh/km ÷ 10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Oplyst som 'Ladetid DC 100 kW'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "OBC 11 kW, 3 faser."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "facet_id": "length_mm",
+      "value": 4173,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "facet_id": "width_mm",
+      "value": 1781,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bredde ekskl. sidespejle."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "facet_id": "height_mm",
+      "value": 1505,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Sænket undervogn (25 mm) på Veloce."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "facet_id": "wheelbase_mm",
+      "value": 2562,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "facet_id": "width_mirrors_mm",
+      "value": 1981,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bredde inkl. sidespejle."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "facet_id": "kerb_weight_kg",
+      "value": 1560,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Køreklar vægt."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "facet_id": "tow_braked_kg",
+      "value": 0,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Maks. anhængervægt med bremser oplyst til 0 kg."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "facet_id": "tow_hitch_available",
+      "value": false,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Ingen anhængervægt oplyst (0 kg)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "facet_id": "tax_half_year_dkk",
+      "value": 420,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Grøn ejerafgift, halvårlig."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "alfa-romeo-junior-elettrica-54-kwh-veloce",
+      "facet_id": "trunk_l",
+      "value": 400,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-alfa-romeo-junior-features",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Oplyst som 'kapacitet på 400 liter'; gælder Junior generelt."
+      },
       "applicability": "model_level",
       "missing_reason": null
     }

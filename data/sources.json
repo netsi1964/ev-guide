@@ -9,6 +9,24 @@
     "scope": "ADAC-test 29.05.2026 af Suzuki e Vitara eAxle 61 kWh 2WD: fabriksdatatabel (mål 4.275 × 1.800 × 1.635 mm, vægt 1.835 kg, WLTP-forbrug 15,1 kWh/100 km, bagagerum 238/310 l og 1.052 l), ADAC-målinger (testforbrug 18,8 kWh/100 km, rækkevidde 340 km, venderadius 11,2 m, bredde med spejle 2,03 m, ladetid 10-80 % i 41 min). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-alfa-romeo-junior-features",
+    "url": "https://www.alfaromeo.dk/modeller/junior-elettrica/features",
+    "publisher": "Alfa Romeo Danmark (Wismo Automotive A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens features-/specifikationsside for Junior Elettrica: elmotorer 156 hk og 280 hk, rækkevidde op til 410 km (Core/Speciale), DC 100 kW 20–80 % på 27 min, AC 11 kW 0–100 % på 5 t 45 min, bagagerum 400 l. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-alfa-romeo-junior-prisliste",
+    "url": "https://www.uggerhoej.dk/wp-content/uploads/2026/06/Alfa_Romeo_Junior.pdf",
+    "publisher": "Alfa Romeo Danmark / Stellantis – officiel prisliste hostet af Alfa Romeo Studio Uggerhøj, Aarhus",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Officiel dansk prisliste for Alfa Romeo Junior, gyldig fra 17.06.2026: priser pr. variant (Core 224.990, Speciale 244.990, Veloce 324.990), udstyr, farver, tekniske specifikationer (54 kWh batteri, WLTP-rækkevidde 409/315 km, forbrug 152/190 Wh/km, DC 100 kW, AC 11 kW, mål, vægt, grøn ejerafgift 460/420 kr., anhængervægt 0 kg). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-bilmagasinet-evitara",
     "url": "https://bilmagasinet.dk/suzuki/evitara",
     "publisher": "Bil Magasinet (Bonnier Publications)",
