@@ -547,6 +547,66 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g6-rwd-long-range",
+      "facet_id": "width_mm",
+      "value": 1920,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-xpeng-g6-model",
+      "checked_at": "2026-12-02T14:07:56Z",
+      "tested_at": null,
+      "context": {
+        "method": "importer spec"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g6-rwd-long-range",
+      "facet_id": "wheelbase_mm",
+      "value": 2890,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-xpeng-g6-model",
+      "checked_at": "2026-12-02T14:07:56Z",
+      "tested_at": null,
+      "context": {
+        "method": "importer spec"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g6-rwd-long-range",
+      "facet_id": "trunk_l",
+      "value": 571,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-xpeng-g6-model",
+      "checked_at": "2026-12-02T14:07:56Z",
+      "tested_at": null,
+      "context": {
+        "method": "importer spec"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "xpeng-g6-rwd-long-range",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1374,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-xpeng-g6-model",
+      "checked_at": "2026-12-02T14:07:56Z",
+      "tested_at": null,
+      "context": {
+        "method": "importer spec"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

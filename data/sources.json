@@ -2448,6 +2448,15 @@
     "scope": "Modelfotos under fri licens (CC BY, CC BY-SA, CC0 eller public domain). Fotograf, licens og filside angives pr. billede under Fotokreditering. Fotos er på modelniveau og mærkes illustrative."
   },
   {
+    "source_id": "src-xpeng-g6-model",
+    "url": "https://www.xpeng.com/dk/model/g6",
+    "publisher": "XPENG Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Importørens G6-modelside: specifikationstabel 'XPENG NEW G6' med akselafstand 2890 mm, mål 4758×1920×1650 mm, antal sæder 5, egenvægt, bagagerum 571 L / 1374 L, DC-effekt 451 kW og WLTP 535(R18)/525(R20) km for RWD Long Range / AWD Performance. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-xpeng-g6-prisliste",
     "url": "https://s-cdn.xpeng.com/commoncms/prod/2025-12-05/4567c77317fb4f9bb6ded77c08ab7be2.pdf",
     "publisher": "Xpeng Danmark",
