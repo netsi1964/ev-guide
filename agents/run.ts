@@ -31,6 +31,8 @@ const { values: args } = parseArgs({
     brand: { type: 'string', multiple: true },
     'max-brands': { type: 'string' },
     'all-brands': { type: 'boolean', default: false },
+    resume: { type: 'boolean', default: false },
+    'resume-hours': { type: 'string', default: '24' },
     push: { type: 'boolean', default: false },
     images: { type: 'boolean', default: false },
     videos: { type: 'boolean', default: false },
@@ -155,6 +157,20 @@ function inbox(brand: string): string {
 const inboxBrands = () =>
   existsSync(join(AGENTS_DIR, 'inbox')) ? readdirSync(join(AGENTS_DIR, 'inbox')).filter((d) => readdirSync(join(AGENTS_DIR, 'inbox', d)).some((f) => f.endsWith('.pdf'))) : [];
 
+/**
+ * --resume (og --resume-hours, standard 24): spring mærker over, der er kørt færdigt inden for de seneste timer (standard 24), så en
+ * afbrudt eller genstartet kørsel ikke betaler for det samme arbejde igen. Mærker, der fejlede (validering eller
+ * fejl undervejs), tages med igen; «intet JSON i svaret» tæller som færdigt.
+ */
+function recentlyDone(state: ReturnType<typeof loadState>, brand: string) {
+  if (!args.resume) return false;
+  const e = state.brands[brand];
+  if (!e?.last) return false;
+  const hours = Number(args['resume-hours']) || 24;
+  const fresh = Date.now() - Date.parse(e.last) < hours * 3600_000;
+  return fresh && (!e.note || e.note === 'intet JSON i svaret');
+}
+
 async function dataRound(budget: Budget, state: ReturnType<typeof loadState>): Promise<number> {
   const max = args['max-brands'] ? Number(args['max-brands']) : args['all-brands'] ? Infinity : 3;
   const known = [...new Set(loadCatalog().variants.map((v: any) => v.brand).concat(brandsWithGaps().map((b) => b.brand)))];
@@ -165,6 +181,7 @@ async function dataRound(budget: Budget, state: ReturnType<typeof loadState>): P
       ? fromInbox
       : [...new Set([...brandsWithGaps().map((b) => b.brand), ...(args['all-brands'] ? known.sort((a, b) => a.localeCompare(b, 'da')) : [])])]
           .filter((b) => !exhausted(state, 'brands', b))
+          .filter((b) => !recentlyDone(state, b))
           .slice(0, max);
   let added = 0;
   for (const brand of brands) {
@@ -178,6 +195,7 @@ async function dataRound(budget: Budget, state: ReturnType<typeof loadState>): P
       writeFileSync(join(dir, 'answer.md'), raw);
       log(`  indsamler: ${families.length} familier, ${families.reduce((n, f) => n + (f.variants?.length ?? 0), 0)} varianter`);
       if (!families.length) {
+        statusRow(brand, budget, 0, 0, 'intet JSON i svaret');
         record(state, 'brands', brand, 0, 'intet JSON i svaret');
         continue;
       }
@@ -299,7 +317,12 @@ async function main() {
   if (args.plan) {
     const state = loadState();
     console.log('Mærker med manglende modeller (flest høj prioritet først):');
-    for (const b of brandsWithGaps()) console.log(`  ${exhausted(state, 'brands', b.brand) ? '(udtømt) ' : ''}${b.brand}: ${b.missing.map((m) => m.model).join(', ')}`);
+    for (const b of brandsWithGaps()) console.log(`  ${exhausted(state, 'brands', b.brand) ? '(udtømt) ' : recentlyDone(state, b.brand) ? '(springes over: --resume) ' : ''}${b.brand}: ${b.missing.map((m) => m.model).join(', ')}`);
+    if (args['all-brands']) {
+      const known = [...new Set(loadCatalog().variants.map((v: any) => v.brand).concat(brandsWithGaps().map((b) => b.brand)))].sort((a, b) => a.localeCompare(b, 'da'));
+      const todo = known.filter((b) => !exhausted(state, 'brands', b) && !recentlyDone(state, b));
+      console.log(`\n--all-brands${args.resume ? ' --resume' : ''}: ${todo.length} mærker køres: ${todo.join(', ')}`);
+    }
     const noImg = modelsWithoutImage();
     console.log(`\nModeller uden foto (${noImg.length}): ${noImg.map((m) => `${m.brand} ${m.model}`).join(', ')}`);
     return;
