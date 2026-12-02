@@ -111,6 +111,16 @@ export interface Inspiration {
   criteria: Criterion[];
 }
 
+export interface Video {
+  model_key: string;
+  video_id: string;
+  title: string;
+  channel: string;
+  kind: 'review' | 'test';
+  lang: string | null;
+  checked_on: string;
+}
+
 export interface Coverage {
   brands_reviewed: string[];
   brands_missing_note: string;
@@ -130,6 +140,8 @@ export interface Catalog {
   sources: Source[];
   images: ImageRecord[];
   inspirations: Inspiration[];
+  /** Udvalgte YouTube-videoer pr. model, kontrolleret via YouTubes oEmbed (titel og kanal). */
+  videos?: Video[];
 }
 
 // ---- Krav og profil ----

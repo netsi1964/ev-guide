@@ -7,6 +7,7 @@
 //   npm run agents -- --until-done --commit     bliv ved til intet nyt kommer ind; commit på en agents/-gren
 //   npm run agents -- --inbox                   kør de mærker, der ligger PDF'er til i agents/inbox/<mærke>/
 //   npm run agents -- --all-brands --push       alle mærker; hvert mærke valideres, committes og pushes med det samme
+//   npm run agents -- --videos --push           find og kontrollér YouTube-videoer til modeller uden videoer
 //
 // Se agents/README.md.
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -14,12 +15,14 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { AGENTS_DIR, ROOT, config } from './config';
+import { modelKey } from '../src/lib/catalog';
 import { brandPrompt, brandsWithGaps, loadCatalog, modelsWithoutImage } from './lib/catalog';
 import { Budget, BudgetExhausted } from './lib/llm';
 import { exhausted, loadState, record, saveState } from './lib/state';
 import { closeTools, localPdfText, preload } from './lib/tools';
 import { collect } from './roles/collector';
 import { pickImage } from './roles/images';
+import { findVideos } from './roles/videos';
 import { verify } from './roles/verifier';
 
 const { values: args } = parseArgs({
@@ -30,6 +33,8 @@ const { values: args } = parseArgs({
     'all-brands': { type: 'boolean', default: false },
     push: { type: 'boolean', default: false },
     images: { type: 'boolean', default: false },
+    videos: { type: 'boolean', default: false },
+    'max-videos': { type: 'string' },
     'max-images': { type: 'string', default: '10' },
     'no-data': { type: 'boolean', default: false },
     inbox: { type: 'boolean', default: false },
@@ -217,6 +222,50 @@ async function imageRound(budget: Budget, state: ReturnType<typeof loadState>): 
   return found;
 }
 
+/** Modeller i kataloget uden udvalgte videoer. */
+function modelsWithoutVideos() {
+  const c = loadCatalog() as any;
+  const have = new Set((c.videos ?? []).map((v: any) => v.model_key));
+  const out = new Map<string, { key: string; brand: string; model: string }>();
+  for (const v of c.variants) {
+    if (v.status !== 'active') continue;
+    const key = modelKey(v);
+    if (!have.has(key) && !out.has(key)) out.set(key, { key, brand: v.brand, model: v.model });
+  }
+  return [...out.values()];
+}
+
+async function videoRound(budget: Budget, state: ReturnType<typeof loadState>): Promise<number> {
+  const max = args['max-videos'] ? Number(args['max-videos']) : args['all-brands'] ? Infinity : 16;
+  const todo = modelsWithoutVideos().filter((m) => !exhausted(state, 'videos', m.key)).slice(0, max);
+  if (!todo.length) return 0;
+  log(`\n## Videoer (${todo.length} modeller)`);
+  const dir = join(runDir, 'videos');
+  mkdirSync(dir, { recursive: true });
+  const before = ((loadCatalog() as any).videos ?? []).length;
+  let found = 0;
+  for (let i = 0; i < todo.length && !budget.exhausted; i += 8) {
+    const batch = todo.slice(i, i + 8);
+    const cands = await findVideos(batch, budget);
+    const file = join(dir, `candidates-${i / 8}.json`);
+    writeFileSync(file, JSON.stringify(cands, null, 2));
+    const r = sh('python3', ['-I', 'scripts/import-videos.py', file]);
+    writeFileSync(join(dir, `check-${i / 8}.txt`), r.stdout + r.stderr);
+    const ok = (r.stdout.match(/^✓/gm) ?? []).length;
+    found += ok;
+    for (const m of batch) record(state, 'videos', m.key, cands.some((c) => c.key === m.key) && r.stdout.includes(`✓ ${m.key}:`) ? 1 : 0);
+    log(`  ${batch.map((m) => m.key).join(', ')}: ${cands.length} forslag, ${ok} godkendt`);
+  }
+  saveState(state);
+  sh('npx', ['tsx', 'scripts/build-catalog.ts']);
+  const added = ((loadCatalog() as any).videos ?? []).length - before;
+  if (added) {
+    saveBrand('videoer', 0, added);
+    await notify('videoer', `${added} nye videoer til ${todo.length} modeller · forbrug ${budget}`);
+  }
+  return found;
+}
+
 async function main() {
   if (args.plan) {
     const state = loadState();
@@ -229,7 +278,7 @@ async function main() {
   // Opsætning tjekkes før start, så en manglende nøgle ikke tæller som et mislykket forsøg på et mærke.
   const missing = [
     !config.apiKey && 'OPENROUTER_API_KEY (eller gem den i nøgleringen med «npm run agents:key»)',
-    !args['no-data'] && !config.models.collector && 'AGENT_MODEL_COLLECTOR',
+    (!args['no-data'] || args.videos) && !config.models.collector && 'AGENT_MODEL_COLLECTOR',
     args.images && !config.models.vision && 'AGENT_MODEL_VISION',
   ].filter(Boolean);
   if (missing.length) throw new Error(`Mangler i agents/.env: ${missing.join(', ')} (se agents/.env.example).`);
@@ -254,6 +303,7 @@ async function main() {
       let added = 0;
       if (!args['no-data']) added += await dataRound(budget, state);
       if (args.images) added += await imageRound(budget, state);
+      if (args.videos) added += await videoRound(budget, state);
       log(`\nRunde ${round}: ${added} nye · forbrug ${budget}`);
       if (!args['until-done'] || added === 0 || budget.exhausted || args.brand?.length || args.inbox) break;
     }

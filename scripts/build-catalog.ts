@@ -34,6 +34,7 @@ export function load(dataDir = defaultDataDir): Omit<Catalog, 'catalog_version' 
     images: read('images.json'),
     inspirations: read('inspirations.json'),
     coverage: read('coverage.json'),
+    videos: existsSync(join(dataDir, 'videos.json')) ? read('videos.json') : [],
   } as any;
 }
 
