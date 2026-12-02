@@ -233,6 +233,247 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-dual-motor",
+      "facet_id": "trunk_l",
+      "value": 365,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Inklusive 52 l under gulvet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-dual-motor",
+      "facet_id": "kerb_weight_kg",
+      "value": 2500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-dual-motor",
+      "facet_id": "length_mm",
+      "value": 5087,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-dual-motor",
+      "facet_id": "width_mm",
+      "value": 1979,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Karosseribredde uden spejle (2.015 mm med spejle klappet ind, 2.063 mm udfoldet)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-dual-motor",
+      "facet_id": "height_mm",
+      "value": 1425,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Polestar 5 Dual motor: 1.425 mm (Performance: 1.419 mm)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-dual-motor",
+      "facet_id": "wheelbase_mm",
+      "value": 3054,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-performance",
+      "facet_id": "consumption_mixed",
+      "value": 20.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-performance",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "800 V; 200 kW ved 400 V."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-performance",
+      "facet_id": "dc_10_80_min",
+      "value": 22,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ved 350 kW DC. Kilden angiver også 33 min ved 200 kW DC (400 V)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-performance",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "0-100 % på 11 timer."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-performance",
+      "facet_id": "tow_braked_kg",
+      "value": 1800,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-performance",
+      "facet_id": "trunk_l",
+      "value": 365,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Inklusive 52 l under gulvet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-performance",
+      "facet_id": "kerb_weight_kg",
+      "value": 2500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-performance",
+      "facet_id": "length_mm",
+      "value": 5087,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-performance",
+      "facet_id": "width_mm",
+      "value": 1979,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Karosseribredde uden spejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-performance",
+      "facet_id": "height_mm",
+      "value": 1419,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Polestar 5 Performance: 1.419 mm."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-5-launch-edition-performance",
+      "facet_id": "wheelbase_mm",
+      "value": 3054,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p5-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

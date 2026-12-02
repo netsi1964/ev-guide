@@ -70,6 +70,34 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "market": "DK",
+      "brand": "Polestar",
+      "model": "4",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "SUV Rear motor 100 kWh 272 hk",
+      "battery_key": "100kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "market": "DK",
+      "brand": "Polestar",
+      "model": "4",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "SUV Dual motor 100 kWh 544 hk",
+      "battery_key": "100kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -137,6 +165,32 @@
       "valid_until": null,
       "source_id": "src-bilmo-polestar-4",
       "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "polestar-4-suv-rear-motor-100kwh-list",
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "kind": "list",
+      "price_dkk": 465000,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift fra Polestars danske konfigurator. Forventet levering apr.-maj 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-polestar-dk-configure-p4-suv",
+      "checked_at": "2026-12-02T16:57:51Z"
+    },
+    {
+      "offer_id": "polestar-4-suv-dual-motor-100kwh-list",
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "kind": "list",
+      "price_dkk": 495000,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift fra Polestars danske konfigurator. Forventet levering apr.-maj 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-polestar-dk-configure-p4-suv",
+      "checked_at": "2026-12-02T16:57:51Z"
     }
   ],
   "observations": [
@@ -526,6 +580,518 @@
       "checked_at": "2026-12-01T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "facet_id": "range_wltp_km",
+      "value": 630,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "facet_id": "consumption_mixed",
+      "value": 17.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "22 kW AC fås som enkeltstående tilvalg."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden skriver \"Op til 1.500 kg\"."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "facet_id": "trunk_l",
+      "value": 530,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "530 l med sæderne oppe, inkl. under gulvet (op til bagsædernes ryglæn); 655 l op til indvendigt tag."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1665,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2265,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "facet_id": "length_mm",
+      "value": 4840,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "facet_id": "width_mm",
+      "value": 1994,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Karosseribredde uden spejle (2.067 mm med spejle foldet ind, 2.139 mm udfoldet)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "facet_id": "height_mm",
+      "value": 1556,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2999,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-rear-motor-100kwh",
+      "facet_id": "turning_circle_m",
+      "value": 11.64,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden kalder det \"Venderadius (fra kantsten til kantsten)\"."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "facet_id": "range_wltp_km",
+      "value": 600,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "facet_id": "consumption_mixed",
+      "value": 19,
+      "value_max": 21.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval 19,0-21,6 kWh/100 km."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "22 kW AC fås som enkeltstående tilvalg."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden skriver \"Op til 2.000 kg\"."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "facet_id": "trunk_l",
+      "value": 530,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "530 l med sæderne oppe, inkl. under gulvet; 655 l op til indvendigt tag."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1665,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2375,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "facet_id": "length_mm",
+      "value": 4840,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "facet_id": "width_mm",
+      "value": 1994,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Karosseribredde uden spejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "facet_id": "height_mm",
+      "value": 1556,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2999,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-suv-dual-motor-100kwh",
+      "facet_id": "turning_circle_m",
+      "value": 11.64,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-suv-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden kalder det \"Venderadius (fra kantsten til kantsten)\"."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-single-motor",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-coupe-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden skriver \"Op til 1.500 kg\". Polestar 4 coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-single-motor",
+      "facet_id": "kerb_weight_kg",
+      "value": 2230,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-coupe-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt for Polestar 4 coupé Single motor."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-dual-motor",
+      "facet_id": "consumption_mixed",
+      "value": 19,
+      "value_max": 21.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-coupe-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval 19,0-21,7 kWh/100 km. Polestar 4 coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-dual-motor",
+      "facet_id": "dc_peak_kw",
+      "value": 200,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-coupe-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-dual-motor",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-coupe-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-dual-motor",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-coupe-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "22 kW AC som enkeltstående tilvalg."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-dual-motor",
+      "facet_id": "tow_braked_kg",
+      "value": 2000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-coupe-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden skriver \"Op til 2.000 kg\". Polestar 4 coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-4-long-range-dual-motor",
+      "facet_id": "kerb_weight_kg",
+      "value": 2355,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p4-coupe-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt for Polestar 4 coupé Dual motor."
+      },
       "applicability": "model_level",
       "missing_reason": null
     }

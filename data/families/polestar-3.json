@@ -84,6 +84,48 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "market": "DK",
+      "brand": "Polestar",
+      "model": "3",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Rear motor 92 kWh 333 hk",
+      "battery_key": "92kwh",
+      "drivetrain": "rwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "market": "DK",
+      "brand": "Polestar",
+      "model": "3",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Dual motor 106 kWh 544 hk",
+      "battery_key": "106kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "polestar-3-performance-106kwh",
+      "market": "DK",
+      "brand": "Polestar",
+      "model": "3",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Performance 106 kWh 680 hk",
+      "battery_key": "106kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -164,6 +206,45 @@
       "valid_until": null,
       "source_id": "src-bilmo-polestar-3",
       "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "polestar-3-rear-motor-92kwh-list",
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "kind": "list",
+      "price_dkk": 675000,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift fra Polestars danske konfigurator. Forventet levering apr.-maj 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-polestar-dk-configure-p3",
+      "checked_at": "2026-12-02T16:57:51Z"
+    },
+    {
+      "offer_id": "polestar-3-dual-motor-106kwh-list",
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "kind": "list",
+      "price_dkk": 740000,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift fra Polestars danske konfigurator. Forventet levering apr.-maj 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-polestar-dk-configure-p3",
+      "checked_at": "2026-12-02T16:57:51Z"
+    },
+    {
+      "offer_id": "polestar-3-performance-106kwh-list",
+      "variant_id": "polestar-3-performance-106kwh",
+      "kind": "list",
+      "price_dkk": 929000,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift fra Polestars danske konfigurator. Forventet levering apr.-maj 2027.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-polestar-dk-configure-p3",
+      "checked_at": "2026-12-02T16:57:51Z"
     }
   ],
   "observations": [
@@ -618,6 +699,574 @@
       "evidence_kind": "factory",
       "source_id": "src-bilmo-polestar-3",
       "checked_at": "2026-12-01T12:00:00Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "facet_id": "range_wltp_km",
+      "value": 603,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "facet_id": "consumption_mixed",
+      "value": 17.7,
+      "value_max": 21.6,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval 17,7-21,6 kWh/100 km."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 310,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "800 V-arkitektur; 120 kW ved 400 V."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 22,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ved 310 kW DC."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden skriver \"Op til 1.500 kg\"."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "facet_id": "trunk_l",
+      "value": 484,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "484 l op til bagsæderne (597 l op til det indre tag), inkl. 90 l under gulvet."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1411,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2315,
+      "value_max": 2400,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt 2.315-2.400 kg."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "facet_id": "length_mm",
+      "value": 4900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "facet_id": "width_mm",
+      "value": 1968,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Karosseribredde uden spejle (2.070 mm med spejle klappet ind, 2.120 mm udfoldet)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "facet_id": "height_mm",
+      "value": 1622,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Gælder bagmotor og dobbeltmotor; Performance med aktiv luftaffjedring: 1.614 mm."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-rear-motor-92kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2985,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "facet_id": "range_wltp_km",
+      "value": 647,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "facet_id": "consumption_mixed",
+      "value": 19,
+      "value_max": 23.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval 19,0-23,1 kWh/100 km."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "800 V-arkitektur; 120 kW ved 400 V."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 22,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ved 350 kW DC."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden skriver \"Op til 2.200 kg\"."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "facet_id": "trunk_l",
+      "value": 484,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "484 l op til bagsæderne (597 l til indvendigt tag), inkl. 90 l under gulvet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1411,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2490,
+      "value_max": 2600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt 2.490-2.600 kg."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "facet_id": "length_mm",
+      "value": 4900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "facet_id": "width_mm",
+      "value": 1968,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Karosseribredde uden spejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "facet_id": "height_mm",
+      "value": 1622,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-dual-motor-106kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2985,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-performance-106kwh",
+      "facet_id": "range_wltp_km",
+      "value": 601,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-performance-106kwh",
+      "facet_id": "consumption_mixed",
+      "value": 20.5,
+      "value_max": 23.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval 20,5-23,1 kWh/100 km."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-performance-106kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "800 V-arkitektur; 120 kW ved 400 V."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-performance-106kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 22,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ved 350 kW DC."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-performance-106kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-performance-106kwh",
+      "facet_id": "tow_braked_kg",
+      "value": 2200,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden skriver \"Op til 2.200 kg\"."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-performance-106kwh",
+      "facet_id": "trunk_l",
+      "value": 484,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "484 l op til bagsæderne (597 l til indvendigt tag), inkl. 90 l under gulvet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-performance-106kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1411,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-performance-106kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 2525,
+      "value_max": 2605,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt 2.525-2.605 kg."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-performance-106kwh",
+      "facet_id": "length_mm",
+      "value": 4900,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-performance-106kwh",
+      "facet_id": "width_mm",
+      "value": 1968,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Karosseribredde uden spejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-performance-106kwh",
+      "facet_id": "height_mm",
+      "value": 1614,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "1.614 mm med Performance og aktiv luftaffjedring."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-3-performance-106kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2985,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p3-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
       "tested_at": null,
       "context": {},
       "applicability": "model_level",

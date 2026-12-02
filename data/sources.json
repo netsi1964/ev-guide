@@ -3132,6 +3132,69 @@
     "scope": "Dansk prisliste for Peugeot E-5008, gyldig fra 02.11.2026: priser (Vision 314.990 kampagne, Allure 349.990, GT Limited 359.990, GT Pack 379.990), udstyr, WLTP-forbrug/-rækkevidde, ladetid, mål, vægt, anhængervægt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-polestar-dk-configure-p3",
+    "url": "https://www.polestar.com/dk/configure/polestar-3/",
+    "publisher": "Polestar (Polestar Danmark)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk konfigurator for Polestar 3: Rear motor 675.000 kr., Dual motor 740.000 kr., Performance 929.000 kr.; forventet levering apr.-maj 2027. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-polestar-dk-configure-p4-suv",
+    "url": "https://www.polestar.com/dk/configure/polestar-4-suv/",
+    "publisher": "Polestar (Polestar Danmark)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk konfigurator for Polestar 4 SUV: Rear motor 465.000 kr., Dual motor 495.000 kr.; Prime-pakke 59.000 kr.; forventet levering apr.-maj 2027. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-polestar-dk-p2-spec",
+    "url": "https://www.polestar.com/dk/polestar-2/specifications/",
+    "publisher": "Polestar (Polestar Danmark)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk specifikationsside for Polestar 2: priser fra (488.032 / 528.300 / 608.300 kr.), rækkevidde WLTP, forbrug, batteri (82 kWh), ladeeffekt, vægt, trækkraft, mål og bagagerum. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-polestar-dk-p3-spec",
+    "url": "https://www.polestar.com/dk/polestar-3/specifications/",
+    "publisher": "Polestar (Polestar Danmark)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk specifikationsside for Polestar 3: priser (675.000 / 740.000 / 929.000 kr.), rækkevidde WLTP, forbrug, batteri (92/106 kWh, 800 V), ladeeffekt, vægt, trækkraft, mål og bagagerum. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-polestar-dk-p4-coupe-spec",
+    "url": "https://www.polestar.com/dk/polestar-4-models/polestar-4-coupe/specifications/",
+    "publisher": "Polestar (Polestar Danmark)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk specifikationsside for Polestar 4 coupé: priser fra (465.000 / 495.000 kr.), rækkevidde WLTP, forbrug, batteri (100 kWh), ladeeffekt, vægt, trækkraft, mål og bagagerum. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-polestar-dk-p4-suv-spec",
+    "url": "https://www.polestar.com/dk/polestar-4-models/polestar-4-suv/specifications/",
+    "publisher": "Polestar (Polestar Danmark)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk specifikationsside for Polestar 4 SUV: priser fra (465.000 / 495.000 kr.), rækkevidde WLTP, forbrug, batteri (100 kWh), ladeeffekt, vægt, trækkraft, mål og bagagerum. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-polestar-dk-p5-spec",
+    "url": "https://www.polestar.com/dk/polestar-5/specifications/",
+    "publisher": "Polestar (Polestar Danmark)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk specifikationsside for Polestar 5: priser (1.150.000 / 1.400.000 kr.), rækkevidde WLTP, forbrug, batteri (112 kWh, 800 V NMC), ladeeffekt, vægt, trækkraft, mål og bagagerum. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-renault-megane-prisliste",
     "url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments/prisliste-megane-e-tech-electric.pdf",
     "publisher": "Renault Danmark (RN Nordic)",

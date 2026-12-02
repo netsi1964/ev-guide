@@ -541,6 +541,196 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-single-motor",
+      "facet_id": "kerb_weight_kg",
+      "value": 2009,
+      "value_max": 2081,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p2-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt 2009-2081 kg afhænger af udstyr."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor",
+      "facet_id": "consumption_mixed",
+      "value": 15.8,
+      "value_max": 17.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p2-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval 15,8-17,2 kWh/100 km."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor",
+      "facet_id": "dc_peak_kw",
+      "value": 205,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p2-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor",
+      "facet_id": "dc_10_80_min",
+      "value": 28,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p2-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p2-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p2-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden skriver \"Op til 1500 kg\"."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor",
+      "facet_id": "kerb_weight_kg",
+      "value": 2108,
+      "value_max": 2185,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p2-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt 2108-2185 kg."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor-prime-edition-performance",
+      "facet_id": "consumption_mixed",
+      "value": 16.8,
+      "value_max": 17.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p2-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Interval 16,8-17,2 kWh/100 km."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor-prime-edition-performance",
+      "facet_id": "dc_peak_kw",
+      "value": 205,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p2-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor-prime-edition-performance",
+      "facet_id": "dc_10_80_min",
+      "value": 28,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p2-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor-prime-edition-performance",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p2-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor-prime-edition-performance",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p2-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden skriver \"Op til 1500 kg\"."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "polestar-2-long-range-dual-motor-prime-edition-performance",
+      "facet_id": "kerb_weight_kg",
+      "value": 2105,
+      "value_max": 2182,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-polestar-dk-p2-spec",
+      "checked_at": "2026-12-02T16:57:51Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt 2105-2182 kg."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }
