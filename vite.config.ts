@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { defineConfig } from 'vitest/config';
 import { svelte } from '@sveltejs/vite-plugin-svelte';
 import tailwindcss from '@tailwindcss/vite';
@@ -12,6 +13,8 @@ export default defineConfig(({ mode }) => {
   const testing = !!process.env.VITEST;
   return {
     base: artifact ? './' : '/',
+    // Appens version (package.json) vises i bunden af siden; datafilernes version kommer fra kataloget.
+    define: { __APP_VERSION__: JSON.stringify(JSON.parse(readFileSync(here('./package.json'), 'utf8')).version) },
     plugins: [tailwindcss(), svelte()],
     resolve: {
       ...(testing ? { conditions: ['browser'] } : {}),

@@ -103,7 +103,7 @@
   <footer class="border-t bg-surface-low">
     <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-6 text-sm text-muted-foreground lg:px-8">
       <p class="m-0 flex items-start gap-2"><ShieldCheck class="mt-0.5 size-4 shrink-0 text-success" aria-hidden="true" /> Ingen konti, ingen sporing. Din profil og økonomi gemmes kun på din egen enhed.</p>
-      <p class="m-0 text-xs font-semibold">Ingen betalte placeringer</p>
+      <p class="m-0 text-xs"><span class="font-semibold">Ingen betalte placeringer</span> · Version {__APP_VERSION__} · data opdateret {catalog.generated_at.slice(0, 10)} ({catalog.variants.length} varianter, katalog {catalog.catalog_version.slice(0, 7)})</p>
     </div>
   </footer>
 </div>
