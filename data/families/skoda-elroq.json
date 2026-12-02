@@ -1244,6 +1244,321 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-60-essence",
+      "facet_id": "trunk_l",
+      "value": 470,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum med bagsæderyglænene i lodret position (5 sæder), oplyst på skoda.dk modelside for Elroq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-60-essence",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1580,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Volumen med hele bagsædet klappet frem, oplyst på skoda.dk modelside for Elroq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-60-selection",
+      "facet_id": "trunk_l",
+      "value": 470,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Elroq (5 sæder)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-60-selection",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1580,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Elroq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-60-sportline",
+      "facet_id": "trunk_l",
+      "value": 470,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Elroq (5 sæder)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-60-sportline",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1580,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Elroq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85-selection",
+      "facet_id": "trunk_l",
+      "value": 470,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Elroq (5 sæder)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85-selection",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1580,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Elroq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85-selection",
+      "facet_id": "tow_braked_kg",
+      "value": 1800,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Op til 1.800 kg. Gælder Elroq RS og Elroq 85x fra produktionsuge 48/2025 samt Elroq 85 fra produktionsuge 21/2026."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85-sportline",
+      "facet_id": "trunk_l",
+      "value": 470,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Elroq (5 sæder)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85-sportline",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1580,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Elroq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85-sportline",
+      "facet_id": "tow_braked_kg",
+      "value": 1800,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Op til 1.800 kg. Gælder Elroq RS og Elroq 85x fra produktionsuge 48/2025 samt Elroq 85 fra produktionsuge 21/2026."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85x-selection",
+      "facet_id": "trunk_l",
+      "value": 470,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Elroq (5 sæder)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85x-selection",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1580,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Elroq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85x-selection",
+      "facet_id": "tow_braked_kg",
+      "value": 1800,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Op til 1.800 kg. Gælder Elroq RS og Elroq 85x fra produktionsuge 48/2025 samt Elroq 85 fra produktionsuge 21/2026."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85x-sportline",
+      "facet_id": "trunk_l",
+      "value": 470,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Elroq (5 sæder)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85x-sportline",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1580,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Elroq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-85x-sportline",
+      "facet_id": "tow_braked_kg",
+      "value": 1800,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Op til 1.800 kg. Gælder Elroq RS og Elroq 85x fra produktionsuge 48/2025 samt Elroq 85 fra produktionsuge 21/2026."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-rs",
+      "facet_id": "trunk_l",
+      "value": 470,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Elroq (5 sæder)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-rs",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1580,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Elroq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-elroq-rs",
+      "facet_id": "tow_braked_kg",
+      "value": 1800,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-elroq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Op til 1.800 kg. Gælder Elroq RS og Elroq 85x fra produktionsuge 48/2025 samt Elroq 85 fra produktionsuge 21/2026."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

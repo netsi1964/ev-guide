@@ -3303,6 +3303,15 @@
     "scope": "Prisliste Twingo E-Tech, gældende 2026-08-28 til 2026-12-31: pris, WLTP-rækkevidde, forbrug, ejerafgift pr. udstyrsniveau; tekniske specifikationer (sæder, vægt, anhængervægt, bagagerum, AC/DC-ladeeffekt) og ISOFIX fra udstyrslisten."
   },
   {
+    "source_id": "src-skoda-elroq-model",
+    "url": "https://www.skoda.dk/modeller/elroq/elroq",
+    "publisher": "Skandinavisk Motor Co. A/S (Škoda Danmark)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for Elroq: bagagerum 470 l / 1.580 l samt trækkraft op til 1.800 kg (RS, 85x fra uge 48/2025, 85 fra uge 21/2026). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-skoda-elroq-prisliste",
     "url": "https://ww4.skoda.dk/prislister/elroq/",
     "publisher": "Škoda Danmark (Skandinavisk Motor Co.)",
@@ -3310,6 +3319,24 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-30",
     "scope": "Prisliste Škoda Elroq (priser for levering i 2027): pris, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 %, netto/brutto-batteri og ejerafgift pr. variant."
+  },
+  {
+    "source_id": "src-skoda-enyaq-bagagerum",
+    "url": "https://www.skoda.dk/rummelighed/bagagerum",
+    "publisher": "Skandinavisk Motor Co. A/S (Škoda Danmark)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Škoda Danmarks bagagerumsside: Enyaq 585 l / 1.710 l samt bagagekroge og bagagerumsgardin. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-skoda-enyaq-coupe-model",
+    "url": "https://www.skoda.dk/modeller/enyaq/enyaq-coupe",
+    "publisher": "Skandinavisk Motor Co. A/S (Škoda Danmark)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for Enyaq Coupé: bagagerum 570 l / 1.610 l. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-skoda-enyaq-coupe-prisliste",
@@ -3330,6 +3357,15 @@
     "scope": "Prisliste Škoda Enyaq (priser for levering i 2027): pris, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 %, netto/brutto-batteri og ejerafgift pr. variant."
   },
   {
+    "source_id": "src-skoda-epiq-model",
+    "url": "https://www.skoda.dk/modeller/epiq/epiq",
+    "publisher": "Skandinavisk Motor Co. A/S (Škoda Danmark)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for Epiq: bagagerumsvolumen 475 l / 1.345 l samt trækkraft (op til 1.200 kg for 55, 500 kg for 35/40). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-skoda-epiq-prisliste",
     "url": "https://ww4.skoda.dk/prislister/epiq/",
     "publisher": "Škoda Danmark (Skandinavisk Motor Co.)",
@@ -3337,6 +3373,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-30",
     "scope": "Prisliste Škoda Epiq (priser for levering i 2027): pris, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 %, netto/brutto-batteri og ejerafgift pr. variant."
+  },
+  {
+    "source_id": "src-skoda-peaq-model",
+    "url": "https://www.skoda.dk/modeller/peaq/peaq",
+    "publisher": "Skandinavisk Motor Co. A/S (Škoda Danmark)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for Peaq: bagagerum 299 l (7 sæder) / 935 l (5 sæder) samt op til 2.150 l (5 sæder, klappet) og 2.075 l (7 sæder, klappet); frunk 37 l. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-skoda-peaq-prisliste",

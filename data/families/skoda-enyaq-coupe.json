@@ -1089,6 +1089,216 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-60-selection",
+      "facet_id": "trunk_l",
+      "value": 570,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-enyaq-coupe-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum med bagsæderyglænene i lodret position (5 sæder), oplyst på skoda.dk modelside for Enyaq Coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-60-selection",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1610,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-enyaq-coupe-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Volumen med hele bagsædet klappet frem, oplyst på skoda.dk modelside for Enyaq Coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-60-sportline",
+      "facet_id": "trunk_l",
+      "value": 570,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-enyaq-coupe-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Enyaq Coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-60-sportline",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1610,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-enyaq-coupe-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Enyaq Coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-85-selection",
+      "facet_id": "trunk_l",
+      "value": 570,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-enyaq-coupe-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Enyaq Coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-85-selection",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1610,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-enyaq-coupe-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Enyaq Coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-85-sportline",
+      "facet_id": "trunk_l",
+      "value": 570,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-enyaq-coupe-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Enyaq Coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-85-sportline",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1610,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-enyaq-coupe-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Enyaq Coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-85x-selection",
+      "facet_id": "trunk_l",
+      "value": 570,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-enyaq-coupe-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Enyaq Coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-85x-selection",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1610,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-enyaq-coupe-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Enyaq Coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-85x-sportline",
+      "facet_id": "trunk_l",
+      "value": 570,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-enyaq-coupe-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Enyaq Coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-85x-sportline",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1610,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-enyaq-coupe-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Enyaq Coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-rs",
+      "facet_id": "trunk_l",
+      "value": 570,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-enyaq-coupe-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Enyaq Coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-enyaq-coupe-rs",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1610,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-enyaq-coupe-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Enyaq Coupé."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

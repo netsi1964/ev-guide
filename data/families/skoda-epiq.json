@@ -934,6 +934,186 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-35-essence",
+      "facet_id": "trunk_l",
+      "value": 475,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerumsvolumen med bagsædet i lodret position (5 sæder), oplyst på skoda.dk modelside for Epiq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-35-essence",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1345,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Samlet volumen med hele bagsædet klappet frem, oplyst på skoda.dk modelside for Epiq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-selection",
+      "facet_id": "trunk_l",
+      "value": 475,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Epiq (5 sæder)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-selection",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1345,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Epiq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-sportline",
+      "facet_id": "trunk_l",
+      "value": 475,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Epiq (5 sæder)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-40-sportline",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1345,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Epiq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-intro-edition",
+      "facet_id": "trunk_l",
+      "value": 475,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Epiq (5 sæder)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-intro-edition",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1345,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Epiq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-plus",
+      "facet_id": "trunk_l",
+      "value": 475,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Epiq (5 sæder)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-selection-plus",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1345,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Epiq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-sportline",
+      "facet_id": "trunk_l",
+      "value": 475,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Epiq (5 sæder)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-epiq-55-sportline",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1345,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-epiq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelniveau-værdi for Epiq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

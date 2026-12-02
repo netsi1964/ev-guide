@@ -856,6 +856,186 @@
       },
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-60-selection",
+      "facet_id": "trunk_l",
+      "value": 935,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-peaq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "5-sæders variant med bagsæderyglænene lodret; med 3. sæderække (7 sæder, ekstraudstyr) er der 299 l. Oplyst på skoda.dk modelside for Peaq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-60-selection",
+      "facet_id": "trunk_seats_down_l",
+      "value": 2150,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-peaq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "5-sæders variant med bagsæderne klappet frem; 7-sæders variant op til 2.075 l. 'Op til'-angivelse fra skoda.dk."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-60-sportline",
+      "facet_id": "trunk_l",
+      "value": 935,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-peaq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "5-sæders variant; 7-sæders variant 299 l. Modelniveau-værdi for Peaq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-60-sportline",
+      "facet_id": "trunk_seats_down_l",
+      "value": 2150,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-peaq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "5-sæders variant; 7-sæders variant 2.075 l. Modelniveau-værdi for Peaq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-90-selection",
+      "facet_id": "trunk_l",
+      "value": 935,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-peaq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "5-sæders variant; 7-sæders variant 299 l. Modelniveau-værdi for Peaq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-90-selection",
+      "facet_id": "trunk_seats_down_l",
+      "value": 2150,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-peaq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "5-sæders variant; 7-sæders variant 2.075 l. Modelniveau-værdi for Peaq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-90-sportline",
+      "facet_id": "trunk_l",
+      "value": 935,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-peaq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "5-sæders variant; 7-sæders variant 299 l. Modelniveau-værdi for Peaq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-90-sportline",
+      "facet_id": "trunk_seats_down_l",
+      "value": 2150,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-peaq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "5-sæders variant; 7-sæders variant 2.075 l. Modelniveau-værdi for Peaq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-90x-selection",
+      "facet_id": "trunk_l",
+      "value": 935,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-peaq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "5-sæders variant; 7-sæders variant 299 l. Modelniveau-værdi for Peaq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-90x-selection",
+      "facet_id": "trunk_seats_down_l",
+      "value": 2150,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-peaq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "5-sæders variant; 7-sæders variant 2.075 l. Modelniveau-værdi for Peaq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-90x-sportline",
+      "facet_id": "trunk_l",
+      "value": 935,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-peaq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "5-sæders variant; 7-sæders variant 299 l. Modelniveau-værdi for Peaq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "skoda-peaq-90x-sportline",
+      "facet_id": "trunk_seats_down_l",
+      "value": 2150,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-skoda-peaq-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "5-sæders variant; 7-sæders variant 2.075 l. Modelniveau-værdi for Peaq."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }
