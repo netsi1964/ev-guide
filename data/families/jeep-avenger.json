@@ -207,6 +207,157 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-avenger-54-kwh-longitude",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-jeep-avenger-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig grøn ejerafgift, 460 kr."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-avenger-54-kwh-longitude",
+      "facet_id": "length_mm",
+      "value": 4084,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-jeep-avenger-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Længde 4084 mm (modelniveau)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-avenger-54-kwh-longitude",
+      "facet_id": "height_mm",
+      "value": 1527,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-jeep-avenger-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Højde 1527 mm (modelniveau)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-avenger-54-kwh-longitude",
+      "facet_id": "wheelbase_mm",
+      "value": 2562,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-jeep-avenger-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Akselafstand 2562 mm (modelniveau)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-avenger-54-kwh-longitude",
+      "facet_id": "width_mirrors_mm",
+      "value": 1981,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-jeep-avenger-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde inkl. sidespejle 1981 mm (modelniveau). Bredde uden spejle er ikke oplyst."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-avenger-54-kwh-longitude",
+      "facet_id": "kerb_weight_kg",
+      "value": 1595,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-jeep-avenger-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt 1595 kg (modelniveau)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-avenger-54-kwh-longitude",
+      "facet_id": "tow_braked_kg",
+      "value": 0,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-jeep-avenger-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Typegodkendt anhængervægt med bremser = 0 kg; bilen er ikke godkendt til at trække anhænger."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-avenger-54-kwh-longitude",
+      "facet_id": "tow_hitch_available",
+      "value": false,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-jeep-avenger-model",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Jeep.dk: 'Jeep Avenger Electric er ikke godkendt til at trække en anhænger.'"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-avenger-54-kwh-summit",
+      "facet_id": "consumption_mixed",
+      "value": 15.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-jeep-avenger-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "157 Wh/km omregnet til 15,7 kWh/100 km (÷10)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "jeep-avenger-54-kwh-summit",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-jeep-avenger-prisliste",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig grøn ejerafgift, 460 kr."
+      },
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }

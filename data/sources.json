@@ -2034,6 +2034,42 @@
     "scope": "STARIA Electric priser og udstyr: frapriser pr. variant (Shuttle 429.995, Luxury 499.995, VIP 569.995), sædeantal, rækkevidde, forbrug, ladeeffekt 11/350 kW, DC 10–80 % 20 min., årlig ejerafgift 920 kr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-jeep-avenger-model",
+    "url": "https://www.jeep.dk/modeller/avenger/electric",
+    "publisher": "Jeep Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Jeep.dk modelside for Avenger Electric: rækkevidde, batteri, ladeeffekt, forbrug samt FAQ om bl.a. trækkapacitet. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-jeep-avenger-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Jeep_Avenger_Electric.pdf",
+    "publisher": "Jeep Danmark (Wismo Automotive A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Jeep Avenger Electric, gyldig fra 09.11.2026: priser, udstyrsniveauer (Longitude/Summit), forbrug (Wh/km), rækkevidde, grøn afgift, batterikapacitet, ladeeffekt, dimensioner, vægte og trækkapacitet. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-jeep-compass-model",
+    "url": "https://www.jeep.dk/modeller/compass/electric",
+    "publisher": "Jeep Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Jeep.dk modelside for Compass Electric: rækkevidde, batteri, ladeeffekt, forbrug samt dimensionsafsnit (højde, længde, bredde, frihøjde, akselafstand, bagagerum). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-jeep-compass-prisliste",
+    "url": "https://prisliste.cars4ever.eu/price-lists/retail/Jeep_Compass_Electric.pdf",
+    "publisher": "Jeep Danmark (Wismo Automotive A/S)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Jeep Compass Electric, gyldig fra 11.11.2026: priser, udstyrsniveauer (Altitude/Summit), forbrug (Wh/km), rækkevidde, grøn afgift, batterikapacitet (netto), ladeeffekt, dimensioner, vægte og trækkapacitet. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-kia-ev2-prisliste",
     "url": "https://api.kiaonline.dk/dokumenter/ev2-priser.pdf",
     "publisher": "Kia Import Danmark",
