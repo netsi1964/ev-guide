@@ -449,6 +449,38 @@
       "context": {},
       "applicability": "exact",
       "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-engage-plus-63kwh",
+      "facet_id": "width_mm",
+      "value": 1850,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-model",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bredde ekskl. spejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-ariya-advance-87kwh",
+      "facet_id": "width_mm",
+      "value": 1850,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-ariya-model",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bredde ekskl. spejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

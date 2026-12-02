@@ -2961,6 +2961,15 @@
     "scope": "Dansk modelside for NIO ET5 Touring: variantliste med 'Fra'-priser for Standard Range og Long Range, WLTP-rækkeviddeinterval, forbrug, AC/DC-ladeeffekt, 10-80 %-tid, bagagerum 450/1.258 l, benplads 895 mm og anhængertræk 1.400 kg. Åbnet 2026-12-02. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-nissan-ariya-model",
+    "url": "https://www.nissan.dk/biler/personbiler/ariya.html",
+    "publisher": "Nissan Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "ARIYA modelside: 'Pris fra 299.900 kr.' (Engage Plus 63 kWh), rækkevidde 'op til 535 km', opladningstid 20-80 %, mål (højde 1660, bredde ekskl. spejle 1850, længde 4595). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-nissan-ariya-prisliste",
     "url": "https://www-europe.nissan-cdn.net/content/dam/Nissan/dk/brochures/cpls/ARIYA_Prisliste.pdf",
     "publisher": "Nissan Danmark",
@@ -2968,6 +2977,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-30",
     "scope": "Prisliste Ariya dateret 2026-01-01: pris inkl. levering, WLTP-rækkevidde, ejerafgift pr. variant; specifikationsafsnit med forbrug, mål, bagagerum, frihøjde, vendediameter, vægt, anhængervægt og udstyr (AC-lader, ISOFIX)."
+  },
+  {
+    "source_id": "src-nissan-leaf-model",
+    "url": "https://www.nissan.dk/biler/personbiler/leaf.html",
+    "publisher": "Nissan Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "LEAF modelside: rækkevidde op til 622 km (75 kWh Engage), mål (højde 1550, bredde med spejle 2098, længde 4350), DC-hurtiglader 150 kW for 75 kWh-batteriet. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-nissan-leaf-prisliste",

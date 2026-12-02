@@ -1089,6 +1089,166 @@
       "context": {},
       "applicability": "exact",
       "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-engage-40kwh",
+      "facet_id": "consumption_mixed",
+      "value": 14.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 142 Wh/km (÷10); gælder 40 kWh-batteriet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-engage-40kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Nickel Manganese Cobalt (NMC)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-engage-40kwh-lager",
+      "facet_id": "consumption_mixed",
+      "value": 14.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 142 Wh/km (÷10); gælder 40 kWh-batteriet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-engage-40kwh-lager",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Nickel Manganese Cobalt (NMC)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-advance-40kwh",
+      "facet_id": "consumption_mixed",
+      "value": 14.2,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Omregnet fra 142 Wh/km (÷10); gælder 40 kWh-batteriet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-advance-40kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Nickel Manganese Cobalt (NMC)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-advance-52kwh",
+      "facet_id": "consumption_mixed",
+      "value": 14.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Gælder 52 kWh-batteriet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-advance-52kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Nickel Manganese Cobalt (NMC)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-evolve-52kwh",
+      "facet_id": "consumption_mixed",
+      "value": 14.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Gælder 52 kWh-batteriet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-micra-evolve-52kwh",
+      "facet_id": "battery_chemistry",
+      "value": "NMC",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-micra-prisliste",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Nickel Manganese Cobalt (NMC)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }

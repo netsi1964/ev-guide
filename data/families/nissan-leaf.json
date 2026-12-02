@@ -1892,6 +1892,67 @@
       },
       "applicability": "exact",
       "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-leaf-engage-75kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-leaf-model",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Modelsiden angiver 150 kW DC-hurtiglader for 75 kWh-batteriet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-leaf-engage-plus-75kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-leaf-model",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-leaf-advance-75kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-leaf-model",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "nissan-leaf-evolve-75kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 150,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-nissan-leaf-model",
+      "checked_at": "2026-12-02T16:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }
