@@ -1,1 +1,155 @@
-[]
+[
+  {
+    "model_key": "alfa-romeo-junior-elettrica",
+    "video_id": "QwABrLLSybM",
+    "title": "Alfa Romeo Junior Review - SHOCKINGLY GOOD?",
+    "channel": "Shane Assad",
+    "kind": "review",
+    "lang": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "alfa-romeo-junior-elettrica",
+    "video_id": "VYN7UMQLyKA",
+    "title": "Driving the Alfa Romeo Junior Elettrica Veloce ⚡️ Italian EV With REAL Character!",
+    "channel": "Justin On Cars",
+    "kind": "review",
+    "lang": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "alfa-romeo-junior-elettrica",
+    "video_id": "ycjKLYzhZmg",
+    "title": "Alfa Romeo Junior Veloce Review & Drive - 280hp Electric Hot Hatch",
+    "channel": "Nevo EV Review",
+    "kind": "review",
+    "lang": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "audi-a2-e-tron",
+    "video_id": "5-9V9KTAatc",
+    "title": "Audi A2 e-tron: 58 kWh vs. Autobahn - geht das gut? #roadtrip ",
+    "channel": "ELEKTROBAYS",
+    "kind": "review",
+    "lang": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "audi-a2-e-tron",
+    "video_id": "8hpLrFDYx8k",
+    "title": "2027 Audi A2 e-tron first drive – is it ahead of its time, again!?",
+    "channel": "Electrifying",
+    "kind": "review",
+    "lang": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "audi-a2-e-tron",
+    "video_id": "rnH-tZ1aAM4",
+    "title": "New Audi A2: here’s what I LOVED and HATED!",
+    "channel": "carwow",
+    "kind": "review",
+    "lang": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "audi-a6-avant-e-tron",
+    "video_id": "S72obGpluzQ",
+    "title": "FIRST DRIVE: Audi A6 Avant e-tron: the perfect family EV for SUV-haters?",
+    "channel": "Electrifying",
+    "kind": "review",
+    "lang": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "audi-a6-sportback-e-tron",
+    "video_id": "8CqFqCnhOfk",
+    "title": "2025 Audi A6 Sportback e-tron | First Drive",
+    "channel": "Kelley Blue Book",
+    "kind": "review",
+    "lang": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "audi-a6-sportback-e-tron",
+    "video_id": "wUnJX4a_2tQ",
+    "title": "Audi A6 Sportback E-Tron Quattro | RANGE TEST @120KPH (75MPH)",
+    "channel": "KRIS RIFA ELECTRIC",
+    "kind": "test",
+    "lang": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "audi-q4-e-tron",
+    "video_id": "CT7NOASltgI",
+    "title": "Audi Q4 e-tron (2026) Weltpremiere fürs NEUE Facelift ab 47.500€! Review | Test | Preis | Motoren",
+    "channel": "the car crash review",
+    "kind": "review",
+    "lang": "da",
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "audi-q4-e-tron",
+    "video_id": "aem1VAktNYY",
+    "title": "Audi Q4 e-tron 2026 Fahrbericht: Hat sich das Warten gelohnt?",
+    "channel": "ELEKTROBAYS",
+    "kind": "review",
+    "lang": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "audi-q4-e-tron",
+    "video_id": "gUukv46NqO4",
+    "title": "2026 Audi Q4 e tron Test lohnt sich das Facelift überhaupt ⁉️",
+    "channel": "einfach elektrisch",
+    "kind": "review",
+    "lang": "da",
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "audi-q4-sportback-e-tron",
+    "video_id": "0lIO52M6oVY",
+    "title": "2023 Audi Q4 Sportback 40 e-tron S-Line - Kaufberatung, Test deutsch, Review, Fahrbericht",
+    "channel": "Ausfahrt.tv",
+    "kind": "review",
+    "lang": "da",
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "audi-q4-sportback-e-tron",
+    "video_id": "56K0ypBkY8g",
+    "title": "Audi Q4 Sportback e-tron: Elektro-SUV mit Premium-Anspruch? Review | Vorstellung | Head-up Display",
+    "channel": "AUTONOTIZEN",
+    "kind": "review",
+    "lang": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "audi-q6-e-tron",
+    "video_id": "4KfJzpYWLKY",
+    "title": "Audi Q6 e-tron Review: Finally a proper electric Audi?",
+    "channel": "The Driven",
+    "kind": "review",
+    "lang": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "audi-q6-e-tron",
+    "video_id": "TxMF3r9xHbM",
+    "title": "Audi Q6 e-tron im Fahrbericht: Viel Auto für viel Geld?",
+    "channel": "ADAC",
+    "kind": "review",
+    "lang": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "model_key": "audi-q6-e-tron",
+    "video_id": "kjYwDYnhZ5U",
+    "title": "Review Audi Q6 e-tron: Comfort, kwaliteit en karakter",
+    "channel": "e-Drivers com",
+    "kind": "review",
+    "lang": null,
+    "checked_on": "2026-12-02"
+  }
+]
