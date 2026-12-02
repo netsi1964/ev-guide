@@ -133,6 +133,7 @@
                   <h3 class="m-0 text-base font-semibold">{f.label_da}</h3>
                   <Explain label="Forklaring" small><p class="m-0 text-sm text-muted-foreground">{f.definition_da} {f.practical_da}</p></Explain>
                   {#each fitsFor(f.facet_id) as x}<div class="mt-1"><WishFit wish={x.wish} hard={x.hard} fit={x.fit} /></div>{/each}
+                  {#if fits.length && !fitsFor(f.facet_id).length}<p class="m-0 mt-1 text-xs text-muted-foreground">Dit behov: intet krav eller ønske til dette</p>{/if}
                 </div>
                 {#if obs.length}
                   <div class="font-mono text-sm">{#each obs as o}<div class="min-h-6">{o.value === null ? 'Ukendt' : formatObs(o, o.unit)}</div>{/each}</div>

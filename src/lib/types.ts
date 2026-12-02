@@ -111,6 +111,13 @@ export interface Inspiration {
   criteria: Criterion[];
 }
 
+export interface BrandInfo {
+  brand: string;
+  country: string;
+  owner: string;
+  owner_country: string;
+}
+
 export interface Video {
   model_key: string;
   video_id: string;
@@ -142,6 +149,8 @@ export interface Catalog {
   inspirations: Inspiration[];
   /** Udvalgte YouTube-videoer pr. model, kontrolleret via YouTubes oEmbed (titel og kanal). */
   videos?: Video[];
+  /** Mærkets hjemland og ejer (redaktionelt, data/brands.json). */
+  brands?: BrandInfo[];
 }
 
 // ---- Krav og profil ----

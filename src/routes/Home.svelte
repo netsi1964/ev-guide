@@ -6,6 +6,7 @@
   import Caravan from '@lucide/svelte/icons/caravan';
   import Car from '@lucide/svelte/icons/car';
   import { catalog } from '../lib/state.svelte';
+  import { match } from '../lib/match.svelte';
   import { Button } from '$lib/components/ui/button';
   import Notice from '../components/Notice.svelte';
   import Evidence from '../components/Evidence.svelte';
@@ -29,6 +30,7 @@
     <div class="mt-6 flex flex-wrap gap-3 max-sm:flex-col">
       <Button size="lg" href="/find">Find min bil <ArrowRight aria-hidden="true" /></Button>
       <Button size="lg" variant="outline" href="/explore">Udforsk biler</Button>
+      {#if match.wishes.hard.length}<Button size="lg" variant="teal" href="/explore?profil=model&sort=match">Se de {match.count} biler, der matcher dig</Button>{/if}
     </div>
   </div>
   <aside class="rounded-lg border bg-card p-6 max-sm:p-4 lg:col-span-5" aria-labelledby="data-title">

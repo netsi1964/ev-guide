@@ -53,15 +53,31 @@ function fromHash(): string {
 class Router {
   path = $state(MEMORY ? initialMemoryRoute().path : location.pathname);
   search = $state(MEMORY ? initialMemoryRoute().search : location.search);
+  /**
+   * Egen historik til knapperne Tilbage/Frem i appen (desktop-app og Artifact har ingen browserknapper).
+   * Artifact: historikken holdes i hukommelsen. Web: browserens historik, med plads nr. i history.state.
+   */
+  private stack = $state<{ path: string; search: string }[]>([]);
+  index = $state(0);
+  private top = $state(0);
+  canBack = $derived(this.index > 0);
+  canForward = $derived(this.index < this.top);
 
   constructor() {
+    this.stack = [{ path: this.path, search: this.search }];
     if (MEMORY) {
       window.addEventListener('hashchange', () => {
         const p = fromHash();
-        if (p !== this.path) this.set(p, '');
+        if (p !== this.path) this.push(p, '');
       });
     } else {
-      window.addEventListener('popstate', () => this.set(location.pathname, location.search));
+      const i = typeof history.state?.i === 'number' ? history.state.i : 0;
+      if (typeof history.state?.i !== 'number') history.replaceState({ i }, '');
+      this.index = this.top = i;
+      window.addEventListener('popstate', (e) => {
+        if (typeof e.state?.i === 'number') this.index = e.state.i;
+        this.set(location.pathname, location.search);
+      });
     }
     document.addEventListener('click', (e) => {
       if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey) return;
@@ -79,31 +95,62 @@ class Router {
     if (MEMORY) saveRoute(path, search);
     window.scrollTo(0, 0);
   }
+  /** Ny side i Artifact-historikken (alt efter den aktuelle plads kasseres, som i en browser). */
+  private push(path: string, search: string) {
+    this.stack = [...this.stack.slice(0, this.index + 1), { path, search }];
+    this.index = this.top = this.stack.length - 1;
+    this.set(path, search);
+  }
+  back() {
+    if (!this.canBack) return;
+    if (!MEMORY) return history.back();
+    this.index--;
+    this.show(this.stack[this.index]);
+  }
+  forward() {
+    if (!this.canForward) return;
+    if (!MEMORY) return history.forward();
+    this.index++;
+    this.show(this.stack[this.index]);
+  }
+  private show(e: { path: string; search: string }) {
+    this.reflect(e.path);
+    this.set(e.path, e.search);
+  }
+  /** Artifact: spejl hovedsider som #navn i adressen; undersider får ingen hash. */
+  private reflect(path: string) {
+    const name = path.slice(1);
+    try {
+      if (TOP.includes(name)) {
+        // hashchange kommer først, når path allerede er sat, så den giver ikke en ekstra side i historikken.
+        if (location.hash.slice(1) !== name) location.hash = name;
+      } else if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
+    } catch {
+      /* nogle visninger tillader ikke at ændre adressen */
+    }
+  }
   go(to: string) {
     const url = new URL(to, 'http://x');
     if (MEMORY) {
-      const name = url.pathname.slice(1);
-      try {
-        if (TOP.includes(name)) location.hash = name;
-        else if (url.pathname === '/' && location.hash) location.hash = '';
-        // Undersider (fx en variant) har intet #navn. Fjern et gammelt #navn uden at udløse hashchange,
-        // så et refresh åbner den gemte underside og ikke den forrige hovedside.
-        else if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
-      } catch {
-        /* nogle visninger tillader ikke at ændre adressen */
-      }
-    } else {
-      history.pushState(null, '', to);
+      this.reflect(url.pathname);
+      this.push(url.pathname, url.search);
+      queueMicrotask(() => document.getElementById('main')?.focus());
+      return;
     }
+    this.index = this.top = this.index + 1;
+    history.pushState({ i: this.index }, '', to);
     this.set(url.pathname, url.search);
     queueMicrotask(() => document.getElementById('main')?.focus());
   }
   /** Opdater query uden at tilføje historik (filtre kan deles via URL). */
   replaceQuery(params: URLSearchParams) {
     const s = params.toString();
-    if (!MEMORY) history.replaceState(null, '', location.pathname + (s ? '?' + s : ''));
+    if (!MEMORY) history.replaceState(history.state, '', location.pathname + (s ? '?' + s : ''));
     this.search = s ? '?' + s : '';
-    if (MEMORY) saveRoute(this.path, this.search);
+    if (MEMORY) {
+      saveRoute(this.path, this.search);
+      if (this.stack[this.index]) this.stack[this.index] = { path: this.path, search: this.search };
+    }
   }
   get params() {
     return new URLSearchParams(this.search);

@@ -4,6 +4,7 @@
   import { recommend } from '../lib/recommend';
   import { deriveWishes } from '../lib/profile';
   import UserRound from '@lucide/svelte/icons/user-round';
+  import { match } from '../lib/match.svelte';
   import * as RadioGroup from '$lib/components/ui/radio-group';
   import { variantName } from '../lib/catalog';
   import type { Criterion, Facet } from '../lib/types';
@@ -56,6 +57,36 @@
   const advanced = filterable.filter((f) => !f.prominent);
   const groups = [...new Set(advanced.map((f) => f.group))];
 
+  // Bløde filtre: præferencer frem for tekniske krav. Bygger på data, kataloget allerede har.
+  const brandInfo = new Map((catalog.brands ?? []).map((b) => [b.brand, b]));
+  const FAMILY: Criterion[] = [
+    { facet_id: 'seats', op: 'gte', value: 5 },
+    { facet_id: 'isofix_count', op: 'gte', value: 2 },
+    { facet_id: 'trunk_l', op: 'gte', value: 400 },
+  ];
+  const SOFT = [
+    {
+      key: 'soft_cn',
+      label: (v: string) => (v === '2' ? 'Ingen kinesiske eller kinesisk-ejede mærker' : 'Ingen kinesiske mærker'),
+      test: (id: string, v: string) => {
+        const b = brandInfo.get(idx.variant(id)!.brand);
+        if (!b) return 'unknown' as const;
+        return b.country === 'Kina' || (v === '2' && b.owner_country === 'Kina') ? ('fail' as const) : ('pass' as const);
+      },
+    },
+    { key: 'soft_awd', label: () => 'Firehjulstræk', test: (id: string) => { const d = idx.variant(id)!.drivetrain; return d === 'awd' ? 'pass' as const : d === 'unknown' ? 'unknown' as const : 'fail' as const; } },
+    { key: 'soft_official', label: () => 'Kun priser fra importøren', test: (id: string) => (idx.price(id, today)?.official ? 'pass' as const : 'fail' as const) },
+    { key: 'soft_orderable', label: () => 'Kan bestilles nu', test: (id: string) => { const s = idx.variant(id)!.order_status; return s === 'orderable' ? 'pass' as const : s === 'unknown' ? 'unknown' as const : 'fail' as const; } },
+    {
+      key: 'soft_family',
+      label: () => 'Familievenlig (5 sæder, 2 ISOFIX, 400 l)',
+      test: (id: string) => {
+        const v = FAMILY.map((c) => idx.evaluate(id, c, today, { modelLevel: true }).verdict);
+        return v.includes('fail') ? 'fail' as const : v.includes('unknown') ? 'unknown' as const : 'pass' as const;
+      },
+    },
+  ];
+
   function opFor(f: Facet): Criterion['op'] {
     return f.type === 'boolean' ? 'true' : f.direction === 'lower' ? 'lte' : 'gte';
   }
@@ -73,6 +104,10 @@
         label: `Mine krav (${wishes.hard.length}) · ${profileMode === 'krav' ? 'dokumenteret for varianten' : profileMode === 'model' ? 'inkl. værdier for modellen' : 'inkl. ukendt'}`,
         test: (id) => (fit.has(id) ? 'pass' : undocumented.has(id) ? (profileMode === 'mulig' ? 'pass' : 'unknown') : 'fail'),
       });
+    for (const s of SOFT) {
+      const v = params.get(s.key);
+      if (v) out.push({ key: s.key, label: s.label(v), test: (id) => s.test(id, v) });
+    }
     if (priceMax)
       out.push({
         key: 'price',
@@ -271,6 +306,25 @@
           <Button href="/find" variant="outline" size="sm" class="justify-self-start">Find min bil</Button>
         {/if}
       </section>
+      <fieldset class="m-0 grid gap-1 border-0 p-0">
+        <legend class="mb-1 text-sm font-semibold">Præferencer</legend>
+        <div class="flex min-h-11 items-center gap-3">
+          <Checkbox id="soft_cn" checked={!!params.get('soft_cn')} onCheckedChange={(c) => set('soft_cn', c ? '1' : null)} />
+          <Label for="soft_cn" class="font-normal">Ingen kinesiske mærker</Label>
+        </div>
+        {#if params.get('soft_cn')}
+          <div class="flex min-h-11 items-center gap-3 pl-8">
+            <Checkbox id="soft_cn2" checked={params.get('soft_cn') === '2'} onCheckedChange={(c) => set('soft_cn', c ? '2' : '1')} />
+            <Label for="soft_cn2" class="block leading-5 font-normal">Heller ikke kinesisk-ejede <span class="block text-xs text-muted-foreground">Fx Volvo, Polestar, Lotus og MG</span></Label>
+          </div>
+        {/if}
+        {#each SOFT.slice(1) as s}
+          <div class="flex min-h-11 items-center gap-3">
+            <Checkbox id={s.key} checked={!!params.get(s.key)} onCheckedChange={(c) => set(s.key, c ? '1' : null)} />
+            <Label for={s.key} class="font-normal">{s.label('1')}</Label>
+          </div>
+        {/each}
+      </fieldset>
       <div class="grid gap-1.5">
         <Label for="q" class="font-semibold">Søg mærke eller model</Label>
         <Input id="q" type="search" placeholder="Fx Ioniq 5, Škoda" value={q} onValueChange={(v) => set('q', v)} />
@@ -304,6 +358,12 @@
         <Select id="sort" value={sort} onValueChange={(v) => set('sort', v)} class="min-w-52" items={sorts} />
       </div>
     </div>
+    {#if !profileMode && match.wishes.hard.length}
+      <div class="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-primary/30 bg-surface-low p-4">
+        <p class="m-0 text-sm"><strong>{match.count} biler</strong> opfylder dine {match.wishes.hard.length} krav fra Find min bil.</p>
+        <Button onclick={() => { set('sort', 'match'); set('profil', 'model'); }}>Vis kun de biler, der matcher mig</Button>
+      </div>
+    {/if}
     {#if active.length}
       <ul class="m-0 flex list-none flex-wrap gap-2 p-0" aria-label="Aktive filtre">
         {#each active as a}

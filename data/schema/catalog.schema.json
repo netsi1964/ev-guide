@@ -143,6 +143,7 @@
       }
     },
     "inspirations": { "type": "array", "items": { "type": "object", "required": ["inspiration_id", "title_da", "rationale_da", "criteria"] } },
+    "brands": { "type": "array", "items": { "type": "object", "required": ["brand", "country", "owner", "owner_country"] } },
     "videos": { "type": "array", "items": { "type": "object", "required": ["model_key", "video_id", "title", "channel", "kind", "checked_on"],
       "properties": { "video_id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{11}$" }, "kind": { "enum": ["review", "test"] } } } },
     "coverage": { "type": "object", "required": ["brands_reviewed", "brands_missing_note", "source_date", "gaps"] }

@@ -2,6 +2,13 @@
 
 Appen versioneres efter [semantisk versionering](https://semver.org/lang/da/): større ændringer i, hvordan appen virker, giver et nyt hovednummer, nye funktioner et nyt mellemnummer og rettelser et nyt sidste nummer. Kataloget (data) har sin egen version (`catalog_version`), som skifter automatisk, hver gang data ændres – også når agenterne lægger nyt ind. Begge vises i bunden af siden.
 
+## 1.1.0 – 2026-12-02
+
+- **Tilbage og frem** i toppen af appen – også i desktop-appen og Artifact'en, hvor der ingen browserknapper er.
+- **Dine biler er lettere at finde:** forsiden har «Se de N biler, der matcher dig», Udforsk viser en genvej til kun at se dem, og alle bilkort viser, om bilen opfylder dine krav.
+- **Bilsiden** viser «Dit behov» ved hver egenskab – også «intet krav eller ønske», så det er tydeligt, hvad der er vurderet.
+- **Præferencer i Udforsk:** ingen kinesiske mærker (og evt. heller ikke kinesisk-ejede som Volvo, Polestar, Lotus og MG), firehjulstræk, kun priser fra importøren, kan bestilles nu og familievenlig (5 sæder, 2 ISOFIX, 400 l). Mærkernes hjemland og ejer står i `data/brands.json`.
+
 ## 1.0.0 – 2026-12-02
 
 Første version, der er offentligt delt.

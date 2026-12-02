@@ -6,10 +6,12 @@
   import CarImage from './CarImage.svelte';
   import CompareToggle from './CompareToggle.svelte';
   import PriceSource from './PriceSource.svelte';
+  import { match } from '../lib/match.svelte';
 
   let { id, note = '' }: { id: string; note?: string } = $props();
   const v = $derived(idx.variant(id)!);
   const price = $derived(idx.price(id, today));
+  const fit = $derived(match.hardFit(id));
   const keys = [
     ['range_winter_km', 'Vinter'],
     ['dc_10_80_min', '10–80 %'],
@@ -21,6 +23,13 @@
   <CarImage {id} flush />
   <div class="flex flex-1 flex-col gap-3 p-6 max-sm:p-4">
     <p class="eyebrow m-0">{v.generation} · {v.model_year ?? 'årgang ukendt'} · {drivetrainLabel(v)}</p>
+    {#if fit.total}
+      <p class="m-0">
+        {#if fit.fail}<Badge variant="destructive">✗ Opfylder ikke {fit.fail} af dine {fit.total} krav</Badge>
+        {:else if fit.unknown}<Badge variant="unknown">? {fit.unknown} af dine krav kan ikke afgøres</Badge>
+        {:else}<Badge variant="success">✓ Opfylder dine krav</Badge>{/if}
+      </p>
+    {/if}
     <h3 class="m-0 text-xl leading-7 font-semibold"><a href="/variant/{id}" class="text-foreground no-underline hover:underline">{variantName(v)}</a></h3>
     <p class="m-0 flex flex-wrap items-center gap-2">
       <strong class="text-2xl font-bold tabular-nums">{price ? dkk(price.price) : 'Pris ukendt'}</strong>

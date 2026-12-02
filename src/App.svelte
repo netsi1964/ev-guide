@@ -1,6 +1,8 @@
 <script lang="ts">
   import X from '@lucide/svelte/icons/x';
   import Zap from '@lucide/svelte/icons/zap';
+  import ChevronLeft from '@lucide/svelte/icons/chevron-left';
+  import ChevronRight from '@lucide/svelte/icons/chevron-right';
   import Moon from '@lucide/svelte/icons/moon';
   import Sun from '@lucide/svelte/icons/sun';
   import MenuIcon from '@lucide/svelte/icons/menu';
@@ -45,10 +47,16 @@
 <div class="flex min-h-dvh flex-col">
   <header class="sticky top-0 z-40 border-b bg-card">
     <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 lg:px-8">
-      <a href="/" class="inline-flex min-h-11 items-center gap-2 pr-2 text-foreground no-underline">
-        <span class="flex size-9 items-center justify-center rounded-sm bg-primary text-primary-foreground"><Zap class="size-5" aria-hidden="true" /></span>
-        <span class="text-xl font-semibold whitespace-nowrap">Elbil-guiden</span>
-      </a>
+      <div class="flex items-center gap-1">
+        <nav aria-label="Historik" class="flex items-center">
+          <Button variant="ghost" size="icon" disabled={!router.canBack} onclick={() => router.back()} aria-label="Tilbage" title="Tilbage"><ChevronLeft /></Button>
+          <Button variant="ghost" size="icon" disabled={!router.canForward} onclick={() => router.forward()} aria-label="Frem" title="Frem"><ChevronRight /></Button>
+        </nav>
+        <a href="/" class="inline-flex min-h-11 items-center gap-2 pr-2 text-foreground no-underline">
+          <span class="flex size-9 items-center justify-center rounded-sm bg-primary text-primary-foreground"><Zap class="size-5" aria-hidden="true" /></span>
+          <span class="text-xl font-semibold whitespace-nowrap max-sm:sr-only">Elbil-guiden</span>
+        </a>
+      </div>
       <nav aria-label="Hovedmenu" class="hidden items-center gap-1 lg:flex">
         {#each links as [href, label]}
           <a
