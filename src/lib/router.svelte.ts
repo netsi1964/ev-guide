@@ -3,6 +3,9 @@
 // - Artifact-build: ruten holdes i hukommelsen, fordi en Artifact kun deler et simpelt #navn med adresselinjen.
 //   Hovedsiderne spejles som #find, #explore osv., så de kan bogmærkes; varianter og filtre gør ikke.
 const MEMORY = import.meta.env.MODE === 'artifact';
+// Webbuildet kan ligge i en undermappe (GitHub Pages: /ev-guide/). Ruterne i appen er altid uden den, fx «/explore».
+const BASE = MEMORY ? '' : import.meta.env.BASE_URL.replace(/\/$/, '');
+const strip = (p: string) => (BASE && p.startsWith(BASE) ? p.slice(BASE.length) || '/' : p);
 const TOP = ['find', 'explore', 'inspiration', 'compare', 'about', 'data', 'versioner'];
 
 // I Artifact-buildet kan filtre og undersider ikke stå i adressen. Ruten (sti + query) gemmes derfor i
@@ -51,7 +54,7 @@ function fromHash(): string {
 }
 
 class Router {
-  path = $state(MEMORY ? initialMemoryRoute().path : location.pathname);
+  path = $state(MEMORY ? initialMemoryRoute().path : strip(location.pathname));
   search = $state(MEMORY ? initialMemoryRoute().search : location.search);
   /**
    * Egen historik til knapperne Tilbage/Frem i appen (desktop-app og Artifact har ingen browserknapper).
@@ -76,7 +79,7 @@ class Router {
       this.index = this.top = i;
       window.addEventListener('popstate', (e) => {
         if (typeof e.state?.i === 'number') this.index = e.state.i;
-        this.set(location.pathname, location.search);
+        this.set(strip(location.pathname), location.search);
       });
     }
     document.addEventListener('click', (e) => {
@@ -86,7 +89,7 @@ class Router {
       const url = new URL(a.href, location.href);
       if (url.origin !== location.origin) return;
       e.preventDefault();
-      this.go(url.pathname + url.search);
+      this.go(strip(url.pathname) + url.search);
     });
   }
   private set(path: string, search: string) {
@@ -138,7 +141,7 @@ class Router {
       return;
     }
     this.index = this.top = this.index + 1;
-    history.pushState({ i: this.index }, '', to);
+    history.pushState({ i: this.index }, '', BASE + to);
     this.set(url.pathname, url.search);
     queueMicrotask(() => document.getElementById('main')?.focus());
   }

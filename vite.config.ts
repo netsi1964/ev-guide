@@ -12,7 +12,8 @@ export default defineConfig(({ mode }) => {
   const artifact = mode === 'artifact';
   const testing = !!process.env.VITEST;
   return {
-    base: artifact ? './' : '/',
+    // BASE_PATH=/ev-guide/ ved GitHub Pages (se .github/workflows/pages.yml).
+    base: artifact ? './' : (process.env.BASE_PATH ?? '/'),
     // Appens version (package.json) vises i bunden af siden; datafilernes version kommer fra kataloget.
     define: { __APP_VERSION__: JSON.stringify(JSON.parse(readFileSync(here('./package.json'), 'utf8')).version) },
     plugins: [tailwindcss(), svelte()],
