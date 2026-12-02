@@ -137,6 +137,19 @@
       "valid_until": null,
       "source_id": "src-bilmo-lexus-rz",
       "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "lexus-rz-350e-executive-financing",
+      "variant_id": "lexus-rz-350e-executive",
+      "kind": "campaign_financing",
+      "price_dkk": 399500,
+      "delivery_dkk": null,
+      "conditions": "Finansieringseksempel i Lexus Danmarks RZ-prisliste (dateret 20. november 2026): 3.945 kr./md., udbetaling 79.900 kr., løbetid 96 mdr., variabel rente 3,49 %, ÅOP 4,42 %, bilens pris 399.500 kr. inkl. lev.omk. Gælder fabriksnye Lexus EV-personbiler bestilt fra 20. november til 8. december 2026. Ingen nedsat bilpris – kun finansieringsvilkår.",
+      "option_ids": [],
+      "valid_from": "2026-11-20",
+      "valid_until": "2026-12-08",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z"
     }
   ],
   "observations": [
@@ -461,6 +474,280 @@
       "checked_at": "2026-12-01T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-executive",
+      "facet_id": "usable_kwh",
+      "value": 72,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver batterikapacitet (brutto/netto) 77 kWh / 72 kWh; kun netto er registreret her."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-executive",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-luxury",
+      "facet_id": "consumption_mixed",
+      "value": 15.9,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 159 Wh/km; omregnet til kWh/100 km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-luxury",
+      "facet_id": "usable_kwh",
+      "value": 72,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver batterikapacitet (brutto/netto) 77 kWh / 72 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-luxury",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-500e-executive",
+      "facet_id": "consumption_mixed",
+      "value": 16.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 168 Wh/km; omregnet til kWh/100 km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-500e-executive",
+      "facet_id": "usable_kwh",
+      "value": 72,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver batterikapacitet (brutto/netto) 77 kWh / 72 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-500e-executive",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-500e-luxury",
+      "facet_id": "consumption_mixed",
+      "value": 18.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 183 Wh/km; omregnet til kWh/100 km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-500e-luxury",
+      "facet_id": "usable_kwh",
+      "value": 72,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver batterikapacitet (brutto/netto) 77 kWh / 72 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-500e-luxury",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-550e-f-sport",
+      "facet_id": "consumption_mixed",
+      "value": 18,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 180 Wh/km; omregnet til kWh/100 km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-550e-f-sport",
+      "facet_id": "usable_kwh",
+      "value": 72,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver batterikapacitet (brutto/netto) 77 kWh / 72 kWh."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-550e-f-sport",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-executive",
+      "facet_id": "length_mm",
+      "value": 4805,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-modelside",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelsidens specifikationsboks angiver 4.805 mm for RZ-programmet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-executive",
+      "facet_id": "width_mm",
+      "value": 1895,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-modelside",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle ifølge modelsiden."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-executive",
+      "facet_id": "height_mm",
+      "value": 1635,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-modelside",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelsidens specifikationsboks angiver 1.635 mm for RZ-programmet."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-rz-350e-executive",
+      "facet_id": "wheelbase_mm",
+      "value": 2850,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-rz-modelside",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelsidens specifikationsboks angiver 2.850 mm for RZ-programmet."
+      },
       "applicability": "model_level",
       "missing_reason": null
     }

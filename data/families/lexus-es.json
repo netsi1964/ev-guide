@@ -164,6 +164,19 @@
       "valid_until": null,
       "source_id": "src-bilmo-lexus-es",
       "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "lexus-es-350e-executive-financing",
+      "variant_id": "lexus-es-350e-executive",
+      "kind": "campaign_financing",
+      "price_dkk": 459500,
+      "delivery_dkk": null,
+      "conditions": "Finansieringseksempel i Lexus Danmarks ES-prisliste (dateret 20. november 2026): 4.518 kr./md., udbetaling 91.900 kr., løbetid 96 mdr., variabel rente 3,49 %, ÅOP 4,30 %, bilens pris 459.500 kr. inkl. lev.omk. Gælder fabriksnye Lexus EV-personbiler bestilt fra 20. november til 8. december 2026. Ingen nedsat bilpris – kun finansieringsvilkår.",
+      "option_ids": [],
+      "valid_from": "2026-11-20",
+      "valid_until": "2026-12-08",
+      "source_id": "src-lexus-es-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z"
     }
   ],
   "observations": [
@@ -542,6 +555,236 @@
       "checked_at": "2026-12-01T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-350e-executive",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-350e-executive-21-faelge",
+      "facet_id": "consumption_mixed",
+      "value": 15.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 158 Wh/km for varianten med 21\" fælge; omregnet ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-350e-executive-21-faelge",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-350e-luxury",
+      "facet_id": "consumption_mixed",
+      "value": 14.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 148 Wh/km; omregnet til kWh/100 km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-350e-luxury",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-350e-luxury-21-faelge",
+      "facet_id": "consumption_mixed",
+      "value": 16,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 160 Wh/km for varianten med 21\" fælge; omregnet ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-350e-luxury-21-faelge",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-500e-executive",
+      "facet_id": "consumption_mixed",
+      "value": 15.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 158 Wh/km; omregnet til kWh/100 km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-500e-executive",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-500e-executive-21-faelge",
+      "facet_id": "consumption_mixed",
+      "value": 17,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 170 Wh/km for varianten med 21\" fælge; omregnet ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-500e-executive-21-faelge",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-prisliste-1126",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-350e-executive",
+      "facet_id": "length_mm",
+      "value": 5145,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-modelside",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelsidens specifikationsboks angiver 5.145 mm; bemærkningen 'Tallene ovenfor gælder for 350e' er gengivet i noterne."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-350e-executive",
+      "facet_id": "width_mm",
+      "value": 1920,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-modelside",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde ifølge modelsidens specifikationsboks."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-350e-executive",
+      "facet_id": "height_mm",
+      "value": 1560,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-modelside",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelsidens specifikationsboks angiver 1.560 mm."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-es-350e-executive",
+      "facet_id": "wheelbase_mm",
+      "value": 2950,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-es-modelside",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Modelsidens specifikationsboks angiver 2.950 mm."
+      },
       "applicability": "model_level",
       "missing_reason": null
     }

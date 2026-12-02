@@ -2331,6 +2331,60 @@
     "scope": "Dansk prisliste for Leapmotor B10, gyldig fra 16.11.2026: priser for Life/Design, udstyrslister, tilbehør (anhængertræk), tekniske specifikationer (rækkevidde, forbrug, batteri, ladeeffekt, mål, vægt, bagagerum, anhængervægt, ISOFIX, grøn afgift). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-lexus-es-modelside",
+    "url": "https://www.lexus.dk/nye-biler/es",
+    "publisher": "Lexus Danmark (Toyota Motor Europe)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for ES: mål (5.145/1.920/1.560 mm, akselafstand 2.950 mm), 5 sæder, 493 l bagagerum, opladning 10–80 % 28 min., kombineret WLTP-forbrug 14,6–16,2 kWh/100 km. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-lexus-es-prisliste-1126",
+    "url": "https://www.lexus.dk/content/dam/lexus/nmsc/denmark/documents/ES-PrislisteOGPrivatleasing_1126.pdf",
+    "publisher": "Lexus Danmark (Toyota Motor Europe)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Lexus ES dateret 20. november 2026: priser pr. variant (Executive/Luxury, 19\"/21\"), WLTP-forbrug og -rækkevidde, batterikapacitet (brutto), grøn ejerafgift, DC 150 kW/AC 22 kW og finansieringseksempel. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-lexus-rz-modelside",
+    "url": "https://www.lexus.dk/nye-biler/rz",
+    "publisher": "Lexus Danmark (Toyota Motor Europe)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for RZ: mål (4.805/1.895/1.635 mm, akselafstand 2.850 mm), 5 sæder, bagagerumsvolumen 586 l, opladning 10–80 % 28 min., rækkevidde op til 564 km, forhjulstræk/224 hk for 350e. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-lexus-rz-prisliste-1126",
+    "url": "https://www.lexus.dk/content/dam/lexus/nmsc/denmark/documents/RZ_PL-Prisliste-og-Privatbiler_1126.pdf",
+    "publisher": "Lexus Danmark (Toyota Motor Europe)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Lexus RZ dateret 20. november 2026: priser pr. variant inkl. moms/registreringsafgift/levering, WLTP-forbrug og -rækkevidde, batterikapacitet brutto/netto, grøn ejerafgift, DC 150 kW/AC 22 kW samt finansieringseksempel. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-lexus-tz-prisliste",
+    "url": "https://www.lexus.dk/content/dam/lexus/nmsc/denmark/documents/Lexus-TZ-PrislisteOGPrivatleasing.pdf",
+    "publisher": "Lexus Danmark (Toyota Motor Europe)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for Lexus TZ dateret 2. oktober 2026: priser pr. udstyrsniveau, WLTP-forbrug/-rækkevidde (afventer homologering), batterikapacitet 95,8 kWh, grøn ejerafgift samt specifikationsafsnit med mål, sæder, bagagerum, anhængervægt, egenvægt, AC/DC-ladetider. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-lexus-tz-verdenspremiere",
+    "url": "https://www.lexus.dk/nye-biler/tz/world-premiere",
+    "publisher": "Lexus Danmark (Toyota Motor Europe)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Verdenspremiere-side for TZ: foreløbige tekniske data (95,8 kWh lithium-ion, rækkevidde op til 530/480 km, egenvægt 2.630 kg for 550e, 22 kW AC, 150 kW DC, 35 min. 10–80 %, venderadius 5,4/5,8 m) og prisoversigt. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-mazda-cx6e-model",
     "url": "https://www.mazda.dk/modeller/mazda-cx-6e/",
     "publisher": "Mazda Motor Danmark",

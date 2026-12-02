@@ -333,6 +333,281 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-450e-executive",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten; søjlen er angivet som 'pr. halvår i 2026', mens bilen leveres i 2027."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-550e-luxury",
+      "facet_id": "consumption_mixed",
+      "value": 19.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 197 Wh/km; omregnet til kWh/100 km ved at dividere med 10. Afventer homologering."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-550e-luxury",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-550e-luxury-bitone",
+      "facet_id": "consumption_mixed",
+      "value": 19.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislistens række for 550e LUXURY BITONE angiver 197 Wh/km; omregnet ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-550e-luxury-bitone",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-550e-luxury-bright",
+      "facet_id": "consumption_mixed",
+      "value": 19.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislistens række for 550e LUXURY BRIGHT angiver 197 Wh/km; omregnet ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-550e-luxury-bright",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-550e-luxury-bright-bitone",
+      "facet_id": "consumption_mixed",
+      "value": 19.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislistens række for 550e LUXURY BRIGHT BITONE angiver 197 Wh/km; omregnet ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-550e-luxury-bright-bitone",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift pr. halvår ifølge prislisten (2026-niveau)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-450e-executive",
+      "facet_id": "dc_10_80_min",
+      "value": 35,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislistens specifikationsafsnit: 'Ladetid DC 10-80% (min.) 35' (foreløbigt tal, afventer homologering)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-450e-executive",
+      "facet_id": "length_mm",
+      "value": 5100,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislistens specifikationsafsnit: 'Længde (mm) 5.100'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-450e-executive",
+      "facet_id": "width_mm",
+      "value": 1990,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislistens specifikationsafsnit: 'Bredde (mm) 1.990'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-450e-executive",
+      "facet_id": "height_mm",
+      "value": 1705,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislistens specifikationsafsnit: 'Højde (mm) 1.705'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-450e-executive",
+      "facet_id": "wheelbase_mm",
+      "value": 3050,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislistens specifikationsafsnit: 'Akselafstand (mm) 3.050'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-450e-executive",
+      "facet_id": "trunk_l",
+      "value": 257,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislistens specifikationsafsnit: 'Bagagerum med alle sæder oppe (VDA) (liter) 257'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-450e-executive",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1067,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten: 'Bagagerum 3. række nede (VDA) (liter) 1.067' – dvs. med 3. sæderække nedfældet, ikke alle sæder."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-450e-executive",
+      "facet_id": "kerb_weight_kg",
+      "value": 2590,
+      "value_max": 2680,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-prisliste",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislistens specifikationsafsnit: 'Egenvægt (kg) 2.590-2.680'. Intervallet afhænger af udstyr/variant; nedre grænse er registreret som værdi."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "lexus-tz-450e-executive",
+      "facet_id": "turning_radius_m",
+      "value": 5.4,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-lexus-tz-verdenspremiere",
+      "checked_at": "2026-12-02T15:45:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Verdenspremiere-siden: 'Venderadiussen ligger således på blot 5,4 meter med firehjulsstyringen og 5,8 meter uden.' Alle TZ-varianter har dynamisk baghjulstyring ifølge prislisten; modelsiden har dog overskriften 'VENDEDIAMETER'."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
     }
   ]
 }
