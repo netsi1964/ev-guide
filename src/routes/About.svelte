@@ -22,9 +22,9 @@
 <h2>Katalogets dækning</h2>
 <Card.Root class="text-base">
   <Card.Content>
-    <p><strong>Katalogversion:</strong> {catalog.catalog_version} · <strong>Kildedato:</strong> {catalog.coverage.source_date}</p>
+    <p><strong>Katalogversion:</strong> {catalog.catalog_version} · <strong>Data opdateret:</strong> {catalog.generated_at.slice(0, 10)}</p>
     <p><strong>Gennemgåede mærker:</strong> {catalog.coverage.brands_reviewed.length ? catalog.coverage.brands_reviewed.join(', ') : 'ingen endnu'}</p>
-    <p>{catalog.coverage.brands_missing_note}</p>
+    <p>{catalog.coverage.brands_missing_note.replace('{brands}', String(new Set(catalog.variants.map((v) => v.brand)).size)).replace('{variants}', catalog.variants.length.toLocaleString('da-DK'))}</p>
     <h3>Væsentlige huller</h3>
     <ul>{#each catalog.coverage.gaps as g}<li>{g}</li>{/each}</ul>
     <p class="text-sm text-muted-foreground">{catalog.variants.length} varianter, {catalog.observations.length} observationer.</p>

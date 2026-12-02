@@ -1,21 +1,9 @@
 <script lang="ts" module>
   import changelog from '../../CHANGELOG.md?raw';
+  import { parseChangelog } from '../lib/changelog';
 
-  /** Den nyeste version i CHANGELOG.md: overskrift og punkter (fed tekst før kolon bliver en etiket). */
-  export function latestRelease(md: string) {
-    const parts = md.split(/^## /m).slice(1);
-    if (!parts.length) return null;
-    const [head, ...lines] = parts[0].split('\n');
-    const items = lines
-      .filter((l) => l.startsWith('- '))
-      .map((l) => l.slice(2).replace(/`/g, ''))
-      .map((l) => {
-        const m = l.match(/^\*\*(.+?)\*\*:?\s*(.*)$/);
-        return m ? { label: m[1].replace(/:$/, ''), text: m[2].replace(/\*\*/g, '') } : { label: '', text: l.replace(/\*\*/g, '') };
-      });
-    return { title: head.trim(), items };
-  }
-  export const release = latestRelease(changelog);
+  /** Den nyeste version i CHANGELOG.md. */
+  export const release = parseChangelog(changelog)[0] ?? null;
 </script>
 
 <script lang="ts">
@@ -70,7 +58,10 @@
         <li class="leading-5">{#if it.label}<strong>{it.label}:</strong>{' '}{/if}{it.text}</li>
       {/each}
     </ul>
-    <Button size="sm" onclick={close}>Fint, tak</Button>
+    <div class="flex flex-wrap items-center gap-3">
+      <Button size="sm" onclick={close}>Fint, tak</Button>
+      <a href="/versioner" class="text-sm" onclick={close}>Hele versionshistorikken</a>
+    </div>
   </aside>
 {/if}
 

@@ -2,6 +2,13 @@
 
 Appen versioneres efter [semantisk versionering](https://semver.org/lang/da/): større ændringer i, hvordan appen virker, giver et nyt hovednummer, nye funktioner et nyt mellemnummer og rettelser et nyt sidste nummer. Kataloget (data) har sin egen version (`catalog_version`), som skifter automatisk, hver gang data ændres – også når agenterne lægger nyt ind. Begge vises i bunden af siden.
 
+## 1.4.0 – 2026-12-02
+
+- **Versionshistorik:** en ny side viser alle versioner med dato og ændringer. Åbn den fra «historik» ved versionsnummeret i bunden eller fra boksen «Nyt i version».
+- **Dækningsnoten på forsiden** tæller nu mærker og varianter direkte fra kataloget, så tallene altid er aktuelle. Den kan lukkes med krydset og forbliver lukket.
+- **Datoen ved «Dokumenteret datagrundlag»** er nu datoen for seneste dataopdatering.
+- **Flere data:** agenterne har udfyldt BYD, Citroën, Cupra, Dacia, DS, Fiat, Ford, Honda, Hyundai, Jeep, Kia, Leapmotor, Lexus og Lotus (35 nye varianter og 957 nye værdier).
+
 ## 1.3.1 – 2026-12-02
 
 - **Rettelse:** sammenligningsbakken i bunden dækker ikke længere bunden af siden (fx «Buy me a coffee» og versionsnummeret), heller ikke i desktop-appen.

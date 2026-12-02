@@ -19,9 +19,29 @@
     ['Mærker', brands],
     ['Observationer', catalog.observations.length],
   ] as const;
+  const updated = catalog.generated_at.slice(0, 10);
+  // Dækningsnoten har tallene som pladsholdere, så den altid passer til kataloget.
+  const note = catalog.coverage.brands_missing_note.replace('{brands}', String(brands)).replace('{variants}', catalog.variants.length.toLocaleString('da-DK'));
+
+  // Noten kan lukkes; valget huskes i browseren.
+  const HIDE = 'elbil-guide:coverage-note-hidden';
+  let showNote = $state(true);
+  try {
+    showNote = localStorage.getItem(HIDE) !== '1';
+  } catch {
+    /* lageret er blokeret – noten vises */
+  }
+  function hideNote() {
+    showNote = false;
+    try {
+      localStorage.setItem(HIDE, '1');
+    } catch {
+      /* lageret er blokeret – noten er kun lukket, til siden genindlæses */
+    }
+  }
 </script>
 
-<Notice tone="info">{catalog.coverage.brands_missing_note} <a href="/about">Se dækning og kilder</a></Notice>
+{#if showNote}<Notice tone="info" ondismiss={hideNote}>{note} <a href="/about">Se dækning og kilder</a></Notice>{/if}
 
 <section class="grid items-start gap-8 py-8 lg:grid-cols-12 lg:py-12">
   <div class="lg:col-span-7">
@@ -36,7 +56,7 @@
   <aside class="rounded-lg border bg-card p-6 max-sm:p-4 lg:col-span-5" aria-labelledby="data-title">
     <div class="flex items-baseline justify-between gap-3 border-b pb-4 max-sm:hidden">
       <h2 id="data-title" class="m-0 text-base">Dokumenteret datagrundlag</h2>
-      <span class="font-mono text-xs text-muted-foreground">{catalog.coverage.source_date}</span>
+      <span class="font-mono text-xs text-muted-foreground" title="Data senest opdateret">{updated}</span>
     </div>
     <dl class="m-0 grid grid-cols-3 gap-3 border-b py-4 max-sm:pt-0">
       {#each stats as [label, n]}
