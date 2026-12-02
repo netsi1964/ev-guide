@@ -1,0 +1,1215 @@
+{
+  "family": "gac-aion-ut",
+  "variants": [
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "market": "DK",
+      "brand": "GAC",
+      "model": "AION UT",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "CITY 44 kWh 204 hk",
+      "battery_key": "44kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "market": "DK",
+      "brand": "GAC",
+      "model": "AION UT",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "PREMIUM 60 kWh 204 hk",
+      "battery_key": "60kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "market": "DK",
+      "brand": "GAC",
+      "model": "AION UT",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "LUXURY 60 kWh 204 hk",
+      "battery_key": "60kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "gac-aion-ut-city-44kwh-list",
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "kind": "list",
+      "price_dkk": 159990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms, registreringsafgift og leveringsomkostninger (levering er indeholdt i prisen, ikke oplyst særskilt). Prisliste opdateret 22/09/2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z"
+    },
+    {
+      "offer_id": "gac-aion-ut-premium-60kwh-list",
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "kind": "list",
+      "price_dkk": 179990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms, registreringsafgift og leveringsomkostninger. Premium Pack kan tilvælges for 9.995 kr. Prisliste opdateret 22/09/2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z"
+    },
+    {
+      "offer_id": "gac-aion-ut-luxury-60kwh-list",
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "kind": "list",
+      "price_dkk": 219990,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms, registreringsafgift og leveringsomkostninger. Premium Pack er standard på LUXURY. Prisliste opdateret 22/09/2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "range_wltp_km",
+      "value": 320,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "consumption_mixed",
+      "value": 16.1,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 1700,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt inkl. fører"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "range_wltp_km",
+      "value": 430,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "consumption_mixed",
+      "value": 16.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 1745,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt inkl. fører"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "range_wltp_km",
+      "value": 430,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "consumption_mixed",
+      "value": 16.4,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "kerb_weight_kg",
+      "value": 1775,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Egenvægt inkl. fører"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "OBC 11 kW, gælder alle udstyrsniveauer"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation for alle tre udstyrsniveauer"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC-lynopladning 100 kW / 10-80 %, fælles for alle niveauer"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "3x ISOFIX-sæder, standard på alle niveauer"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "trunk_l",
+      "value": 440,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum med sæder oppe, fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1600,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum med sæder nede, fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "length_mm",
+      "value": 4270,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "width_mm",
+      "value": 1850,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Uden sidespejle, fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "height_mm",
+      "value": 1575,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2750,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "ground_clearance_mm",
+      "value": 147,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Frihøjde 147 mm (tom) / 130 mm (lastet); værdien er for tom bil"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Celletype LFP, fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten oplyser kun bruttokapacitet (44/60 kWh), ikke netto"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "range_winter_km",
+      "value": null,
+      "unit": "km",
+      "evidence_kind": "independent",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ingen uafhængig vintertest fundet"
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "consumption_highway",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ingen uafhængig motorvejstest fundet"
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "consumption_winter",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ingen uafhængig vintertest fundet"
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "rear_legroom_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ikke oplyst af importøren"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "tow_braked_kg",
+      "value": null,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Trækkapacitet er ikke oplyst i prislisten"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "tow_hitch_available",
+      "value": null,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængertræk er ikke nævnt i prislisten"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "turning_circle_m",
+      "value": null,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Venderadius/vendediameter er ikke oplyst"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-city-44kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": null,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ejerafgift er ikke oplyst i prislisten"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "OBC 11 kW, gælder alle udstyrsniveauer"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation for alle tre udstyrsniveauer"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC-lynopladning 100 kW / 10-80 %, fælles for alle niveauer"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "3x ISOFIX-sæder, standard på alle niveauer"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "trunk_l",
+      "value": 440,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum med sæder oppe, fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1600,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum med sæder nede, fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "length_mm",
+      "value": 4270,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "width_mm",
+      "value": 1850,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Uden sidespejle, fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "height_mm",
+      "value": 1575,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2750,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "ground_clearance_mm",
+      "value": 147,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Frihøjde 147 mm (tom) / 130 mm (lastet); værdien er for tom bil"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Celletype LFP, fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten oplyser kun bruttokapacitet (44/60 kWh), ikke netto"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "range_winter_km",
+      "value": null,
+      "unit": "km",
+      "evidence_kind": "independent",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ingen uafhængig vintertest fundet"
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "consumption_highway",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ingen uafhængig motorvejstest fundet"
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "consumption_winter",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ingen uafhængig vintertest fundet"
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "rear_legroom_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ikke oplyst af importøren"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "tow_braked_kg",
+      "value": null,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Trækkapacitet er ikke oplyst i prislisten"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "tow_hitch_available",
+      "value": null,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængertræk er ikke nævnt i prislisten"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "turning_circle_m",
+      "value": null,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Venderadius/vendediameter er ikke oplyst"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-premium-60kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": null,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ejerafgift er ikke oplyst i prislisten"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "OBC 11 kW, gælder alle udstyrsniveauer"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation for alle tre udstyrsniveauer"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC-lynopladning 100 kW / 10-80 %, fælles for alle niveauer"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "isofix_count",
+      "value": 3,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "3x ISOFIX-sæder, standard på alle niveauer"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "trunk_l",
+      "value": 440,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum med sæder oppe, fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1600,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerum med sæder nede, fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "length_mm",
+      "value": 4270,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "width_mm",
+      "value": 1850,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Uden sidespejle, fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "height_mm",
+      "value": 1575,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "wheelbase_mm",
+      "value": 2750,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "ground_clearance_mm",
+      "value": 147,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Frihøjde 147 mm (tom) / 130 mm (lastet); værdien er for tom bil"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "battery_chemistry",
+      "value": "LFP",
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Celletype LFP, fælles specifikation"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "usable_kwh",
+      "value": null,
+      "unit": "kWh",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten oplyser kun bruttokapacitet (44/60 kWh), ikke netto"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "range_winter_km",
+      "value": null,
+      "unit": "km",
+      "evidence_kind": "independent",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ingen uafhængig vintertest fundet"
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "consumption_highway",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ingen uafhængig motorvejstest fundet"
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "consumption_winter",
+      "value": null,
+      "unit": "kWh/100 km",
+      "evidence_kind": "independent",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ingen uafhængig vintertest fundet"
+      },
+      "applicability": "unknown",
+      "missing_reason": "not_tested"
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "rear_legroom_mm",
+      "value": null,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ikke oplyst af importøren"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "tow_braked_kg",
+      "value": null,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Trækkapacitet er ikke oplyst i prislisten"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "tow_hitch_available",
+      "value": null,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Anhængertræk er ikke nævnt i prislisten"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "turning_circle_m",
+      "value": null,
+      "unit": "m",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Venderadius/vendediameter er ikke oplyst"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "gac-aion-ut-luxury-60kwh",
+      "facet_id": "tax_half_year_dkk",
+      "value": null,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-gac-aion-ut-prisliste",
+      "checked_at": "2026-12-02T15:55:06Z",
+      "tested_at": null,
+      "context": {
+        "note": "Ejerafgift er ikke oplyst i prislisten"
+      },
+      "applicability": "model_level",
+      "missing_reason": "not_published"
+    }
+  ]
+}

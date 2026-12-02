@@ -1818,6 +1818,15 @@
     "scope": "Dansk vejl. prisliste for Puma Gen-E dateret 1/12-2026 (modelår 2027.00): Select, Black Edition, Premium, priser, batterikapacitet (netto), rækkevidde, forbrug, ladeeffekt, anhængervægt, halvårlig ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-gac-aion-ut-prisliste",
+    "url": "https://cdn.prod.website-files.com/6a731be76755cb3116adf7a4/6ab2de73b7dbe2cd54c4a415_GAC_UT_prisliste_DK_23.09.2026.pdf",
+    "publisher": "Electric Way (GAC-importør Danmark)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste for GAC AION UT, opdateret 22/09/2026: priser for CITY/PREMIUM/LUXURY, batteri (brutto), WLTP-rækkevidde og forbrug, AC/DC-ladning, mål, vægt, bagagerum, ISOFIX, Euro NCAP og udstyrslister. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-honda-e-ny1-konfigurator",
     "url": "https://www.honda.dk/cars/new/e-ny1-electric-suv/configurator.html",
     "publisher": "Honda Danmark",
