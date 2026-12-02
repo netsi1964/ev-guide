@@ -1134,6 +1134,15 @@
     "scope": "Dansk prisportal (ikke importøren): modelside for Škoda Peaq – antal sæder."
   },
   {
+    "source_id": "src-bilmo-tesla",
+    "url": "https://www.bilmo.dk/merker/tesla/",
+    "publisher": "Bilmo ApS",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk elbil-guide, Tesla Model 3: variantpriser, dimensioner, egenvægt, AC-ladeeffekt, grøn ejerafgift, bagagerum, forbrug. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-bilmo-tesla-model-3",
     "url": "https://bilmo.dk/tesla/model-3/",
     "publisher": "bilmo.dk",
@@ -1771,6 +1780,24 @@
     "reuse_status": "link_only",
     "verified_on": "2026-12-02",
     "scope": "Dansk elbil-database: alle 17 MG-varianter med nypris, rækkevidde, lynladning, effektivitet, bagage, træk og antal sæder. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-elbiil-model3",
+    "url": "https://elbiil.dk/elbiler/model/tesla-model-3",
+    "publisher": "elbiil.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisportal-side for Tesla Model 3: varianttabel med batteri, WLTP-rækkevidde, lynladning (kW), effekt, trækvægt og nypris pr. variant. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-elbiil-modely",
+    "url": "https://elbiil.dk/elbiler/model/tesla-model-y",
+    "publisher": "elbiil.dk",
+    "kind": "aggregator",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisportal-side for Tesla Model Y: varianttabel med batteri, WLTP-rækkevidde, lynladning (kW), effekt, trækvægt, antal sæder og nypris pr. variant (inkl. 7-sædersudgaven). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-euroncap",

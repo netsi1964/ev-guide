@@ -56,6 +56,20 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-awd-7-saeder",
+      "market": "DK",
+      "brand": "Tesla",
+      "model": "Model Y",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Premium Long Range AWD 7 sæder 84.7 kWh 370 hk",
+      "battery_key": "84.7kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -110,6 +124,19 @@
       "valid_until": null,
       "source_id": "src-teslatips-modely-2026",
       "checked_at": "2026-12-01T08:00:00Z"
+    },
+    {
+      "offer_id": "tesla-model-y-premium-long-range-awd-7-saeder-list",
+      "variant_id": "tesla-model-y-premium-long-range-awd-7-saeder",
+      "kind": "list",
+      "price_dkk": 422990,
+      "delivery_dkk": null,
+      "conditions": "Nypris ifølge elbiil.dk (opdateret 2026), ikke fra importøren. Teslas danske configurator kunne ikke åbnes (HTTP 403).",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-elbiil-modely",
+      "checked_at": "2026-12-02T17:20:00Z"
     }
   ],
   "observations": [
@@ -470,6 +497,127 @@
       },
       "applicability": "exact",
       "missing_reason": "not_published"
+    },
+    {
+      "variant_id": "tesla-model-y-rwd",
+      "facet_id": "dc_peak_kw",
+      "value": 175,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-modely",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Lynladning angivet som 175 kW for RWD på elbiil.dk"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-rwd",
+      "facet_id": "dc_peak_kw",
+      "value": 250,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-modely",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 250,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-modely",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-awd-7-saeder",
+      "facet_id": "range_wltp_km",
+      "value": 622,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-modely",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-awd-7-saeder",
+      "facet_id": "dc_peak_kw",
+      "value": 250,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-modely",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-awd-7-saeder",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-modely",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-premium-long-range-awd-7-saeder",
+      "facet_id": "tow_braked_kg",
+      "value": 1600,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-modely",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-y-performance-awd",
+      "facet_id": "dc_peak_kw",
+      "value": 250,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-modely",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }

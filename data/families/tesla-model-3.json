@@ -417,6 +417,130 @@
       },
       "applicability": "exact",
       "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-tesla",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Bilmo angiver op til 11 kW AC-lader; gælder Long Range-udgaverne, ikke nødvendigvis Standard"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-rwd",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-bilmo-tesla",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Grøn ejerafgift pr. halvår, angivet for BEV 63KWH RWD på bilmo.dk"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-premium-long-range-baghjulstraek",
+      "facet_id": "dc_peak_kw",
+      "value": 250,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-model3",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Lynladning angivet som 250 kW for Premium Long Range på elbiil.dk"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-premium-long-range-baghjulstraek",
+      "facet_id": "tow_braked_kg",
+      "value": 1000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-model3",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-premium-long-range-firehjulstraek",
+      "facet_id": "dc_peak_kw",
+      "value": 250,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-model3",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-premium-long-range-firehjulstraek",
+      "facet_id": "tow_braked_kg",
+      "value": 1000,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-model3",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-performance-firehjulstraek",
+      "facet_id": "dc_peak_kw",
+      "value": 250,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-model3",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "tesla-model-3-performance-firehjulstraek",
+      "facet_id": "tow_hitch_available",
+      "value": false,
+      "unit": null,
+      "evidence_kind": "factory",
+      "source_id": "src-elbiil-model3",
+      "checked_at": "2026-12-02T17:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": null,
+        "note": "Elbiil angiver 'Nej' på træk for Performance-udgaven"
+      },
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }
