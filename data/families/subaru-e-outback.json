@@ -1,0 +1,297 @@
+{
+  "family": "subaru-e-outback",
+  "variants": [
+    {
+      "variant_id": "subaru-e-outback-limited-74-7kwh-awd",
+      "market": "DK",
+      "brand": "Subaru",
+      "model": "E-Outback",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Limited 74,7 kWh 380 hk",
+      "battery_key": "74.7kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "subaru-e-outback-business-74-7kwh-awd",
+      "market": "DK",
+      "brand": "Subaru",
+      "model": "E-Outback",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Business 74,7 kWh 380 hk",
+      "battery_key": "74.7kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "subaru-e-outback-touring-74-7kwh-awd",
+      "market": "DK",
+      "brand": "Subaru",
+      "model": "E-Outback",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Touring 74,7 kWh 380 hk",
+      "battery_key": "74.7kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "subaru-e-outback-touring-plus-74-7kwh-awd",
+      "market": "DK",
+      "brand": "Subaru",
+      "model": "E-Outback",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Touring+ 74,7 kWh 380 hk",
+      "battery_key": "74.7kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "subaru-e-outback-limited-74-7kwh-awd-list",
+      "variant_id": "subaru-e-outback-limited-74-7kwh-awd",
+      "kind": "list",
+      "price_dkk": 379900,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift ifølge Subaru Danmarks prisliste (E-Outback 2027). Vises som \"fr. 379 900 kr\" / \"Pris fra kr. 379.900\".",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-subaru-prisliste-2027",
+      "checked_at": "2026-12-02T13:00:00Z"
+    },
+    {
+      "offer_id": "subaru-e-outback-business-74-7kwh-awd-list",
+      "variant_id": "subaru-e-outback-business-74-7kwh-awd",
+      "kind": "list",
+      "price_dkk": 399900,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift ifølge Subaru Danmarks prisliste (E-Outback 2027). Vises som \"fr. 399 900 kr\".",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-subaru-prisliste-2027",
+      "checked_at": "2026-12-02T13:00:00Z"
+    },
+    {
+      "offer_id": "subaru-e-outback-touring-74-7kwh-awd-list",
+      "variant_id": "subaru-e-outback-touring-74-7kwh-awd",
+      "kind": "list",
+      "price_dkk": 409900,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift ifølge Subaru Danmarks prisliste (E-Outback 2027). Vises som \"fr. 409 900 kr\".",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-subaru-prisliste-2027",
+      "checked_at": "2026-12-02T13:00:00Z"
+    },
+    {
+      "offer_id": "subaru-e-outback-touring-plus-74-7kwh-awd-list",
+      "variant_id": "subaru-e-outback-touring-plus-74-7kwh-awd",
+      "kind": "list",
+      "price_dkk": 423900,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift ifølge Subaru Danmarks prisliste (E-Outback 2027). Vises som \"fr. 423 900 kr\".",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-subaru-prisliste-2027",
+      "checked_at": "2026-12-02T13:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "subaru-e-outback-limited-74-7kwh-awd",
+      "facet_id": "range_wltp_km",
+      "value": 526,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-eoutback-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-e-outback-business-74-7kwh-awd",
+      "facet_id": "range_wltp_km",
+      "value": 526,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-eoutback-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-e-outback-touring-74-7kwh-awd",
+      "facet_id": "range_wltp_km",
+      "value": 485,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-eoutback-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-e-outback-touring-plus-74-7kwh-awd",
+      "facet_id": "range_wltp_km",
+      "value": 477,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-eoutback-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-e-outback-touring-plus-74-7kwh-awd",
+      "facet_id": "ac_kw",
+      "value": 22,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-eoutback-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Touring+ oplyses med \"Indbygget AC-lader, 22 kW\". Gælder kun denne variant i kilden."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-e-outback-limited-74-7kwh-awd",
+      "facet_id": "length_mm",
+      "value": 4845,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-eoutback-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra importørens specifikationsside."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-e-outback-limited-74-7kwh-awd",
+      "facet_id": "width_mm",
+      "value": 1860,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-eoutback-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-e-outback-limited-74-7kwh-awd",
+      "facet_id": "height_mm",
+      "value": 1675,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-eoutback-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra importørens specifikationsside."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-e-outback-limited-74-7kwh-awd",
+      "facet_id": "ground_clearance_mm",
+      "value": 211,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-eoutback-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Oplyst som frihøjde 211 mm."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-e-outback-limited-74-7kwh-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-eoutback-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Trækkapacitet med bremser 1500 kg."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-e-outback-limited-74-7kwh-awd",
+      "facet_id": "trunk_l",
+      "value": 669,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-press-eoutback",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importørens pressemeddelelse oplyser bagagerum på 669 liter (modelniveau)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-e-outback-limited-74-7kwh-awd",
+      "facet_id": "tax_half_year_dkk",
+      "value": 650,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-prisliste-2027",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift kr. 650 halvårligt."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

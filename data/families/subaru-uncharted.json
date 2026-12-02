@@ -1,0 +1,314 @@
+{
+  "family": "subaru-uncharted",
+  "variants": [
+    {
+      "variant_id": "subaru-uncharted-adventure-57-7kwh-fwd",
+      "market": "DK",
+      "brand": "Subaru",
+      "model": "Uncharted",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Adventure 57,7 kWh 167 hk",
+      "battery_key": "57.7kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "subaru-uncharted-limited-77kwh-fwd",
+      "market": "DK",
+      "brand": "Subaru",
+      "model": "Uncharted",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Limited 77 kWh 224 hk",
+      "battery_key": "77kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "subaru-uncharted-touring-77kwh-awd",
+      "market": "DK",
+      "brand": "Subaru",
+      "model": "Uncharted",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Touring 77 kWh 343 hk",
+      "battery_key": "77kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "subaru-uncharted-touring-plus-77kwh-awd",
+      "market": "DK",
+      "brand": "Subaru",
+      "model": "Uncharted",
+      "generation": "Nuværende",
+      "model_year": 2027,
+      "trim": "Touring+ 77 kWh 343 hk",
+      "battery_key": "77kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "subaru-uncharted-adventure-57-7kwh-fwd-list",
+      "variant_id": "subaru-uncharted-adventure-57-7kwh-fwd",
+      "kind": "list",
+      "price_dkk": 289900,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift ifølge Subaru Danmarks prisliste (Uncharted 2027). Vises som \"Pris fra kr. 289.900\".",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-subaru-prisliste-2027",
+      "checked_at": "2026-12-02T13:00:00Z"
+    },
+    {
+      "offer_id": "subaru-uncharted-limited-77kwh-fwd-list",
+      "variant_id": "subaru-uncharted-limited-77kwh-fwd",
+      "kind": "list",
+      "price_dkk": 329900,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift ifølge Subaru Danmarks prisliste (Uncharted 2027). Vises som \"Pris fra kr. 329.900\".",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-subaru-prisliste-2027",
+      "checked_at": "2026-12-02T13:00:00Z"
+    },
+    {
+      "offer_id": "subaru-uncharted-touring-77kwh-awd-list",
+      "variant_id": "subaru-uncharted-touring-77kwh-awd",
+      "kind": "list",
+      "price_dkk": 349900,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift ifølge Subaru Danmarks prisliste (Uncharted 2027). Vises som \"Pris fra kr. 349.900\".",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-subaru-prisliste-2027",
+      "checked_at": "2026-12-02T13:00:00Z"
+    },
+    {
+      "offer_id": "subaru-uncharted-touring-plus-77kwh-awd-list",
+      "variant_id": "subaru-uncharted-touring-plus-77kwh-awd",
+      "kind": "list",
+      "price_dkk": 354900,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris inkl. moms og registreringsafgift ifølge Subaru Danmarks prisliste (Uncharted 2027). Vises som \"Pris fra kr. 354.900\".",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-subaru-prisliste-2027",
+      "checked_at": "2026-12-02T13:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "subaru-uncharted-adventure-57-7kwh-fwd",
+      "facet_id": "range_wltp_km",
+      "value": 451,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-uncharted-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-uncharted-limited-77kwh-fwd",
+      "facet_id": "range_wltp_km",
+      "value": 592,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-uncharted-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-uncharted-touring-77kwh-awd",
+      "facet_id": "range_wltp_km",
+      "value": 495,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-uncharted-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-uncharted-touring-plus-77kwh-awd",
+      "facet_id": "range_wltp_km",
+      "value": 490,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-uncharted-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-uncharted-adventure-57-7kwh-fwd",
+      "facet_id": "tow_braked_kg",
+      "value": 750,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-uncharted-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Adventure oplyses med trækkapacitet 750 kg (FWD)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-uncharted-touring-77kwh-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-uncharted-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Touring oplyses med trækkapacitet 1500 kg (AWD)."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-uncharted-limited-77kwh-fwd",
+      "facet_id": "tow_braked_kg",
+      "value": 750,
+      "value_max": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-uncharted-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Specifikationssiden opgiver \"Maks. anhænget vægt 750/1500 kg\" afhængigt af drivlinje (FWD 750 kg, AWD 1500 kg). Limited er FWD, men varianten oplyses ikke særskilt."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-uncharted-touring-plus-77kwh-awd",
+      "facet_id": "tow_braked_kg",
+      "value": 750,
+      "value_max": 1500,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-uncharted-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Specifikationssiden opgiver \"Maks. anhænget vægt 750/1500 kg\" afhængigt af drivlinje (FWD 750 kg, AWD 1500 kg). Touring+ er AWD, men varianten oplyses ikke særskilt."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-uncharted-adventure-57-7kwh-fwd",
+      "facet_id": "length_mm",
+      "value": 4535,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-uncharted-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra importørens specifikationsside."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-uncharted-adventure-57-7kwh-fwd",
+      "facet_id": "width_mm",
+      "value": 1870,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-uncharted-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bredde uden spejle."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-uncharted-adventure-57-7kwh-fwd",
+      "facet_id": "height_mm",
+      "value": 1625,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-uncharted-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fra importørens specifikationsside."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-uncharted-adventure-57-7kwh-fwd",
+      "facet_id": "ground_clearance_mm",
+      "value": 211,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-uncharted-spec",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Oplyst som frihøjde 211 mm."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "subaru-uncharted-adventure-57-7kwh-fwd",
+      "facet_id": "tax_half_year_dkk",
+      "value": 650,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-subaru-prisliste-2027",
+      "checked_at": "2026-12-02T13:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Grøn ejerafgift kr. 650 halvårligt."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    }
+  ]
+}

@@ -2088,6 +2088,51 @@
     "scope": "Prisliste Škoda Peaq (priser for levering i 2027): pris, WLTP-rækkevidde, forbrug, AC/DC-ladeeffekt, DC-ladetid 10–80 %, netto/brutto-batteri og ejerafgift pr. variant."
   },
   {
+    "source_id": "src-subaru-eoutback-spec",
+    "url": "https://www.subaru.dk/modellerne/e-outback/specifikationer/",
+    "publisher": "Subaru Danmark (Subaru Nordic AB)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "E-Outback pris- og specifikationsside: versioner, WLTP-rækkevidde, batteri, hk, mål, frihøjde, trækkapacitet, DC/AC-ladning. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-subaru-press-eoutback",
+    "url": "https://www.mynewsdesk.com/dk/subaru/pressreleases/subaru-e-outback-i-finalen-til-aarets-bil-i-danmark-2027-3470197",
+    "publisher": "Subaru Danmark (mynewsdesk)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Pressemeddelelse 02.10.2026: E-Outback 280 kW/380 hk, 74,7 kWh, op til 526 km WLTP, 10-80 % ca. 28 min., 669 l bagagerum, 1500 kg anhængervægt, fem Euro NCAP-stjerner. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-subaru-prisliste-2027",
+    "url": "https://www.subaru.dk/kob-ejerskab/prisliste/",
+    "publisher": "Subaru Danmark (Subaru Nordic AB)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste (web) for Solterra 2027, Uncharted 2027 og E-Outback 2027: udstyrsniveauer, priser samt grøn ejerafgift pr. halvår. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-subaru-solterra-spec",
+    "url": "https://www.subaru.dk/modellerne/solterra/pris-og-specifikationer",
+    "publisher": "Subaru Danmark (Subaru Nordic AB)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Solterra pris- og specifikationsside: versioner, WLTP-rækkevidde, batteri, hk, mål, frihøjde, trækkapacitet, DC-ladning. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-subaru-uncharted-spec",
+    "url": "https://www.subaru.dk/modellerne/uncharted/pris-og-specifikationer",
+    "publisher": "Subaru Danmark (Subaru Nordic AB)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Uncharted pris- og specifikationsside: versioner, WLTP-rækkevidde, batteri, hk, drivlinje, mål, frihøjde, trækkapacitet, DC-ladning. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-tesla-dk-model3",
     "url": "https://www.tesla.com/da_dk/model3",
     "publisher": "Tesla Danmark",
