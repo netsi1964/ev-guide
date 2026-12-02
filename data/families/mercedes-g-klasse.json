@@ -1,0 +1,81 @@
+{
+  "family": "mercedes-g-klasse",
+  "variants": [
+    {
+      "variant_id": "mercedes-g-klasse-580-electric-amg-edition",
+      "market": "DK",
+      "brand": "Mercedes-Benz",
+      "model": "G-Klasse",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "G 580 Electric AMG Edition 116 kWh 587 hk",
+      "battery_key": "116kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "mercedes-g-klasse-580-electric-amg-edition-list",
+      "variant_id": "mercedes-g-klasse-580-electric-amg-edition",
+      "kind": "list",
+      "price_dkk": 1595046,
+      "delivery_dkk": null,
+      "conditions": "Vejledende pris ('Denne konfiguration til') inkl. moms og registreringsafgift på Mercedes-Benz Danmarks modelside for elektrisk G-Klasse (G 580 Electric AMG Edition), hentet 02.12.2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mb-gklasse-electric",
+      "checked_at": "2026-12-02T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "mercedes-g-klasse-580-electric-amg-edition",
+      "facet_id": "range_wltp_km",
+      "value": 470,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-gklasse-electric",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-g-klasse-580-electric-amg-edition",
+      "facet_id": "consumption_mixed",
+      "value": 28.5,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-gklasse-electric",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-g-klasse-580-electric-amg-edition",
+      "facet_id": "dc_10_80_min",
+      "value": 29,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-gklasse-electric",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "DC opladningstid 10 % - 80 % SOC (netto) ifølge importørens modelside"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}

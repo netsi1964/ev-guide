@@ -1584,6 +1584,114 @@
     "scope": "Modelside B10: fra-priser, rækkevidde, forbrug, ejerafgift pr. udstyrsniveau."
   },
   {
+    "source_id": "src-mb-eqb-onepager",
+    "url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/onepagers-2026/firmabil/01_2026/FB_EQB_One-Pager_2026.pdf",
+    "publisher": "Mercedes-Benz Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Firmabil-onepager for EQB (produktionsperiode 01.01.2026-28.02.2026): forbrug, rækkevidde, udstyr samt ladeeffekt 11 kW AC og 100 kW DC, 10-80 % ned til 30 min. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mb-gklasse-electric",
+    "url": "https://www.mercedes-benz.dk/passengercars/models/suv/g-class-electric/overview.html",
+    "publisher": "Mercedes-Benz Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Modelside for elektrisk G-Klasse: G 580 Electric AMG Edition, pris, ydelse 432 kW (587 hk), rækkevidde 470 km, forbrug 28,5 kWh/100 km, DC 10-80 % 29 min. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mb-pl-c-klasse",
+    "url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/05_2026/standard/C-klasse%20W520%20(MY807)%20prisliste%2005.05.2026%20EKSTERN_01.pdf",
+    "publisher": "Mercedes-Benz Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste 'C-Klasse Electric MY807' (salgsstart 05.05.2026): C 400 4MATIC electric, kW/hk, Nm, rækkevidde, Wh/km, halvårlig ejerafgift, vejl. udsalgspris. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mb-pl-cla",
+    "url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/03_2026/standard/CLA%20CX174%20(MY807)%20prisliste%2004.03.2026%20EKSTERN.pdf",
+    "publisher": "Mercedes-Benz Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste 'CLA with EQ technology MY807' dateret 04.03.2026: CLA og CLA Shooting Brake, kW/hk, Nm, rækkevidde, Wh/km, halvårlig ejerafgift, vejl. udsalgspris. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mb-pl-eqa-eqb",
+    "url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/01_2026/standard/EQA%20EQB%20FL%20(MY806%2B056)%20prisliste%2001.01.2026%20EKSTERN.pdf",
+    "publisher": "Mercedes-Benz Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste 'EQA EQB FL (MY806+056)' dateret 01.01.2026: kW/hk, Nm, rækkevidde, Wh/km, halvårlig ejerafgift og vejl. udsalgspris for EQA og EQB. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mb-pl-eqe",
+    "url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/09_26/standard/V295%20EQE%20prisliste%2008.04.2026%20EKSTERN.pdf",
+    "publisher": "Mercedes-Benz Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste 'EQE Sedan MY807' dateret 08.04.2026: EQE 350+ AMG Edition og Mercedes-AMG EQE 53 4MATIC+, rækkevidde, forbrug, ejerafgift, pris. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mb-pl-eqe-suv",
+    "url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/09_26/standard/X294%20EQE%20SUV%20prisliste%2021.04.2026%20EKSTERN.pdf",
+    "publisher": "Mercedes-Benz Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste 'EQE SUV MY807' dateret 21.04.2026: EQE SUV 350 4MATIC AMG Edition og Mercedes-AMG EQE SUV 53 4MATIC, rækkevidde, forbrug, ejerafgift, pris. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mb-pl-eqs",
+    "url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/05_2026/standard/V297%20EQS%20FL%20(MY807)%20prisliste%2007.05.2026%20EKSTERN.pdf",
+    "publisher": "Mercedes-Benz Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste 'EQS FL MY807' dateret 07.05.2026: EQS 450+, rækkevidde, forbrug, ejerafgift, pris. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mb-pl-eqs-suv",
+    "url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/01_2026/standard/X296%20EQS%20SUV%20prisliste%2001.01.2026%20EKSTERN.pdf",
+    "publisher": "Mercedes-Benz Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste 'EQS SUV MY806+056' dateret 01.01.2026: EQS SUV 450+, 450 4MATIC, 500 4MATIC, 580 4MATIC og MAYBACH EQS 680 SUV, rækkevidde, forbrug, ejerafgift, pris. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mb-pl-gla",
+    "url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/08_2026/standard/GLA%20electric%20prisliste%2030.07.2026.pdf",
+    "publisher": "Mercedes-Benz Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste 'GLA electric' dateret 30.07.2026: GLA 200/250+/350 4MATIC electric, rækkevidde, Wh/km, halvårlig ejerafgift, vejl. udsalgspris. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mb-pl-glb",
+    "url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/10_2026/standard/GLB%20EQ%20X244%20(MY807)%20prisliste%2007.10.2026.pdf",
+    "publisher": "Mercedes-Benz Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste 'GLB with EQ technology MY807' dateret 07.10.2026: GLB 200, 250+ og 350 4MATIC, kW/hk, Nm, rækkevidde, Wh/km, ejerafgift, pris. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-mb-pl-glc",
+    "url": "https://www.mercedes-benz.dk/content/dam/denmark/passengercars/pricelist/2026/07_2026/standard/GLC%20X540%20(MY807)%20prisliste%2009.06.2026%20EKSTERN.pdf",
+    "publisher": "Mercedes-Benz Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk prisliste 'GLC electric MY807' dateret 09.06.2026: GLC 250, 300 4MATIC og 400 4MATIC electric, kW/hk, Nm, rækkevidde, Wh/km, ejerafgift, pris. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-mg-cyberster-prisliste",
     "url": "https://api.mgmotors.dk/dokumenter/mg-cyberster-priser.pdf",
     "publisher": "MG Motor Danmark",

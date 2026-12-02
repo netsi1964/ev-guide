@@ -1,0 +1,200 @@
+{
+  "family": "mercedes-eqb",
+  "variants": [
+    {
+      "variant_id": "mercedes-eqb-250-amg-edition",
+      "market": "DK",
+      "brand": "Mercedes-Benz",
+      "model": "EQB",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "250+ AMG Edition 70,5 kWh 190 hk",
+      "battery_key": "70.5kwh",
+      "drivetrain": "unknown",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "mercedes-eqb-350-4matic-amg-edition",
+      "market": "DK",
+      "brand": "Mercedes-Benz",
+      "model": "EQB",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "350 4MATIC AMG Edition 70,5 kWh 292 hk",
+      "battery_key": "70.5kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "mercedes-eqb-250-amg-edition-list",
+      "variant_id": "mercedes-eqb-250-amg-edition",
+      "kind": "list",
+      "price_dkk": 420200,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift ifølge Mercedes-Benz Danmarks prisliste 'EQA EQB FL (MY806+056)' dateret 01.01.2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mb-pl-eqa-eqb",
+      "checked_at": "2026-12-02T12:00:00Z"
+    },
+    {
+      "offer_id": "mercedes-eqb-350-4matic-amg-edition-list",
+      "variant_id": "mercedes-eqb-350-4matic-amg-edition",
+      "kind": "list",
+      "price_dkk": 458554,
+      "delivery_dkk": null,
+      "conditions": "Vejledende udsalgspris inkl. moms og registreringsafgift ifølge Mercedes-Benz Danmarks prisliste 'EQA EQB FL (MY806+056)' dateret 01.01.2026.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-mb-pl-eqa-eqb",
+      "checked_at": "2026-12-02T12:00:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "mercedes-eqb-250-amg-edition",
+      "facet_id": "range_wltp_km",
+      "value": 531,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-pl-eqa-eqb",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqb-250-amg-edition",
+      "facet_id": "consumption_mixed",
+      "value": 15.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-pl-eqa-eqb",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 153 Wh/km; omregnet Wh/km ÷ 10 = kWh/100 km"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqb-250-amg-edition",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-pl-eqa-eqb",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig ejerafgift ifølge importørens prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqb-250-amg-edition",
+      "facet_id": "dc_peak_kw",
+      "value": 100,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-eqb-onepager",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Gælder EQB-modellen (250+ og 350 4MATIC) ifølge importørens firmabil-onepager"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqb-250-amg-edition",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-eqb-onepager",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Gælder EQB-modellen ifølge importørens firmabil-onepager"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqb-250-amg-edition",
+      "facet_id": "dc_10_80_min",
+      "value": 30,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-eqb-onepager",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Importøren skriver 'ned til 30 minutter fra 10 til 80 %'; gælder EQB-modellen"
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqb-350-4matic-amg-edition",
+      "facet_id": "range_wltp_km",
+      "value": 465,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-pl-eqa-eqb",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqb-350-4matic-amg-edition",
+      "facet_id": "consumption_mixed",
+      "value": 17.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-pl-eqa-eqb",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 173 Wh/km; omregnet Wh/km ÷ 10 = kWh/100 km"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-eqb-350-4matic-amg-edition",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-pl-eqa-eqb",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig ejerafgift ifølge importørens prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}

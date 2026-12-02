@@ -340,6 +340,83 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-250",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-pl-glc",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig ejerafgift ifølge importørens prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-300-4matic",
+      "facet_id": "consumption_mixed",
+      "value": 16,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-pl-glc",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 160 Wh/km; omregnet Wh/km ÷ 10 = kWh/100 km"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-85-kwh-300-4matic",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-pl-glc",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig ejerafgift ifølge importørens prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-94-kwh-400-4matic",
+      "facet_id": "consumption_mixed",
+      "value": 15.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-pl-glc",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Prislisten angiver 158 Wh/km; omregnet Wh/km ÷ 10 = kWh/100 km"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "mercedes-glc-94-kwh-400-4matic",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-mb-pl-glc",
+      "checked_at": "2026-12-02T12:00:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig ejerafgift ifølge importørens prisliste"
+      },
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }
