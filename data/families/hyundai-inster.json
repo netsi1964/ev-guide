@@ -802,6 +802,66 @@
       },
       "applicability": "exact",
       "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-inster-essential-42kwh-97hk",
+      "facet_id": "seats",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-inster-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten betegner varianten '4-personers'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-inster-essential-49kwh-115hk",
+      "facet_id": "seats",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-inster-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten betegner varianten '4-personers'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-inster-advanced-49kwh-115hk",
+      "facet_id": "seats",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-inster-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten betegner varianten '4-personers'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-inster-cross-49kwh-115hk",
+      "facet_id": "seats",
+      "value": 4,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-inster-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten betegner varianten '4-personers'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }

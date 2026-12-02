@@ -625,6 +625,111 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-kona-electric-48-4-kwh-156-hk-essential",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-kona-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "CO2-afgift (halvårligt) ifølge importørens prisliste."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-kona-electric-48-4-kwh-156-hk-advanced",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-kona-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "CO2-afgift (halvårligt) ifølge importørens prisliste."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-kona-electric-48-4-kwh-156-hk-ultimate",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-kona-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "CO2-afgift (halvårligt) ifølge importørens prisliste."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-kona-electric-65-4-kwh-217-hk-essential",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-kona-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "CO2-afgift (halvårligt) ifølge importørens prisliste."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-kona-electric-65-4-kwh-217-hk-advanced",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-kona-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "CO2-afgift (halvårligt) ifølge importørens prisliste."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-kona-electric-65-4-kwh-217-hk-ultimate",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-kona-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "CO2-afgift (halvårligt) ifølge importørens prisliste."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-kona-electric-65-4-kwh-217-hk-n-line",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-kona-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "CO2-afgift (halvårligt) ifølge importørens prisliste."
+      },
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }

@@ -14,6 +14,34 @@
       "order_status": "orderable",
       "predecessor_id": null,
       "status": "active"
+    },
+    {
+      "variant_id": "hyundai-staria-electric-luxury-84kwh-218hk-7p",
+      "market": "DK",
+      "brand": "Hyundai",
+      "model": "Staria Electric",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "Luxury 84 kWh 218 hk (7 pers.)",
+      "battery_key": "84kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    },
+    {
+      "variant_id": "hyundai-staria-electric-vip-84kwh-218hk-7p",
+      "market": "DK",
+      "brand": "Hyundai",
+      "model": "Staria Electric",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "VIP 84 kWh 218 hk (7 pers.)",
+      "battery_key": "84kwh",
+      "drivetrain": "fwd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
     }
   ],
   "offers": [
@@ -29,6 +57,32 @@
       "valid_until": null,
       "source_id": "src-hyundai-staria-electric-modelside",
       "checked_at": "2026-11-29T20:06:24Z"
+    },
+    {
+      "offer_id": "hyundai-staria-electric-luxury-84kwh-218hk-7p-list",
+      "variant_id": "hyundai-staria-electric-luxury-84kwh-218hk-7p",
+      "kind": "list",
+      "price_dkk": 499995,
+      "delivery_dkk": null,
+      "conditions": "Vejl. pris inkl. lev. omk. (vejledende udsalgspris inkl. moms og registreringsafgift) ifølge Hyundai Danmarks modelprogram for STARIA Electric, revideret 26/11/2026. Ekskl. metallak.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-hyundai-staria-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z"
+    },
+    {
+      "offer_id": "hyundai-staria-electric-vip-84kwh-218hk-7p-list",
+      "variant_id": "hyundai-staria-electric-vip-84kwh-218hk-7p",
+      "kind": "list",
+      "price_dkk": 569995,
+      "delivery_dkk": null,
+      "conditions": "Vejl. pris inkl. lev. omk. (vejledende udsalgspris inkl. moms og registreringsafgift) ifølge Hyundai Danmarks modelprogram for STARIA Electric, revideret 26/11/2026. Ekskl. metallak.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-hyundai-staria-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z"
     }
   ],
   "observations": [
@@ -123,6 +177,438 @@
         "source_text": "anhængervægt på op til 2.000 kg (med bremser)"
       },
       "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "length_mm",
+      "value": 5253,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles dimensioner for alle tre STARIA Electric-varianter (5.253/1.997/1.990/3.273 mm)."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "width_mm",
+      "value": 1997,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Uden spejle. Fælles for alle tre varianter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "height_mm",
+      "value": 1990,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles for alle tre varianter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "wheelbase_mm",
+      "value": 3273,
+      "unit": "mm",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Fælles for alle tre varianter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "trunk_l",
+      "value": 431,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "VDA ikke angivet",
+        "note": "Bagagerumskapacitet med sæderne oppe; kilden angiver intervallet 431–1.303 liter. Fælles for alle tre varianter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "trunk_seats_down_l",
+      "value": 1303,
+      "unit": "l",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Bagagerumskapacitet med sæderne klappet ned (kilden: 431–1.303 liter). Fælles for alle tre varianter."
+      },
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "kerb_weight_kg",
+      "value": 2600,
+      "value_max": 2670,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt lettest–tungest, inkl. lovpligtig fører på 75 kg. Kilden angiver interval."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX-beslag i 2. sæderække, de 2 yderste pladser."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisudstyr",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver 'Ladeeffekt (AC/DC) 11 kW / 350 kW'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-shuttle-84kwh-218hk",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "CO2-afgift (halvårligt) ifølge importørens prisliste."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-luxury-84kwh-218hk-7p",
+      "facet_id": "kerb_weight_kg",
+      "value": 2660,
+      "value_max": 2730,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt lettest–tungest, inkl. lovpligtig fører på 75 kg."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-luxury-84kwh-218hk-7p",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver '7 sæder' for Luxury."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-luxury-84kwh-218hk-7p",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX-beslag i 2. sæderække, de 2 yderste pladser."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-luxury-84kwh-218hk-7p",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "measured_at": "battery",
+        "note": "Ombordlader 11 kW; AC 0–100 % ca. 7 timer og 35 min."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-luxury-84kwh-218hk-7p",
+      "facet_id": "dc_10_80_min",
+      "value": 20,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "measured_at": "battery",
+        "note": "Ved 350 kW DC: 'Ned til 20 min.' Under optimale forhold."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-luxury-84kwh-218hk-7p",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisudstyr",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver 'Ladeeffekt (AC/DC) 11 kW / 350 kW'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-luxury-84kwh-218hk-7p",
+      "facet_id": "range_wltp_km",
+      "value": 430,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Beregnet ud fra 19\" alufælge."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-luxury-84kwh-218hk-7p",
+      "facet_id": "consumption_mixed",
+      "value": 21.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Kilden angiver 218 Wh pr. km; omregnet til kWh/100 km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-luxury-84kwh-218hk-7p",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "CO2-afgift (halvårligt) ifølge importørens prisliste."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-vip-84kwh-218hk-7p",
+      "facet_id": "kerb_weight_kg",
+      "value": 2725,
+      "value_max": 2787,
+      "unit": "kg",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Køreklar vægt lettest–tungest, inkl. lovpligtig fører på 75 kg."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-vip-84kwh-218hk-7p",
+      "facet_id": "seats",
+      "value": 7,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Prislisten angiver '7 sæder' for VIP."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-vip-84kwh-218hk-7p",
+      "facet_id": "isofix_count",
+      "value": 2,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "ISOFIX-beslag i 2. sæderække, de 2 yderste pladser."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-vip-84kwh-218hk-7p",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "measured_at": "battery",
+        "note": "Ombordlader 11 kW; AC 0–100 % ca. 7 timer og 35 min."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-vip-84kwh-218hk-7p",
+      "facet_id": "dc_10_80_min",
+      "value": 20,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisliste-pdf",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "measured_at": "battery",
+        "note": "Ved 350 kW DC: 'Ned til 20 min.' Under optimale forhold."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-vip-84kwh-218hk-7p",
+      "facet_id": "dc_peak_kw",
+      "value": 350,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-prisudstyr",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver 'Ladeeffekt (AC/DC) 11 kW / 350 kW'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-vip-84kwh-218hk-7p",
+      "facet_id": "range_wltp_km",
+      "value": 430,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Beregnet ud fra 19\" alufælge."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-vip-84kwh-218hk-7p",
+      "facet_id": "consumption_mixed",
+      "value": 21.8,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Kilden angiver 218 Wh pr. km; omregnet til kWh/100 km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-staria-electric-vip-84kwh-218hk-7p",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-staria-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "CO2-afgift (halvårligt) ifølge importørens prisliste."
+      },
+      "applicability": "exact",
       "missing_reason": null
     }
   ]

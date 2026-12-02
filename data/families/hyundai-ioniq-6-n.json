@@ -1,0 +1,114 @@
+{
+  "family": "hyundai-ioniq-6-n",
+  "variants": [
+    {
+      "variant_id": "hyundai-ioniq-6-n-84kwh-609hk-awd",
+      "market": "DK",
+      "brand": "Hyundai",
+      "model": "Ioniq 6 N",
+      "generation": "Nuværende",
+      "model_year": 2026,
+      "trim": "N 84 kWh 609 hk AWD",
+      "battery_key": "84kwh",
+      "drivetrain": "awd",
+      "order_status": "orderable",
+      "predecessor_id": null,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "hyundai-ioniq-6-n-84kwh-609hk-awd-list",
+      "variant_id": "hyundai-ioniq-6-n-84kwh-609hk-awd",
+      "kind": "list",
+      "price_dkk": 539995,
+      "delivery_dkk": null,
+      "conditions": "Vejl. pris inkl. lev. omk. (vejledende udsalgspris inkl. moms og registreringsafgift) ifølge Hyundai Danmarks modelprogram for IONIQ 6 N, revideret 27/11/2026. Ekskl. metallak. Prisen er bekræftet på hyundai.dk ('Frapris inkl. moms 539.995 kr.').",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-hyundai-ioniq-6-n-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z"
+    }
+  ],
+  "observations": [
+    {
+      "variant_id": "hyundai-ioniq-6-n-84kwh-609hk-awd",
+      "facet_id": "range_wltp_km",
+      "value": 487,
+      "unit": "km",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-6-n-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Beregnet ud fra 18\" alufælge; med 20\" alufælge kan rækkevidden blive påvirket."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-6-n-84kwh-609hk-awd",
+      "facet_id": "consumption_mixed",
+      "value": 18.7,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-6-n-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP",
+        "note": "Kilden angiver 187 Wh/km; omregnet til kWh/100 km ved at dividere med 10."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-6-n-84kwh-609hk-awd",
+      "facet_id": "dc_10_80_min",
+      "value": 18,
+      "unit": "min",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-6-n-prisudstyr",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "measured_at": "battery",
+        "note": "Kilden angiver 'DC 10–80 %: 18 min.'"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-6-n-84kwh-609hk-awd",
+      "facet_id": "seats",
+      "value": 5,
+      "unit": "stk.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-6-n-prisudstyr",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Kilden angiver 'Sæder: 5'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "hyundai-ioniq-6-n-84kwh-609hk-awd",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-hyundai-ioniq-6-n-modelprogram",
+      "checked_at": "2026-12-02T15:20:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "CO2-afgift (halvårligt) ifølge importørens prisliste."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    }
+  ]
+}

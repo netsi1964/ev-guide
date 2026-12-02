@@ -1854,6 +1854,15 @@
     "scope": "Hvilkenbils test 10.01.2026 af Suzuki e Vitara Active 2WD (61 kWh, 174 hk): Euro NCAP 4 stjerner (2025), forbrug i test 3,8 km/kWh (-5 til 9 °C), faktaboks med pris 246.990 kr., mål, vægt, bagagerum 238/1.058 l og årlig ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
+    "source_id": "src-hyundai-inster-modelprogram",
+    "url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/inster/",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "INSTER Modelprogram – vejledende udsalgspriser, revideret 09-11-2026: priser, WLTP-rækkevidde og forbrug pr. variant, CO2-afgift halvårligt 460 kr., antal personer (4-/5-personers). Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-hyundai-inster-specifikationer",
     "url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/inster/",
     "publisher": "Hyundai Danmark (Nic. Christiansen Gruppen)",
@@ -1861,6 +1870,15 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Priser, udstyr og specifikationer Inster (revideret 2026-11-09): pris inkl. levering, rækkevidde, forbrug, ejerafgift, mål."
+  },
+  {
+    "source_id": "src-hyundai-ioniq-3-modelprogram",
+    "url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/ioniq-3/",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "IONIQ 3 Modelprogram – vejledende udsalgspriser, revideret 18-11-2026: priser, WLTP-rækkevidde og forbrug pr. variant, CO2-afgift halvårligt 460 kr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-hyundai-ioniq-3-specifikationer",
@@ -1881,6 +1899,15 @@
     "scope": "Priser, udstyr og specifikationer Ioniq 5 (revideret 2026-11-09): pris inkl. levering, rækkevidde, forbrug, ejerafgift, mål."
   },
   {
+    "source_id": "src-hyundai-ioniq-5-n-modelprogram",
+    "url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/ioniq-5-n/",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "IONIQ 5 N, revideret 18/11/2026: 84 kWh 609 hk 4WD, forbrug 212 Wh/km, rækkevidde 448 km, CO2-afgift halvårligt 460 kr., vejl. pris 539.995 kr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-hyundai-ioniq-5-n-modelside",
     "url": "https://www.hyundai.dk/modeller/ioniq-5-n",
     "publisher": "Hyundai Danmark",
@@ -1888,6 +1915,24 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Modelside Ioniq 5 N: vejl. udsalgspris (billånseksempel), rækkevidde, forbrug, motor, batteri, ladeeffekt, ladetid 10–80 % og mål. Ingen prislistedato."
+  },
+  {
+    "source_id": "src-hyundai-ioniq-5-n-prisudstyr",
+    "url": "https://www.hyundai.dk/modeller/ioniq-5-n/pris-og-udstyr",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "IONIQ 5 N priser og udstyr: rækkevidde 448 km, forbrug 212 Wh/km, ladeeffekt 350 kW, DC 10–80 % 18 min., årlig ejerafgift 920 kr., ekstraudstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-hyundai-ioniq-5-prisudstyr",
+    "url": "https://www.hyundai.dk/modeller/ioniq-5/pris-og-udstyr",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "IONIQ 5 priser og udstyr: frapris, rækkevidde, forbrug, ladeeffekt og ladetid pr. variant, årlig ejerafgift 920 kr. samt fabriksmonteret ekstraudstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-hyundai-ioniq-6-2026-specifikationer",
@@ -1899,6 +1944,60 @@
     "scope": "Priser, udstyr og specifikationer Ioniq 6 (revideret ?): pris inkl. levering, rækkevidde, forbrug, ejerafgift, mål."
   },
   {
+    "source_id": "src-hyundai-ioniq-6-modelprogram",
+    "url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/ioniq-6-2026/",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "IONIQ 6 Modelprogram – vejledende udsalgspriser, revideret 27-11-2026: priser, WLTP-rækkevidde og forbrug pr. variant, CO2-afgift halvårligt 460 kr., rækkevidde med 20\" alufælge. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-hyundai-ioniq-6-n-modelprogram",
+    "url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/ioniq-6-n/",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "IONIQ 6 N, revideret 27/11/2026: 84 kWh 609 hk 4WD, forbrug 187 Wh/km, rækkevidde 487 km, CO2-afgift halvårligt 460 kr., vejl. pris 539.995 kr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-hyundai-ioniq-6-n-prisudstyr",
+    "url": "https://www.hyundai.dk/modeller/ioniq-6-n/pris-og-udstyr",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "IONIQ 6 N priser og udstyr: frapris 539.995 kr., sæder 5, rækkevidde 487 km, forbrug 187 Wh/km, DC 10–80 % 18 min., årlig ejerafgift 920 kr., N-funktioner og ekstraudstyr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-hyundai-ioniq-6-prisudstyr",
+    "url": "https://www.hyundai.dk/modeller/ioniq-6/pris-og-udstyr",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "IONIQ 6 priser og udstyr: frapris, sædeantal, rækkevidde, forbrug, ladeeffekt og ladetid pr. variant, årlig ejerafgift 920 kr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-hyundai-ioniq-9-modelprogram",
+    "url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/ioniq-9/",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "IONIQ 9 Modelprogram – vejledende udsalgspriser, revideret 09/11/2026: 12 varianter (110,3 kWh, 218/308/428 hk, 6/7 sæder), rækkevidde, forbrug, Euro NCAP-stjerner, CO2-afgift halvårligt 460 kr. og priser. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-hyundai-kona-modelprogram",
+    "url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/kona-electric/",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "KONA Electric – vejledende udsalgspriser, revideret 09-11-2026: 7 varianter (48,4 kWh 156 hk og 65,4 kWh 217 hk), priser, rækkevidde, forbrug, Euro NCAP **** og CO2-afgift halvårligt 460 kr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-hyundai-staria-electric-modelside",
     "url": "https://www.hyundai.dk/modeller/staria-electric",
     "publisher": "Hyundai Danmark",
@@ -1906,6 +2005,33 @@
     "reuse_status": "link_only",
     "verified_on": "2026-11-29",
     "scope": "Modelside Staria Electric: startpris for Shuttle, forventet WLTP-rækkevidde, forbrug, batteri/motor, AC-lader, ladetid 10–80 % (ca.), sæder, bagagerum og anhængervægt. Ingen prislistedato; kun Shuttle har pris."
+  },
+  {
+    "source_id": "src-hyundai-staria-modelprogram",
+    "url": "https://katalog.hyundai.dk/NicChristiansenGruppen/Hyundai/Specifikationer/staria-electric/",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "STARIA Electric Modelprogram – vejledende udsalgspriser, revideret 26/11/2026: 84 kWh 218 hk FWD i Shuttle (9 sæder), Luxury (7 sæder) og VIP (7 sæder) med priser, rækkevidde, forbrug og CO2-afgift halvårligt 460 kr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-hyundai-staria-prisliste-pdf",
+    "url": "https://assets.ctfassets.net/9ji0mnletnv4/7AYoiVUYTDPQM0LrlUc0BU/e4dec3dd46288409ac95f21e36c16e30/STARIA_Electric.pdf",
+    "publisher": "Hyundai Danmark (PDF hostet på assets.ctfassets.net)",
+    "kind": "importer_price_list",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "STARIA Electric Modelprogram (PDF), revideret 11/09/2026: priser, udstyr pr. variant samt tekniske specifikationer – dimensioner 5.253/1.997/1.990/3.273 mm, bagagerum 431–1.303 l, trækvægt 2.000 kg, køreklar vægt, ISOFIX, ladetider. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-hyundai-staria-prisudstyr",
+    "url": "https://www.hyundai.dk/modeller/staria-electric/pris-og-udstyr",
+    "publisher": "Hyundai Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "STARIA Electric priser og udstyr: frapriser pr. variant (Shuttle 429.995, Luxury 499.995, VIP 569.995), sædeantal, rækkevidde, forbrug, ladeeffekt 11/350 kW, DC 10–80 % 20 min., årlig ejerafgift 920 kr. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
   },
   {
     "source_id": "src-kia-ev2-prisliste",
