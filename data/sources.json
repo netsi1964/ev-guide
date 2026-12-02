@@ -1728,6 +1728,24 @@
     "scope": "Micra tekniske data, mål og specifikationer 2025: dimensioner, venderadius, bagagerum, træk, ladeeffekt."
   },
   {
+    "source_id": "src-opel-frontera-page",
+    "url": "https://www.opel.dk/modeller/frontera/oversigt-frontera-electric.html",
+    "publisher": "Opel Danmark (Wismo Automotive A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modelside for Frontera Electric: kampagnepriser per trim (Edition/Elegance/GS), WLTP-forbrug og -rækkevidde, ladeeffekt, halvårlig ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
+    "source_id": "src-opel-grandland-page",
+    "url": "https://www.opel.dk/modeller/grandland-modeller/overview-new.html",
+    "publisher": "Opel Danmark (Wismo Automotive A/S)",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-02",
+    "scope": "Dansk modelside for Grandland Electric: GS med 73 kWh, rækkevidde op til 513 km, forbrug 17,3 kWh/100 km, ladeeffekt og grøn ejerafgift. Indsamlet af en sprogmodel med websøgning; ikke efterprøvet."
+  },
+  {
     "source_id": "src-renault-megane-prisliste",
     "url": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/renaultdksite/cardocuments/prisliste-megane-e-tech-electric.pdf",
     "publisher": "Renault Danmark (RN Nordic)",

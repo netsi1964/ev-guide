@@ -164,6 +164,45 @@
       "valid_until": null,
       "source_id": "src-bilmo-opel-frontera-electric",
       "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "opel-frontera-electric-44-kwh-edition-kampagne",
+      "variant_id": "opel-frontera-electric-44-kwh-edition",
+      "kind": "campaign",
+      "price_dkk": 199990,
+      "delivery_dkk": null,
+      "conditions": "Kampagnepris ifølge Opels Frontera Electric-side. Gælder fra 01.11.2026 til 31.12.2026 og kun så længe lager haves (lagerbiler).",
+      "option_ids": [],
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-12-31",
+      "source_id": "src-opel-frontera-page",
+      "checked_at": "2026-12-02T12:17:00Z"
+    },
+    {
+      "offer_id": "opel-frontera-electric-44-kwh-elegance-kampagne",
+      "variant_id": "opel-frontera-electric-44-kwh-elegance",
+      "kind": "campaign",
+      "price_dkk": 219990,
+      "delivery_dkk": null,
+      "conditions": "Kampagnepris ifølge Opels Frontera Electric-side. Gælder fra 01.11.2026 til 31.12.2026 og kun så længe lager haves (lagerbiler).",
+      "option_ids": [],
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-12-31",
+      "source_id": "src-opel-frontera-page",
+      "checked_at": "2026-12-02T12:17:00Z"
+    },
+    {
+      "offer_id": "opel-frontera-electric-44-kwh-gs-kampagne",
+      "variant_id": "opel-frontera-electric-44-kwh-gs",
+      "kind": "campaign",
+      "price_dkk": 234990,
+      "delivery_dkk": null,
+      "conditions": "Kampagnepris ifølge Opels Frontera Electric-side. Gælder fra 01.11.2026 til 31.12.2026 og kun så længe lager haves (lagerbiler).",
+      "option_ids": [],
+      "valid_from": "2026-11-01",
+      "valid_until": "2026-12-31",
+      "source_id": "src-opel-frontera-page",
+      "checked_at": "2026-12-02T12:17:00Z"
     }
   ],
   "observations": [
@@ -512,6 +551,21 @@
       "checked_at": "2026-12-01T12:00:00Z",
       "tested_at": null,
       "context": {},
+      "applicability": "model_level",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-frontera-electric-44-kwh-edition",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-frontera-page",
+      "checked_at": "2026-12-02T12:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig grøn ejerafgift ifølge Opel."
+      },
       "applicability": "model_level",
       "missing_reason": null
     }

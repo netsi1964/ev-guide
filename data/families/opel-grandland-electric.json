@@ -340,6 +340,68 @@
       "context": {},
       "applicability": "model_level",
       "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-gs",
+      "facet_id": "consumption_mixed",
+      "value": 17.3,
+      "unit": "kWh/100 km",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-grandland-page",
+      "checked_at": "2026-12-02T12:17:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "WLTP"
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-gs",
+      "facet_id": "dc_peak_kw",
+      "value": 160,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-grandland-page",
+      "checked_at": "2026-12-02T12:17:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "hurtig-/lynopladning",
+        "note": "Opel: 'max. ladeeffekt op til 160 kW'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-gs",
+      "facet_id": "ac_kw",
+      "value": 11,
+      "unit": "kW",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-grandland-page",
+      "checked_at": "2026-12-02T12:17:00Z",
+      "tested_at": null,
+      "context": {
+        "method": "normalopladning",
+        "note": "Opel: 'max. ladeeffekt (11 kW)'."
+      },
+      "applicability": "exact",
+      "missing_reason": null
+    },
+    {
+      "variant_id": "opel-grandland-electric-73-kwh-210-gs",
+      "facet_id": "tax_half_year_dkk",
+      "value": 460,
+      "unit": "kr.",
+      "evidence_kind": "factory",
+      "source_id": "src-opel-grandland-page",
+      "checked_at": "2026-12-02T12:17:00Z",
+      "tested_at": null,
+      "context": {
+        "note": "Halvårlig grøn ejerafgift ifølge Opel."
+      },
+      "applicability": "exact",
+      "missing_reason": null
     }
   ]
 }

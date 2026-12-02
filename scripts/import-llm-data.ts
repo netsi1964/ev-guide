@@ -54,7 +54,7 @@ for (const fam of families.values()) {
   }
   for (const o of fam.offers ?? []) { o.offer_id = slug(o.offer_id); o.variant_id = slug(o.variant_id); }
   for (const o of fam.observations ?? []) o.variant_id = slug(o.variant_id);
-  if (!(fam.variants ?? []).length) {
+  if (!(fam.variants ?? []).length && !(merge && existsSync(join(root, `data/families/${fam.family}.json`)))) {
     report.push(`${fam.family}: ingen varianter – ikke skrevet`);
     for (const n of fam.notes ?? []) report.push(`  note: ${n}`);
     continue;
@@ -74,7 +74,7 @@ for (const fam of families.values()) {
     }
     return true;
   }).map((v: any) => ({ ...v, battery_key: !v.battery_key || v.battery_key === 'unknown' ? 'ukendt' : v.battery_key }));
-  const ids = new Set(variants.map((v: any) => v.variant_id));
+  const ids = new Set([...variants.map((v: any) => v.variant_id), ...(merge && existing ? existing.variants.filter((v: any) => v.status === 'active').map((v: any) => v.variant_id) : [])]);
   const offers = (fam.offers ?? []).filter((o: any) => ids.has(o.variant_id) && (o.kind !== 'campaign' || o.valid_until));
   const observations = (fam.observations ?? []).filter((o: any) => {
     if (!ids.has(o.variant_id)) return false;
@@ -112,7 +112,8 @@ for (const fam of families.values()) {
     const haveO = new Set(existing.offers.map((o: any) => o.offer_id));
     const haveObs = new Set(existing.observations.map((o: any) => `${o.variant_id}|${o.facet_id}`));
     const newV = variants.filter((v: any) => !haveV.has(v.variant_id));
-    const newO = offers.filter((o: any) => !haveO.has(o.offer_id) && !(haveV.has(o.variant_id) && existing.offers.some((x: any) => x.variant_id === o.variant_id)));
+    // Et nyt tilbud til en eksisterende variant kun, hvis varianten ikke allerede har et af samme slags (fx en kampagne ved siden af listeprisen).
+    const newO = offers.filter((o: any) => !haveO.has(o.offer_id) && !existing.offers.some((x: any) => x.variant_id === o.variant_id && x.kind === o.kind));
     const newObs = observations.filter((o: any) => !haveObs.has(`${o.variant_id}|${o.facet_id}`));
     writeJson(path, { ...existing, variants: [...existing.variants, ...newV], offers: [...existing.offers, ...newO], observations: [...existing.observations, ...newObs] });
     report.push(`${fam.family}: flettet – ${newV.length} nye varianter, ${newO.length} nye priser, ${newObs.length} nye observationer`);
