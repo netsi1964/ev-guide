@@ -24,6 +24,8 @@ if (typeof document !== 'undefined') {
   document.head.append(Object.assign(document.createElement('style'), { textContent: '[popover] { display: block !important }' }));
 
   globalThis.CSS ??= { escape: (s: string) => s.replace(/[^\w-]/g, (c) => `\\${c}`) } as typeof CSS;
+  // jsdom har ikke CSS.supports; UI SDK kalder den i en timer, når en modal låser siden.
+  if (typeof CSS.supports !== 'function') CSS.supports = () => false;
 }
 
 afterEach(cleanup);
