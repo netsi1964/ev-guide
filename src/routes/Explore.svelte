@@ -36,6 +36,17 @@
   const q = $derived(params.get('q') ?? '');
   // ?brand=Deepal: kun dette mærke (nøjagtigt match, ikke delstreng som i søgefeltet). Bruges af links fra «Dækning pr. mærke».
   const brandParam = $derived(params.get('brand') ?? '');
+  const ALL_BRANDS = '__alle';
+  /** Mærker i kataloget med antal modeller, så listen altid svarer til de data, der er i appen. */
+  const brandItems = (() => {
+    const models = new Map<string, Set<string>>();
+    for (const v of catalog.variants) if (v.status === 'active') models.set(v.brand, (models.get(v.brand) ?? new Set()).add(v.model));
+    return [
+      { value: ALL_BRANDS, label: 'Alle mærker' },
+      ...[...models].sort((a, b) => a[0].localeCompare(b[0], 'da')).map(([brand, m]) => ({ value: brand, label: `${brand} (${m.size})` })),
+    ];
+  })();
+  const brandSelected = $derived(brandItems.find((b) => norm(b.value) === norm(brandParam))?.value ?? ALL_BRANDS);
 
   // Min profil: «krav» = kun biler, der dokumenteret opfylder de hårde krav for den konkrete variant;
   // «model» = værdier for hele modellen tæller også; «mulig» = også biler, hvor data mangler.
@@ -345,16 +356,12 @@
         {/each}
       </fieldset>
       <div class="grid gap-1.5">
+        <Label for="brand" class="font-semibold">Mærke</Label>
+        <Select id="brand" value={brandSelected} onValueChange={(v) => set('brand', v === ALL_BRANDS ? null : v)} items={brandItems} />
+      </div>
+      <div class="grid gap-1.5">
         <Label for="q" class="font-semibold">Søg mærke eller model</Label>
         <Input id="q" type="search" placeholder="Fx Ioniq 5, Škoda" value={q} onValueChange={(v) => set('q', v)} />
-        {#if brandParam}
-          <p class="m-0 flex items-center gap-2 text-sm">
-            <span class="inline-flex h-8 items-center gap-1 rounded-full bg-secondary pr-1 pl-3 font-semibold text-secondary-foreground">
-              Mærke: {brandParam}
-              <Button variant="ghost" size="icon-xs" class="rounded-full text-current" aria-label="Fjern mærkefilter {brandParam}" onclick={() => set('brand', null)}><X /></Button>
-            </span>
-          </p>
-        {/if}
       </div>
       <div class="grid gap-1.5">
         <Label for="price" class="font-semibold">Maks. pris (kr.)</Label>

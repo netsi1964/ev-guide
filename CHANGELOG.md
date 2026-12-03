@@ -4,7 +4,7 @@ Appen versioneres efter [semantisk versionering](https://semver.org/lang/da/): s
 
 ## 1.7.0 – 2026-12-03
 
-- **Klik på et mærke:** på siden for dækning og kilder er mærkenavnene nu links. Et klik åbner Udforsk biler filtreret på netop det mærke, fx Deepal. Filteret vises som en chip, der kan fjernes.
+- **Klik på et mærke:** på siden for dækning og kilder er mærkenavnene nu links. Et klik åbner Udforsk biler filtreret på netop det mærke, fx Deepal. I Udforsk er der nu en rullemenu «Mærke» (med antal modeller), hvor du kan vælge eller skifte mærke, eller vælge «Alle mærker».
 - **«Ny version»-besked:** når der er udgivet en ny version af Elbil-guiden, mens siden er åben, vises en besked med knappen «Genindlæs». Siden tjekker løbende og når du vender tilbage til fanen.
 - **Favicon:** fanen viser nu samme lyn-ikon som i toppen af siden.
 - **XPENG:** X9 er taget af listen over modeller, der mangler, fordi Xpeng Danmark har oplyst, at den ikke kommer til Danmark. L05 står som kommende model (dansk lancering 8. januar 2027) uden varianter, til der findes en dansk pris. G6 har nu bredde, akselafstand og bagagerum (som modelværdier, fordi kilden ikke angiver varianten).
