@@ -136,7 +136,7 @@
         <ul class="mt-4 grid list-none gap-x-10 gap-y-1 p-0 md:grid-cols-2">
           {#each brandRows as r (r.brand)}
             <li class="grid grid-cols-[minmax(6.5rem,8rem)_minmax(0,1fr)_3rem] items-center gap-3 py-1.5">
-              <span class="truncate text-sm font-semibold" title={r.brand}>{r.brand}</span>
+              <a href="/explore?brand={encodeURIComponent(r.brand)}" class="truncate text-sm font-semibold text-foreground no-underline hover:text-primary hover:underline" title="Se {r.variants === 1 ? 'varianten' : `alle ${r.variants} varianter`} fra {r.brand} i Udforsk biler" aria-label="{r.brand}: se biler i Udforsk">{r.brand}</a>
               <span
                 class="flex h-3 overflow-hidden rounded-full bg-surface-high"
                 role="img"

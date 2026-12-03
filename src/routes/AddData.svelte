@@ -3,7 +3,7 @@
   import template from '../../prompts/data-collection-prompt.md?raw';
   import wantedFile from '../../data/wanted-models.json';
   import { catalog, today } from '../lib/state.svelte';
-  import { allBrands, fillDataPrompt, missingModels, norm, type WantedModel } from '../lib/dataPrompt';
+  import { allBrands, fillDataPrompt, missingModels, norm, type ExcludedModel, type WantedModel } from '../lib/dataPrompt';
   import Copy from '@lucide/svelte/icons/copy';
   import Check from '@lucide/svelte/icons/check';
   import ExternalLink from '@lucide/svelte/icons/external-link';
@@ -15,6 +15,7 @@
   import Notice from '../components/Notice.svelte';
 
   const wanted = wantedFile.models as WantedModel[];
+  const excluded = (wantedFile as { excluded?: ExcludedModel[] }).excluded ?? [];
   const missing = missingModels(wanted, catalog.variants);
   const missingCount = (b: string) => missing.filter((w) => norm(w.brand) === norm(b)).length;
   const brands = allBrands(wanted, catalog.variants);
@@ -22,15 +23,15 @@
 
   /** Mærker med manglende modeller, grupperet pr. prioritet. */
   const groups = [1, 2].map((p) => {
-    const byBrand = new Map<string, string[]>();
-    for (const w of missing.filter((w) => w.priority === p)) byBrand.set(w.brand, [...(byBrand.get(w.brand) ?? []), w.model]);
+    const byBrand = new Map<string, WantedModel[]>();
+    for (const w of missing.filter((w) => w.priority === p)) byBrand.set(w.brand, [...(byBrand.get(w.brand) ?? []), w]);
     return { priority: p, brands: [...byBrand] };
   });
 
   let brand = $state(missing[0]?.brand ?? brands[0]);
   let copied = $state<'idle' | 'copied' | 'failed'>('idle');
   let textarea = $state<HTMLTextAreaElement>();
-  const prompt = $derived(fillDataPrompt(template, brand, today, wanted, catalog.variants));
+  const prompt = $derived(fillDataPrompt(template, brand, today, wanted, catalog.variants, excluded));
 
   async function copy() {
     try {
@@ -131,11 +132,28 @@
               <Button variant="link" size="sm" onclick={() => pick(b)}>Lav prompt</Button>
             </div>
             <div class="flex flex-wrap gap-1.5">
-              {#each models as m}<Badge variant="outline">{m}</Badge>{/each}
+              {#each models as m}
+                <Badge variant="outline" title={m.note}>{m.model}{#if m.status === 'upcoming'} · kommer{m.expected_launch ? ` ${new Date(m.expected_launch).toLocaleDateString('da-DK', { day: 'numeric', month: 'short', year: 'numeric' })}` : ''}, ingen dansk pris{:else if m.status === 'no_dk_price'} · ingen dansk pris{/if}</Badge>
+              {/each}
             </div>
           </li>
         {/each}
       </ul>
     {/if}
   {/each}
+  {#if excluded.length}
+    <h2>Undersøgt og fravalgt</h2>
+    <p class="max-w-[65ch] text-sm text-muted-foreground">
+      Modeller, der er undersøgt og ikke indgår i det danske modelprogram. De tæller ikke som mangler, og prompten beder sprogmodellen om ikke at indsamle dem. De kan tages ind igen, hvis der kommer ny dokumentation.
+    </p>
+    <ul class="m-0 grid list-none gap-3 p-0 sm:grid-cols-2">
+      {#each excluded as e}
+        <li class="flex flex-col gap-1 rounded-lg border bg-card p-4">
+          <strong class="text-base">{e.brand} {e.model}</strong>
+          <span class="text-sm">{e.reason}</span>
+          <span class="text-xs text-muted-foreground">Kontrolleret {e.verified_on} · <a href={e.source_url} target="_blank" rel="noopener noreferrer">kilde</a></span>
+        </li>
+      {/each}
+    </ul>
+  {/if}
 </div>

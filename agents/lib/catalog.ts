@@ -3,7 +3,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { load } from '../../scripts/build-catalog';
 import { modelKey } from '../../src/lib/catalog';
-import { fillDataPrompt, missingModels, norm, type WantedModel } from '../../src/lib/dataPrompt';
+import { fillDataPrompt, missingModels, norm, type ExcludedModel, type WantedModel } from '../../src/lib/dataPrompt';
 import { ROOT } from '../config';
 
 export function loadCatalog() {
@@ -12,6 +12,10 @@ export function loadCatalog() {
 
 export function wantedModels(): WantedModel[] {
   return JSON.parse(readFileSync(join(ROOT, 'data/wanted-models.json'), 'utf8')).models;
+}
+
+export function excludedModels(): ExcludedModel[] {
+  return JSON.parse(readFileSync(join(ROOT, 'data/wanted-models.json'), 'utf8')).excluded ?? [];
 }
 
 /** Mærker med manglende modeller, sorteret efter flest højprioritets-modeller og derefter flest i alt. */
@@ -27,7 +31,7 @@ export function brandsWithGaps(): { brand: string; missing: WantedModel[] }[] {
 
 export function brandPrompt(brand: string, today: string): string {
   const template = readFileSync(join(ROOT, 'prompts/data-collection-prompt.md'), 'utf8');
-  return fillDataPrompt(template, brand, today, wantedModels(), loadCatalog().variants as any);
+  return fillDataPrompt(template, brand, today, wantedModels(), loadCatalog().variants as any, excludedModels());
 }
 
 /** Modeller i kataloget uden foto: model_key, mærke, model og familiefil (til scripts/commons-images.json). */

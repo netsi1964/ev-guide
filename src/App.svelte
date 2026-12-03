@@ -18,6 +18,7 @@
   import Disclaimer from './components/Disclaimer.svelte';
   import WhatsNew from './components/WhatsNew.svelte';
   import SharedProfileBanner from './components/SharedProfileBanner.svelte';
+  import UpdateBanner from './components/UpdateBanner.svelte';
   import BuyMeCoffee from './components/BuyMeCoffee.svelte';
   import Home from './routes/Home.svelte';
   import Find from './routes/Find.svelte';
@@ -51,6 +52,7 @@
 {/if}
 
 <div class="flex min-h-dvh flex-col">
+  <UpdateBanner />
   <SharedProfileBanner />
   <header class="sticky top-0 z-40 border-b bg-card">
     <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 lg:px-8">
