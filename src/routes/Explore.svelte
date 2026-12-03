@@ -7,6 +7,7 @@
   import { match } from '../lib/match.svelte';
   import * as RadioGroup from '$lib/components/ui/radio-group';
   import { variantName } from '../lib/catalog';
+  import { norm } from '../lib/dataPrompt';
   import type { Criterion, Facet } from '../lib/types';
   import X from '@lucide/svelte/icons/x';
   import SlidersHorizontal from '@lucide/svelte/icons/sliders-horizontal';
@@ -33,6 +34,8 @@
   ];
   const params = $derived(router.params);
   const q = $derived(params.get('q') ?? '');
+  // ?brand=Deepal: kun dette mærke (nøjagtigt match, ikke delstreng som i søgefeltet). Bruges af links fra «Dækning pr. mærke».
+  const brandParam = $derived(params.get('brand') ?? '');
 
   // Min profil: «krav» = kun biler, der dokumenteret opfylder de hårde krav for den konkrete variant;
   // «model» = værdier for hele modellen tæller også; «mulig» = også biler, hvor data mangler.
@@ -149,6 +152,7 @@
     const unknownFor = new Map<string, string[]>();
     for (const v of catalog.variants) {
       if (v.status !== 'active') continue;
+      if (brandParam && norm(v.brand) !== norm(brandParam)) continue;
       if (needle && !variantName(v).toLowerCase().includes(needle)) continue;
       let fails = 0;
       const unknowns: string[] = [];
@@ -343,6 +347,14 @@
       <div class="grid gap-1.5">
         <Label for="q" class="font-semibold">Søg mærke eller model</Label>
         <Input id="q" type="search" placeholder="Fx Ioniq 5, Škoda" value={q} onValueChange={(v) => set('q', v)} />
+        {#if brandParam}
+          <p class="m-0 flex items-center gap-2 text-sm">
+            <span class="inline-flex h-8 items-center gap-1 rounded-full bg-secondary pr-1 pl-3 font-semibold text-secondary-foreground">
+              Mærke: {brandParam}
+              <Button variant="ghost" size="icon-xs" class="rounded-full text-current" aria-label="Fjern mærkefilter {brandParam}" onclick={() => set('brand', null)}><X /></Button>
+            </span>
+          </p>
+        {/if}
       </div>
       <div class="grid gap-1.5">
         <Label for="price" class="font-semibold">Maks. pris (kr.)</Label>

@@ -37,3 +37,22 @@ describe('dataindsamlingsprompt', () => {
     for (const x of w) expect([1, 2]).toContain(x.priority);
   });
 });
+
+describe('kandidatstatus og fravalgte modeller', () => {
+  const tpl = '---\nname: t\n---\nM:\n{MISSING}\nX:\n{EXCLUDED}\nC:\n{COVERED}';
+  const wanted = [
+    { brand: 'Xpeng', model: 'L05', priority: 2, status: 'upcoming' as const, expected_launch: '2027-01-08' },
+    { brand: 'Xpeng', model: 'P7+', priority: 2 },
+  ];
+  const excluded = [{ brand: 'Xpeng', model: 'X9', reason: 'Ikke planlagt til Danmark', source_url: 'https://example.test/x9', verified_on: '2026-12-03' }];
+  it('markerer kommende modeller og lister fravalgte', () => {
+    const out = fillDataPrompt(tpl, 'Xpeng', '2026-12-03', wanted, [], excluded);
+    expect(out).toContain('Xpeng L05 – UPCOMING');
+    expect(out).toContain('no variants until a Danish price exists');
+    expect(out).toContain('- Xpeng P7+\n');
+    expect(out).toContain('Xpeng X9: Ikke planlagt til Danmark');
+  });
+  it('skriver «None» uden fravalgte', () => {
+    expect(fillDataPrompt(tpl, 'Xpeng', '2026-12-03', wanted, [])).toContain('- None.');
+  });
+});

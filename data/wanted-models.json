@@ -1,5 +1,5 @@
 {
-  "note": "Kandidater til kataloget: elbiler, der menes at blive solgt i Danmark, men som ikke er bekræftet. Siden /data viser dem, der endnu ikke findes i kataloget (mærke + model sammenlignes uden mellemrum og tegn). Prioritet 1 = stort dansk salg, 2 = øvrige. Nyere mærker (Firefly, Deepal, Exlantix, Skyworth, GAC) er tilføjet 2026-12-02 som kandidater; agenterne skal bekræfte, at de sælges i Danmark nu, og springe udsolgte og kommende biler over.",
+  "note": "Kandidater til kataloget: elbiler, der menes at blive solgt i Danmark, men som ikke er bekræftet. Siden /data viser dem, der endnu ikke findes i kataloget (mærke + model sammenlignes uden mellemrum og tegn). Prioritet 1 = stort dansk salg, 2 = øvrige. Nyere mærker (Firefly, Deepal, Exlantix, Skyworth, GAC) er tilføjet 2026-12-02 som kandidater; agenterne skal bekræfte, at de sælges i Danmark nu, og springe udsolgte og kommende biler over. Felt `status`: «missing» (standard), «upcoming» (annonceret til Danmark, endnu uden dansk pris – opret ikke varianter) eller «no_dk_price». `excluded` er modeller, der er undersøgt og fravalgt, med begrundelse, kilde og dato; de vises ikke som mangler og må ikke tilføjes som kandidater igen uden ny dokumentation.",
   "models": [
     {
       "brand": "Tesla",
@@ -292,11 +292,6 @@
       "priority": 2
     },
     {
-      "brand": "Xpeng",
-      "model": "X9",
-      "priority": 2
-    },
-    {
       "brand": "Mini",
       "model": "Cooper",
       "priority": 2
@@ -545,6 +540,25 @@
       "brand": "GAC",
       "model": "Hyptec HT",
       "priority": 2
+    },
+    {
+      "brand": "Xpeng",
+      "model": "L05",
+      "priority": 2,
+      "status": "upcoming",
+      "expected_launch": "2027-01-08",
+      "note": "Xpeng Danmark har meldt lancering 8. januar 2027 (venteliste åbnet 1. december 2026); xpeng.com/dk viser modellen som «Kommer snart». Dansk pris er ikke offentliggjort – et skøn i pressen er ikke en pris.",
+      "source_url": "https://www.xpeng.com/dk/explore/Information",
+      "verified_on": "2026-12-03"
+    }
+  ],
+  "excluded": [
+    {
+      "brand": "Xpeng",
+      "model": "X9",
+      "reason": "Xpeng Danmark har oplyst, at der ikke er planer om at introducere X9 i Danmark (MereMobil, 22. januar 2026; ingen begrundelse oplyst). X9 er lanceret i syv andre europæiske lande (juni 2026), men xpeng.com/dk viser kun L05 (kommer snart), G9L, L03, P7+, G9 og G6.",
+      "source_url": "https://meremobil.dk/2026/01/xpeng-x9-danmark-aflyst/",
+      "verified_on": "2026-12-03"
     }
   ]
 }
