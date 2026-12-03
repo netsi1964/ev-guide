@@ -2,6 +2,14 @@
 
 Appen versioneres efter [semantisk versionering](https://semver.org/lang/da/): større ændringer i, hvordan appen virker, giver et nyt hovednummer, nye funktioner et nyt mellemnummer og rettelser et nyt sidste nummer. Kataloget (data) har sin egen version (`catalog_version`), som skifter automatisk, hver gang data ændres – også når agenterne lægger nyt ind. Begge vises i bunden af siden.
 
+## 1.7.0 – 2026-12-03
+
+- **Klik på et mærke:** på siden for dækning og kilder er mærkenavnene nu links. Et klik åbner Udforsk biler filtreret på netop det mærke, fx Deepal. Filteret vises som en chip, der kan fjernes.
+- **«Ny version»-besked:** når der er udgivet en ny version af Elbil-guiden, mens siden er åben, vises en besked med knappen «Genindlæs». Siden tjekker løbende og når du vender tilbage til fanen.
+- **Favicon:** fanen viser nu samme lyn-ikon som i toppen af siden.
+- **XPENG:** X9 er taget af listen over modeller, der mangler, fordi Xpeng Danmark har oplyst, at den ikke kommer til Danmark. L05 står som kommende model (dansk lancering 8. januar 2027) uden varianter, til der findes en dansk pris. G6 har nu bredde, akselafstand og bagagerum (som modelværdier, fordi kilden ikke angiver varianten).
+- **Siden «Tilføj data»:** kommende modeller er mærket, og en ny liste viser modeller, der er undersøgt og fravalgt, med begrundelse og kilde. Prompten til sprogmodellerne skelner nu mellem nye varianter og supplerende værdier til eksisterende varianter og holder generationer og brutto/netto-batteri adskilt.
+
 ## 1.6.0 – 2026-12-02
 
 - **Ny skrifttype:** brødteksten bruger nu Avenir (eller Montserrat, Corbel eller URW Gothic, afhængigt af enheden). Overskrifterne bruger stadig Noto Serif.
