@@ -2,6 +2,10 @@
 
 Appen versioneres efter [semantisk versionering](https://semver.org/lang/da/): større ændringer i, hvordan appen virker, giver et nyt hovednummer, nye funktioner et nyt mellemnummer og rettelser et nyt sidste nummer. Kataloget (data) har sin egen version (`catalog_version`), som skifter automatisk, hver gang data ændres – også når agenterne lægger nyt ind. Begge vises i bunden af siden.
 
+## 1.7.1 – 2026-12-03
+
+- **Peugeot e-308:** står nu som model uden verificeret dansk pris. Aggregatorsiderne er uenige om prisen, og der er ikke fundet en prisliste fra Peugeot Danmark, så der er ikke oprettet varianter.
+
 ## 1.7.0 – 2026-12-03
 
 - **Klik på et mærke:** på siden for dækning og kilder er mærkenavnene nu links. Et klik åbner Udforsk biler filtreret på netop det mærke, fx Deepal. I Udforsk er der nu en rullemenu «Mærke» (med antal modeller), hvor du kan vælge eller skifte mærke, eller vælge «Alle mærker».

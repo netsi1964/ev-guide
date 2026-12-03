@@ -214,7 +214,11 @@
     {
       "brand": "Peugeot",
       "model": "e-308",
-      "priority": 1
+      "priority": 1,
+      "status": "no_dk_price",
+      "note": "Ingen importørprisliste fundet (peugeot.dk ikke åbnet i 2026-12-03-indsamlingen). Aggregatorer er uenige eller estimerer: Elbilguide.dk viser både 304.990 og 449.990 kr. for Allure og 339.990 kr. for GT, DriveDuel.dk er et estimat uden dansk registreringsafgift, Mobilsiden.dk viser fra 299.990 kr. Brug ikke aggregatorpriser som varianter; find peugeot.dk-prislisten (PDF). Tekniske tal på aggregatorsiderne (WLTP 410-413 km, 51 kWh netto/54 brutto, DC 100 kW) er ikke importeret. e-308 SW er ikke undersøgt.",
+      "source_url": "https://mobilsiden.dk/elbilmatch/peugeot/e-308",
+      "verified_on": "2026-12-03"
     },
     {
       "brand": "Peugeot",
