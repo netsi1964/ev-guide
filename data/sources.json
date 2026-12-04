@@ -3888,6 +3888,15 @@
     "scope": "Prisliste-PDF for G6 (publiceret 2025-12-05): frapriser, WLTP, ladeeffekt, trækvægt, længde, højde, forbrug, ejerafgift. Nyere prisliste kan findes."
   },
   {
+    "source_id": "src-xpeng-g9l-konfigurator",
+    "url": "https://store.xpeng.com/dk/configurator/G9L",
+    "publisher": "Xpeng Danmark",
+    "kind": "importer_spec",
+    "reuse_status": "link_only",
+    "verified_on": "2026-12-04",
+    "scope": "Xpengs danske konfigurator for G9L: pris og sædeantal for RWD Long Range Ultra (7 sæder), AWD Performance Ultra (7 sæder) og AWD Performance Ultra (6 sæder). Tallene er aflæst af brugeren 2026-12-04; konfiguratoren er ikke åbnet af agenten. Separat leveringspris er ikke oplyst. Xpengs pressemeddelelse (xpeng.com/dk/news) nævner priser, der er 40.000 kr. højere."
+  },
+  {
     "source_id": "src-zeekr-001-leaflet",
     "url": "https://www.datocms-assets.com/128969/1782894473-zeekr-001-a4-product-leaflet-12-05-26-1.pdf",
     "publisher": "Zeekr Netherlands B.V.",

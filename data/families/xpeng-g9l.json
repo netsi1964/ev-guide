@@ -83,6 +83,45 @@
       "valid_until": null,
       "source_id": "src-bilmo-xpeng-g9l",
       "checked_at": "2026-12-01T12:00:00Z"
+    },
+    {
+      "offer_id": "xpeng-g9l-long-range-ultra-rwd-konfigurator",
+      "variant_id": "xpeng-g9l-long-range-ultra-rwd",
+      "kind": "list",
+      "price_dkk": 599995,
+      "delivery_dkk": null,
+      "conditions": "Pris fra Xpengs danske konfigurator (aflæst 2026-12-04). Separat leveringspris er ikke oplyst. Xpengs pressemeddelelse nævner 639.995/699.995/769.995 kr., altså 40.000 kr. mere; forskellen er ikke forklaret.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-xpeng-g9l-konfigurator",
+      "checked_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "offer_id": "xpeng-g9l-performance-ultra-awd-konfigurator",
+      "variant_id": "xpeng-g9l-performance-ultra-awd",
+      "kind": "list",
+      "price_dkk": 659995,
+      "delivery_dkk": null,
+      "conditions": "Pris fra Xpengs danske konfigurator (aflæst 2026-12-04). Separat leveringspris er ikke oplyst. Xpengs pressemeddelelse nævner 639.995/699.995/769.995 kr., altså 40.000 kr. mere; forskellen er ikke forklaret.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-xpeng-g9l-konfigurator",
+      "checked_at": "2026-12-04T12:00:00Z"
+    },
+    {
+      "offer_id": "xpeng-g9l-performance-ultra-awd-6-saeder-konfigurator",
+      "variant_id": "xpeng-g9l-performance-ultra-awd-6-saeder",
+      "kind": "list",
+      "price_dkk": 729995,
+      "delivery_dkk": null,
+      "conditions": "Pris fra Xpengs danske konfigurator (aflæst 2026-12-04). Separat leveringspris er ikke oplyst. Xpengs pressemeddelelse nævner 639.995/699.995/769.995 kr., altså 40.000 kr. mere; forskellen er ikke forklaret.",
+      "option_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "source_id": "src-xpeng-g9l-konfigurator",
+      "checked_at": "2026-12-04T12:00:00Z"
     }
   ],
   "observations": [
@@ -318,31 +357,31 @@
     {
       "variant_id": "xpeng-g9l-long-range-ultra-rwd",
       "facet_id": "seats",
-      "value": 5,
+      "value": 7,
       "unit": "stk.",
       "evidence_kind": "factory",
-      "source_id": "src-bilmo-xpeng-g9l",
-      "checked_at": "2026-12-01T12:00:00Z",
+      "source_id": "src-xpeng-g9l-konfigurator",
+      "checked_at": "2026-12-04T12:00:00Z",
       "tested_at": null,
       "context": {
-        "note": "Varianten «6 sæder» har 6"
+        "note": "7 sæder; varianten med 6 sæder er et separat variant-id"
       },
-      "applicability": "model_level",
+      "applicability": "exact",
       "missing_reason": null
     },
     {
       "variant_id": "xpeng-g9l-performance-ultra-awd",
       "facet_id": "seats",
-      "value": 5,
+      "value": 7,
       "unit": "stk.",
       "evidence_kind": "factory",
-      "source_id": "src-bilmo-xpeng-g9l",
-      "checked_at": "2026-12-01T12:00:00Z",
+      "source_id": "src-xpeng-g9l-konfigurator",
+      "checked_at": "2026-12-04T12:00:00Z",
       "tested_at": null,
       "context": {
-        "note": "Varianten «6 sæder» har 6"
+        "note": "7 sæder; varianten med 6 sæder er et separat variant-id"
       },
-      "applicability": "model_level",
+      "applicability": "exact",
       "missing_reason": null
     },
     {

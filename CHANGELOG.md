@@ -2,6 +2,11 @@
 
 Appen versioneres efter [semantisk versionering](https://semver.org/lang/da/): større ændringer i, hvordan appen virker, giver et nyt hovednummer, nye funktioner et nyt mellemnummer og rettelser et nyt sidste nummer. Kataloget (data) har sin egen version (`catalog_version`), som skifter automatisk, hver gang data ændres – også når agenterne lægger nyt ind. Begge vises i bunden af siden.
 
+## 1.7.2 – 2026-12-04
+
+- **Xpeng G9L:** priserne er nu fra Xpengs danske konfigurator: 599.995 kr. (RWD Long Range Ultra, 7 sæder), 659.995 kr. (AWD Performance Ultra, 7 sæder) og 729.995 kr. (AWD Performance Ultra, 6 sæder). Leveringsprisen er ikke oplyst. Xpengs pressemeddelelse nævner priser, der er 40.000 kr. højere; forskellen er ikke forklaret.
+- **Rettelse:** de to G9L-varianter med 7 sæder stod med 5 sæder. De vises nu korrekt, når du filtrerer på mindst 7 sæder.
+
 ## 1.7.1 – 2026-12-03
 
 - **Peugeot e-308:** står nu som model uden verificeret dansk pris. Aggregatorsiderne er uenige om prisen, og der er ikke fundet en prisliste fra Peugeot Danmark, så der er ikke oprettet varianter.
