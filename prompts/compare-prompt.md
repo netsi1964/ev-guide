@@ -17,8 +17,8 @@ Comment on the comparison of the electric car variants in <cars> so the reader g
 ## Data
 <cars> comes from Elbil-guiden's catalog (version {{CATALOG_VERSION}}, today is {{TODAY}}). Per variant:
 - price_dkk: cash price incl. delivery when known; price_note says list price or campaign, validity and conditions.
-- monthly_cost_dkk / total_cost_dkk: estimated ownership cost over cost_horizon_months, based on the reader's editable assumptions.
-- meets_requirements: whether the variant meets the reader's hard requirements ("yes", "no: …", "unknown: …").
+- monthly_cost_dkk / total_cost_dkk: estimated ownership cost over cost_horizon_months, based on the reader's editable assumptions. Only included if the reader chose to share their profile.
+- meets_requirements: whether the variant meets the reader's hard requirements ("yes", "no: …", "unknown: …"). Only included if the reader chose to share their profile.
 - facts: { "label (unit)": [value, evidence, source_key, checked_on, test_context, applicability] }. source_key refers to <sources>.
   evidence: "independent" = independent measurement, "factory" = importer/manufacturer figure, "estimate" = calculated or transferred, "demo" = fictional demo data.
   applicability: "exact" = this variant, "equivalent" = technically equivalent variant, "model_level" = only the model in general.

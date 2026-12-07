@@ -22,8 +22,15 @@ describe('sammenligningsprompt', () => {
     expect(JSON.parse(s.split('<cars>\n')[1].split('\n</cars>')[0])).toHaveLength(2);
   });
   it('sender ikke profilen uden samtykke', () => {
-    const s = fillComparePrompt(template, { catalogVersion: 't', today: '2026-11-29', cars: p.cars, sources: p.sources, profile: null });
+    const publicPayload = comparePayload(idx, ids, null, '2026-11-29');
+    const s = fillComparePrompt(template, { ...publicPayload, catalogVersion: 't', today: '2026-11-29' });
     expect(s.split('<profile>\n')[1].split('\n</profile>')[0].trim()).toBe('null');
+    for (const car of publicPayload.cars) {
+      expect(car).toEqual(expect.objectContaining({ price_dkk: expect.any(Number), facts: expect.any(Object) }));
+      for (const field of ['monthly_cost_dkk', 'total_cost_dkk', 'cost_horizon_months', 'meets_requirements']) {
+        expect(car).not.toHaveProperty(field);
+      }
+    }
   });
   it('fakta peger på kendte kildenøgler', () => {
     for (const c of p.cars) for (const f of Object.values(c.facts)) expect(p.sources).toHaveProperty(f[2]);

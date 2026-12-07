@@ -17,8 +17,8 @@
   let outcome = $state<'idle' | 'copied' | 'copy_failed'>('idle');
 
   const prompt = $derived.by(() => {
-    const p = comparePayload(idx, ids, app.profile, today);
-    return fillComparePrompt(template, { catalogVersion: catalog.catalog_version, today, cars: p.cars, sources: p.sources, profile: withProfile ? p.profile : null });
+    const p = comparePayload(idx, ids, withProfile ? app.profile : null, today);
+    return fillComparePrompt(template, { catalogVersion: catalog.catalog_version, today, cars: p.cars, sources: p.sources, profile: p.profile });
   });
   const url = $derived(chatGptUrl(prompt));
   const tooLong = $derived(url.length > MAX_URL_LENGTH);

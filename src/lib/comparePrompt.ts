@@ -10,8 +10,9 @@ export const MAX_URL_LENGTH = 12000;
 
 type Fact = [value: number | string | boolean, evidence: string, source: string, checked_on: string, test_context: string | null, applicability: string];
 
-export function comparePayload(idx: CatalogIndex, ids: string[], p: Profile, today: string) {
-  const rec = recommend(idx, p, today, false);
+export function comparePayload(idx: CatalogIndex, ids: string[], p: Profile | null, today: string) {
+  // Uden aktivt tilvalg må hverken profilen eller afledte felter beregnes.
+  const rec = p === null ? null : recommend(idx, p, today, false);
   const publisher = new Map(idx.catalog.sources.map((s) => [s.source_id, s.publisher]));
   // Kilder samles i én liste og refereres med korte nøgler (S1, S2 …), så prompten kan ligge i en URL.
   const sources: Record<string, string> = {};
@@ -39,7 +40,6 @@ export function comparePayload(idx: CatalogIndex, ids: string[], p: Profile, tod
           o.conditions,
         ].filter(Boolean).join('; ')
       : 'no current price';
-    const { cost } = costFor(idx, id, p, today);
     const facts: Record<string, Fact> = {};
     for (const f of idx.catalog.facets) {
       const r = idx.resolve(id, f.facet_id, false);
@@ -48,15 +48,24 @@ export function comparePayload(idx: CatalogIndex, ids: string[], p: Profile, tod
       const value = isRange(r.obs) ? `${r.obs.value}–${r.obs.value_max} (interval)` : r.value;
       facts[f.unit ? `${f.label_da} (${f.unit})` : f.label_da] = [value, r.obs.evidence_kind, ref(r.obs.source_id), r.obs.checked_at.slice(0, 10), ctx || null, r.obs.applicability];
     }
-    const blocked = rec.blocked.find((b) => b.variant_id === id);
-    const undoc = rec.undocumented_only.find((b) => b.variant_id === id);
-    const meets = rec.eligible.some((c) => c.variant_id === id)
-      ? 'yes'
-      : blocked
-        ? `no: ${blocked.failed.map((w) => w.label_da).join('; ')}`
-        : undoc
-          ? `unknown: ${undoc.undocumented.map((w) => w.label_da).join('; ')}`
-          : 'unknown: not assessed (discontinued or no price)';
+    const personal = p !== null && rec !== null ? (() => {
+      const { cost } = costFor(idx, id, p, today);
+      const blocked = rec.blocked.find((b) => b.variant_id === id);
+      const undoc = rec.undocumented_only.find((b) => b.variant_id === id);
+      const meets = rec.eligible.some((c) => c.variant_id === id)
+        ? 'yes'
+        : blocked
+          ? `no: ${blocked.failed.map((w) => w.label_da).join('; ')}`
+          : undoc
+            ? `unknown: ${undoc.undocumented.map((w) => w.label_da).join('; ')}`
+            : 'unknown: not assessed (discontinued or no price)';
+      return {
+        monthly_cost_dkk: cost ? Math.round(cost.monthly) : null,
+        total_cost_dkk: cost ? Math.round(cost.total) : null,
+        cost_horizon_months: p.horizon_months,
+        meets_requirements: meets,
+      };
+    })() : {};
     return [{
       name: variantName(v),
       generation: v.generation,
@@ -65,14 +74,11 @@ export function comparePayload(idx: CatalogIndex, ids: string[], p: Profile, tod
       order_status: v.order_status,
       price_dkk: price?.price ?? null,
       price_note: priceNote,
-      monthly_cost_dkk: cost ? Math.round(cost.monthly) : null,
-      total_cost_dkk: cost ? Math.round(cost.total) : null,
-      cost_horizon_months: p.horizon_months,
-      meets_requirements: meets,
+      ...personal,
       facts,
     }];
   });
-  return { cars, sources, profile: profileSummary(p) };
+  return { cars, sources, profile: p === null ? null : profileSummary(p) };
 }
 
 /** Kun det, der betyder noget for valget – ingen rå antagelser om forsikring o.l. */

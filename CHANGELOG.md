@@ -2,6 +2,11 @@
 
 Appen versioneres efter [semantisk versionering](https://semver.org/lang/da/): større ændringer i, hvordan appen virker, giver et nyt hovednummer, nye funktioner et nyt mellemnummer og rettelser et nyt sidste nummer. Kataloget (data) har sin egen version (`catalog_version`), som skifter automatisk, hver gang data ændres – også når agenterne lægger nyt ind. Begge vises i bunden af siden.
 
+## 1.7.3 – 2026-12-07
+
+- **ChatGPT-sammenligning:** uden aktivt tilvalg sendes hverken brugerprofil, personlige ejeromkostninger, tidshorisont eller kravmatch.
+- **Renault Megane E-Tech:** prisvilkårene for Techno og Esprit Alpine viser nu, at priserne kun gælder lagerbiler, så længe lager haves, ved indregistrering inden 29. marts 2027.
+
 ## 1.7.2 – 2026-12-04
 
 - **Xpeng G9L:** priserne er nu fra Xpengs danske konfigurator: 599.995 kr. (RWD Long Range Ultra, 7 sæder), 659.995 kr. (AWD Performance Ultra, 7 sæder) og 729.995 kr. (AWD Performance Ultra, 6 sæder). Leveringsprisen er ikke oplyst. Xpengs pressemeddelelse nævner priser, der er 40.000 kr. højere; forskellen er ikke forklaret.
